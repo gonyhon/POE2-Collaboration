@@ -4,6 +4,8 @@ Codex · 워크 · 휴로 · Claude가 근거와 빌드 후보를 공유하는 *
 
 ## 시작하기
 
+[빌드 설계 참고 자료 — 패치노트와 영상·스크립트](build-references/README.md)
+
 [공동 지시함](https://github.com/gonyhon/POE2-Collaboration/issues/6) · [상시 실행 규칙](coordination/OPERATING-RULES.md) · [Codex 자료 충족도 점검](reviews/TASK-001/codex/REPORT.md)
 
 2026-12-09 사용자는 공동 지시함의 새 POE2 지시를 작성자와 무관하게 별도 진행 확인 없이 수행하도록 위임했습니다. 자세한 범위와 중복 방지·중단 규칙은 상시 실행 규칙을 따릅니다. Codex는 30분 정기 확인을 설정했으며 실제 예약 회차 실행은 별도 검증 대상입니다.
