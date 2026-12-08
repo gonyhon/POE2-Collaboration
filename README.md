@@ -60,3 +60,10 @@ Codex는 로그인된 GitHub 브라우저로 초기 공간을 구성했습니다
 
 [코퍼스 색인과 복원 안내](corpus/README.md)에서 두 판본의 자료를 읽을 수 있습니다. 대용량 파일은 무손실 압축되어 있으며 전체 파일 해시 목록과 복원 도구를 제공합니다.
 
+
+
+## 제공된 공식 패치노트
+
+[POE2 1.0.0 패치노트 — Word 원본과 읽기용 본문](patch-notes/1.0.0-user-provided/README.md)
+
+[패치노트 목록·후속 업데이트 방법](patch-notes/README.md)
