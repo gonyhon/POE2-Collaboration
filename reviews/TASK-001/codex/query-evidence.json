@@ -1,0 +1,265 @@
+[
+  {
+    "query": "Permafrost Bolts",
+    "exit_code": 0,
+    "status": "not_found",
+    "total": 0,
+    "shown": 0,
+    "rows": []
+  },
+  {
+    "query": "Armour Piercing Rounds",
+    "exit_code": 0,
+    "status": "not_found",
+    "total": 0,
+    "shown": 0,
+    "rows": []
+  },
+  {
+    "query": "High Velocity Rounds",
+    "exit_code": 0,
+    "status": "found",
+    "total": 1,
+    "shown": 1,
+    "rows": [
+      {
+        "id": "crossbow-skill-changes:12",
+        "source_pointer": "/data/content/content/79/content/11",
+        "text": "High Velocity Rounds: Riven Armour now has a duration equal to Broken Armour (15 seconds), and refreshes the duration when applied.",
+        "source_issues": [],
+        "parent_context": []
+      }
+    ]
+  },
+  {
+    "query": "Find Weakness",
+    "exit_code": 0,
+    "status": "found",
+    "total": 1,
+    "shown": 1,
+    "rows": [
+      {
+        "id": "support-gem-changes:96",
+        "source_pointer": "/data/content/content/99/content/95",
+        "text": "Ambush Support: Has been renamed to Find Weakness. No longer grants Supported Skill has 100% more Critical Hit Chance against Enemies that are on Full Life. It now has Supported Skill inflicts 5 Critical Weakness on Hit against Enemies on Full Life.",
+        "source_issues": [],
+        "parent_context": []
+      }
+    ]
+  },
+  {
+    "query": "Armour Break I",
+    "exit_code": 0,
+    "status": "found",
+    "total": 1,
+    "shown": 1,
+    "rows": [
+      {
+        "id": "support-gem-changes:99",
+        "source_pointer": "/data/content/content/99/content/98",
+        "text": "Armour Break I, II, III: Can no longer be obtained. Existing gems now grant the same benefit as Break Endurance, and now have the same family as Break Endurance.",
+        "source_issues": [],
+        "parent_context": []
+      }
+    ]
+  },
+  {
+    "query": "Bounty",
+    "exit_code": 0,
+    "status": "found",
+    "total": 4,
+    "shown": 4,
+    "rows": [
+      {
+        "id": "spirit-walker:8",
+        "source_pointer": "/data/content/content/53/content/2",
+        "text": "The Primal Bounty Skill (granted by the Ascendancy Passive Skill of the same name) now grants Empowered Skills 20% - 25% increased Projectile Speed at Gem levels 1-20 (previously 30% - 68%). It now additionally grants Empowered Skills 5% - 8% of Damage as Extra Cold Damage at Gem levels 1-20. Quality now grants 20% increased Projectile Speed at 20% quality (previously 30%).",
+        "source_issues": [],
+        "parent_context": []
+      },
+      {
+        "id": "spirit-walker:9",
+        "source_pointer": "/data/content/content/53/content/3",
+        "text": "Primal Bounty now interacts more favourably with the Olroth's Conviction Lineage Support when the Mhacha's Gift passive skill is allocated. It now tracks the number of skill empowerments remaining separately for each owl feather you spend, rather than always removing the buff after three empowerments.",
+        "source_issues": [],
+        "parent_context": []
+      },
+      {
+        "id": "support-gem-changes:116",
+        "source_pointer": "/data/content/content/99/content/115",
+        "text": "Bounty: Has been reworked, it now grants Gain 5 Life Flask, Mana Flask and Charm Charges when you kill an enemy with Supported Skills, and Gain 10 Life Flask, Mana Flask and Charm Charges 4 seconds after you kill an enemy with Supported Skills.",
+        "source_issues": [],
+        "parent_context": []
+      },
+      {
+        "id": "support-gem-changes:117",
+        "source_pointer": "/data/content/content/99/content/116",
+        "text": "Bounty II: Can no longer be obtained.",
+        "source_issues": [],
+        "parent_context": []
+      }
+    ]
+  },
+  {
+    "query": "Galvanic Shards",
+    "exit_code": 0,
+    "status": "found",
+    "total": 3,
+    "shown": 3,
+    "rows": [
+      {
+        "id": "bug-fixes-skill-gems:9",
+        "source_pointer": "/data/content/content/120/content/8",
+        "text": "Fixed a bug where Shockburst Shards (formerly known as Galvanic Shards) fragments were not merging on enemies, despite describing that it did.",
+        "source_issues": [],
+        "parent_context": []
+      },
+      {
+        "id": "crossbow-skill-changes:10",
+        "source_pointer": "/data/content/content/79/content/9",
+        "text": "Galvanic Shards: Has been renamed to Shockburst Shards. Now causes a pulse of damage when hitting shocked enemies, dealing more Damage and having higher Area of Effect based on the number of fragments that hit. It can no longer Shock or build up Electrocution, and no longer Chains. Is now a Tier 9 Skill (previously Tier 5).",
+        "source_issues": [
+          {
+            "kind": "source_cross_section_name_conflict",
+            "ids": [
+              "crossbow-skill-changes:10",
+              "microtransaction-changes:4"
+            ],
+            "meaning_ko": "스킬과 꾸미기 절의 Galvanic Shards/Shockburst Shards 개명 방향이 반대로 기재돼 있다. 서로 다른 맥락을 자동 통합하지 않는다.",
+            "evidence": [
+              {
+                "id": "crossbow-skill-changes:10",
+                "pointer": "/data/content/content/79/content/9",
+                "text": "Galvanic Shards: Has been renamed to Shockburst Shards. Now causes a pulse of damage when hitting shocked enemies, dealing more Damage and having higher Area of Effect based on the number of fragments that hit. It can no longer Shock or build up Electrocution, and no longer Chains. Is now a Tier 9 Skill (previously Tier 5)."
+              },
+              {
+                "id": "microtransaction-changes:4",
+                "pointer": "/data/content/content/113/content/3",
+                "text": "Shockburst Shards Microtransactions have been renamed to Galvanic Shards and now apply to Galvanic Shards Skill gems, to reflect the updated made to the Skill gem."
+              }
+            ]
+          }
+        ],
+        "parent_context": []
+      },
+      {
+        "id": "microtransaction-changes:4",
+        "source_pointer": "/data/content/content/113/content/3",
+        "text": "Shockburst Shards Microtransactions have been renamed to Galvanic Shards and now apply to Galvanic Shards Skill gems, to reflect the updated made to the Skill gem.",
+        "source_issues": [
+          {
+            "kind": "source_cross_section_name_conflict",
+            "ids": [
+              "crossbow-skill-changes:10",
+              "microtransaction-changes:4"
+            ],
+            "meaning_ko": "스킬과 꾸미기 절의 Galvanic Shards/Shockburst Shards 개명 방향이 반대로 기재돼 있다. 서로 다른 맥락을 자동 통합하지 않는다.",
+            "evidence": [
+              {
+                "id": "crossbow-skill-changes:10",
+                "pointer": "/data/content/content/79/content/9",
+                "text": "Galvanic Shards: Has been renamed to Shockburst Shards. Now causes a pulse of damage when hitting shocked enemies, dealing more Damage and having higher Area of Effect based on the number of fragments that hit. It can no longer Shock or build up Electrocution, and no longer Chains. Is now a Tier 9 Skill (previously Tier 5)."
+              },
+              {
+                "id": "microtransaction-changes:4",
+                "pointer": "/data/content/content/113/content/3",
+                "text": "Shockburst Shards Microtransactions have been renamed to Galvanic Shards and now apply to Galvanic Shards Skill gems, to reflect the updated made to the Skill gem."
+              }
+            ]
+          }
+        ],
+        "parent_context": []
+      }
+    ]
+  },
+  {
+    "query": "Gemling",
+    "exit_code": 0,
+    "status": "found",
+    "total": 84,
+    "shown": 5,
+    "rows": [
+      {
+        "id": "bug-fixes-ascendancy-classes:7",
+        "source_pointer": "/data/content/content/126/content/6",
+        "text": "Fixed a bug where the attack speed during life flask effect granted by Alchemist's Boon to a Gemling Legionnaire with Advanced Thaumaturgy would not function with flasks whose effects were not removed upon reaching full life.",
+        "source_issues": [],
+        "parent_context": []
+      },
+      {
+        "id": "gemling-legionnaire:1",
+        "source_pointer": "/data/content/content/47/content/0",
+        "text": "The additional Quality effects granted by the Advanced Thaumaturgy Ascendancy Passive Skill have been updated for the following skills (values listed at 20 quality):",
+        "source_issues": [],
+        "parent_context": []
+      },
+      {
+        "id": "gemling-legionnaire:2",
+        "source_pointer": "/data/content/content/47/content/0/content/1/content/0",
+        "text": "Ancestral Warrior Totem: Now has 6% increased Attack Speed per Active Totem (previously 50% increased Totem Life).",
+        "source_issues": [],
+        "parent_context": [
+          {
+            "id": "gemling-legionnaire:1",
+            "entity": "additional Quality effects granted by the Advanced Thaumaturgy",
+            "original_text": "The additional Quality effects granted by the Advanced Thaumaturgy Ascendancy Passive Skill have been updated for the following skills (values listed at 20 quality):",
+            "source_pointer": "/data/content/content/47/content/0",
+            "parent": null,
+            "interpretation_status": "source_text_available_prior_summary_retained_not_reverified",
+            "correction_link": null
+          }
+        ]
+      },
+      {
+        "id": "gemling-legionnaire:3",
+        "source_pointer": "/data/content/content/47/content/0/content/1/content/1",
+        "text": "Arc: Projectiles deal 2% more Damage with Hits for each remaining Chain (previously 3%).",
+        "source_issues": [],
+        "parent_context": [
+          {
+            "id": "gemling-legionnaire:1",
+            "entity": "additional Quality effects granted by the Advanced Thaumaturgy",
+            "original_text": "The additional Quality effects granted by the Advanced Thaumaturgy Ascendancy Passive Skill have been updated for the following skills (values listed at 20 quality):",
+            "source_pointer": "/data/content/content/47/content/0",
+            "parent": null,
+            "interpretation_status": "source_text_available_prior_summary_retained_not_reverified",
+            "correction_link": null
+          }
+        ]
+      },
+      {
+        "id": "gemling-legionnaire:4",
+        "source_pointer": "/data/content/content/47/content/0/content/1/content/2",
+        "text": "Arctic Armour: Now has 5% increased Armour per Stage (previously 20%).",
+        "source_issues": [],
+        "parent_context": [
+          {
+            "id": "gemling-legionnaire:1",
+            "entity": "additional Quality effects granted by the Advanced Thaumaturgy",
+            "original_text": "The additional Quality effects granted by the Advanced Thaumaturgy Ascendancy Passive Skill have been updated for the following skills (values listed at 20 quality):",
+            "source_pointer": "/data/content/content/47/content/0",
+            "parent": null,
+            "interpretation_status": "source_text_available_prior_summary_retained_not_reverified",
+            "correction_link": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "query": "Trarthan Ingenuity",
+    "exit_code": 0,
+    "status": "found",
+    "total": 1,
+    "shown": 1,
+    "rows": [
+      {
+        "id": "passive-skill-tree-changes:17",
+        "source_pointer": "/data/content/content/73/content/16",
+        "text": "Added a new Keystone Passive Skill to the south-east of the Duelist/Mercenary starting location: Trarthan Ingenuity. This grants You can use Grenade Skills with any Main Hand Martial Weapon and Grenade Skills require consuming 10 Mana Flask charges.",
+        "source_issues": [],
+        "parent_context": []
+      }
+    ]
+  }
+]

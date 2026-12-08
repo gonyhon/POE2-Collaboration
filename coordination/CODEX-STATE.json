@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "updated_date_kst": "2026-12-09",
+  "inbox": "https://github.com/gonyhon/POE2-Collaboration/issues/6",
+  "standing_authorization": "OPERATING-RULES.md",
+  "tasks": [{
+    "id": "POE2-TASK-001",
+    "revision": "r1",
+    "primary_review": "complete",
+    "cross_review": {"Claude": "reviewed", "Work": "awaiting_task_result", "HuRo": "awaiting_task_result"},
+    "status": "waiting_for_remaining_peer_reports",
+    "report": "../reviews/TASK-001/codex/REPORT.md",
+    "cross_review_report": "../reviews/TASK-001/codex/CROSS-REVIEW.md",
+    "reviewed_comment_ids": [7524318052, 7523736224, 7523776008],
+    "next_action": "Read new peer TASK-001 results and record cross-review; do not repeat primary audit without relevant change."
+  }],
+  "monitor": {"interval_minutes": 30, "configured_status": "ACTIVE", "scheduled_execution_verified": false},
+  "note": "Read live issue comments too; this file is not an exclusive lock or proof of other agents' task completion."
+}
