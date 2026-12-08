@@ -1,0 +1,758 @@
+{
+  "status": "found",
+  "notice": "저장 한손 철퇴 출처 조회 · AUDITED_PARTIAL · version_unconfirmed. 목록→상세는 URL 수준, Metadata는 명시 Type의 페이지 후보입니다. 표현 동일성·계산 조건·버전·게임 적용 미확정. baseline 0.5 보충/수치 환산 없음.",
+  "query": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1",
+  "unit": "상세 URL 출처 묶음; 카드/표현은 내부에서 모두 유지",
+  "total": 1,
+  "shown": 1,
+  "omitted": 0,
+  "list_source": {
+    "url": "https://poe2db.tw/kr/One_Hand_Maces",
+    "collected_at": "2026-09-19T01:59:36.267671+00:00",
+    "version_status": "version_unconfirmed",
+    "status": 200,
+    "final_url": "https://poe2db.tw/kr/One_Hand_Maces",
+    "sha256": "e8f144df3acde6771c480190b577776881a8e54746968c13b4fb5c0e5a246876",
+    "bytes": 675191,
+    "path": "sources/be67c1622fad95fc.bin",
+    "content_type": "text/html; charset=utf-8",
+    "local_path": "research\\base_source_probe\\sources\\be67c1622fad95fc.bin"
+  },
+  "repoe_source": {
+    "ok": true,
+    "url": "https://repoe-fork.github.io/poe2/base_items.min.json",
+    "path": "raw\\repoe\\base_items.min.json",
+    "bytes": 3097514,
+    "sha256": "c95315f5198e37c162b154c167a4c2c7deed98d751c628e7fd4327286e430a9f",
+    "fetched_at": "2026-09-08T04:55:06.386702+00:00",
+    "version_status": "version_unconfirmed"
+  },
+  "results": [
+    {
+      "match_evidence": [
+        {
+          "kind": "explicit_Type_Metadata_page_candidate",
+          "evidence": {
+            "metadata": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1",
+            "table_id": "f1455b7f08fca1b4:table:0",
+            "row_index": 6,
+            "location": {
+              "character_start": 30046,
+              "character_end": 30144
+            },
+            "tab_context": {
+              "id": "목재곤봉FourOneHandMace1",
+              "location": {
+                "character_start": 24387,
+                "character_end": 31949
+              }
+            },
+            "basis": "explicit_Type_Metadata",
+            "level": "page_candidate",
+            "repoe_match": true
+          }
+        }
+      ],
+      "record_id": "f1455b7f08fca1b4:page",
+      "url": "https://poe2db.tw/kr/Wooden_Club",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Wooden_Club",
+        "final_url": "https://poe2db.tw/kr/Wooden_Club",
+        "http_status": 200,
+        "collected_at": "2026-09-19T02:00:04.434145+00:00",
+        "sha256": "c9cab0284d04e9c486371d9d63c95965d5a987e7774d5bd6915d8f374b0556a9",
+        "bytes": 41322,
+        "local_path": "research/base_source_probe/sources/f1455b7f08fca1b4.bin",
+        "origin": "reused",
+        "original_manifest": "research/base_source_probe/manifest.json",
+        "original_record": {
+          "url": "https://poe2db.tw/kr/Wooden_Club",
+          "collected_at": "2026-09-19T02:00:04.434145+00:00",
+          "version_status": "version_unconfirmed",
+          "status": 200,
+          "final_url": "https://poe2db.tw/kr/Wooden_Club",
+          "sha256": "c9cab0284d04e9c486371d9d63c95965d5a987e7774d5bd6915d8f374b0556a9",
+          "bytes": 41322,
+          "path": "sources/f1455b7f08fca1b4.bin",
+          "content_type": "text/html; charset=utf-8"
+        },
+        "structure": {
+          "status": "base_detail_observed",
+          "title": "목재 곤봉 - PoE2DB, Path of Exile Wiki kr",
+          "normal_popups": 1,
+          "type_rows": 1
+        },
+        "version_status": "version_unconfirmed",
+        "status": "base_detail_observed",
+        "source_row_ids": [
+          "base-probe:e8f144df3acde677:0"
+        ]
+      },
+      "status": "base_detail_observed",
+      "list_cards": [
+        {
+          "source_row_id": "base-probe:e8f144df3acde677:0",
+          "ordinal": 0,
+          "links": [
+            {
+              "name": "목재 곤봉",
+              "href": "Wooden_Club",
+              "url": "https://poe2db.tw/kr/Wooden_Club",
+              "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/046b6fe0edd1458abaa9f80e8862d186792d0a9e5acb49d576bb80e1cd1d763e",
+              "location": {
+                "character_start": 60304,
+                "character_end": 60504
+              }
+            }
+          ],
+          "text": "목재 곤봉\n\n물리 피해: 6-10\n\n치명타 명중 확률: 5%\n\n초당 공격 횟수: 1.45\n\n무기 범위: 1.3",
+          "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem OneHandMace\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/046b6fe0edd1458abaa9f80e8862d186792d0a9e5acb49d576bb80e1cd1d763e\" href=\"Wooden_Club\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Basetypes/1HMace01.webp\" alt=\"1HMace01\" class=\"w2\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem OneHandMace\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/046b6fe0edd1458abaa9f80e8862d186792d0a9e5acb49d576bb80e1cd1d763e\" href=\"Wooden_Club\">목재 곤봉</a><div><div class=\"property\"><a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d25f7df2ee8b7becfbff177402e14a4121b97bba3bb7215099c04f58588080bf\">물리</a> 피해: <span class='colourPhysicalDamage'>6-10</span></div><div class=\"property\"><a data-keyword=\"Critical\" href=\"Critical_Hits\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/fa3dda354722b6fb82a7722cd4867105689835cc9b41fab746f7f1fdfe930465\">치명타 명중</a> 확률: <span class='colourDefault'>5%</span></div><div class=\"property\">초당 공격 횟수: <span class='colourDefault'>1.45</span></div><div class=\"property\">무기 범위: <span class='colourDefault'>1.3</span></div></div></div></div></div>",
+          "location": {
+            "character_start": 59836,
+            "character_end": 61268
+          },
+          "attributes": {
+            "class": "col"
+          },
+          "fields": {
+            "display_properties": [
+              {
+                "text": "물리 피해: 6-10",
+                "raw_html": "<div class=\"property\"><a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d25f7df2ee8b7becfbff177402e14a4121b97bba3bb7215099c04f58588080bf\">물리</a> 피해: <span class='colourPhysicalDamage'>6-10</span></div>",
+                "location": {
+                  "character_start": 60509,
+                  "character_end": 60805
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              },
+              {
+                "text": "치명타 명중 확률: 5%",
+                "raw_html": "<div class=\"property\"><a data-keyword=\"Critical\" href=\"Critical_Hits\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/fa3dda354722b6fb82a7722cd4867105689835cc9b41fab746f7f1fdfe930465\">치명타 명중</a> 확률: <span class='colourDefault'>5%</span></div>",
+                "location": {
+                  "character_start": 60805,
+                  "character_end": 61094
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              },
+              {
+                "text": "초당 공격 횟수: 1.45",
+                "raw_html": "<div class=\"property\">초당 공격 횟수: <span class='colourDefault'>1.45</span></div>",
+                "location": {
+                  "character_start": 61094,
+                  "character_end": 61171
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              },
+              {
+                "text": "무기 범위: 1.3",
+                "raw_html": "<div class=\"property\">무기 범위: <span class='colourDefault'>1.3</span></div>",
+                "location": {
+                  "character_start": 61171,
+                  "character_end": 61244
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              }
+            ],
+            "wear_requirements": [],
+            "fixed_effects": [],
+            "granted_skills": [],
+            "unclassified_blocks": [],
+            "requirements_state": "not_recorded",
+            "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음"
+          },
+          "detail_link_status": "exact_source_url_page_candidate",
+          "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+        }
+      ],
+      "detail_expressions": [
+        {
+          "record_id": "f1455b7f08fca1b4:popup:0",
+          "role": "base_expression",
+          "names": [
+            "목재 곤봉"
+          ],
+          "tab_context": {
+            "id": "목재곤봉FourOneHandMace1",
+            "location": {
+              "character_start": 24387,
+              "character_end": 31949
+            }
+          },
+          "text": "목재 곤봉\n        \n\n    \n\n    \n\n        \n\n            \n한손 철퇴\n\n물리 피해: 6-10\n\n치명타 명중 확률: 5%\n\n초당 공격 횟수: 1.45\n\n무기 범위: 1.3\n\n        \n\n\n\n\n        \n\n            Wooden Club",
+          "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">목재 곤봉</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">한손 철퇴</div><div class=\"property\"><a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d25f7df2ee8b7becfbff177402e14a4121b97bba3bb7215099c04f58588080bf\">물리</a> 피해: <span class='colourPhysicalDamage'>6-10</span></div><div class=\"property\"><a data-keyword=\"Critical\" href=\"Critical_Hits\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/fa3dda354722b6fb82a7722cd4867105689835cc9b41fab746f7f1fdfe930465\">치명타 명중</a> 확률: <span class='colourDefault'>5%</span></div><div class=\"property\">초당 공격 횟수: <span class='colourDefault'>1.45</span></div><div class=\"property\">무기 범위: <span class='colourDefault'>1.3</span></div>\n        </div>\n\n\n\n        <div>\n            Wooden Club\n        </div>\n    </div>\n</div>",
+          "location": {
+            "character_start": 24568,
+            "character_end": 25698
+          },
+          "attributes": {
+            "class": "newItemPopup NormalPopup item-popup--poe2 "
+          },
+          "fields": {
+            "display_properties": [
+              {
+                "text": "한손 철퇴",
+                "raw_html": "<div class=\"property\">한손 철퇴</div>",
+                "location": {
+                  "character_start": 24841,
+                  "character_end": 24874
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              },
+              {
+                "text": "물리 피해: 6-10",
+                "raw_html": "<div class=\"property\"><a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d25f7df2ee8b7becfbff177402e14a4121b97bba3bb7215099c04f58588080bf\">물리</a> 피해: <span class='colourPhysicalDamage'>6-10</span></div>",
+                "location": {
+                  "character_start": 24874,
+                  "character_end": 25170
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              },
+              {
+                "text": "치명타 명중 확률: 5%",
+                "raw_html": "<div class=\"property\"><a data-keyword=\"Critical\" href=\"Critical_Hits\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/fa3dda354722b6fb82a7722cd4867105689835cc9b41fab746f7f1fdfe930465\">치명타 명중</a> 확률: <span class='colourDefault'>5%</span></div>",
+                "location": {
+                  "character_start": 25170,
+                  "character_end": 25459
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              },
+              {
+                "text": "초당 공격 횟수: 1.45",
+                "raw_html": "<div class=\"property\">초당 공격 횟수: <span class='colourDefault'>1.45</span></div>",
+                "location": {
+                  "character_start": 25459,
+                  "character_end": 25536
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              },
+              {
+                "text": "무기 범위: 1.3",
+                "raw_html": "<div class=\"property\">무기 범위: <span class='colourDefault'>1.3</span></div>",
+                "location": {
+                  "character_start": 25536,
+                  "character_end": 25609
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              }
+            ],
+            "wear_requirements": [],
+            "fixed_effects": [],
+            "granted_skills": [],
+            "unclassified_blocks": [],
+            "requirements_state": "not_recorded",
+            "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음"
+          },
+          "metadata_attribution": "page_candidate_only; 페이지 Type를 이 표현에 배정하지 않음"
+        }
+      ],
+      "context_tables": [
+        {
+          "record_id": "f1455b7f08fca1b4:table:0",
+          "role": "identity_table",
+          "tab_context": {
+            "id": "목재곤봉FourOneHandMace1",
+            "location": {
+              "character_start": 24387,
+              "character_end": 31949
+            }
+          },
+          "rows": [
+            {
+              "ordinal": 0,
+              "cells": [
+                "이름",
+                "상세 설명 표시"
+              ],
+              "text": "이름상세 설명 표시",
+              "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+              "location": {
+                "character_start": 29038,
+                "character_end": 29075
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 1,
+              "cells": [
+                "DropLevel",
+                "1"
+              ],
+              "text": "DropLevel 1",
+              "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>1</td></tr>",
+              "location": {
+                "character_start": 29091,
+                "character_end": 29214
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 2,
+              "cells": [
+                "BaseType",
+                "Wooden Club"
+              ],
+              "text": "BaseType Wooden Club",
+              "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Wooden Club</td></tr>",
+              "location": {
+                "character_start": 29215,
+                "character_end": 29347
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 3,
+              "cells": [
+                "BaseType",
+                "목재 곤봉"
+              ],
+              "text": "BaseType 목재 곤봉",
+              "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>목재 곤봉</td></tr>",
+              "location": {
+                "character_start": 29348,
+                "character_end": 29474
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 4,
+              "cells": [
+                "Class",
+                "한손 철퇴"
+              ],
+              "text": "Class 한손 철퇴",
+              "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"One_Hand_Maces\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/ff7d5accc2a14914ef9e679c6ce9a1f5f1db86983ba040b1176b5106c3cc5c7d\">한손 철퇴</a></td></tr>",
+              "location": {
+                "character_start": 29475,
+                "character_end": 29801
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 5,
+              "cells": [
+                "Flags",
+                "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge"
+              ],
+              "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+              "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>",
+              "location": {
+                "character_start": 29802,
+                "character_end": 30045
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 6,
+              "cells": [
+                "Type",
+                "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1"
+              ],
+              "text": "TypeMetadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1",
+              "raw_html": "<tr><td>Type</td><td>Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1</td></tr>",
+              "location": {
+                "character_start": 30046,
+                "character_end": 30144
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 7,
+              "cells": [
+                "Tags",
+                "ezomyte_basetype, mace, one_hand_weapon, onehand, weapon"
+              ],
+              "text": "Tagsezomyte_basetype, mace, one_hand_weapon, onehand, weapon",
+              "raw_html": "<tr><td>Tags</td><td>ezomyte_basetype, mace, one_hand_weapon, onehand, weapon</td></tr>",
+              "location": {
+                "character_start": 30145,
+                "character_end": 30232
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 8,
+              "cells": [
+                "Icon",
+                "Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Basetypes/1HMace01"
+              ],
+              "text": "IconArt/2DItems/Weapons/OneHandWeapons/OneHandMaces/Basetypes/1HMace01",
+              "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Basetypes/1HMace01</td></tr>",
+              "location": {
+                "character_start": 30233,
+                "character_end": 30330
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시\n\n\nDropLevel 1\n\n\nBaseType Wooden Club\n\n\nBaseType 목재 곤봉\n\n\nClass 한손 철퇴\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge\n\n\nTypeMetadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1\n\n\nTagsezomyte_basetype, mace, one_hand_weapon, onehand, weapon\n\n\nIconArt/2DItems/Weapons/OneHandWeapons/OneHandMaces/Basetypes/1HMace01",
+          "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>1</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Wooden Club</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>목재 곤봉</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"One_Hand_Maces\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/ff7d5accc2a14914ef9e679c6ce9a1f5f1db86983ba040b1176b5106c3cc5c7d\">한손 철퇴</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1</td></tr>\n<tr><td>Tags</td><td>ezomyte_basetype, mace, one_hand_weapon, onehand, weapon</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Basetypes/1HMace01</td></tr></tbody></table>",
+          "location": {
+            "character_start": 28962,
+            "character_end": 30346
+          },
+          "attributes": {
+            "class": "table table-hover table-striped mb-0 filters bg-dark "
+          }
+        },
+        {
+          "record_id": "f1455b7f08fca1b4:table:1",
+          "role": "inheritance_parameters",
+          "tab_context": {
+            "id": "목재곤봉FourOneHandMace1",
+            "location": {
+              "character_start": 24387,
+              "character_end": 31949
+            }
+          },
+          "rows": [
+            {
+              "ordinal": 0,
+              "cells": [
+                "key",
+                "val"
+              ],
+              "text": "keyval",
+              "raw_html": "<tr><th>key</th><th>val</th></tr>",
+              "location": {
+                "character_start": 30757,
+                "character_end": 30790
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 1,
+              "cells": [
+                "Base.base_level",
+                "1"
+              ],
+              "text": "Base.base_level1",
+              "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+              "location": {
+                "character_start": 30821,
+                "character_end": 30864
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 2,
+              "cells": [
+                "Base.tag",
+                "default, weapon, onehand, mace, one_hand_weapon"
+              ],
+              "text": "Base.tagdefault, weapon, onehand, mace, one_hand_weapon",
+              "raw_html": "<tr><td>Base.tag</td><td>default, weapon, onehand, mace, one_hand_weapon</td></tr>",
+              "location": {
+                "character_start": 30864,
+                "character_end": 30946
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 3,
+              "cells": [
+                "Mods.stat_description_list",
+                "Data/StatDescriptions/stat_descriptions.csd"
+              ],
+              "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+              "location": {
+                "character_start": 30946,
+                "character_end": 31042
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 4,
+              "cells": [
+                "Mods.mod_stat_description_list",
+                "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+              ],
+              "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+              "location": {
+                "character_start": 31042,
+                "character_end": 31155
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 5,
+              "cells": [
+                "Mods.enable_rarity",
+                "normal, magic, rare, unique"
+              ],
+              "text": "Mods.enable_raritynormal, magic, rare, unique",
+              "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+              "location": {
+                "character_start": 31155,
+                "character_end": 31227
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 6,
+              "cells": [
+                "Mods.inventory_type",
+                "Weapon"
+              ],
+              "text": "Mods.inventory_typeWeapon",
+              "raw_html": "<tr><td>Mods.inventory_type</td><td>Weapon</td></tr>",
+              "location": {
+                "character_start": 31227,
+                "character_end": 31279
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 7,
+              "cells": [
+                "AttributeRequirements.strength_requirement",
+                "100"
+              ],
+              "text": "AttributeRequirements.strength_requirement100",
+              "raw_html": "<tr><td>AttributeRequirements.strength_requirement</td><td>100</td></tr>",
+              "location": {
+                "character_start": 31279,
+                "character_end": 31351
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 8,
+              "cells": [
+                "AttributeRequirements.dexterity_requirement",
+                "0"
+              ],
+              "text": "AttributeRequirements.dexterity_requirement0",
+              "raw_html": "<tr><td>AttributeRequirements.dexterity_requirement</td><td>0</td></tr>",
+              "location": {
+                "character_start": 31351,
+                "character_end": 31422
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 9,
+              "cells": [
+                "AttributeRequirements.intelligence_requirement",
+                "0"
+              ],
+              "text": "AttributeRequirements.intelligence_requirement0",
+              "raw_html": "<tr><td>AttributeRequirements.intelligence_requirement</td><td>0</td></tr>",
+              "location": {
+                "character_start": 31422,
+                "character_end": 31496
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 10,
+              "cells": [
+                "Weapon.minimum_attack_distance",
+                "0"
+              ],
+              "text": "Weapon.minimum_attack_distance0",
+              "raw_html": "<tr><td>Weapon.minimum_attack_distance</td><td>0</td></tr>",
+              "location": {
+                "character_start": 31496,
+                "character_end": 31554
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 11,
+              "cells": [
+                "Weapon.maximum_attack_distance",
+                "3"
+              ],
+              "text": "Weapon.maximum_attack_distance3",
+              "raw_html": "<tr><td>Weapon.maximum_attack_distance</td><td>3</td></tr>",
+              "location": {
+                "character_start": 31554,
+                "character_end": 31612
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 12,
+              "cells": [
+                "Weapon.minimum_damage",
+                "5"
+              ],
+              "text": "Weapon.minimum_damage5",
+              "raw_html": "<tr><td>Weapon.minimum_damage</td><td>5</td></tr>",
+              "location": {
+                "character_start": 31612,
+                "character_end": 31661
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 13,
+              "cells": [
+                "Weapon.maximum_damage",
+                "10"
+              ],
+              "text": "Weapon.maximum_damage10",
+              "raw_html": "<tr><td>Weapon.maximum_damage</td><td>10</td></tr>",
+              "location": {
+                "character_start": 31661,
+                "character_end": 31711
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 14,
+              "cells": [
+                "Weapon.weapon_speed",
+                "833"
+              ],
+              "text": "Weapon.weapon_speed833",
+              "raw_html": "<tr><td>Weapon.weapon_speed</td><td>833</td></tr>",
+              "location": {
+                "character_start": 31711,
+                "character_end": 31760
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 15,
+              "cells": [
+                "Weapon.critical_chance",
+                "500"
+              ],
+              "text": "Weapon.critical_chance500",
+              "raw_html": "<tr><td>Weapon.critical_chance</td><td>500</td></tr>",
+              "location": {
+                "character_start": 31760,
+                "character_end": 31812
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 16,
+              "cells": [
+                "Quality.max_quality",
+                "20"
+              ],
+              "text": "Quality.max_quality20",
+              "raw_html": "<tr><td>Quality.max_quality</td><td>20</td></tr>",
+              "location": {
+                "character_start": 31812,
+                "character_end": 31860
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 17,
+              "cells": [
+                "Sockets.socket_info",
+                "1:5:100"
+              ],
+              "text": "Sockets.socket_info1:5:100",
+              "raw_html": "<tr><td>Sockets.socket_info</td><td>1:5:100</td></tr>",
+              "location": {
+                "character_start": 31860,
+                "character_end": 31913
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, weapon, onehand, mace, one_hand_weapon\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeWeapon\n\nAttributeRequirements.strength_requirement100\n\nAttributeRequirements.dexterity_requirement0\n\nAttributeRequirements.intelligence_requirement0\n\nWeapon.minimum_attack_distance0\n\nWeapon.maximum_attack_distance3\n\nWeapon.minimum_damage5\n\nWeapon.maximum_damage10\n\nWeapon.weapon_speed833\n\nWeapon.critical_chance500\n\nQuality.max_quality20\n\nSockets.socket_info1:5:100",
+          "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"StU0cQbJsu\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, weapon, onehand, mace, one_hand_weapon</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Weapon</td></tr><tr><td>AttributeRequirements.strength_requirement</td><td>100</td></tr><tr><td>AttributeRequirements.dexterity_requirement</td><td>0</td></tr><tr><td>AttributeRequirements.intelligence_requirement</td><td>0</td></tr><tr><td>Weapon.minimum_attack_distance</td><td>0</td></tr><tr><td>Weapon.maximum_attack_distance</td><td>3</td></tr><tr><td>Weapon.minimum_damage</td><td>5</td></tr><tr><td>Weapon.maximum_damage</td><td>10</td></tr><tr><td>Weapon.weapon_speed</td><td>833</td></tr><tr><td>Weapon.critical_chance</td><td>500</td></tr><tr><td>Quality.max_quality</td><td>20</td></tr><tr><td>Sockets.socket_info</td><td>1:5:100</td></tr></tbody></table>",
+          "location": {
+            "character_start": 30681,
+            "character_end": 31929
+          },
+          "attributes": {
+            "class": "table table-hover table-striped mb-0 filters bg-dark "
+          }
+        }
+      ],
+      "metadata_evidence": [
+        {
+          "metadata": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1",
+          "table_id": "f1455b7f08fca1b4:table:0",
+          "row_index": 6,
+          "location": {
+            "character_start": 30046,
+            "character_end": 30144
+          },
+          "tab_context": {
+            "id": "목재곤봉FourOneHandMace1",
+            "location": {
+              "character_start": 24387,
+              "character_end": 31949
+            }
+          },
+          "basis": "explicit_Type_Metadata",
+          "level": "page_candidate",
+          "repoe_match": true
+        }
+      ],
+      "repoe_candidates": [
+        {
+          "metadata": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1",
+          "status": "explicit_metadata_string_match_page_level",
+          "pointer": "/Metadata~1Items~1Weapons~1OneHandWeapons~1OneHandMaces~1FourOneHandMace1",
+          "raw_value": {
+            "domain": "item",
+            "drop_level": 1,
+            "implicits": [],
+            "inventory_height": 3,
+            "inventory_width": 2,
+            "inherits_from": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/AbstractOneHandMace",
+            "item_class": "One Hand Mace",
+            "name": "Wooden Club",
+            "properties": {
+              "attack_time": 690,
+              "critical_strike_chance": 500,
+              "physical_damage_max": 10,
+              "physical_damage_min": 6,
+              "range": 13
+            },
+            "release_state": "released",
+            "tags": [
+              "ezomyte_basetype",
+              "mace",
+              "one_hand_weapon",
+              "onehand",
+              "weapon",
+              "default"
+            ],
+            "visual_identity": {
+              "dds_file": "Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Basetypes/1HMace01.dds",
+              "id": "FourOneHandMace1"
+            },
+            "requirements": {
+              "dexterity": 0,
+              "intelligence": 0,
+              "level": 1,
+              "strength": 0
+            }
+          }
+        }
+      ],
+      "unmatched_metadata": [],
+      "link_limit": "페이지 Type와 표현의 귀속·목록카드와 상세팝업 동일성 미확정; 이름/순서/수치로 확정하지 않음"
+    }
+  ]
+}

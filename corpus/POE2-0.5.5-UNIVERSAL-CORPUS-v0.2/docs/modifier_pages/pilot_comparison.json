@@ -1,0 +1,2576 @@
+{
+  "changed_fields": [
+    "unresolved",
+    "counts"
+  ],
+  "independent_diagnostic_check": {
+    "status": "PASS",
+    "expected_diagnostics": 40,
+    "checked_diagnostics": 40,
+    "policy": "언어 방향별 ID 그룹→상대 행 1건. 역방향은 별도. 동일 방향/그룹/상대 행 중복 금지. 같은 게임 mod 주장 아님."
+  },
+  "added_diagnostics": [
+    {
+      "status": "link_unconfirmed",
+      "reference": "397ff18e28a8434d:view:0:essence:3",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "03b9f1b29baf1673:view:0:essence:4"
+      ],
+      "other_row": "397ff18e28a8434d:view:0:essence:3",
+      "expected_mod_id": "Dexterity2",
+      "other_mod_id": "Strength2",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Strength2",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "03b9f1b29baf1673:view:0:essence:4",
+          "source": {
+            "source_id": "03b9f1b29baf1673",
+            "view_index": 0,
+            "json_pointer": "/essence/4"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Dexterity2",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Dexterity2",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/34d384012f79617b6fabcb75245e60f5ce70741d7e18fb248e404803dee4165c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />하위 무한의 에센스</a>",
+            "name_links": [
+              {
+                "href": "Lesser_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/kr/Lesser_Essence_of_the_Infinite",
+                "text": "하위 무한의 에센스",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/34d384012f79617b6fabcb75245e60f5ce70741d7e18fb248e404803dee4165c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />하위 무한의 에센스</a>",
+                "character_start": 0,
+                "character_end": 388
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "397ff18e28a8434d",
+        "view_index": 0,
+        "json_pointer": "/essence/3"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/cef81283e76e831c6651d90aad66cb5d696f3a97a8c05939249da2b5f54f8d7c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />Lesser Essence of the Infinite</a>",
+      "category": "essence",
+      "item_context": [
+        "Lesser_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "397ff18e28a8434d:view:0:essence:5",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "03b9f1b29baf1673:view:0:essence:4"
+      ],
+      "other_row": "397ff18e28a8434d:view:0:essence:5",
+      "expected_mod_id": "Dexterity2",
+      "other_mod_id": "Intelligence2",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Intelligence2",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "03b9f1b29baf1673:view:0:essence:4",
+          "source": {
+            "source_id": "03b9f1b29baf1673",
+            "view_index": 0,
+            "json_pointer": "/essence/4"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Dexterity2",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Dexterity2",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/34d384012f79617b6fabcb75245e60f5ce70741d7e18fb248e404803dee4165c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />하위 무한의 에센스</a>",
+            "name_links": [
+              {
+                "href": "Lesser_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/kr/Lesser_Essence_of_the_Infinite",
+                "text": "하위 무한의 에센스",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/34d384012f79617b6fabcb75245e60f5ce70741d7e18fb248e404803dee4165c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />하위 무한의 에센스</a>",
+                "character_start": 0,
+                "character_end": 388
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "397ff18e28a8434d",
+        "view_index": 0,
+        "json_pointer": "/essence/5"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/cef81283e76e831c6651d90aad66cb5d696f3a97a8c05939249da2b5f54f8d7c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />Lesser Essence of the Infinite</a>",
+      "category": "essence",
+      "item_context": [
+        "Lesser_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "03b9f1b29baf1673:view:0:essence:3",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "397ff18e28a8434d:view:0:essence:4"
+      ],
+      "other_row": "03b9f1b29baf1673:view:0:essence:3",
+      "expected_mod_id": "Dexterity2",
+      "other_mod_id": "Strength2",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Strength2",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "397ff18e28a8434d:view:0:essence:4",
+          "source": {
+            "source_id": "397ff18e28a8434d",
+            "view_index": 0,
+            "json_pointer": "/essence/4"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Dexterity2",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Dexterity2",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/cef81283e76e831c6651d90aad66cb5d696f3a97a8c05939249da2b5f54f8d7c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />Lesser Essence of the Infinite</a>",
+            "name_links": [
+              {
+                "href": "Lesser_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/us/Lesser_Essence_of_the_Infinite",
+                "text": "Lesser Essence of the Infinite",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/cef81283e76e831c6651d90aad66cb5d696f3a97a8c05939249da2b5f54f8d7c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />Lesser Essence of the Infinite</a>",
+                "character_start": 0,
+                "character_end": 408
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "03b9f1b29baf1673",
+        "view_index": 0,
+        "json_pointer": "/essence/3"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/34d384012f79617b6fabcb75245e60f5ce70741d7e18fb248e404803dee4165c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />하위 무한의 에센스</a>",
+      "category": "essence",
+      "item_context": [
+        "Lesser_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "03b9f1b29baf1673:view:0:essence:5",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "397ff18e28a8434d:view:0:essence:4"
+      ],
+      "other_row": "03b9f1b29baf1673:view:0:essence:5",
+      "expected_mod_id": "Dexterity2",
+      "other_mod_id": "Intelligence2",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Intelligence2",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "397ff18e28a8434d:view:0:essence:4",
+          "source": {
+            "source_id": "397ff18e28a8434d",
+            "view_index": 0,
+            "json_pointer": "/essence/4"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Dexterity2",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Dexterity2",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/cef81283e76e831c6651d90aad66cb5d696f3a97a8c05939249da2b5f54f8d7c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />Lesser Essence of the Infinite</a>",
+            "name_links": [
+              {
+                "href": "Lesser_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/us/Lesser_Essence_of_the_Infinite",
+                "text": "Lesser Essence of the Infinite",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/cef81283e76e831c6651d90aad66cb5d696f3a97a8c05939249da2b5f54f8d7c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />Lesser Essence of the Infinite</a>",
+                "character_start": 0,
+                "character_end": 408
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "03b9f1b29baf1673",
+        "view_index": 0,
+        "json_pointer": "/essence/5"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/34d384012f79617b6fabcb75245e60f5ce70741d7e18fb248e404803dee4165c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />하위 무한의 에센스</a>",
+      "category": "essence",
+      "item_context": [
+        "Lesser_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "397ff18e28a8434d:view:0:essence:9",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "03b9f1b29baf1673:view:0:essence:10"
+      ],
+      "other_row": "397ff18e28a8434d:view:0:essence:9",
+      "expected_mod_id": "Dexterity4",
+      "other_mod_id": "Strength4",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Strength4",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "03b9f1b29baf1673:view:0:essence:10",
+          "source": {
+            "source_id": "03b9f1b29baf1673",
+            "view_index": 0,
+            "json_pointer": "/essence/10"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Dexterity4",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Dexterity4",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/331a896e9e84b055fafefdbb7ec9e2fa449d89051c27c2b72d95179e61b24b1f\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />무한의 에센스</a>",
+            "name_links": [
+              {
+                "href": "Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/kr/Essence_of_the_Infinite",
+                "text": "무한의 에센스",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/331a896e9e84b055fafefdbb7ec9e2fa449d89051c27c2b72d95179e61b24b1f\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />무한의 에센스</a>",
+                "character_start": 0,
+                "character_end": 366
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "397ff18e28a8434d",
+        "view_index": 0,
+        "json_pointer": "/essence/9"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/2833e97610b518cccbd06fcb82364cdd0f9742281fdeec36025e3b963b201d63\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />Essence of the Infinite</a>",
+      "category": "essence",
+      "item_context": [
+        "Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "397ff18e28a8434d:view:0:essence:11",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "03b9f1b29baf1673:view:0:essence:10"
+      ],
+      "other_row": "397ff18e28a8434d:view:0:essence:11",
+      "expected_mod_id": "Dexterity4",
+      "other_mod_id": "Intelligence4",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Intelligence4",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "03b9f1b29baf1673:view:0:essence:10",
+          "source": {
+            "source_id": "03b9f1b29baf1673",
+            "view_index": 0,
+            "json_pointer": "/essence/10"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Dexterity4",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Dexterity4",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/331a896e9e84b055fafefdbb7ec9e2fa449d89051c27c2b72d95179e61b24b1f\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />무한의 에센스</a>",
+            "name_links": [
+              {
+                "href": "Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/kr/Essence_of_the_Infinite",
+                "text": "무한의 에센스",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/331a896e9e84b055fafefdbb7ec9e2fa449d89051c27c2b72d95179e61b24b1f\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />무한의 에센스</a>",
+                "character_start": 0,
+                "character_end": 366
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "397ff18e28a8434d",
+        "view_index": 0,
+        "json_pointer": "/essence/11"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/2833e97610b518cccbd06fcb82364cdd0f9742281fdeec36025e3b963b201d63\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />Essence of the Infinite</a>",
+      "category": "essence",
+      "item_context": [
+        "Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "03b9f1b29baf1673:view:0:essence:9",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "397ff18e28a8434d:view:0:essence:10"
+      ],
+      "other_row": "03b9f1b29baf1673:view:0:essence:9",
+      "expected_mod_id": "Dexterity4",
+      "other_mod_id": "Strength4",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Strength4",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "397ff18e28a8434d:view:0:essence:10",
+          "source": {
+            "source_id": "397ff18e28a8434d",
+            "view_index": 0,
+            "json_pointer": "/essence/10"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Dexterity4",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Dexterity4",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/2833e97610b518cccbd06fcb82364cdd0f9742281fdeec36025e3b963b201d63\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />Essence of the Infinite</a>",
+            "name_links": [
+              {
+                "href": "Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/us/Essence_of_the_Infinite",
+                "text": "Essence of the Infinite",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/2833e97610b518cccbd06fcb82364cdd0f9742281fdeec36025e3b963b201d63\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />Essence of the Infinite</a>",
+                "character_start": 0,
+                "character_end": 382
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "03b9f1b29baf1673",
+        "view_index": 0,
+        "json_pointer": "/essence/9"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/331a896e9e84b055fafefdbb7ec9e2fa449d89051c27c2b72d95179e61b24b1f\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />무한의 에센스</a>",
+      "category": "essence",
+      "item_context": [
+        "Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "03b9f1b29baf1673:view:0:essence:11",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "397ff18e28a8434d:view:0:essence:10"
+      ],
+      "other_row": "03b9f1b29baf1673:view:0:essence:11",
+      "expected_mod_id": "Dexterity4",
+      "other_mod_id": "Intelligence4",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Intelligence4",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "397ff18e28a8434d:view:0:essence:10",
+          "source": {
+            "source_id": "397ff18e28a8434d",
+            "view_index": 0,
+            "json_pointer": "/essence/10"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Dexterity4",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Dexterity4",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/2833e97610b518cccbd06fcb82364cdd0f9742281fdeec36025e3b963b201d63\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />Essence of the Infinite</a>",
+            "name_links": [
+              {
+                "href": "Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/us/Essence_of_the_Infinite",
+                "text": "Essence of the Infinite",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/2833e97610b518cccbd06fcb82364cdd0f9742281fdeec36025e3b963b201d63\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />Essence of the Infinite</a>",
+                "character_start": 0,
+                "character_end": 382
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "03b9f1b29baf1673",
+        "view_index": 0,
+        "json_pointer": "/essence/11"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/331a896e9e84b055fafefdbb7ec9e2fa449d89051c27c2b72d95179e61b24b1f\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />무한의 에센스</a>",
+      "category": "essence",
+      "item_context": [
+        "Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "397ff18e28a8434d:view:0:essence:14",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "03b9f1b29baf1673:view:0:essence:15"
+      ],
+      "other_row": "397ff18e28a8434d:view:0:essence:14",
+      "expected_mod_id": "Dexterity6",
+      "other_mod_id": "Strength6",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Strength6",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "03b9f1b29baf1673:view:0:essence:15",
+          "source": {
+            "source_id": "03b9f1b29baf1673",
+            "view_index": 0,
+            "json_pointer": "/essence/15"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Dexterity6",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Dexterity6",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/048655503a7f5ba992ce67b45bdef82420e673f71d3668c964963b7d5d69133b\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />상위 무한의 에센스</a>",
+            "name_links": [
+              {
+                "href": "Greater_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/kr/Greater_Essence_of_the_Infinite",
+                "text": "상위 무한의 에센스",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/048655503a7f5ba992ce67b45bdef82420e673f71d3668c964963b7d5d69133b\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />상위 무한의 에센스</a>",
+                "character_start": 0,
+                "character_end": 391
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "397ff18e28a8434d",
+        "view_index": 0,
+        "json_pointer": "/essence/14"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/9637ea93764d6d0afd1f1634d538eea5266198e7d70170d75d8f8d23bd726e56\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />Greater Essence of the Infinite</a>",
+      "category": "essence",
+      "item_context": [
+        "Greater_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "397ff18e28a8434d:view:0:essence:16",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "03b9f1b29baf1673:view:0:essence:15"
+      ],
+      "other_row": "397ff18e28a8434d:view:0:essence:16",
+      "expected_mod_id": "Dexterity6",
+      "other_mod_id": "Intelligence6",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Intelligence6",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "03b9f1b29baf1673:view:0:essence:15",
+          "source": {
+            "source_id": "03b9f1b29baf1673",
+            "view_index": 0,
+            "json_pointer": "/essence/15"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Dexterity6",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Dexterity6",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/048655503a7f5ba992ce67b45bdef82420e673f71d3668c964963b7d5d69133b\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />상위 무한의 에센스</a>",
+            "name_links": [
+              {
+                "href": "Greater_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/kr/Greater_Essence_of_the_Infinite",
+                "text": "상위 무한의 에센스",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/048655503a7f5ba992ce67b45bdef82420e673f71d3668c964963b7d5d69133b\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />상위 무한의 에센스</a>",
+                "character_start": 0,
+                "character_end": 391
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "397ff18e28a8434d",
+        "view_index": 0,
+        "json_pointer": "/essence/16"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/9637ea93764d6d0afd1f1634d538eea5266198e7d70170d75d8f8d23bd726e56\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />Greater Essence of the Infinite</a>",
+      "category": "essence",
+      "item_context": [
+        "Greater_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "03b9f1b29baf1673:view:0:essence:14",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "397ff18e28a8434d:view:0:essence:15"
+      ],
+      "other_row": "03b9f1b29baf1673:view:0:essence:14",
+      "expected_mod_id": "Dexterity6",
+      "other_mod_id": "Strength6",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Strength6",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "397ff18e28a8434d:view:0:essence:15",
+          "source": {
+            "source_id": "397ff18e28a8434d",
+            "view_index": 0,
+            "json_pointer": "/essence/15"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Dexterity6",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Dexterity6",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/9637ea93764d6d0afd1f1634d538eea5266198e7d70170d75d8f8d23bd726e56\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />Greater Essence of the Infinite</a>",
+            "name_links": [
+              {
+                "href": "Greater_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/us/Greater_Essence_of_the_Infinite",
+                "text": "Greater Essence of the Infinite",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/9637ea93764d6d0afd1f1634d538eea5266198e7d70170d75d8f8d23bd726e56\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />Greater Essence of the Infinite</a>",
+                "character_start": 0,
+                "character_end": 412
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "03b9f1b29baf1673",
+        "view_index": 0,
+        "json_pointer": "/essence/14"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/048655503a7f5ba992ce67b45bdef82420e673f71d3668c964963b7d5d69133b\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />상위 무한의 에센스</a>",
+      "category": "essence",
+      "item_context": [
+        "Greater_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "03b9f1b29baf1673:view:0:essence:16",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "397ff18e28a8434d:view:0:essence:15"
+      ],
+      "other_row": "03b9f1b29baf1673:view:0:essence:16",
+      "expected_mod_id": "Dexterity6",
+      "other_mod_id": "Intelligence6",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Intelligence6",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "397ff18e28a8434d:view:0:essence:15",
+          "source": {
+            "source_id": "397ff18e28a8434d",
+            "view_index": 0,
+            "json_pointer": "/essence/15"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Dexterity6",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Dexterity6",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/9637ea93764d6d0afd1f1634d538eea5266198e7d70170d75d8f8d23bd726e56\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />Greater Essence of the Infinite</a>",
+            "name_links": [
+              {
+                "href": "Greater_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/us/Greater_Essence_of_the_Infinite",
+                "text": "Greater Essence of the Infinite",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/9637ea93764d6d0afd1f1634d538eea5266198e7d70170d75d8f8d23bd726e56\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />Greater Essence of the Infinite</a>",
+                "character_start": 0,
+                "character_end": 412
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "03b9f1b29baf1673",
+        "view_index": 0,
+        "json_pointer": "/essence/16"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/048655503a7f5ba992ce67b45bdef82420e673f71d3668c964963b7d5d69133b\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />상위 무한의 에센스</a>",
+      "category": "essence",
+      "item_context": [
+        "Greater_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "397ff18e28a8434d:view:0:essence:3",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "03b9f1b29baf1673:view:0:essence:5"
+      ],
+      "other_row": "397ff18e28a8434d:view:0:essence:3",
+      "expected_mod_id": "Intelligence2",
+      "other_mod_id": "Strength2",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Strength2",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "03b9f1b29baf1673:view:0:essence:5",
+          "source": {
+            "source_id": "03b9f1b29baf1673",
+            "view_index": 0,
+            "json_pointer": "/essence/5"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Intelligence2",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Intelligence2",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/34d384012f79617b6fabcb75245e60f5ce70741d7e18fb248e404803dee4165c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />하위 무한의 에센스</a>",
+            "name_links": [
+              {
+                "href": "Lesser_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/kr/Lesser_Essence_of_the_Infinite",
+                "text": "하위 무한의 에센스",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/34d384012f79617b6fabcb75245e60f5ce70741d7e18fb248e404803dee4165c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />하위 무한의 에센스</a>",
+                "character_start": 0,
+                "character_end": 388
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "397ff18e28a8434d",
+        "view_index": 0,
+        "json_pointer": "/essence/3"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/cef81283e76e831c6651d90aad66cb5d696f3a97a8c05939249da2b5f54f8d7c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />Lesser Essence of the Infinite</a>",
+      "category": "essence",
+      "item_context": [
+        "Lesser_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "397ff18e28a8434d:view:0:essence:4",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "03b9f1b29baf1673:view:0:essence:5"
+      ],
+      "other_row": "397ff18e28a8434d:view:0:essence:4",
+      "expected_mod_id": "Intelligence2",
+      "other_mod_id": "Dexterity2",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Dexterity2",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "03b9f1b29baf1673:view:0:essence:5",
+          "source": {
+            "source_id": "03b9f1b29baf1673",
+            "view_index": 0,
+            "json_pointer": "/essence/5"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Intelligence2",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Intelligence2",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/34d384012f79617b6fabcb75245e60f5ce70741d7e18fb248e404803dee4165c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />하위 무한의 에센스</a>",
+            "name_links": [
+              {
+                "href": "Lesser_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/kr/Lesser_Essence_of_the_Infinite",
+                "text": "하위 무한의 에센스",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/34d384012f79617b6fabcb75245e60f5ce70741d7e18fb248e404803dee4165c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />하위 무한의 에센스</a>",
+                "character_start": 0,
+                "character_end": 388
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "397ff18e28a8434d",
+        "view_index": 0,
+        "json_pointer": "/essence/4"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/cef81283e76e831c6651d90aad66cb5d696f3a97a8c05939249da2b5f54f8d7c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />Lesser Essence of the Infinite</a>",
+      "category": "essence",
+      "item_context": [
+        "Lesser_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "03b9f1b29baf1673:view:0:essence:3",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "397ff18e28a8434d:view:0:essence:5"
+      ],
+      "other_row": "03b9f1b29baf1673:view:0:essence:3",
+      "expected_mod_id": "Intelligence2",
+      "other_mod_id": "Strength2",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Strength2",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "397ff18e28a8434d:view:0:essence:5",
+          "source": {
+            "source_id": "397ff18e28a8434d",
+            "view_index": 0,
+            "json_pointer": "/essence/5"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Intelligence2",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Intelligence2",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/cef81283e76e831c6651d90aad66cb5d696f3a97a8c05939249da2b5f54f8d7c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />Lesser Essence of the Infinite</a>",
+            "name_links": [
+              {
+                "href": "Lesser_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/us/Lesser_Essence_of_the_Infinite",
+                "text": "Lesser Essence of the Infinite",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/cef81283e76e831c6651d90aad66cb5d696f3a97a8c05939249da2b5f54f8d7c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />Lesser Essence of the Infinite</a>",
+                "character_start": 0,
+                "character_end": 408
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "03b9f1b29baf1673",
+        "view_index": 0,
+        "json_pointer": "/essence/3"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/34d384012f79617b6fabcb75245e60f5ce70741d7e18fb248e404803dee4165c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />하위 무한의 에센스</a>",
+      "category": "essence",
+      "item_context": [
+        "Lesser_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "03b9f1b29baf1673:view:0:essence:4",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "397ff18e28a8434d:view:0:essence:5"
+      ],
+      "other_row": "03b9f1b29baf1673:view:0:essence:4",
+      "expected_mod_id": "Intelligence2",
+      "other_mod_id": "Dexterity2",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Dexterity2",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "397ff18e28a8434d:view:0:essence:5",
+          "source": {
+            "source_id": "397ff18e28a8434d",
+            "view_index": 0,
+            "json_pointer": "/essence/5"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Intelligence2",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Intelligence2",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/cef81283e76e831c6651d90aad66cb5d696f3a97a8c05939249da2b5f54f8d7c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />Lesser Essence of the Infinite</a>",
+            "name_links": [
+              {
+                "href": "Lesser_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/us/Lesser_Essence_of_the_Infinite",
+                "text": "Lesser Essence of the Infinite",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/cef81283e76e831c6651d90aad66cb5d696f3a97a8c05939249da2b5f54f8d7c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />Lesser Essence of the Infinite</a>",
+                "character_start": 0,
+                "character_end": 408
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "03b9f1b29baf1673",
+        "view_index": 0,
+        "json_pointer": "/essence/4"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/34d384012f79617b6fabcb75245e60f5ce70741d7e18fb248e404803dee4165c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />하위 무한의 에센스</a>",
+      "category": "essence",
+      "item_context": [
+        "Lesser_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "397ff18e28a8434d:view:0:essence:9",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "03b9f1b29baf1673:view:0:essence:11"
+      ],
+      "other_row": "397ff18e28a8434d:view:0:essence:9",
+      "expected_mod_id": "Intelligence4",
+      "other_mod_id": "Strength4",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Strength4",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "03b9f1b29baf1673:view:0:essence:11",
+          "source": {
+            "source_id": "03b9f1b29baf1673",
+            "view_index": 0,
+            "json_pointer": "/essence/11"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Intelligence4",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Intelligence4",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/331a896e9e84b055fafefdbb7ec9e2fa449d89051c27c2b72d95179e61b24b1f\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />무한의 에센스</a>",
+            "name_links": [
+              {
+                "href": "Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/kr/Essence_of_the_Infinite",
+                "text": "무한의 에센스",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/331a896e9e84b055fafefdbb7ec9e2fa449d89051c27c2b72d95179e61b24b1f\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />무한의 에센스</a>",
+                "character_start": 0,
+                "character_end": 366
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "397ff18e28a8434d",
+        "view_index": 0,
+        "json_pointer": "/essence/9"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/2833e97610b518cccbd06fcb82364cdd0f9742281fdeec36025e3b963b201d63\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />Essence of the Infinite</a>",
+      "category": "essence",
+      "item_context": [
+        "Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "397ff18e28a8434d:view:0:essence:10",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "03b9f1b29baf1673:view:0:essence:11"
+      ],
+      "other_row": "397ff18e28a8434d:view:0:essence:10",
+      "expected_mod_id": "Intelligence4",
+      "other_mod_id": "Dexterity4",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Dexterity4",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "03b9f1b29baf1673:view:0:essence:11",
+          "source": {
+            "source_id": "03b9f1b29baf1673",
+            "view_index": 0,
+            "json_pointer": "/essence/11"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Intelligence4",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Intelligence4",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/331a896e9e84b055fafefdbb7ec9e2fa449d89051c27c2b72d95179e61b24b1f\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />무한의 에센스</a>",
+            "name_links": [
+              {
+                "href": "Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/kr/Essence_of_the_Infinite",
+                "text": "무한의 에센스",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/331a896e9e84b055fafefdbb7ec9e2fa449d89051c27c2b72d95179e61b24b1f\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />무한의 에센스</a>",
+                "character_start": 0,
+                "character_end": 366
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "397ff18e28a8434d",
+        "view_index": 0,
+        "json_pointer": "/essence/10"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/2833e97610b518cccbd06fcb82364cdd0f9742281fdeec36025e3b963b201d63\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />Essence of the Infinite</a>",
+      "category": "essence",
+      "item_context": [
+        "Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "03b9f1b29baf1673:view:0:essence:9",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "397ff18e28a8434d:view:0:essence:11"
+      ],
+      "other_row": "03b9f1b29baf1673:view:0:essence:9",
+      "expected_mod_id": "Intelligence4",
+      "other_mod_id": "Strength4",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Strength4",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "397ff18e28a8434d:view:0:essence:11",
+          "source": {
+            "source_id": "397ff18e28a8434d",
+            "view_index": 0,
+            "json_pointer": "/essence/11"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Intelligence4",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Intelligence4",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/2833e97610b518cccbd06fcb82364cdd0f9742281fdeec36025e3b963b201d63\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />Essence of the Infinite</a>",
+            "name_links": [
+              {
+                "href": "Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/us/Essence_of_the_Infinite",
+                "text": "Essence of the Infinite",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/2833e97610b518cccbd06fcb82364cdd0f9742281fdeec36025e3b963b201d63\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />Essence of the Infinite</a>",
+                "character_start": 0,
+                "character_end": 382
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "03b9f1b29baf1673",
+        "view_index": 0,
+        "json_pointer": "/essence/9"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/331a896e9e84b055fafefdbb7ec9e2fa449d89051c27c2b72d95179e61b24b1f\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />무한의 에센스</a>",
+      "category": "essence",
+      "item_context": [
+        "Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "03b9f1b29baf1673:view:0:essence:10",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "397ff18e28a8434d:view:0:essence:11"
+      ],
+      "other_row": "03b9f1b29baf1673:view:0:essence:10",
+      "expected_mod_id": "Intelligence4",
+      "other_mod_id": "Dexterity4",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Dexterity4",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "397ff18e28a8434d:view:0:essence:11",
+          "source": {
+            "source_id": "397ff18e28a8434d",
+            "view_index": 0,
+            "json_pointer": "/essence/11"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Intelligence4",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Intelligence4",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/2833e97610b518cccbd06fcb82364cdd0f9742281fdeec36025e3b963b201d63\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />Essence of the Infinite</a>",
+            "name_links": [
+              {
+                "href": "Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/us/Essence_of_the_Infinite",
+                "text": "Essence of the Infinite",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/2833e97610b518cccbd06fcb82364cdd0f9742281fdeec36025e3b963b201d63\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />Essence of the Infinite</a>",
+                "character_start": 0,
+                "character_end": 382
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "03b9f1b29baf1673",
+        "view_index": 0,
+        "json_pointer": "/essence/10"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/331a896e9e84b055fafefdbb7ec9e2fa449d89051c27c2b72d95179e61b24b1f\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />무한의 에센스</a>",
+      "category": "essence",
+      "item_context": [
+        "Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "397ff18e28a8434d:view:0:essence:14",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "03b9f1b29baf1673:view:0:essence:16"
+      ],
+      "other_row": "397ff18e28a8434d:view:0:essence:14",
+      "expected_mod_id": "Intelligence6",
+      "other_mod_id": "Strength6",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Strength6",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "03b9f1b29baf1673:view:0:essence:16",
+          "source": {
+            "source_id": "03b9f1b29baf1673",
+            "view_index": 0,
+            "json_pointer": "/essence/16"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Intelligence6",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Intelligence6",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/048655503a7f5ba992ce67b45bdef82420e673f71d3668c964963b7d5d69133b\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />상위 무한의 에센스</a>",
+            "name_links": [
+              {
+                "href": "Greater_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/kr/Greater_Essence_of_the_Infinite",
+                "text": "상위 무한의 에센스",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/048655503a7f5ba992ce67b45bdef82420e673f71d3668c964963b7d5d69133b\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />상위 무한의 에센스</a>",
+                "character_start": 0,
+                "character_end": 391
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "397ff18e28a8434d",
+        "view_index": 0,
+        "json_pointer": "/essence/14"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/9637ea93764d6d0afd1f1634d538eea5266198e7d70170d75d8f8d23bd726e56\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />Greater Essence of the Infinite</a>",
+      "category": "essence",
+      "item_context": [
+        "Greater_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "397ff18e28a8434d:view:0:essence:15",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "03b9f1b29baf1673:view:0:essence:16"
+      ],
+      "other_row": "397ff18e28a8434d:view:0:essence:15",
+      "expected_mod_id": "Intelligence6",
+      "other_mod_id": "Dexterity6",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Dexterity6",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "03b9f1b29baf1673:view:0:essence:16",
+          "source": {
+            "source_id": "03b9f1b29baf1673",
+            "view_index": 0,
+            "json_pointer": "/essence/16"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Intelligence6",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Intelligence6",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/048655503a7f5ba992ce67b45bdef82420e673f71d3668c964963b7d5d69133b\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />상위 무한의 에센스</a>",
+            "name_links": [
+              {
+                "href": "Greater_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/kr/Greater_Essence_of_the_Infinite",
+                "text": "상위 무한의 에센스",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/048655503a7f5ba992ce67b45bdef82420e673f71d3668c964963b7d5d69133b\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />상위 무한의 에센스</a>",
+                "character_start": 0,
+                "character_end": 391
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "397ff18e28a8434d",
+        "view_index": 0,
+        "json_pointer": "/essence/15"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/9637ea93764d6d0afd1f1634d538eea5266198e7d70170d75d8f8d23bd726e56\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />Greater Essence of the Infinite</a>",
+      "category": "essence",
+      "item_context": [
+        "Greater_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "03b9f1b29baf1673:view:0:essence:14",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "397ff18e28a8434d:view:0:essence:16"
+      ],
+      "other_row": "03b9f1b29baf1673:view:0:essence:14",
+      "expected_mod_id": "Intelligence6",
+      "other_mod_id": "Strength6",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Strength6",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "397ff18e28a8434d:view:0:essence:16",
+          "source": {
+            "source_id": "397ff18e28a8434d",
+            "view_index": 0,
+            "json_pointer": "/essence/16"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Intelligence6",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Intelligence6",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/9637ea93764d6d0afd1f1634d538eea5266198e7d70170d75d8f8d23bd726e56\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />Greater Essence of the Infinite</a>",
+            "name_links": [
+              {
+                "href": "Greater_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/us/Greater_Essence_of_the_Infinite",
+                "text": "Greater Essence of the Infinite",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/9637ea93764d6d0afd1f1634d538eea5266198e7d70170d75d8f8d23bd726e56\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />Greater Essence of the Infinite</a>",
+                "character_start": 0,
+                "character_end": 412
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "03b9f1b29baf1673",
+        "view_index": 0,
+        "json_pointer": "/essence/14"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/048655503a7f5ba992ce67b45bdef82420e673f71d3668c964963b7d5d69133b\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />상위 무한의 에센스</a>",
+      "category": "essence",
+      "item_context": [
+        "Greater_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "03b9f1b29baf1673:view:0:essence:15",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "397ff18e28a8434d:view:0:essence:16"
+      ],
+      "other_row": "03b9f1b29baf1673:view:0:essence:15",
+      "expected_mod_id": "Intelligence6",
+      "other_mod_id": "Dexterity6",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Dexterity6",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "397ff18e28a8434d:view:0:essence:16",
+          "source": {
+            "source_id": "397ff18e28a8434d",
+            "view_index": 0,
+            "json_pointer": "/essence/16"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Intelligence6",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Intelligence6",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/9637ea93764d6d0afd1f1634d538eea5266198e7d70170d75d8f8d23bd726e56\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />Greater Essence of the Infinite</a>",
+            "name_links": [
+              {
+                "href": "Greater_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/us/Greater_Essence_of_the_Infinite",
+                "text": "Greater Essence of the Infinite",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/9637ea93764d6d0afd1f1634d538eea5266198e7d70170d75d8f8d23bd726e56\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />Greater Essence of the Infinite</a>",
+                "character_start": 0,
+                "character_end": 412
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "03b9f1b29baf1673",
+        "view_index": 0,
+        "json_pointer": "/essence/15"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/048655503a7f5ba992ce67b45bdef82420e673f71d3668c964963b7d5d69133b\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />상위 무한의 에센스</a>",
+      "category": "essence",
+      "item_context": [
+        "Greater_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "397ff18e28a8434d:view:0:essence:4",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "03b9f1b29baf1673:view:0:essence:3"
+      ],
+      "other_row": "397ff18e28a8434d:view:0:essence:4",
+      "expected_mod_id": "Strength2",
+      "other_mod_id": "Dexterity2",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Dexterity2",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "03b9f1b29baf1673:view:0:essence:3",
+          "source": {
+            "source_id": "03b9f1b29baf1673",
+            "view_index": 0,
+            "json_pointer": "/essence/3"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Strength2",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Strength2",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/34d384012f79617b6fabcb75245e60f5ce70741d7e18fb248e404803dee4165c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />하위 무한의 에센스</a>",
+            "name_links": [
+              {
+                "href": "Lesser_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/kr/Lesser_Essence_of_the_Infinite",
+                "text": "하위 무한의 에센스",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/34d384012f79617b6fabcb75245e60f5ce70741d7e18fb248e404803dee4165c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />하위 무한의 에센스</a>",
+                "character_start": 0,
+                "character_end": 388
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "397ff18e28a8434d",
+        "view_index": 0,
+        "json_pointer": "/essence/4"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/cef81283e76e831c6651d90aad66cb5d696f3a97a8c05939249da2b5f54f8d7c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />Lesser Essence of the Infinite</a>",
+      "category": "essence",
+      "item_context": [
+        "Lesser_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "397ff18e28a8434d:view:0:essence:5",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "03b9f1b29baf1673:view:0:essence:3"
+      ],
+      "other_row": "397ff18e28a8434d:view:0:essence:5",
+      "expected_mod_id": "Strength2",
+      "other_mod_id": "Intelligence2",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Intelligence2",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "03b9f1b29baf1673:view:0:essence:3",
+          "source": {
+            "source_id": "03b9f1b29baf1673",
+            "view_index": 0,
+            "json_pointer": "/essence/3"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Strength2",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Strength2",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/34d384012f79617b6fabcb75245e60f5ce70741d7e18fb248e404803dee4165c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />하위 무한의 에센스</a>",
+            "name_links": [
+              {
+                "href": "Lesser_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/kr/Lesser_Essence_of_the_Infinite",
+                "text": "하위 무한의 에센스",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/34d384012f79617b6fabcb75245e60f5ce70741d7e18fb248e404803dee4165c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />하위 무한의 에센스</a>",
+                "character_start": 0,
+                "character_end": 388
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "397ff18e28a8434d",
+        "view_index": 0,
+        "json_pointer": "/essence/5"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/cef81283e76e831c6651d90aad66cb5d696f3a97a8c05939249da2b5f54f8d7c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />Lesser Essence of the Infinite</a>",
+      "category": "essence",
+      "item_context": [
+        "Lesser_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "03b9f1b29baf1673:view:0:essence:4",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "397ff18e28a8434d:view:0:essence:3"
+      ],
+      "other_row": "03b9f1b29baf1673:view:0:essence:4",
+      "expected_mod_id": "Strength2",
+      "other_mod_id": "Dexterity2",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Dexterity2",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "397ff18e28a8434d:view:0:essence:3",
+          "source": {
+            "source_id": "397ff18e28a8434d",
+            "view_index": 0,
+            "json_pointer": "/essence/3"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Strength2",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Strength2",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/cef81283e76e831c6651d90aad66cb5d696f3a97a8c05939249da2b5f54f8d7c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />Lesser Essence of the Infinite</a>",
+            "name_links": [
+              {
+                "href": "Lesser_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/us/Lesser_Essence_of_the_Infinite",
+                "text": "Lesser Essence of the Infinite",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/cef81283e76e831c6651d90aad66cb5d696f3a97a8c05939249da2b5f54f8d7c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />Lesser Essence of the Infinite</a>",
+                "character_start": 0,
+                "character_end": 408
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "03b9f1b29baf1673",
+        "view_index": 0,
+        "json_pointer": "/essence/4"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/34d384012f79617b6fabcb75245e60f5ce70741d7e18fb248e404803dee4165c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />하위 무한의 에센스</a>",
+      "category": "essence",
+      "item_context": [
+        "Lesser_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "03b9f1b29baf1673:view:0:essence:5",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "397ff18e28a8434d:view:0:essence:3"
+      ],
+      "other_row": "03b9f1b29baf1673:view:0:essence:5",
+      "expected_mod_id": "Strength2",
+      "other_mod_id": "Intelligence2",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Intelligence2",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "397ff18e28a8434d:view:0:essence:3",
+          "source": {
+            "source_id": "397ff18e28a8434d",
+            "view_index": 0,
+            "json_pointer": "/essence/3"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Strength2",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Strength2",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/cef81283e76e831c6651d90aad66cb5d696f3a97a8c05939249da2b5f54f8d7c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />Lesser Essence of the Infinite</a>",
+            "name_links": [
+              {
+                "href": "Lesser_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/us/Lesser_Essence_of_the_Infinite",
+                "text": "Lesser Essence of the Infinite",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/cef81283e76e831c6651d90aad66cb5d696f3a97a8c05939249da2b5f54f8d7c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />Lesser Essence of the Infinite</a>",
+                "character_start": 0,
+                "character_end": 408
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "03b9f1b29baf1673",
+        "view_index": 0,
+        "json_pointer": "/essence/5"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/34d384012f79617b6fabcb75245e60f5ce70741d7e18fb248e404803dee4165c\" href=\"Lesser_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp\" alt=\"AttributeEssenceLesser\" height=\"16\" />하위 무한의 에센스</a>",
+      "category": "essence",
+      "item_context": [
+        "Lesser_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "397ff18e28a8434d:view:0:essence:10",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "03b9f1b29baf1673:view:0:essence:9"
+      ],
+      "other_row": "397ff18e28a8434d:view:0:essence:10",
+      "expected_mod_id": "Strength4",
+      "other_mod_id": "Dexterity4",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Dexterity4",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "03b9f1b29baf1673:view:0:essence:9",
+          "source": {
+            "source_id": "03b9f1b29baf1673",
+            "view_index": 0,
+            "json_pointer": "/essence/9"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Strength4",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Strength4",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/331a896e9e84b055fafefdbb7ec9e2fa449d89051c27c2b72d95179e61b24b1f\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />무한의 에센스</a>",
+            "name_links": [
+              {
+                "href": "Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/kr/Essence_of_the_Infinite",
+                "text": "무한의 에센스",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/331a896e9e84b055fafefdbb7ec9e2fa449d89051c27c2b72d95179e61b24b1f\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />무한의 에센스</a>",
+                "character_start": 0,
+                "character_end": 366
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "397ff18e28a8434d",
+        "view_index": 0,
+        "json_pointer": "/essence/10"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/2833e97610b518cccbd06fcb82364cdd0f9742281fdeec36025e3b963b201d63\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />Essence of the Infinite</a>",
+      "category": "essence",
+      "item_context": [
+        "Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "397ff18e28a8434d:view:0:essence:11",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "03b9f1b29baf1673:view:0:essence:9"
+      ],
+      "other_row": "397ff18e28a8434d:view:0:essence:11",
+      "expected_mod_id": "Strength4",
+      "other_mod_id": "Intelligence4",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Intelligence4",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "03b9f1b29baf1673:view:0:essence:9",
+          "source": {
+            "source_id": "03b9f1b29baf1673",
+            "view_index": 0,
+            "json_pointer": "/essence/9"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Strength4",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Strength4",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/331a896e9e84b055fafefdbb7ec9e2fa449d89051c27c2b72d95179e61b24b1f\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />무한의 에센스</a>",
+            "name_links": [
+              {
+                "href": "Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/kr/Essence_of_the_Infinite",
+                "text": "무한의 에센스",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/331a896e9e84b055fafefdbb7ec9e2fa449d89051c27c2b72d95179e61b24b1f\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />무한의 에센스</a>",
+                "character_start": 0,
+                "character_end": 366
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "397ff18e28a8434d",
+        "view_index": 0,
+        "json_pointer": "/essence/11"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/2833e97610b518cccbd06fcb82364cdd0f9742281fdeec36025e3b963b201d63\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />Essence of the Infinite</a>",
+      "category": "essence",
+      "item_context": [
+        "Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "03b9f1b29baf1673:view:0:essence:10",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "397ff18e28a8434d:view:0:essence:9"
+      ],
+      "other_row": "03b9f1b29baf1673:view:0:essence:10",
+      "expected_mod_id": "Strength4",
+      "other_mod_id": "Dexterity4",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Dexterity4",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "397ff18e28a8434d:view:0:essence:9",
+          "source": {
+            "source_id": "397ff18e28a8434d",
+            "view_index": 0,
+            "json_pointer": "/essence/9"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Strength4",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Strength4",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/2833e97610b518cccbd06fcb82364cdd0f9742281fdeec36025e3b963b201d63\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />Essence of the Infinite</a>",
+            "name_links": [
+              {
+                "href": "Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/us/Essence_of_the_Infinite",
+                "text": "Essence of the Infinite",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/2833e97610b518cccbd06fcb82364cdd0f9742281fdeec36025e3b963b201d63\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />Essence of the Infinite</a>",
+                "character_start": 0,
+                "character_end": 382
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "03b9f1b29baf1673",
+        "view_index": 0,
+        "json_pointer": "/essence/10"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/331a896e9e84b055fafefdbb7ec9e2fa449d89051c27c2b72d95179e61b24b1f\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />무한의 에센스</a>",
+      "category": "essence",
+      "item_context": [
+        "Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "03b9f1b29baf1673:view:0:essence:11",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "397ff18e28a8434d:view:0:essence:9"
+      ],
+      "other_row": "03b9f1b29baf1673:view:0:essence:11",
+      "expected_mod_id": "Strength4",
+      "other_mod_id": "Intelligence4",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Intelligence4",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "397ff18e28a8434d:view:0:essence:9",
+          "source": {
+            "source_id": "397ff18e28a8434d",
+            "view_index": 0,
+            "json_pointer": "/essence/9"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Strength4",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Strength4",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/2833e97610b518cccbd06fcb82364cdd0f9742281fdeec36025e3b963b201d63\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />Essence of the Infinite</a>",
+            "name_links": [
+              {
+                "href": "Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/us/Essence_of_the_Infinite",
+                "text": "Essence of the Infinite",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/2833e97610b518cccbd06fcb82364cdd0f9742281fdeec36025e3b963b201d63\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />Essence of the Infinite</a>",
+                "character_start": 0,
+                "character_end": 382
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "03b9f1b29baf1673",
+        "view_index": 0,
+        "json_pointer": "/essence/11"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/331a896e9e84b055fafefdbb7ec9e2fa449d89051c27c2b72d95179e61b24b1f\" href=\"Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp\" alt=\"AttributeEssence\" height=\"16\" />무한의 에센스</a>",
+      "category": "essence",
+      "item_context": [
+        "Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "397ff18e28a8434d:view:0:essence:15",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "03b9f1b29baf1673:view:0:essence:14"
+      ],
+      "other_row": "397ff18e28a8434d:view:0:essence:15",
+      "expected_mod_id": "Strength6",
+      "other_mod_id": "Dexterity6",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Dexterity6",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "03b9f1b29baf1673:view:0:essence:14",
+          "source": {
+            "source_id": "03b9f1b29baf1673",
+            "view_index": 0,
+            "json_pointer": "/essence/14"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Strength6",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Strength6",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/048655503a7f5ba992ce67b45bdef82420e673f71d3668c964963b7d5d69133b\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />상위 무한의 에센스</a>",
+            "name_links": [
+              {
+                "href": "Greater_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/kr/Greater_Essence_of_the_Infinite",
+                "text": "상위 무한의 에센스",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/048655503a7f5ba992ce67b45bdef82420e673f71d3668c964963b7d5d69133b\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />상위 무한의 에센스</a>",
+                "character_start": 0,
+                "character_end": 391
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "397ff18e28a8434d",
+        "view_index": 0,
+        "json_pointer": "/essence/15"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/9637ea93764d6d0afd1f1634d538eea5266198e7d70170d75d8f8d23bd726e56\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />Greater Essence of the Infinite</a>",
+      "category": "essence",
+      "item_context": [
+        "Greater_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "397ff18e28a8434d:view:0:essence:16",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "03b9f1b29baf1673:view:0:essence:14"
+      ],
+      "other_row": "397ff18e28a8434d:view:0:essence:16",
+      "expected_mod_id": "Strength6",
+      "other_mod_id": "Intelligence6",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Intelligence6",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "03b9f1b29baf1673:view:0:essence:14",
+          "source": {
+            "source_id": "03b9f1b29baf1673",
+            "view_index": 0,
+            "json_pointer": "/essence/14"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Strength6",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Strength6",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/048655503a7f5ba992ce67b45bdef82420e673f71d3668c964963b7d5d69133b\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />상위 무한의 에센스</a>",
+            "name_links": [
+              {
+                "href": "Greater_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/kr/Greater_Essence_of_the_Infinite",
+                "text": "상위 무한의 에센스",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/048655503a7f5ba992ce67b45bdef82420e673f71d3668c964963b7d5d69133b\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />상위 무한의 에센스</a>",
+                "character_start": 0,
+                "character_end": 391
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "397ff18e28a8434d",
+        "view_index": 0,
+        "json_pointer": "/essence/16"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/9637ea93764d6d0afd1f1634d538eea5266198e7d70170d75d8f8d23bd726e56\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />Greater Essence of the Infinite</a>",
+      "category": "essence",
+      "item_context": [
+        "Greater_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "03b9f1b29baf1673:view:0:essence:15",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "397ff18e28a8434d:view:0:essence:14"
+      ],
+      "other_row": "03b9f1b29baf1673:view:0:essence:15",
+      "expected_mod_id": "Strength6",
+      "other_mod_id": "Dexterity6",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Dexterity6",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "397ff18e28a8434d:view:0:essence:14",
+          "source": {
+            "source_id": "397ff18e28a8434d",
+            "view_index": 0,
+            "json_pointer": "/essence/14"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Strength6",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Strength6",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/9637ea93764d6d0afd1f1634d538eea5266198e7d70170d75d8f8d23bd726e56\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />Greater Essence of the Infinite</a>",
+            "name_links": [
+              {
+                "href": "Greater_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/us/Greater_Essence_of_the_Infinite",
+                "text": "Greater Essence of the Infinite",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/9637ea93764d6d0afd1f1634d538eea5266198e7d70170d75d8f8d23bd726e56\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />Greater Essence of the Infinite</a>",
+                "character_start": 0,
+                "character_end": 412
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "03b9f1b29baf1673",
+        "view_index": 0,
+        "json_pointer": "/essence/15"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/048655503a7f5ba992ce67b45bdef82420e673f71d3668c964963b7d5d69133b\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />상위 무한의 에센스</a>",
+      "category": "essence",
+      "item_context": [
+        "Greater_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "03b9f1b29baf1673:view:0:essence:16",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "397ff18e28a8434d:view:0:essence:14"
+      ],
+      "other_row": "03b9f1b29baf1673:view:0:essence:16",
+      "expected_mod_id": "Strength6",
+      "other_mod_id": "Intelligence6",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "Intelligence6",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "397ff18e28a8434d:view:0:essence:14",
+          "source": {
+            "source_id": "397ff18e28a8434d",
+            "view_index": 0,
+            "json_pointer": "/essence/14"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "Strength6",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "Strength6",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/9637ea93764d6d0afd1f1634d538eea5266198e7d70170d75d8f8d23bd726e56\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />Greater Essence of the Infinite</a>",
+            "name_links": [
+              {
+                "href": "Greater_Essence_of_the_Infinite",
+                "url": "https://poe2db.tw/us/Greater_Essence_of_the_Infinite",
+                "text": "Greater Essence of the Infinite",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/9637ea93764d6d0afd1f1634d538eea5266198e7d70170d75d8f8d23bd726e56\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />Greater Essence of the Infinite</a>",
+                "character_start": 0,
+                "character_end": 412
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "03b9f1b29baf1673",
+        "view_index": 0,
+        "json_pointer": "/essence/16"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/048655503a7f5ba992ce67b45bdef82420e673f71d3668c964963b7d5d69133b\" href=\"Greater_Essence_of_the_Infinite\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp\" alt=\"GreaterAttributeEssence\" height=\"16\" />상위 무한의 에센스</a>",
+      "category": "essence",
+      "item_context": [
+        "Greater_Essence_of_the_Infinite"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "397ff18e28a8434d:view:0:perfect_essence:3",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "03b9f1b29baf1673:view:0:perfect_essence:2"
+      ],
+      "other_row": "397ff18e28a8434d:view:0:perfect_essence:3",
+      "expected_mod_id": "EssenceAbyssPrefix",
+      "other_mod_id": "EssenceAbyssSuffix",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "EssenceAbyssSuffix",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "03b9f1b29baf1673:view:0:perfect_essence:2",
+          "source": {
+            "source_id": "03b9f1b29baf1673",
+            "view_index": 0,
+            "json_pointer": "/perfect_essence/2"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "EssenceAbyssPrefix",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "EssenceAbyssPrefix",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/46c288455ff37e1cbb672c9154dac6ebee423fbd82d53db181776ed6d2fcb4ee\" href=\"Essence_of_the_Abyss\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AbyssalEssence.webp\" alt=\"AbyssalEssence\" height=\"16\" />심연의 에센스</a>",
+            "name_links": [
+              {
+                "href": "Essence_of_the_Abyss",
+                "url": "https://poe2db.tw/kr/Essence_of_the_Abyss",
+                "text": "심연의 에센스",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/46c288455ff37e1cbb672c9154dac6ebee423fbd82d53db181776ed6d2fcb4ee\" href=\"Essence_of_the_Abyss\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AbyssalEssence.webp\" alt=\"AbyssalEssence\" height=\"16\" />심연의 에센스</a>",
+                "character_start": 0,
+                "character_end": 359
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "397ff18e28a8434d",
+        "view_index": 0,
+        "json_pointer": "/perfect_essence/3"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/64d5485091a23e6177b0931a8cf733b156575630343331d9f3ce43b3162f44f4\" href=\"Essence_of_the_Abyss\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AbyssalEssence.webp\" alt=\"AbyssalEssence\" height=\"16\" />Essence of the Abyss</a>",
+      "category": "perfect_essence",
+      "item_context": [
+        "Essence_of_the_Abyss"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "03b9f1b29baf1673:view:0:perfect_essence:3",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "397ff18e28a8434d:view:0:perfect_essence:2"
+      ],
+      "other_row": "03b9f1b29baf1673:view:0:perfect_essence:3",
+      "expected_mod_id": "EssenceAbyssPrefix",
+      "other_mod_id": "EssenceAbyssSuffix",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "EssenceAbyssSuffix",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "397ff18e28a8434d:view:0:perfect_essence:2",
+          "source": {
+            "source_id": "397ff18e28a8434d",
+            "view_index": 0,
+            "json_pointer": "/perfect_essence/2"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "EssenceAbyssPrefix",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "EssenceAbyssPrefix",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/64d5485091a23e6177b0931a8cf733b156575630343331d9f3ce43b3162f44f4\" href=\"Essence_of_the_Abyss\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AbyssalEssence.webp\" alt=\"AbyssalEssence\" height=\"16\" />Essence of the Abyss</a>",
+            "name_links": [
+              {
+                "href": "Essence_of_the_Abyss",
+                "url": "https://poe2db.tw/us/Essence_of_the_Abyss",
+                "text": "Essence of the Abyss",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/64d5485091a23e6177b0931a8cf733b156575630343331d9f3ce43b3162f44f4\" href=\"Essence_of_the_Abyss\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AbyssalEssence.webp\" alt=\"AbyssalEssence\" height=\"16\" />Essence of the Abyss</a>",
+                "character_start": 0,
+                "character_end": 372
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "03b9f1b29baf1673",
+        "view_index": 0,
+        "json_pointer": "/perfect_essence/3"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/46c288455ff37e1cbb672c9154dac6ebee423fbd82d53db181776ed6d2fcb4ee\" href=\"Essence_of_the_Abyss\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AbyssalEssence.webp\" alt=\"AbyssalEssence\" height=\"16\" />심연의 에센스</a>",
+      "category": "perfect_essence",
+      "item_context": [
+        "Essence_of_the_Abyss"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "397ff18e28a8434d:view:0:perfect_essence:2",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "03b9f1b29baf1673:view:0:perfect_essence:3"
+      ],
+      "other_row": "397ff18e28a8434d:view:0:perfect_essence:2",
+      "expected_mod_id": "EssenceAbyssSuffix",
+      "other_mod_id": "EssenceAbyssPrefix",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "EssenceAbyssPrefix",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "03b9f1b29baf1673:view:0:perfect_essence:3",
+          "source": {
+            "source_id": "03b9f1b29baf1673",
+            "view_index": 0,
+            "json_pointer": "/perfect_essence/3"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "EssenceAbyssSuffix",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "EssenceAbyssSuffix",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/46c288455ff37e1cbb672c9154dac6ebee423fbd82d53db181776ed6d2fcb4ee\" href=\"Essence_of_the_Abyss\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AbyssalEssence.webp\" alt=\"AbyssalEssence\" height=\"16\" />심연의 에센스</a>",
+            "name_links": [
+              {
+                "href": "Essence_of_the_Abyss",
+                "url": "https://poe2db.tw/kr/Essence_of_the_Abyss",
+                "text": "심연의 에센스",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/46c288455ff37e1cbb672c9154dac6ebee423fbd82d53db181776ed6d2fcb4ee\" href=\"Essence_of_the_Abyss\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AbyssalEssence.webp\" alt=\"AbyssalEssence\" height=\"16\" />심연의 에센스</a>",
+                "character_start": 0,
+                "character_end": 359
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "397ff18e28a8434d",
+        "view_index": 0,
+        "json_pointer": "/perfect_essence/2"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/64d5485091a23e6177b0931a8cf733b156575630343331d9f3ce43b3162f44f4\" href=\"Essence_of_the_Abyss\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AbyssalEssence.webp\" alt=\"AbyssalEssence\" height=\"16\" />Essence of the Abyss</a>",
+      "category": "perfect_essence",
+      "item_context": [
+        "Essence_of_the_Abyss"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    },
+    {
+      "status": "link_unconfirmed",
+      "reference": "03b9f1b29baf1673:view:0:perfect_essence:2",
+      "reason": "explicit_id_mismatch",
+      "explicit_rows": [
+        "397ff18e28a8434d:view:0:perfect_essence:3"
+      ],
+      "other_row": "03b9f1b29baf1673:view:0:perfect_essence:2",
+      "expected_mod_id": "EssenceAbyssSuffix",
+      "other_mod_id": "EssenceAbyssPrefix",
+      "other_evidence": [
+        {
+          "kind": "mod_id",
+          "field": "Code",
+          "value": "EssenceAbyssPrefix",
+          "basis": "explicit_code"
+        }
+      ],
+      "explicit_evidence": [
+        {
+          "row_id": "397ff18e28a8434d:view:0:perfect_essence:3",
+          "source": {
+            "source_id": "397ff18e28a8434d",
+            "view_index": 0,
+            "json_pointer": "/perfect_essence/3"
+          },
+          "identification": {
+            "evidence": [
+              {
+                "kind": "mod_id",
+                "field": "Code",
+                "value": "EssenceAbyssSuffix",
+                "basis": "explicit_code"
+              }
+            ],
+            "mod_id": "EssenceAbyssSuffix",
+            "status": "explicit_id",
+            "name_role": "crafting_item_markup",
+            "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/64d5485091a23e6177b0931a8cf733b156575630343331d9f3ce43b3162f44f4\" href=\"Essence_of_the_Abyss\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AbyssalEssence.webp\" alt=\"AbyssalEssence\" height=\"16\" />Essence of the Abyss</a>",
+            "name_links": [
+              {
+                "href": "Essence_of_the_Abyss",
+                "url": "https://poe2db.tw/us/Essence_of_the_Abyss",
+                "text": "Essence of the Abyss",
+                "html": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/64d5485091a23e6177b0931a8cf733b156575630343331d9f3ce43b3162f44f4\" href=\"Essence_of_the_Abyss\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AbyssalEssence.webp\" alt=\"AbyssalEssence\" height=\"16\" />Essence of the Abyss</a>",
+                "character_start": 0,
+                "character_end": 372
+              }
+            ]
+          }
+        }
+      ],
+      "other_source": {
+        "source_id": "03b9f1b29baf1673",
+        "view_index": 0,
+        "json_pointer": "/perfect_essence/2"
+      },
+      "name_raw": "<a class=\"item_currency StackableCurrency\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/46c288455ff37e1cbb672c9154dac6ebee423fbd82d53db181776ed6d2fcb4ee\" href=\"Essence_of_the_Abyss\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AbyssalEssence.webp\" alt=\"AbyssalEssence\" height=\"16\" />심연의 에센스</a>",
+      "category": "perfect_essence",
+      "item_context": [
+        "Essence_of_the_Abyss"
+      ],
+      "message_ko": "같은 범위의 동명 행에 명시 ID 불일치 또는 행 내부 충돌. 두 행이 같은 게임 mod여야 한다는 의미 아님"
+    }
+  ],
+  "removed_diagnostics": [],
+  "normal_relationships_unchanged": true
+}

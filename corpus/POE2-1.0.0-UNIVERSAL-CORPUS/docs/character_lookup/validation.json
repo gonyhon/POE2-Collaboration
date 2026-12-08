@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "protected_files": 4842,
+  "changed": [],
+  "all_id_units": {
+    "classes": 12,
+    "ascendancies": 25,
+    "nodes": 5153,
+    "skillOverrides": 80,
+    "korean_local_records": 39787,
+    "source_rows": 209,
+    "pages": 212,
+    "official_link_ids": 211,
+    "override_pair_ids": 74
+  },
+  "all_id_total": 45763,
+  "cli_cases": [
+    {
+      "name": "class",
+      "status": "linked",
+      "total": 1
+    },
+    {
+      "name": "titan",
+      "status": "linked",
+      "total": 2
+    },
+    {
+      "name": "colossal",
+      "status": "linked",
+      "total": 1
+    },
+    {
+      "name": "kitava",
+      "status": "linked",
+      "total": 2
+    },
+    {
+      "name": "rupture",
+      "status": "linked",
+      "total": 1
+    },
+    {
+      "name": "devotion",
+      "status": "linked",
+      "total": 1
+    },
+    {
+      "name": "abyssal_context",
+      "status": "linked",
+      "total": 1
+    },
+    {
+      "name": "heat",
+      "status": "linked",
+      "total": 1
+    },
+    {
+      "name": "official_only",
+      "status": "linked",
+      "total": 1
+    },
+    {
+      "name": "filtered",
+      "status": "filtered_out",
+      "total": 0
+    },
+    {
+      "name": "invalid",
+      "status": "invalid_filter",
+      "total": 0
+    },
+    {
+      "name": "missing",
+      "status": "not_found",
+      "total": 0
+    }
+  ],
+  "cli_commands": 24,
+  "regression_json": 6,
+  "missing_abyssal_urls": 10,
+  "state": "AUDITED_PARTIAL"
+}

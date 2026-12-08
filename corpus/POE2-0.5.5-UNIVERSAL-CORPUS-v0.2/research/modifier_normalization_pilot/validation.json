@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "scope": "대표 자료 정규화 파일럿",
+  "corpus_status": "AUDITED_PARTIAL",
+  "protected_files": 4115,
+  "protected_unchanged": true,
+  "tests": 10,
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/normalize_modifier_pilot.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/test_modifier_pilot.py"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "counts": {
+    "modifier_rows": 788,
+    "categories": {
+      "normal": 406,
+      "corrupted": 24,
+      "desecrated": 44,
+      "breach_otherworldly": 32,
+      "breach_minion": 72,
+      "breach_caster": 98,
+      "corruption_upgrade": 38,
+      "essence": 58,
+      "perfect_essence": 16
+    },
+    "languages": {
+      "kr": 394,
+      "us": 394
+    },
+    "identification": {
+      "field_absent": 684,
+      "explicit_id": 104
+    },
+    "relationships": {
+      "essence_item_class_mod": 68,
+      "other_crafting_item_class_mod": 6,
+      "language_expression_mapping": 47,
+      "language_page_mapping": 4,
+      "augment_item_category_stats": 7,
+      "item_page_metadata_mapping": 4,
+      "display_template_stats": 11,
+      "display_tokens_stats": 1
+    },
+    "unresolved": {
+      "http_access_failure": 7,
+      "link_unconfirmed": 713,
+      "extraction_unsupported": 246,
+      "field_absent": 3
+    },
+    "item_pages": 6,
+    "popups": 6,
+    "augment_items": 2,
+    "translation_records": 5
+  },
+  "output_sha256": "882552a1dea7af3890f20097df024bf31f253620537a9e493c3350e4f5bf9c0e",
+  "byte_identical_rerun": true
+}

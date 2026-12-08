@@ -1,0 +1,39 @@
+[
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/collect_ascendancy_details.py",
+      "analyze"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"pages\": 212, \"link_statuses\": {\"id_hash_match\": 210, \"hash_only_match\": 1}, \"english_candidates\": 212}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/test_ascendancy_details.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"at\": \"2026-09-17T15:42:36.867778+00:00\", \"network_requests\": 0, \"reused_original\": 0, \"cached\": 211, \"failures\": 0, \"statuses\": {\"stored\": 211, \"structure_unconfirmed\": 1}}\n",
+    "stderr": "test_http_200_error_and_unsupported (__main__.DetailsTests.test_http_200_error_and_unsupported) ... ok\ntest_id_hash_conflict_is_preserved (__main__.DetailsTests.test_id_hash_conflict_is_preserved) ... ok\ntest_independent_current_full_population (__main__.DetailsTests.test_independent_current_full_population) ... ok\ntest_partial_absent_unknown_ids (__main__.DetailsTests.test_partial_absent_unknown_ids) ... ok\ntest_resume_without_any_network_request (__main__.DetailsTests.test_resume_without_any_network_request) ... ok\ntest_separate_namespaces_multiple_candidates (__main__.DetailsTests.test_separate_namespaces_multiple_candidates) ... ok\ntest_wrong_page_url_and_raw_location (__main__.DetailsTests.test_wrong_page_url_and_raw_location) ... ok\ntest_wrong_source_row_connection (__main__.DetailsTests.test_wrong_source_row_connection) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 3.423s\n\nOK\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/verify_ascendancy_details.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"status\": \"PASS\", \"index_source_rows\": 209, \"distinct_detail_urls\": 209, \"manifest_pages\": 212, \"saved_pages\": 212, \"stored_files\": 422, \"candidate_statuses\": {\"stored\": 209}, \"attribute_expressions\": 211, \"embedded_popups\": 273, \"distinct_ids\": 211, \"distinct_hashes\": 211, \"linking_statuses\": {\"id_hash_match\": 210, \"hash_only_match\": 1}, \"candidate_spaces\": {\"nodes_candidate\": 210, \"skillOverrides_candidate\": 1}, \"preservation\": [{\"baseline\": \"research/character_source_probe/preservation_before.json\", \"checked\": 4049, \"changed\": []}, {\"baseline\": \"research/character_source_probe/additional_preservation_before.json\", \"checked\": 220, \"changed\": []}, {\"baseline\": \"research/ascendancy_detail_links/preservation_before.json\", \"checked\": 4302, \"changed\": []}]}\n",
+    "stderr": ""
+  }
+]

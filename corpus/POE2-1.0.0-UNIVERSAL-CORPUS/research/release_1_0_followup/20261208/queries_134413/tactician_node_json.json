@@ -1,0 +1,149 @@
+{
+  "version": "1.0.0",
+  "status": "OFFICIAL_NOTICE_SOURCE_LINKED_CLIENT_UNVERIFIED",
+  "corpus_status": "AUDITED_PARTIAL",
+  "search_status": "found",
+  "query": "tactician:1",
+  "filters": {
+    "category": null,
+    "section": null,
+    "operation": null
+  },
+  "total": 1,
+  "matched_before_filters": 1,
+  "offset": 0,
+  "shown": 1,
+  "omitted": 0,
+  "source": {
+    "request_url": "https://pathofexile2.com/internal-api/community/posts/683",
+    "collected_at_utc": "2026-12-08T04:29:06.760232+00:00",
+    "final_url": "https://pathofexile2.com/internal-api/community/posts/683",
+    "http_status": 200,
+    "content_type": "application/json",
+    "path": "research/release_1_0_followup/20261208/sources/d2252d10d0afb7ce.bin",
+    "bytes": 446569,
+    "sha256": "2ae5498862f905e15ec86b90135bcc4bd6ac6e76c4eebe84eb7dc73f2c0d04cf",
+    "page_url": "https://pathofexile2.com/community/post/683",
+    "title": "Content Update 1.0.0 — Path of Exile 2: Full Release",
+    "source_locale": "en_US",
+    "publication_time": "2026-12-08T01:14:23+00:00",
+    "post_id": 683,
+    "version_status": "official_notice_labeled_1.0.0",
+    "client_status": "UNVERIFIED",
+    "version_effect_identity": "not_certified"
+  },
+  "diagnostics": [],
+  "meaning": "공식 공지에 기재된 변경층. 기존 자료는 유지하며 공지 미언급을 1.0 동일 확인으로 처리하지 않는다.",
+  "limitations": [
+    "출시 클라이언트·효과 전수·게임 적용 미검증.",
+    "분야·대상·변경 유형·일부 한국어 별칭은 기존 색인 후보다.",
+    "과거 자동 수치와 요약은 legacy_index에 보존되며 확정 수치로 승격하지 않는다.",
+    "한국어 검색은 확보된 별칭·대표 요약 범위이며 전체 번역이 아니다."
+  ],
+  "rows": [
+    {
+      "id": "tactician:1",
+      "section": "tactician",
+      "ordinal": 1,
+      "parent": null,
+      "source_pointer": "/data/content/content/43/content/0",
+      "original_blocks": [
+        {
+          "pointer": "/data/content/content/43/content/0/content/0",
+          "kind": "paragraph",
+          "text": "The Whoever Pays Best Ascendancy Passive Skill now grants Skills can store up to double their maximum Glory. It no longer grants There is no Limit to the number of Banners you can place, as this is now standard behaviour."
+        }
+      ],
+      "original_text": "The Whoever Pays Best Ascendancy Passive Skill now grants Skills can store up to double their maximum Glory. It no longer grants There is no Limit to the number of Banners you can place, as this is now standard behaviour.",
+      "subsection_context": null,
+      "historical_candidates": [],
+      "category": "전직",
+      "entity": "Whoever Pays Best",
+      "aliases": [
+        "Tactician"
+      ],
+      "operation": "changed",
+      "target": null,
+      "legacy_index": {
+        "id": "tactician:1",
+        "section": "tactician",
+        "ordinal": 1,
+        "category": "전직",
+        "entity": "Whoever Pays Best",
+        "aliases": [
+          "Tactician"
+        ],
+        "operation": "changed",
+        "parent": null,
+        "source_url": "https://pathofexile2.com/community/post/683#tactician",
+        "source_basis": "official_fingerprint_match",
+        "details_ko": null,
+        "metrics": [],
+        "terms": [
+          "상한"
+        ],
+        "flags": [
+          "일부 효과 제거 또는 조건 변경"
+        ],
+        "target": null,
+        "existing_item_scope": "not_specified",
+        "source_line_fingerprint": "bysiur",
+        "historical_join": "not_asserted",
+        "remaining": "source_details_review",
+        "interpretation_status": "automated_factual_index",
+        "client_status": "UNVERIFIED",
+        "search_terms": "Whoever Pays Best Tactician 상한 일부 효과 제거 또는 조건 변경 tactician 전직"
+      },
+      "classification_status": "legacy_search_labels_not_game_identity",
+      "source": {
+        "request_url": "https://pathofexile2.com/internal-api/community/posts/683",
+        "collected_at_utc": "2026-12-08T04:29:06.760232+00:00",
+        "final_url": "https://pathofexile2.com/internal-api/community/posts/683",
+        "http_status": 200,
+        "content_type": "application/json",
+        "path": "research/release_1_0_followup/20261208/sources/d2252d10d0afb7ce.bin",
+        "bytes": 446569,
+        "sha256": "2ae5498862f905e15ec86b90135bcc4bd6ac6e76c4eebe84eb7dc73f2c0d04cf",
+        "page_url": "https://pathofexile2.com/community/post/683",
+        "title": "Content Update 1.0.0 — Path of Exile 2: Full Release",
+        "source_locale": "en_US",
+        "publication_time": "2026-12-08T01:14:23+00:00",
+        "post_id": 683,
+        "version_status": "official_notice_labeled_1.0.0",
+        "client_status": "UNVERIFIED",
+        "version_effect_identity": "not_certified"
+      },
+      "source_url": "https://pathofexile2.com/community/post/683",
+      "source_text_sha256": "916cbf2f083076f56db4a9143f1d1ce42fa53a05add26269eb227da6e3c60878",
+      "details_ko": "Whoever Pays Best: 스킬이 최대 Glory의 두 배까지 저장할 수 있다는 공지다. 배너 설치 수 무제한은 기본 동작이 되어 이 전직의 별도 효과에서 제거된다고 기재됐다.",
+      "interpretation_status": "representative_source_read_not_game_verified",
+      "client_status": "UNVERIFIED",
+      "metrics": [],
+      "legacy_metrics_status": "unverified_candidates_not_current_values",
+      "source_name_change": null,
+      "source_wording_flags": [
+        "now",
+        "no longer",
+        "now"
+      ],
+      "ancestor_ids": [],
+      "child_ids": [],
+      "context_pointers": [],
+      "search_terms": "tactician:1 /data/content/content/43/content/0 tactician whoever pays best tactician whoever pays best: 스킬이 최대 glory의 두 배까지 저장할 수 있다는 공지다. 배너 설치 수 무제한은 기본 동작이 되어 이 전직의 별도 효과에서 제거된다고 기재됐다. the whoever pays best ascendancy passive skill now grants skills can store up to double their maximum glory. it no longer grants there is no limit to the number of banners you can place, as this is now standard behaviour.   whoever pays best tactician 상한 일부 효과 제거 또는 조건 변경 tactician 전직 ",
+      "correction_link": null,
+      "source_issues": [],
+      "match_evidence": [
+        {
+          "field": "id",
+          "mode": "exact",
+          "value": "tactician:1",
+          "basis": "stored_source_or_local_id"
+        }
+      ],
+      "parent_context": [],
+      "nested_items": [],
+      "section_context": [],
+      "related_corrections": []
+    }
+  ]
+}

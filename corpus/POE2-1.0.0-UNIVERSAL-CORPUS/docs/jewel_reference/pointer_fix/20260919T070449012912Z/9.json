@@ -1,0 +1,36 @@
+{
+  "status": "AUDITED_PARTIAL",
+  "notice_ko": "저장 baseline 0.5 하위 자료입니다. cluster 및 timeless의 현재 PoE2 적용 여부는 미확정입니다. 이름·ID 문자열은 다른 snapshot의 효과·버전 동일성을 인증하지 않습니다. 빈 값은 효과 없음이 아니며 timeless node_count는 노드 원문 확보 수가 아닙니다.",
+  "version": "0.5",
+  "source": {
+    "ok": true,
+    "url": "https://raw.githubusercontent.com/spik3erickson/Gemling_Table/main/data/jewels.json",
+    "path": "raw/gemling_table/jewels.json",
+    "bytes": 103636,
+    "sha256": "5652c00e68d9f7003e3e115fe56f5aa0acd250d1754028b29360baf1cec2d259",
+    "fetched_at": "2026-09-08T04:55:01.849505+00:00",
+    "declared_source": "repoe-fork/pob-data PoB export",
+    "version_status": "baseline_0.5",
+    "version_certification": "unconfirmed"
+  },
+  "existing_read_paths": {
+    "regular_bases": {
+      "count": 9,
+      "pointer": "/regular_bases",
+      "query": "--base-items --base-category Jewels",
+      "relationship": "별도 출처; 이름만으로 연결하지 않음"
+    },
+    "unique_jewels": {
+      "count": 7,
+      "pointer": "/unique_jewels",
+      "query": "--uniques --baseline",
+      "relationship": "uniques.json/items에 동일 원문 값 존재; 현재 snapshot 동일성 아님"
+    }
+  },
+  "query": "/cluster/0/skills/999",
+  "search_status": "not_found",
+  "total": 0,
+  "shown": 0,
+  "omitted": 0,
+  "records": []
+}

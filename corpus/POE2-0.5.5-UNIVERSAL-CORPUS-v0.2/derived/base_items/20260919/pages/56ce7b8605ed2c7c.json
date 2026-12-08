@@ -1,0 +1,994 @@
+{
+  "record_id": "56ce7b8605ed2c7c:page",
+  "url": "https://poe2db.tw/kr/Magus_Focus",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Magus_Focus",
+    "origin": "new",
+    "collected_at": "2026-09-19T03:15:51.133308+00:00",
+    "version_status": "version_unconfirmed",
+    "final_url": "https://poe2db.tw/kr/Magus_Focus",
+    "http_status": 200,
+    "bytes": 30698,
+    "sha256": "07b45b8eb3db462b67be06c52549c61e4764854156c179c3643fc88a58bc2ff8",
+    "local_path": "collections/poe2db_base_items/20260919/html/56ce7b8605ed2c7c.html",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:343f5f1a41401756:card:12",
+      "ordinal": 12,
+      "category": "Foci",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Foci",
+        "final_url": "https://poe2db.tw/kr/Foci",
+        "http_status": 200,
+        "collected_at": "2026-09-14T12:20:26.445295+00:00",
+        "bytes": 539906,
+        "sha256": "ef3d951ff1e460c7148b869b71ec6787bf5671889e22644e135942f7500aab14",
+        "local_path": "collections/poe2db_modifier_pages/html/343f5f1a41401756.html",
+        "origin": "reused",
+        "original_manifest": "collections/poe2db_modifier_pages/manifest.json",
+        "version_status": "version_unconfirmed",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 44944,
+        "character_end": 108795
+      },
+      "links": [
+        {
+          "name": "신관 집중구",
+          "href": "Magus_Focus",
+          "url": "https://poe2db.tw/kr/Magus_Focus",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/0b1d04672a05bd81a74cd33fe774c9d0ce3b5dff1c72ea90d070d967f11f5c9e",
+          "location": {
+            "character_start": 58554,
+            "character_end": 58749
+          },
+          "classes": [
+            "whiteitem",
+            "Focus"
+          ]
+        }
+      ],
+      "text": "신관 집중구\n\n에너지 보호막: 56\n\n\n\n요구 사항:  레벨 65, 91 지능",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem Focus\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/0b1d04672a05bd81a74cd33fe774c9d0ce3b5dff1c72ea90d070d967f11f5c9e\" href=\"Magus_Focus\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus01.webp\" alt=\"Focus01\" class=\"w2\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem Focus\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/0b1d04672a05bd81a74cd33fe774c9d0ce3b5dff1c72ea90d070d967f11f5c9e\" href=\"Magus_Focus\">신관 집중구</a><div><div class=\"property\"><a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/feed60494eddf21ded67a2ed1caefad5dd0f7bd9bbc19ddebca74ff491144a52\">에너지 보호막</a>: <span class='colourDefault'>56</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 65</span>, <span class=\"colourDefault\">91 지능</span></div></div></div></div></div>",
+      "location": {
+        "character_start": 58117,
+        "character_end": 59220
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "에너지 보호막: 56",
+            "raw_html": "<div class=\"property\"><a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/feed60494eddf21ded67a2ed1caefad5dd0f7bd9bbc19ddebca74ff491144a52\">에너지 보호막</a>: <span class='colourDefault'>56</span></div>",
+            "location": {
+              "character_start": 58754,
+              "character_end": 59045
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 65, 91 지능",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 65</span>, <span class=\"colourDefault\">91 지능</span></div>",
+            "location": {
+              "character_start": 59074,
+              "character_end": 59196
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "집중구아이템",
+        "location": {
+          "character_start": 43509,
+          "character_end": 108809
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "56ce7b8605ed2c7c:popup:0",
+      "role": "base_expression",
+      "names": [
+        "신관 집중구"
+      ],
+      "tab_context": null,
+      "text": "신관 집중구\n        \n\n    \n\n    \n\n        \n\n            \n집중구\n\n에너지 보호막: 56\n\n\n\n요구 사항:  레벨 65, 91 지능\n\n        \n\n\n\n\n        \n\n            Magus Focus",
+      "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">신관 집중구</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">집중구</div><div class=\"property\"><a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/feed60494eddf21ded67a2ed1caefad5dd0f7bd9bbc19ddebca74ff491144a52\">에너지 보호막</a>: <span class='colourDefault'>56</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 65</span>, <span class=\"colourDefault\">91 지능</span></div>\n        </div>\n\n\n\n        <div>\n            Magus Focus\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 23983,
+        "character_end": 24819
+      },
+      "attributes": {
+        "class": "newItemPopup NormalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "집중구",
+            "raw_html": "<div class=\"property\">집중구</div>",
+            "location": {
+              "character_start": 24257,
+              "character_end": 24288
+            },
+            "attributes": {
+              "class": "property"
+            }
+          },
+          {
+            "text": "에너지 보호막: 56",
+            "raw_html": "<div class=\"property\"><a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/feed60494eddf21ded67a2ed1caefad5dd0f7bd9bbc19ddebca74ff491144a52\">에너지 보호막</a>: <span class='colourDefault'>56</span></div>",
+            "location": {
+              "character_start": 24288,
+              "character_end": 24579
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 65, 91 지능",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 65</span>, <span class=\"colourDefault\">91 지능</span></div>",
+            "location": {
+              "character_start": 24608,
+              "character_end": 24730
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "56ce7b8605ed2c7c:table:0",
+      "role": "identity_table",
+      "tab_context": null,
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 25213,
+                "character_end": 25224
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 25224,
+                "character_end": 25241
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 25209,
+            "character_end": 25246
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "65"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25266,
+                "character_end": 25370
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "65",
+              "raw_html": "<td>65</td>",
+              "location": {
+                "character_start": 25370,
+                "character_end": 25381
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 65",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>65</td></tr>",
+          "location": {
+            "character_start": 25262,
+            "character_end": 25386
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Magus Focus"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25391,
+                "character_end": 25494
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Magus Focus",
+              "raw_html": "<td>Magus Focus</td>",
+              "location": {
+                "character_start": 25494,
+                "character_end": 25514
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Magus Focus",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Magus Focus</td></tr>",
+          "location": {
+            "character_start": 25387,
+            "character_end": 25519
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "신관 집중구"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25524,
+                "character_end": 25627
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "신관 집중구",
+              "raw_html": "<td>신관 집중구</td>",
+              "location": {
+                "character_start": 25627,
+                "character_end": 25642
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 신관 집중구",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>신관 집중구</td></tr>",
+          "location": {
+            "character_start": 25520,
+            "character_end": 25647
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "집중구"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25652,
+                "character_end": 25752
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "집중구",
+              "raw_html": "<td><a class=\"ItemClasses  KeywordPopups\" href=\"Foci\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/97ab53d3cae4451e87120b90e8e0c181fea0638fcf98245c240343e1463d659a\">집중구</a></td>",
+              "location": {
+                "character_start": 25752,
+                "character_end": 25957
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 집중구",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"Foci\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/97ab53d3cae4451e87120b90e8e0c181fea0638fcf98245c240343e1463d659a\">집중구</a></td></tr>",
+          "location": {
+            "character_start": 25648,
+            "character_end": 25962
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanScourge"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 25967,
+                "character_end": 25981
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanScourge",
+              "raw_html": "<td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanScourge</span></td>",
+              "location": {
+                "character_start": 25981,
+                "character_end": 26169
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanScourge",
+          "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanScourge</span></td></tr>",
+          "location": {
+            "character_start": 25963,
+            "character_end": 26174
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/Armours/Focii/FourFocus13"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 26179,
+                "character_end": 26192
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/Armours/Focii/FourFocus13",
+              "raw_html": "<td>Metadata/Items/Armours/Focii/FourFocus13</td>",
+              "location": {
+                "character_start": 26192,
+                "character_end": 26241
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/Armours/Focii/FourFocus13",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/Armours/Focii/FourFocus13</td></tr>",
+          "location": {
+            "character_start": 26175,
+            "character_end": 26246
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "int_armour, focus, armour"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 26251,
+                "character_end": 26264
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "int_armour, focus, armour",
+              "raw_html": "<td>int_armour, focus, armour</td>",
+              "location": {
+                "character_start": 26264,
+                "character_end": 26298
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagsint_armour, focus, armour",
+          "raw_html": "<tr><td>Tags</td><td>int_armour, focus, armour</td></tr>",
+          "location": {
+            "character_start": 26247,
+            "character_end": 26303
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Offhand/Foci/Basetypes/Focus01"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 26308,
+                "character_end": 26321
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Offhand/Foci/Basetypes/Focus01",
+              "raw_html": "<td>Art/2DItems/Offhand/Foci/Basetypes/Focus01</td>",
+              "location": {
+                "character_start": 26321,
+                "character_end": 26372
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Offhand/Foci/Basetypes/Focus01",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Offhand/Foci/Basetypes/Focus01</td></tr>",
+          "location": {
+            "character_start": 26304,
+            "character_end": 26377
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 65\n\n\nBaseType Magus Focus\n\n\nBaseType 신관 집중구\n\n\nClass 집중구\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanScourge\n\n\nTypeMetadata/Items/Armours/Focii/FourFocus13\n\n\nTagsint_armour, focus, armour\n\n\nIconArt/2DItems/Offhand/Foci/Basetypes/Focus01",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>65</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Magus Focus</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>신관 집중구</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"Foci\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/97ab53d3cae4451e87120b90e8e0c181fea0638fcf98245c240343e1463d659a\">집중구</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Armours/Focii/FourFocus13</td></tr>\n<tr><td>Tags</td><td>int_armour, focus, armour</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Offhand/Foci/Basetypes/Focus01</td></tr></tbody></table>",
+      "location": {
+        "character_start": 25133,
+        "character_end": 26393
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "56ce7b8605ed2c7c:table:1",
+      "role": "inheritance_parameters",
+      "tab_context": null,
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 26582,
+                "character_end": 26594
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 26594,
+                "character_end": 26606
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 26578,
+            "character_end": 26611
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 26646,
+                "character_end": 26670
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 26670,
+                "character_end": 26680
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 26642,
+            "character_end": 26685
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default, armour, focus"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 26689,
+                "character_end": 26706
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default, armour, focus",
+              "raw_html": "<td>default, armour, focus</td>",
+              "location": {
+                "character_start": 26706,
+                "character_end": 26737
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault, armour, focus",
+          "raw_html": "<tr><td>Base.tag</td><td>default, armour, focus</td></tr>",
+          "location": {
+            "character_start": 26685,
+            "character_end": 26742
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Base.x_size",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.x_size",
+              "raw_html": "<td>Base.x_size</td>",
+              "location": {
+                "character_start": 26746,
+                "character_end": 26766
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 26766,
+                "character_end": 26776
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.x_size2",
+          "raw_html": "<tr><td>Base.x_size</td><td>2</td></tr>",
+          "location": {
+            "character_start": 26742,
+            "character_end": 26781
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Base.y_size",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.y_size",
+              "raw_html": "<td>Base.y_size</td>",
+              "location": {
+                "character_start": 26785,
+                "character_end": 26805
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 26805,
+                "character_end": 26815
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.y_size2",
+          "raw_html": "<tr><td>Base.y_size</td><td>2</td></tr>",
+          "location": {
+            "character_start": 26781,
+            "character_end": 26820
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 26824,
+                "character_end": 26859
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 26859,
+                "character_end": 26911
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 26820,
+            "character_end": 26916
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Mods.mod_stat_description_list",
+            "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.mod_stat_description_list",
+              "raw_html": "<td>Mods.mod_stat_description_list</td>",
+              "location": {
+                "character_start": 26920,
+                "character_end": 26959
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 26959,
+                "character_end": 27024
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 26916,
+            "character_end": 27029
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Mods.enable_rarity",
+            "normal, magic, rare, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 27033,
+                "character_end": 27060
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "normal, magic, rare, unique",
+              "raw_html": "<td>normal, magic, rare, unique</td>",
+              "location": {
+                "character_start": 27060,
+                "character_end": 27096
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritynormal, magic, rare, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+          "location": {
+            "character_start": 27029,
+            "character_end": 27101
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Mods.inventory_type",
+            "Offhand"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.inventory_type",
+              "raw_html": "<td>Mods.inventory_type</td>",
+              "location": {
+                "character_start": 27105,
+                "character_end": 27133
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Offhand",
+              "raw_html": "<td>Offhand</td>",
+              "location": {
+                "character_start": 27133,
+                "character_end": 27149
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.inventory_typeOffhand",
+          "raw_html": "<tr><td>Mods.inventory_type</td><td>Offhand</td></tr>",
+          "location": {
+            "character_start": 27101,
+            "character_end": 27154
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 9,
+          "cells": [
+            "Quality.max_quality",
+            "20"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Quality.max_quality",
+              "raw_html": "<td>Quality.max_quality</td>",
+              "location": {
+                "character_start": 27158,
+                "character_end": 27186
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "20",
+              "raw_html": "<td>20</td>",
+              "location": {
+                "character_start": 27186,
+                "character_end": 27197
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Quality.max_quality20",
+          "raw_html": "<tr><td>Quality.max_quality</td><td>20</td></tr>",
+          "location": {
+            "character_start": 27154,
+            "character_end": 27202
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 10,
+          "cells": [
+            "Sockets.socket_info",
+            "1:5:100"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Sockets.socket_info",
+              "raw_html": "<td>Sockets.socket_info</td>",
+              "location": {
+                "character_start": 27206,
+                "character_end": 27234
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1:5:100",
+              "raw_html": "<td>1:5:100</td>",
+              "location": {
+                "character_start": 27234,
+                "character_end": 27250
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Sockets.socket_info1:5:100",
+          "raw_html": "<tr><td>Sockets.socket_info</td><td>1:5:100</td></tr>",
+          "location": {
+            "character_start": 27202,
+            "character_end": 27255
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, armour, focus\n\nBase.x_size2\n\nBase.y_size2\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeOffhand\n\nQuality.max_quality20\n\nSockets.socket_info1:5:100",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"NUFXLVcVYB\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, armour, focus</td></tr><tr><td>Base.x_size</td><td>2</td></tr><tr><td>Base.y_size</td><td>2</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Offhand</td></tr><tr><td>Quality.max_quality</td><td>20</td></tr><tr><td>Sockets.socket_info</td><td>1:5:100</td></tr></tbody></table>",
+      "location": {
+        "character_start": 26502,
+        "character_end": 27271
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/Armours/Focii/FourFocus13",
+      "table_id": "56ce7b8605ed2c7c:table:0",
+      "row_index": 6,
+      "location": {
+        "character_start": 26175,
+        "character_end": 26246
+      },
+      "tab_context": null,
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/Armours/Focii/FourFocus13",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1Armours~1Focii~1FourFocus13",
+      "raw_value": {
+        "domain": "item",
+        "drop_level": 65,
+        "implicits": [],
+        "inventory_height": 3,
+        "inventory_width": 2,
+        "inherits_from": "Metadata/Items/Armours/Focus/AbstractFocus",
+        "item_class": "Focus",
+        "name": "Magus Focus",
+        "properties": {
+          "energy_shield": {
+            "max": 56,
+            "min": 56
+          }
+        },
+        "release_state": "released",
+        "tags": [
+          "int_armour",
+          "focus",
+          "armour",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Offhand/Foci/Basetypes/Focus01.dds",
+          "id": "FourFocus13"
+        },
+        "requirements": {
+          "dexterity": 0,
+          "intelligence": 91,
+          "level": 65,
+          "strength": 0
+        }
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "신관 집중구 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

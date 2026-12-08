@@ -1,0 +1,517 @@
+{
+  "query": "ahns_citadel",
+  "total_matches": 1,
+  "returned": 1,
+  "results": [
+    {
+      "current_snapshot": {
+        "slug": "ahns_citadel",
+        "names_ko": [
+          "안의 성채"
+        ],
+        "names_en": [
+          "Ahn's Citadel"
+        ],
+        "name_status_en": "present_in_tooltip",
+        "categories": [
+          "Lineage",
+          "Support"
+        ],
+        "tags": [
+          {
+            "ko": "보조",
+            "keyword": "SupportGem",
+            "href": "Support_Gems"
+          },
+          {
+            "ko": "혈통",
+            "keyword": "LineageSupports",
+            "href": "Lineage_Supports"
+          },
+          {
+            "ko": "보조",
+            "keyword": null,
+            "href": "Support"
+          },
+          {
+            "ko": "혈통",
+            "keyword": null,
+            "href": "Lineage"
+          }
+        ],
+        "source_rows": [
+          {
+            "row_id": "support_gems:347",
+            "dataset": "support_gems",
+            "source_row": 347,
+            "source_path": "derived/poe2db_live_support_gems.json",
+            "slug_key": "ahns_citadel",
+            "name": "안의 성채",
+            "language": "ko",
+            "source_record": {
+              "dataset": "support_gems_live",
+              "row_index": 347,
+              "slug": "Ahns_Citadel",
+              "href": "/kr/Ahns_Citadel",
+              "name_ko": "안의 성채",
+              "gem_level": 1,
+              "color": "blue",
+              "tags": [
+                {
+                  "ko": "보조",
+                  "keyword": "SupportGem",
+                  "href": "Support_Gems"
+                },
+                {
+                  "ko": "혈통",
+                  "keyword": "LineageSupports",
+                  "href": "Lineage_Supports"
+                }
+              ],
+              "filters": "보조 혈통 Ahn's Citadel"
+            },
+            "normalized_pointer": "/rows/827"
+          },
+          {
+            "row_id": "lineage_supports:5",
+            "dataset": "lineage_supports",
+            "source_row": 5,
+            "source_path": "derived/poe2db_live_lineage_supports.json",
+            "slug_key": "ahns_citadel",
+            "name": "안의 성채",
+            "language": "ko",
+            "source_record": {
+              "dataset": "lineage_supports_live",
+              "row_index": 5,
+              "slug": "Ahns_Citadel",
+              "href": "/kr/Ahns_Citadel",
+              "name_ko": "안의 성채",
+              "gem_level": null,
+              "color": "blue",
+              "tags": [
+                {
+                  "ko": "보조",
+                  "keyword": null,
+                  "href": "Support"
+                },
+                {
+                  "ko": "혈통",
+                  "keyword": null,
+                  "href": "Lineage"
+                }
+              ],
+              "text_ko": "안의 성채 보조 , 혈통 일직선으로 벽을 생성하는 스킬에 적용되어, 벽이 균열을 따라 생성되게 합니다. Dropped by: Global"
+            },
+            "normalized_pointer": "/rows/1042"
+          }
+        ],
+        "variant_ids": [
+          "fe92e47faa36680d36cf5e76a8d5bf034098aca739885f7c182e946bea2beee2:0"
+        ],
+        "row_variant_links": {
+          "support_gems:347": [
+            "fe92e47faa36680d36cf5e76a8d5bf034098aca739885f7c182e946bea2beee2:0"
+          ],
+          "lineage_supports:5": [
+            "fe92e47faa36680d36cf5e76a8d5bf034098aca739885f7c182e946bea2beee2:0"
+          ]
+        },
+        "compatibility": {
+          "current_verified": false,
+          "status": "current_snapshot_pair_matrix_absent",
+          "note": "baseline pairs are not verified current-version compatibility"
+        }
+      },
+      "popups": [
+        {
+          "variant_id": "fe92e47faa36680d36cf5e76a8d5bf034098aca739885f7c182e946bea2beee2:0",
+          "position": 0,
+          "source_url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff",
+          "source_path": "raw/poe2db_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff.html",
+          "source_sha256": "4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff",
+          "locale": "ko",
+          "property_availability": {
+            "피해": "absent_in_snapshot_numeric_text",
+            "비용": "absent_in_snapshot_numeric_text",
+            "비용 배율": "absent_in_snapshot_numeric_text",
+            "점유": "absent_in_snapshot_numeric_text",
+            "요구 레벨": "text_available_numeric_extraction_unsupported",
+            "속성 요구": "text_available_numeric_extraction_unsupported",
+            "속도": "absent_in_snapshot_numeric_text",
+            "쿨다운": "absent_in_snapshot_numeric_text",
+            "지속시간": "absent_in_snapshot_numeric_text"
+          },
+          "english_names": [
+            "Ahn's Citadel"
+          ],
+          "fields": {
+            "effects_conditions": [
+              {
+                "text": "일직선으로 벽을 생성하는 스킬에 적용되어, 벽이 균열을 따라 생성되게 합니다.",
+                "classes": [
+                  "secDescrText"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 6,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff.html",
+                "raw_locator": "GemPopup[0]/block[6] class=secDescrText",
+                "normalized_pointers": [
+                  "/lines/13542/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "보조 대상 스킬로 생성되는 벽이 대신 균열을 따라 생성됨",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 7,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff.html",
+                "raw_locator": "GemPopup[0]/block[7] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/13543/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "properties": [
+              {
+                "text": "유형: 요새",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 3,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff.html",
+                "raw_locator": "GemPopup[0]/block[3] class=property",
+                "normalized_pointers": [
+                  "/lines/13539/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "requirements": [
+              {
+                "text": "요구 사항: 레벨 65",
+                "classes": [
+                  "requirements"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 4,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff.html",
+                "raw_locator": "GemPopup[0]/block[4] class=requirements",
+                "normalized_pointers": [
+                  "/lines/13540/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "보조 요구사항: +5 지능",
+                "classes": [
+                  "requirements"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 5,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff.html",
+                "raw_locator": "GemPopup[0]/block[5] class=requirements",
+                "normalized_pointers": [
+                  "/lines/13541/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "quality_general": [],
+            "quality_gemling": [],
+            "tags": [
+              {
+                "text": "보조",
+                "classes": [
+                  "itemName",
+                  "typeLine"
+                ],
+                "has_gem_tags": true,
+                "popup": 0,
+                "block_index": 1,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff.html",
+                "raw_locator": "GemPopup[0]/block[1] class=itemName typeLine",
+                "normalized_pointers": [
+                  "/lines/13537/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "혈통",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": true,
+                "popup": 0,
+                "block_index": 2,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff.html",
+                "raw_locator": "GemPopup[0]/block[2] class=property",
+                "normalized_pointers": [
+                  "/lines/13538/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "other": [
+              {
+                "text": "안의 성채",
+                "classes": [
+                  "itemName"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 0,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff.html",
+                "raw_locator": "GemPopup[0]/block[0] class=itemName",
+                "normalized_pointers": [
+                  "/lines/13536/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "빙의된 골렘들이 대지를 유린하는 동안, 피와 폭정으로 안의 자리에 오른 아울이 최후의 의식을 시작했다. 그러자 그의 파멸이 확정된 성채 곳곳에서 남동석 결정이 터져 나오며 자라났다.",
+                "classes": [
+                  "FlavourText"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 8,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff.html",
+                "raw_locator": "GemPopup[0]/block[8] class=FlavourText",
+                "normalized_pointers": [
+                  "/lines/13544/text",
+                  "/lines/13545/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "application_restrictions": [
+              {
+                "text": "스킬 창에서 스킬의 보조 젬 홈에 삽입해서 젬의 효과를 해당 스킬에 적용합니다. 한 스킬에 동일한 유형의 보조 젬을 동시에 여러 개 삽입할 수 없습니다.",
+                "classes": [
+                  "default",
+                  "fst-italic"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 9,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff.html",
+                "raw_locator": "GemPopup[0]/block[9] class=default fst-italic",
+                "normalized_pointers": [
+                  "/lines/13546/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "cost_multiplier": [],
+            "level_conditions": [],
+            "unclassified": [],
+            "instructions": []
+          },
+          "all_blocks": [
+            {
+              "text": "안의 성채",
+              "classes": [
+                "itemName"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 0,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff.html",
+              "raw_locator": "GemPopup[0]/block[0] class=itemName",
+              "normalized_pointers": [
+                "/lines/13536/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "보조",
+              "classes": [
+                "itemName",
+                "typeLine"
+              ],
+              "has_gem_tags": true,
+              "popup": 0,
+              "block_index": 1,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff.html",
+              "raw_locator": "GemPopup[0]/block[1] class=itemName typeLine",
+              "normalized_pointers": [
+                "/lines/13537/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "혈통",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": true,
+              "popup": 0,
+              "block_index": 2,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff.html",
+              "raw_locator": "GemPopup[0]/block[2] class=property",
+              "normalized_pointers": [
+                "/lines/13538/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "유형: 요새",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 3,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff.html",
+              "raw_locator": "GemPopup[0]/block[3] class=property",
+              "normalized_pointers": [
+                "/lines/13539/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "요구 사항: 레벨 65",
+              "classes": [
+                "requirements"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 4,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff.html",
+              "raw_locator": "GemPopup[0]/block[4] class=requirements",
+              "normalized_pointers": [
+                "/lines/13540/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "보조 요구사항: +5 지능",
+              "classes": [
+                "requirements"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 5,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff.html",
+              "raw_locator": "GemPopup[0]/block[5] class=requirements",
+              "normalized_pointers": [
+                "/lines/13541/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "일직선으로 벽을 생성하는 스킬에 적용되어, 벽이 균열을 따라 생성되게 합니다.",
+              "classes": [
+                "secDescrText"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 6,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff.html",
+              "raw_locator": "GemPopup[0]/block[6] class=secDescrText",
+              "normalized_pointers": [
+                "/lines/13542/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "보조 대상 스킬로 생성되는 벽이 대신 균열을 따라 생성됨",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 7,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff.html",
+              "raw_locator": "GemPopup[0]/block[7] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/13543/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "빙의된 골렘들이 대지를 유린하는 동안, 피와 폭정으로 안의 자리에 오른 아울이 최후의 의식을 시작했다. 그러자 그의 파멸이 확정된 성채 곳곳에서 남동석 결정이 터져 나오며 자라났다.",
+              "classes": [
+                "FlavourText"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 8,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff.html",
+              "raw_locator": "GemPopup[0]/block[8] class=FlavourText",
+              "normalized_pointers": [
+                "/lines/13544/text",
+                "/lines/13545/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "스킬 창에서 스킬의 보조 젬 홈에 삽입해서 젬의 효과를 해당 스킬에 적용합니다. 한 스킬에 동일한 유형의 보조 젬을 동시에 여러 개 삽입할 수 없습니다.",
+              "classes": [
+                "default",
+                "fst-italic"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 9,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/4e44a56e489506bab1bd992b00717408d1a482d8e7bbb8cf3a1334f5a8936eff.html",
+              "raw_locator": "GemPopup[0]/block[9] class=default fst-italic",
+              "normalized_pointers": [
+                "/lines/13546/text"
+              ],
+              "classification_status": "classified"
+            }
+          ],
+          "verification": "raw_sha256_matches_normalized_and_manifest",
+          "numeric_status": "text_available_numeric_extraction_unsupported",
+          "field_status": {
+            "effects_conditions": "text_available",
+            "properties": "text_available",
+            "requirements": "text_available",
+            "quality_general": "absent_in_snapshot_popup",
+            "quality_gemling": "absent_in_snapshot_popup",
+            "tags": "text_available",
+            "other": "text_available",
+            "application_restrictions": "text_available",
+            "cost_multiplier": "absent_in_snapshot_popup",
+            "level_conditions": "absent_in_snapshot_popup",
+            "unclassified": "absent_in_snapshot_popup",
+            "instructions": "absent_in_snapshot_popup"
+          },
+          "snapshot_target": "0.5.5",
+          "snapshot_generated_at": "2026-09-08T09:48:41.972490+00:00"
+        }
+      ]
+    }
+  ]
+}

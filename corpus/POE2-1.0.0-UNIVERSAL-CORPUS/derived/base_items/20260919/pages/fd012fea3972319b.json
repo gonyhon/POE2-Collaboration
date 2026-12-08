@@ -1,0 +1,1186 @@
+{
+  "record_id": "fd012fea3972319b:page",
+  "url": "https://poe2db.tw/kr/Azure_Amulet",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Azure_Amulet",
+    "origin": "new",
+    "collected_at": "2026-09-19T03:31:08.863288+00:00",
+    "version_status": "version_unconfirmed",
+    "final_url": "https://poe2db.tw/kr/Azure_Amulet",
+    "http_status": 200,
+    "bytes": 35539,
+    "sha256": "2e12bdd59727abaed22ed7d1f6d88af0b03d6ff06c2afec1a5b8af2bac498f7d",
+    "local_path": "collections/poe2db_base_items/20260919/html/fd012fea3972319b.html",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:dba5d83b841c772c:card:1",
+      "ordinal": 1,
+      "category": "Amulets",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Amulets",
+        "final_url": "https://poe2db.tw/kr/Amulets",
+        "http_status": 200,
+        "collected_at": "2026-09-19T01:59:37.908398+00:00",
+        "bytes": 2699348,
+        "sha256": "32e2efa9e3168364597ebe66e04d97a97d33d7e63771c54773b26eb82fe277f7",
+        "local_path": "research/base_source_probe/sources/dba5d83b841c772c.bin",
+        "origin": "reused",
+        "original_manifest": "research/base_source_probe/manifest.json",
+        "version_status": "version_unconfirmed",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 86282,
+        "character_end": 129109
+      },
+      "links": [
+        {
+          "name": "담청색 목걸이",
+          "href": "Azure_Amulet",
+          "url": "https://poe2db.tw/kr/Azure_Amulet",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/5390e37b4f7fab7ff9fff0b1b1cdf9aeef37fc3e8830b513986b3c2171ba40d4",
+          "location": {
+            "character_start": 87561,
+            "character_end": 87759
+          },
+          "classes": [
+            "whiteitem",
+            "Amulet"
+          ]
+        }
+      ],
+      "text": "담청색 목걸이\n\n마나 재생 속도 (20—30)% 증가",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem Amulet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/5390e37b4f7fab7ff9fff0b1b1cdf9aeef37fc3e8830b513986b3c2171ba40d4\" href=\"Azure_Amulet\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/AzureAmulet.webp\" alt=\"AzureAmulet\" class=\"w1\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem Amulet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/5390e37b4f7fab7ff9fff0b1b1cdf9aeef37fc3e8830b513986b3c2171ba40d4\" href=\"Azure_Amulet\">담청색 목걸이</a><div><div class=\"implicitMod\">마나 재생 속도 <span class='mod-value'>(20<span class=\"ndash\">—</span>30)</span>% 증가</div></div></div></div></div>",
+      "location": {
+        "character_start": 87119,
+        "character_end": 87897
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [],
+        "wear_requirements": [],
+        "fixed_effects": [
+          {
+            "text": "마나 재생 속도 (20—30)% 증가",
+            "raw_html": "<div class=\"implicitMod\">마나 재생 속도 <span class='mod-value'>(20<span class=\"ndash\">—</span>30)</span>% 증가</div>",
+            "location": {
+              "character_start": 87764,
+              "character_end": 87873
+            },
+            "attributes": {
+              "class": "implicitMod"
+            }
+          }
+        ],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "not_recorded",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "목걸이아이템",
+        "location": {
+          "character_start": 85823,
+          "character_end": 129123
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "fd012fea3972319b:popup:0",
+      "role": "base_expression",
+      "names": [
+        "담청색 목걸이"
+      ],
+      "tab_context": {
+        "id": "담청색목걸이FourAmulet2",
+        "location": {
+          "character_start": 24247,
+          "character_end": 27956
+        }
+      },
+      "text": "담청색 목걸이\n        \n\n    \n\n    \n\n        \n\n            \n목걸이\n\n\n\n마나 재생 속도 (20—30)% 증가\n\n        \n\n\n\n\n        \n\n            Azure Amulet",
+      "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">담청색 목걸이</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">목걸이</div><div class=\"separator\"></div><div class=\"implicitMod\">마나 재생 속도 <span class='mod-value'>(20<span class=\"ndash\">—</span>30)</span>% 증가</div>\n        </div>\n\n\n\n        <div>\n            Azure Amulet\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 24422,
+        "character_end": 24956
+      },
+      "attributes": {
+        "class": "newItemPopup NormalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "목걸이",
+            "raw_html": "<div class=\"property\">목걸이</div>",
+            "location": {
+              "character_start": 24697,
+              "character_end": 24728
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [],
+        "fixed_effects": [
+          {
+            "text": "마나 재생 속도 (20—30)% 증가",
+            "raw_html": "<div class=\"implicitMod\">마나 재생 속도 <span class='mod-value'>(20<span class=\"ndash\">—</span>30)</span>% 증가</div>",
+            "location": {
+              "character_start": 24757,
+              "character_end": 24866
+            },
+            "attributes": {
+              "class": "implicitMod"
+            }
+          }
+        ],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "not_recorded",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "fd012fea3972319b:table:0",
+      "role": "identity_table",
+      "tab_context": {
+        "id": "담청색목걸이FourAmulet2",
+        "location": {
+          "character_start": 24247,
+          "character_end": 27956
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 25350,
+                "character_end": 25361
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 25361,
+                "character_end": 25378
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 25346,
+            "character_end": 25383
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25403,
+                "character_end": 25507
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 25507,
+                "character_end": 25517
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 1",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>1</td></tr>",
+          "location": {
+            "character_start": 25399,
+            "character_end": 25522
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Azure Amulet"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25527,
+                "character_end": 25630
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Azure Amulet",
+              "raw_html": "<td>Azure Amulet</td>",
+              "location": {
+                "character_start": 25630,
+                "character_end": 25651
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Azure Amulet",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Azure Amulet</td></tr>",
+          "location": {
+            "character_start": 25523,
+            "character_end": 25656
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "담청색 목걸이"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25661,
+                "character_end": 25764
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "담청색 목걸이",
+              "raw_html": "<td>담청색 목걸이</td>",
+              "location": {
+                "character_start": 25764,
+                "character_end": 25780
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 담청색 목걸이",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>담청색 목걸이</td></tr>",
+          "location": {
+            "character_start": 25657,
+            "character_end": 25785
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "목걸이"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25790,
+                "character_end": 25890
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "목걸이",
+              "raw_html": "<td><a class=\"ItemClasses \" href=\"Amulets\">목걸이</a></td>",
+              "location": {
+                "character_start": 25890,
+                "character_end": 25945
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 목걸이",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Amulets\">목걸이</a></td></tr>",
+          "location": {
+            "character_start": 25786,
+            "character_end": 25950
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 25955,
+                "character_end": 25969
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+              "raw_html": "<td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td>",
+              "location": {
+                "character_start": 25969,
+                "character_end": 26189
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+          "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>",
+          "location": {
+            "character_start": 25951,
+            "character_end": 26194
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/Amulets/FourAmulet2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 26199,
+                "character_end": 26212
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/Amulets/FourAmulet2",
+              "raw_html": "<td>Metadata/Items/Amulets/FourAmulet2</td>",
+              "location": {
+                "character_start": 26212,
+                "character_end": 26255
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/Amulets/FourAmulet2",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/Amulets/FourAmulet2</td></tr>",
+          "location": {
+            "character_start": 26195,
+            "character_end": 26260
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "amulet"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 26265,
+                "character_end": 26278
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "amulet",
+              "raw_html": "<td>amulet</td>",
+              "location": {
+                "character_start": 26278,
+                "character_end": 26293
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagsamulet",
+          "raw_html": "<tr><td>Tags</td><td>amulet</td></tr>",
+          "location": {
+            "character_start": 26261,
+            "character_end": 26298
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Amulets/Basetypes/AzureAmulet"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 26303,
+                "character_end": 26316
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Amulets/Basetypes/AzureAmulet",
+              "raw_html": "<td>Art/2DItems/Amulets/Basetypes/AzureAmulet</td>",
+              "location": {
+                "character_start": 26316,
+                "character_end": 26366
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Amulets/Basetypes/AzureAmulet",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Amulets/Basetypes/AzureAmulet</td></tr>",
+          "location": {
+            "character_start": 26299,
+            "character_end": 26371
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 1\n\n\nBaseType Azure Amulet\n\n\nBaseType 담청색 목걸이\n\n\nClass 목걸이\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge\n\n\nTypeMetadata/Items/Amulets/FourAmulet2\n\n\nTagsamulet\n\n\nIconArt/2DItems/Amulets/Basetypes/AzureAmulet",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>1</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Azure Amulet</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>담청색 목걸이</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Amulets\">목걸이</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Amulets/FourAmulet2</td></tr>\n<tr><td>Tags</td><td>amulet</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Amulets/Basetypes/AzureAmulet</td></tr></tbody></table>",
+      "location": {
+        "character_start": 25270,
+        "character_end": 26387
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "fd012fea3972319b:table:1",
+      "role": "modifier_or_other_context",
+      "tab_context": {
+        "id": "담청색목걸이FourAmulet2",
+        "location": {
+          "character_start": 24247,
+          "character_end": 27956
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "Family",
+            "ManaRegeneration"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Family",
+              "raw_html": "<th>Family",
+              "location": {
+                "character_start": 26670,
+                "character_end": 26680
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "ManaRegeneration",
+              "raw_html": "<td>ManaRegeneration\n",
+              "location": {
+                "character_start": 26680,
+                "character_end": 26701
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FamilyManaRegeneration",
+          "raw_html": "<tr><th>Family<td>ManaRegeneration\n",
+          "location": {
+            "character_start": 26666,
+            "character_end": 26701
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Domains",
+            "아이템 (1)"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Domains",
+              "raw_html": "<th>Domains",
+              "location": {
+                "character_start": 26705,
+                "character_end": 26716
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "아이템 (1)",
+              "raw_html": "<td>아이템 (1)\n",
+              "location": {
+                "character_start": 26716,
+                "character_end": 26728
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Domains아이템 (1)",
+          "raw_html": "<tr><th>Domains<td>아이템 (1)\n",
+          "location": {
+            "character_start": 26701,
+            "character_end": 26728
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "GenerationType",
+            "고유 (3)"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "GenerationType",
+              "raw_html": "<th>GenerationType",
+              "location": {
+                "character_start": 26732,
+                "character_end": 26750
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "고유 (3)",
+              "raw_html": "<td>고유 (3)\n",
+              "location": {
+                "character_start": 26750,
+                "character_end": 26761
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "GenerationType고유 (3)",
+          "raw_html": "<tr><th>GenerationType<td>고유 (3)\n",
+          "location": {
+            "character_start": 26728,
+            "character_end": 26761
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Req. level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Req. level",
+              "raw_html": "<th>Req. level",
+              "location": {
+                "character_start": 26765,
+                "character_end": 26779
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1\n",
+              "location": {
+                "character_start": 26779,
+                "character_end": 26785
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Req. level1",
+          "raw_html": "<tr><th>Req. level<td>1\n",
+          "location": {
+            "character_start": 26761,
+            "character_end": 26785
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Stats",
+            "mana regeneration rate +% 20 — 30 Global"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Stats",
+              "raw_html": "<th>Stats",
+              "location": {
+                "character_start": 26789,
+                "character_end": 26798
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "mana regeneration rate +% 20 — 30 Global",
+              "raw_html": "<td><li>mana regeneration rate +% <span class=\"badge bg-primary\">20 <span class=\"ndash\">—</span> 30</span> <span class=\"badge bg-secondary\">Global</span></li>\n",
+              "location": {
+                "character_start": 26798,
+                "character_end": 26957
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Stats\nmana regeneration rate +% 20 — 30 Global",
+          "raw_html": "<tr><th>Stats<td><li>mana regeneration rate +% <span class=\"badge bg-primary\">20 <span class=\"ndash\">—</span> 30</span> <span class=\"badge bg-secondary\">Global</span></li>\n",
+          "location": {
+            "character_start": 26785,
+            "character_end": 26957
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Craft Tags",
+            "resource 마나"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Craft Tags",
+              "raw_html": "<th>Craft Tags",
+              "location": {
+                "character_start": 26961,
+                "character_end": 26975
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "resource 마나",
+              "raw_html": "<td><span class='badge bg-primary'><i>resource</i></span> <span class='badge bg-primary'>마나</span> ",
+              "location": {
+                "character_start": 26975,
+                "character_end": 27074
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Craft Tagsresource 마나",
+          "raw_html": "<tr><th>Craft Tags<td><span class='badge bg-primary'><i>resource</i></span> <span class='badge bg-primary'>마나</span> ",
+          "location": {
+            "character_start": 26957,
+            "character_end": 27074
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "FamilyManaRegeneration\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nmana regeneration rate +% 20 — 30 Global\n\n\nCraft Tagsresource 마나",
+      "raw_html": "<table class='table table-hover table-striped mb-0'>\n<tr><th>Family<td>ManaRegeneration\n<tr><th>Domains<td>아이템 (1)\n<tr><th>GenerationType<td>고유 (3)\n<tr><th>Req. level<td>1\n<tr><th>Stats<td><li>mana regeneration rate +% <span class=\"badge bg-primary\">20 <span class=\"ndash\">—</span> 30</span> <span class=\"badge bg-secondary\">Global</span></li>\n<tr><th>Craft Tags<td><span class='badge bg-primary'><i>resource</i></span> <span class='badge bg-primary'>마나</span> </table>",
+      "location": {
+        "character_start": 26613,
+        "character_end": 27082
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0"
+      }
+    },
+    {
+      "record_id": "fd012fea3972319b:table:2",
+      "role": "inheritance_parameters",
+      "tab_context": {
+        "id": "담청색목걸이FourAmulet2",
+        "location": {
+          "character_start": 24247,
+          "character_end": 27956
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 27245,
+                "character_end": 27257
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 27257,
+                "character_end": 27269
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 27241,
+            "character_end": 27274
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 27309,
+                "character_end": 27333
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 27333,
+                "character_end": 27343
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 27305,
+            "character_end": 27348
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default, amulet"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 27352,
+                "character_end": 27369
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default, amulet",
+              "raw_html": "<td>default, amulet</td>",
+              "location": {
+                "character_start": 27369,
+                "character_end": 27393
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault, amulet",
+          "raw_html": "<tr><td>Base.tag</td><td>default, amulet</td></tr>",
+          "location": {
+            "character_start": 27348,
+            "character_end": 27398
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Base.x_size",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.x_size",
+              "raw_html": "<td>Base.x_size</td>",
+              "location": {
+                "character_start": 27402,
+                "character_end": 27422
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 27422,
+                "character_end": 27432
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.x_size1",
+          "raw_html": "<tr><td>Base.x_size</td><td>1</td></tr>",
+          "location": {
+            "character_start": 27398,
+            "character_end": 27437
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Base.y_size",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.y_size",
+              "raw_html": "<td>Base.y_size</td>",
+              "location": {
+                "character_start": 27441,
+                "character_end": 27461
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 27461,
+                "character_end": 27471
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.y_size1",
+          "raw_html": "<tr><td>Base.y_size</td><td>1</td></tr>",
+          "location": {
+            "character_start": 27437,
+            "character_end": 27476
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 27480,
+                "character_end": 27515
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 27515,
+                "character_end": 27567
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 27476,
+            "character_end": 27572
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Mods.mod_stat_description_list",
+            "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.mod_stat_description_list",
+              "raw_html": "<td>Mods.mod_stat_description_list</td>",
+              "location": {
+                "character_start": 27576,
+                "character_end": 27615
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 27615,
+                "character_end": 27680
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 27572,
+            "character_end": 27685
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Mods.enable_rarity",
+            "normal, magic, rare, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 27689,
+                "character_end": 27716
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "normal, magic, rare, unique",
+              "raw_html": "<td>normal, magic, rare, unique</td>",
+              "location": {
+                "character_start": 27716,
+                "character_end": 27752
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritynormal, magic, rare, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+          "location": {
+            "character_start": 27685,
+            "character_end": 27757
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Mods.inventory_type",
+            "Amulet"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.inventory_type",
+              "raw_html": "<td>Mods.inventory_type</td>",
+              "location": {
+                "character_start": 27761,
+                "character_end": 27789
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Amulet",
+              "raw_html": "<td>Amulet</td>",
+              "location": {
+                "character_start": 27789,
+                "character_end": 27804
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.inventory_typeAmulet",
+          "raw_html": "<tr><td>Mods.inventory_type</td><td>Amulet</td></tr>",
+          "location": {
+            "character_start": 27757,
+            "character_end": 27809
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 9,
+          "cells": [
+            "Sockets.socket_info",
+            "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Sockets.socket_info",
+              "raw_html": "<td>Sockets.socket_info</td>",
+              "location": {
+                "character_start": 27813,
+                "character_end": 27841
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5",
+              "raw_html": "<td>0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5</td>",
+              "location": {
+                "character_start": 27841,
+                "character_end": 27915
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Sockets.socket_info0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5",
+          "raw_html": "<tr><td>Sockets.socket_info</td><td>0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5</td></tr>",
+          "location": {
+            "character_start": 27809,
+            "character_end": 27920
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, amulet\n\nBase.x_size1\n\nBase.y_size1\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeAmulet\n\nSockets.socket_info0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"avWjGszQUT\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, amulet</td></tr><tr><td>Base.x_size</td><td>1</td></tr><tr><td>Base.y_size</td><td>1</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Amulet</td></tr><tr><td>Sockets.socket_info</td><td>0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5</td></tr></tbody></table>",
+      "location": {
+        "character_start": 27165,
+        "character_end": 27936
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/Amulets/FourAmulet2",
+      "table_id": "fd012fea3972319b:table:0",
+      "row_index": 6,
+      "location": {
+        "character_start": 26195,
+        "character_end": 26260
+      },
+      "tab_context": {
+        "id": "담청색목걸이FourAmulet2",
+        "location": {
+          "character_start": 24247,
+          "character_end": 27956
+        }
+      },
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/Amulets/FourAmulet2",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1Amulets~1FourAmulet2",
+      "raw_value": {
+        "domain": "item",
+        "drop_level": 1,
+        "implicits": [
+          "AmuletImplicitManaRegeneration1"
+        ],
+        "inventory_height": 1,
+        "inventory_width": 1,
+        "inherits_from": "Metadata/Items/Amulets/AbstractAmulet",
+        "item_class": "Amulet",
+        "name": "Azure Amulet",
+        "properties": {},
+        "release_state": "released",
+        "tags": [
+          "amulet",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Amulets/Basetypes/AzureAmulet.dds",
+          "id": "FourAmulet2"
+        }
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "담청색 목걸이 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

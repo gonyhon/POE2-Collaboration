@@ -1,0 +1,112 @@
+[
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/normalize_modifier_pages.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"source_pages\": 78, \"view_objects\": 78, \"category_occurrences\": 3270, \"distinct_categories\": 42, \"empty_category_arrays\": 2734, \"source_rows\": 24428, \"distinct_explicit_ids\": 1239, \"identification_statuses\": {\"field_absent\": 18624, \"explicit_id\": 5804}, \"relationships\": {\"essence_item_class_mod\": 2220, \"alloy_item_class_mod\": 231, \"item_link_category_expression\": 9054}, \"diagnostics\": {\"field_absent\": 18624, \"interpretation_unsupported\": 13749}}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/validate_modifier_pages.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"status\": \"PASS\", \"source_pages\": 78, \"objects_reassembled\": 78, \"source_rows\": 24428, \"relationships_checked\": 11505}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/validate_modifier_diagnostics.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"status\": \"PASS\", \"expected_diagnostics\": 40, \"checked_diagnostics\": 40, \"policy\": \"언어 방향별 ID 그룹→상대 행 1건. 역방향은 별도. 동일 방향/그룹/상대 행 중복 금지. 같은 게임 mod 주장 아님.\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/test_modifier_pilot.py"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_all_rings_rows_fields_and_empty_categories (__main__.PilotTests.test_all_rings_rows_fields_and_empty_categories) ... ok\ntest_augments_all_fields_relations_and_no_invented_values (__main__.PilotTests.test_augments_all_fields_relations_and_no_invented_values) ... ok\ntest_essence_all_class_rows_and_metadata (__main__.PilotTests.test_essence_all_class_rows_and_metadata) ... ok\ntest_failure_states_and_determinism (__main__.PilotTests.test_failure_states_and_determinism) ... ok\ntest_isolated_conflict_multiple_candidates_and_no_fabrication (__main__.PilotTests.test_isolated_conflict_multiple_candidates_and_no_fabrication) ... ok\ntest_item_html_offsets_and_effect_channels (__main__.PilotTests.test_item_html_offsets_and_effect_channels) ... ok\ntest_language_relations_not_ordinal_or_name_confirmation (__main__.PilotTests.test_language_relations_not_ordinal_or_name_confirmation) ... ok\ntest_name_and_direct_ids (__main__.PilotTests.test_name_and_direct_ids) ... ok\ntest_safe_json_no_javascript_evaluation (__main__.PilotTests.test_safe_json_no_javascript_evaluation) ... ok\ntest_translation_all_rules_handlers_and_empty_reference (__main__.PilotTests.test_translation_all_rules_handlers_and_empty_reference) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 2.782s\n\nOK\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/test_modifier_pilot_review.py"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_comments_strings_and_escapes (__main__.ReviewTests.test_comments_strings_and_escapes) ... ok\ntest_conflicting_row_and_normal_match (__main__.ReviewTests.test_conflicting_row_and_normal_match) ... ok\ntest_different_explicit_id_is_diagnostic (__main__.ReviewTests.test_different_explicit_id_is_diagnostic) ... ok\ntest_mismatch_scope_excludes_other_category_and_item_path (__main__.ReviewTests.test_mismatch_scope_excludes_other_category_and_item_path) ... ok\ntest_missing_independent_id_is_candidate (__main__.ReviewTests.test_missing_independent_id_is_candidate) ... ok\ntest_mixed_match_mismatch_and_order (__main__.ReviewTests.test_mixed_match_mismatch_and_order) ... ok\ntest_unsupported_and_strict_json (__main__.ReviewTests.test_unsupported_and_strict_json) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 8.351s\n\nOK\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/test_modifier_pages.py"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_fabricated_missing_wrong_scope_and_evidence_fail (__main__.Diagnostics.test_fabricated_missing_wrong_scope_and_evidence_fail) ... ok\ntest_source_evidence_and_preserved_review (__main__.Diagnostics.test_source_evidence_and_preserved_review) ... ok\ntest_all_sources_reassembly_relationships_and_indexes (__main__.Pages.test_all_sources_reassembly_relationships_and_indexes) ... ok\ntest_bad_reference_missing_row_and_field_fail (__main__.Pages.test_bad_reference_missing_row_and_field_fail) ... ok\ntest_context_page_separation_and_channels (__main__.Pages.test_context_page_separation_and_channels) ... ok\ntest_deterministic_regeneration (__main__.Pages.test_deterministic_regeneration) ... ok\ntest_unknown_fields_categories_types_and_empty_arrays (__main__.Pages.test_unknown_fields_categories_types_and_empty_arrays) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 34.189s\n\nOK\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/normalize_modifier_pilot.py",
+      "--output-dir",
+      "C:\\Users\\gonyh\\AppData\\Local\\Temp\\tmp3ve8uvj0"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"status\": \"PASS\", \"scope\": \"저장 대표 자료 정규화 파일럿\", \"counts\": {\"modifier_rows\": 788, \"categories\": {\"normal\": 406, \"corrupted\": 24, \"desecrated\": 44, \"breach_otherworldly\": 32, \"breach_minion\": 72, \"breach_caster\": 98, \"corruption_upgrade\": 38, \"essence\": 58, \"perfect_essence\": 16}, \"languages\": {\"kr\": 394, \"us\": 394}, \"identification\": {\"field_absent\": 684, \"explicit_id\": 104}, \"relationships\": {\"essence_item_class_mod\": 68, \"other_crafting_item_class_mod\": 6, \"language_expression_mapping\": 47, \"language_page_mapping\": 4, \"augment_item_category_stats\": 7, \"item_page_metadata_mapping\": 4, \"display_template_stats\": 11, \"display_tokens_stats\": 1}, \"unresolved\": {\"http_access_failure\": 7, \"link_unconfirmed\": 753, \"extraction_unsupported\": 246, \"field_absent\": 3}, \"item_pages\": 6, \"popups\": 6, \"augment_items\": 2, \"translation_records\": 5}}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/validate_modifier_pages.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"status\": \"PASS\", \"source_pages\": 78, \"objects_reassembled\": 78, \"source_rows\": 24428, \"relationships_checked\": 11505}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/test_modifier_pages.py"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_fabricated_missing_wrong_scope_and_evidence_fail (__main__.Diagnostics.test_fabricated_missing_wrong_scope_and_evidence_fail) ... ok\ntest_source_evidence_and_preserved_review (__main__.Diagnostics.test_source_evidence_and_preserved_review) ... ok\ntest_all_sources_reassembly_relationships_and_indexes (__main__.Pages.test_all_sources_reassembly_relationships_and_indexes) ... ok\ntest_bad_reference_missing_row_and_field_fail (__main__.Pages.test_bad_reference_missing_row_and_field_fail) ... ok\ntest_context_page_separation_and_channels (__main__.Pages.test_context_page_separation_and_channels) ... ok\ntest_deterministic_regeneration (__main__.Pages.test_deterministic_regeneration) ... ok\ntest_unknown_fields_categories_types_and_empty_arrays (__main__.Pages.test_unknown_fields_categories_types_and_empty_arrays) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 38.911s\n\nOK\n"
+  }
+]

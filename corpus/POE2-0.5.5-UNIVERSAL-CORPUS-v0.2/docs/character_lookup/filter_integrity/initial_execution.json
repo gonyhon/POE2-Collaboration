@@ -1,0 +1,15 @@
+[
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "-c",
+      "import sys,unittest;sys.path.insert(0,'scripts');import test_character_filter_integrity as m;from pathlib import Path;m.OUT=Path('C:\\\\Users\\\\gonyh\\\\Desktop\\\\POE2-UNIVERSAL-CORPUS\\\\POE2-0.5.5-UNIVERSAL-CORPUS-v0.2\\\\docs\\\\character_lookup\\\\filter_integrity\\\\test_character_filter_integrity');r=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromModule(m));sys.exit(not r.wasSuccessful())"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "test_and_unknown_reference (test_character_filter_integrity.Tests.test_and_unknown_reference) ... ok\ntest_declarations_from_raw (test_character_filter_integrity.Tests.test_declarations_from_raw) ... ok\ntest_flag_scope_membership_mutations (test_character_filter_integrity.Tests.test_flag_scope_membership_mutations) ... ERROR\n\n======================================================================\nERROR: test_flag_scope_membership_mutations (test_character_filter_integrity.Tests.test_flag_scope_membership_mutations)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\POE2-0.5.5-UNIVERSAL-CORPUS-v0.2\\scripts\\test_character_filter_integrity.py\", line 66, in test_flag_scope_membership_mutations\n    r=next(x for x in s.off['records']['nodes'] if ('isKeystone' in x['raw'])==present and x['raw'].get('isKeystone') is not True)\n      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nStopIteration\n\n----------------------------------------------------------------------\nRan 3 tests in 17.811s\n\nFAILED (errors=1)\n"
+  }
+]

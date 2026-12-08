@@ -1,0 +1,12 @@
+{
+  "python": "C:/Users/gonyh/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "flags": ["-X", "utf8", "-B"],
+  "script": "scripts/abyssal_supplement.py",
+  "executions": [
+    {"action": "prepare", "exit_code": 0, "links": 16, "distinct_urls": 16, "missing_urls": 10, "review_files_copied": 34},
+    {"action": "collect", "exit_code": 0, "network_requests": 10, "stored": 10, "run_evidence": "collections/poe2db_abyssal_supplement/runs.json:0"},
+    {"action": "normalize", "exit_code": 0, "scope": "별도 보강만 생성; 표현 귀속 미확정 표시와 보강 색인 문구 보완 과정에서 3회 실행", "pages": 10, "expressions": 30, "popups": 34, "effects": 894, "other_effect_blocks": 2069},
+    {"action": "collect", "exit_code": 0, "network_requests": 0, "cached": 10, "run_evidence": "collections/poe2db_abyssal_supplement/runs.json:1"}
+  ],
+  "recording": "실제 exec 출력/종료 코드 및 collection 실행 이력에서 기록. normalize 행은 같은 명령 3회의 동일 집계를 함께 기록함."
+}

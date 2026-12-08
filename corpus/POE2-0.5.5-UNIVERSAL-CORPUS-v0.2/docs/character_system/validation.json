@@ -1,0 +1,376 @@
+{
+  "status": "PASS",
+  "scope": "공식 원본 공통 정규화",
+  "source": {
+    "commit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+    "version_status": "commit_labeled_0.5.5",
+    "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+    "git_blob_sha1": "04f67f6704c9076ddd4ae6ca67174224dfb72899",
+    "bytes": 5140821,
+    "local_path": "research/character_source_probe/sources/cb2bea1941d74198815c.bin",
+    "manifest": {
+      "request_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+      "final_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+      "collected_at": "2026-09-16T22:51:32.370314+00:00",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 5140821,
+      "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+      "path": "sources/cb2bea1941d74198815c.bin",
+      "source_kind": "official_repository",
+      "version_status": "commit_labeled_0.5.5"
+    }
+  },
+  "preservation_before": [
+    {
+      "baseline": "research\\character_source_probe\\preservation_before.json",
+      "checked": 4049,
+      "mismatches": []
+    },
+    {
+      "baseline": "research\\character_source_probe\\additional_preservation_before.json",
+      "checked": 220,
+      "mismatches": []
+    },
+    {
+      "baseline": "docs\\character_system\\source_preservation_before.json",
+      "checked": 23,
+      "mismatches": []
+    }
+  ],
+  "preservation_after": [
+    {
+      "baseline": "research\\character_source_probe\\preservation_before.json",
+      "checked": 4049,
+      "mismatches": []
+    },
+    {
+      "baseline": "research\\character_source_probe\\additional_preservation_before.json",
+      "checked": 220,
+      "mismatches": []
+    },
+    {
+      "baseline": "docs\\character_system\\source_preservation_before.json",
+      "checked": 23,
+      "mismatches": []
+    }
+  ],
+  "repeat_byte_identical": {
+    "normalized.json": true,
+    "relations.json": true,
+    "unresolved.json": true,
+    "INDEX.md": true
+  },
+  "records": {
+    "classes": 12,
+    "ascendancies": 25,
+    "nodes": 5153,
+    "groups": 1623,
+    "edges": 6076,
+    "skillOverrides": 80,
+    "jewelSlots": 31
+  },
+  "relations": 47570,
+  "relation_kinds": {
+    "class_ascendancy": 25,
+    "group": 5153,
+    "out": 6076,
+    "edges": 12152,
+    "ascendancyId": 673,
+    "in": 6070,
+    "classStartIndex": 12,
+    "group_member": 5152,
+    "edge_from": 6076,
+    "edge_to": 6076,
+    "jewel_slot": 31,
+    "override": 74
+  },
+  "override_pairs": 74,
+  "override_containers": [
+    {
+      "pointer": "/classes/1/overridePairs",
+      "owner_pointer": "/classes/1",
+      "raw_type": "dict",
+      "count": 23
+    },
+    {
+      "pointer": "/classes/1/ascendancies/0/overridePairs",
+      "owner_pointer": "/classes/1/ascendancies/0",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/1/ascendancies/1/overridePairs",
+      "owner_pointer": "/classes/1/ascendancies/1",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/1/ascendancies/2/overridePairs",
+      "owner_pointer": "/classes/1/ascendancies/2",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/1/ascendancies/3/overridePairs",
+      "owner_pointer": "/classes/1/ascendancies/3",
+      "raw_type": "dict",
+      "count": 13
+    },
+    {
+      "pointer": "/classes/2/overridePairs",
+      "owner_pointer": "/classes/2",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/2/ascendancies/0/overridePairs",
+      "owner_pointer": "/classes/2/ascendancies/0",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/2/ascendancies/1/overridePairs",
+      "owner_pointer": "/classes/2/ascendancies/1",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/2/ascendancies/2/overridePairs",
+      "owner_pointer": "/classes/2/ascendancies/2",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/6/overridePairs",
+      "owner_pointer": "/classes/6",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/6/ascendancies/0/overridePairs",
+      "owner_pointer": "/classes/6/ascendancies/0",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/6/ascendancies/1/overridePairs",
+      "owner_pointer": "/classes/6/ascendancies/1",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/6/ascendancies/2/overridePairs",
+      "owner_pointer": "/classes/6/ascendancies/2",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/7/overridePairs",
+      "owner_pointer": "/classes/7",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/7/ascendancies/0/overridePairs",
+      "owner_pointer": "/classes/7/ascendancies/0",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/7/ascendancies/1/overridePairs",
+      "owner_pointer": "/classes/7/ascendancies/1",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/7/ascendancies/2/overridePairs",
+      "owner_pointer": "/classes/7/ascendancies/2",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/8/overridePairs",
+      "owner_pointer": "/classes/8",
+      "raw_type": "dict",
+      "count": 18
+    },
+    {
+      "pointer": "/classes/8/ascendancies/0/overridePairs",
+      "owner_pointer": "/classes/8/ascendancies/0",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/8/ascendancies/1/overridePairs",
+      "owner_pointer": "/classes/8/ascendancies/1",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/8/ascendancies/2/overridePairs",
+      "owner_pointer": "/classes/8/ascendancies/2",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/9/overridePairs",
+      "owner_pointer": "/classes/9",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/9/ascendancies/0/overridePairs",
+      "owner_pointer": "/classes/9/ascendancies/0",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/9/ascendancies/1/overridePairs",
+      "owner_pointer": "/classes/9/ascendancies/1",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/9/ascendancies/2/overridePairs",
+      "owner_pointer": "/classes/9/ascendancies/2",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/10/overridePairs",
+      "owner_pointer": "/classes/10",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/10/ascendancies/0/overridePairs",
+      "owner_pointer": "/classes/10/ascendancies/0",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/10/ascendancies/1/overridePairs",
+      "owner_pointer": "/classes/10/ascendancies/1",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/10/ascendancies/2/overridePairs",
+      "owner_pointer": "/classes/10/ascendancies/2",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/11/overridePairs",
+      "owner_pointer": "/classes/11",
+      "raw_type": "dict",
+      "count": 20
+    },
+    {
+      "pointer": "/classes/11/ascendancies/0/overridePairs",
+      "owner_pointer": "/classes/11/ascendancies/0",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/11/ascendancies/1/overridePairs",
+      "owner_pointer": "/classes/11/ascendancies/1",
+      "raw_type": "list",
+      "count": 0
+    },
+    {
+      "pointer": "/classes/11/ascendancies/2/overridePairs",
+      "owner_pointer": "/classes/11/ascendancies/2",
+      "raw_type": "list",
+      "count": 0
+    }
+  ],
+  "exceptions": {
+    "unresolved_reference": 219,
+    "edge_adjacency_missing": 6,
+    "self_loop": 1,
+    "duplicate_node_edge_index": 1,
+    "unreferenced_override": 6
+  },
+  "unresolved_by_kind": {
+    "group": 1,
+    "ascendancyId": 204,
+    "jewel_slot": 12,
+    "override": 2
+  },
+  "unreferenced_overrides": [
+    "/skillOverrides/26297",
+    "/skillOverrides/14927",
+    "/skillOverrides/57022",
+    "/skillOverrides/46793",
+    "/skillOverrides/44242",
+    "/skillOverrides/5375"
+  ],
+  "unresolved_override_sides": [
+    {
+      "relation_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/11/overridePairs/55194:override",
+      "kind": "override",
+      "owner_pointer": "/classes/11",
+      "owner_record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/11",
+      "pointer": "/classes/11/overridePairs/55194",
+      "order": 10,
+      "original": {
+        "reference_value": "55194",
+        "searched_areas": [
+          "nodes",
+          "skillOverrides"
+        ],
+        "candidates": [],
+        "status": "unresolved_reference"
+      },
+      "replacement": {
+        "reference_value": 57601,
+        "searched_areas": [
+          "nodes",
+          "skillOverrides"
+        ],
+        "candidates": [
+          {
+            "pointer": "/skillOverrides/57601",
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/skillOverrides/57601",
+            "area": "skillOverrides"
+          }
+        ],
+        "status": "resolved_reference"
+      }
+    },
+    {
+      "relation_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/11/overridePairs/19680:override",
+      "kind": "override",
+      "owner_pointer": "/classes/11",
+      "owner_record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/11",
+      "pointer": "/classes/11/overridePairs/19680",
+      "order": 12,
+      "original": {
+        "reference_value": "19680",
+        "searched_areas": [
+          "nodes",
+          "skillOverrides"
+        ],
+        "candidates": [],
+        "status": "unresolved_reference"
+      },
+      "replacement": {
+        "reference_value": 40837,
+        "searched_areas": [
+          "nodes",
+          "skillOverrides"
+        ],
+        "candidates": [
+          {
+            "pointer": "/skillOverrides/40837",
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/skillOverrides/40837",
+            "area": "skillOverrides"
+          }
+        ],
+        "status": "resolved_reference"
+      }
+    }
+  ]
+}

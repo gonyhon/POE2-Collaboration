@@ -1,0 +1,149 @@
+{
+  "status": "self_verified_not_independent_review",
+  "checks": [
+    {
+      "check": "manifest 응답 바이트·SHA-256",
+      "files": 9,
+      "pass": true
+    },
+    {
+      "check": "전체 출처 node 원문·행·필드·자료형·배열 순서 보존",
+      "rows": 5153,
+      "pass": true
+    },
+    {
+      "check": "명시 id/skill 별도 계산·효과 원문 전체 대조",
+      "pass": true
+    },
+    {
+      "check": "동명 행·효과 없는 원문·미대응 root·skill-only 보존",
+      "duplicate_name_groups": 578,
+      "pass": true
+    },
+    {
+      "check": "오프라인 재생성 결과 동일",
+      "pass": true
+    },
+    {
+      "check": "이미 성공한 URL은 저장본 해시 확인 후 재사용; manifest 불변",
+      "pass": true
+    },
+    {
+      "check": "실제 CLI 한국어 이름·효과·ID·동명·빈 효과·미대응·자료 없음 Markdown/JSON 및 기존 4분야 JSON",
+      "commands": 18,
+      "pass": true
+    },
+    {
+      "check": "기존 보호 파일 해시",
+      "files": 5207,
+      "changed": [],
+      "pass": true
+    }
+  ],
+  "commands": [
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"화염 관통\" --korean-passives --limit 3 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/korean_passives/evidence/name.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"화염 관통\" --korean-passives --limit 3",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/korean_passives/evidence/name.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"화염 저항 8%\" --korean-passives --limit 3 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/korean_passives/evidence/effect.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"화염 저항 8%\" --korean-passives --limit 3",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/korean_passives/evidence/effect.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py 47753 --korean-passives --limit 3 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/korean_passives/evidence/id.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py 47753 --korean-passives --limit 3",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/korean_passives/evidence/id.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py 능력치 --korean-passives --limit 3 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/korean_passives/evidence/duplicate.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py 능력치 --korean-passives --limit 3",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/korean_passives/evidence/duplicate.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py ko-tree:20260918:root --korean-passives --limit 3 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/korean_passives/evidence/unmatched.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py ko-tree:20260918:root --korean-passives --limit 3",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/korean_passives/evidence/unmatched.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py 41311 --korean-passives --limit 3 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/korean_passives/evidence/placeholder.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py 41311 --korean-passives --limit 3",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/korean_passives/evidence/placeholder.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py 존재하지않는패시브xyz --korean-passives --limit 3 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/korean_passives/evidence/not_found.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py 존재하지않는패시브xyz --korean-passives --limit 3",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/korean_passives/evidence/not_found.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py /nodes/47753 --character --json --limit 1",
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py Spark --gems --json --limit 1",
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py Brynhand --uniques --json --limit 1",
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py Strength1 --modifiers --json --limit 1",
+      "exit_code": 0,
+      "stderr": ""
+    }
+  ]
+}

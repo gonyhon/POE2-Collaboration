@@ -1,0 +1,251 @@
+{
+  "status": "PASS",
+  "counts": {
+    "source_rows": 24428,
+    "pages": 78,
+    "categories": 42,
+    "distinct_explicit_ids": 1239
+  },
+  "all_source_row_ids_checked": 24428,
+  "cli_cases": [
+    {
+      "case": "idless_id",
+      "search_status": "linked",
+      "total": 1,
+      "returned": 1,
+      "omitted": 0,
+      "diagnostics": 0,
+      "exit_code": 0,
+      "body_checked": true
+    },
+    {
+      "case": "korean_name",
+      "search_status": "linked",
+      "total": 10,
+      "returned": 1,
+      "omitted": 9,
+      "diagnostics": 0,
+      "exit_code": 0,
+      "body_checked": true
+    },
+    {
+      "case": "korean_effect",
+      "search_status": "linked",
+      "total": 8,
+      "returned": 1,
+      "omitted": 7,
+      "diagnostics": 0,
+      "exit_code": 0,
+      "body_checked": true
+    },
+    {
+      "case": "explicit_id",
+      "search_status": "linked",
+      "total": 1,
+      "returned": 1,
+      "omitted": 0,
+      "diagnostics": 0,
+      "exit_code": 0,
+      "body_checked": true
+    },
+    {
+      "case": "item_url",
+      "search_status": "linked",
+      "total": 33,
+      "returned": 1,
+      "omitted": 32,
+      "diagnostics": 0,
+      "exit_code": 0,
+      "body_checked": true
+    },
+    {
+      "case": "alloy",
+      "search_status": "linked",
+      "total": 1,
+      "returned": 1,
+      "omitted": 0,
+      "diagnostics": 0,
+      "exit_code": 0,
+      "body_checked": true
+    },
+    {
+      "case": "page_url",
+      "search_status": "linked",
+      "total": 472,
+      "returned": 1,
+      "omitted": 471,
+      "diagnostics": 0,
+      "exit_code": 0,
+      "body_checked": true
+    },
+    {
+      "case": "page_slug",
+      "search_status": "linked",
+      "total": 472,
+      "returned": 1,
+      "omitted": 471,
+      "diagnostics": 0,
+      "exit_code": 0,
+      "body_checked": true
+    },
+    {
+      "case": "body_ordinary",
+      "search_status": "linked",
+      "total": 120,
+      "returned": 1,
+      "omitted": 119,
+      "diagnostics": 0,
+      "exit_code": 0,
+      "body_checked": true
+    },
+    {
+      "case": "body_bonded",
+      "search_status": "linked",
+      "total": 98,
+      "returned": 1,
+      "omitted": 97,
+      "diagnostics": 0,
+      "exit_code": 0,
+      "body_checked": true
+    },
+    {
+      "case": "corruption",
+      "search_status": "linked",
+      "total": 3,
+      "returned": 1,
+      "omitted": 2,
+      "diagnostics": 0,
+      "exit_code": 0,
+      "body_checked": true
+    },
+    {
+      "case": "empty_category",
+      "search_status": "filtered_out",
+      "total": 0,
+      "returned": 0,
+      "omitted": 0,
+      "diagnostics": 0,
+      "exit_code": 0,
+      "body_checked": true
+    },
+    {
+      "case": "no_match",
+      "search_status": "not_found",
+      "total": 0,
+      "returned": 0,
+      "omitted": 0,
+      "diagnostics": 0,
+      "exit_code": 0,
+      "body_checked": true
+    },
+    {
+      "case": "filtered_out",
+      "search_status": "filtered_out",
+      "total": 0,
+      "returned": 0,
+      "omitted": 0,
+      "diagnostics": 0,
+      "exit_code": 0,
+      "body_checked": true
+    },
+    {
+      "case": "invalid_filter",
+      "search_status": "invalid_filter",
+      "total": 0,
+      "returned": 0,
+      "omitted": 0,
+      "diagnostics": 0,
+      "exit_code": 0,
+      "body_checked": true
+    }
+  ],
+  "legacy_regressions": [
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "Strength1",
+        "--modifiers",
+        "--json",
+        "--baseline",
+        "--limit",
+        "1"
+      ],
+      "exit_code": 0,
+      "json_identical": true
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "Spark",
+        "--gems",
+        "--json",
+        "--limit",
+        "1"
+      ],
+      "exit_code": 0,
+      "json_identical": true
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "Spark",
+        "--gems",
+        "--supported-by",
+        "--json",
+        "--limit",
+        "1",
+        "--relation-limit",
+        "1"
+      ],
+      "exit_code": 0,
+      "json_identical": true
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "Brynhand",
+        "--uniques",
+        "--json",
+        "--limit",
+        "1"
+      ],
+      "exit_code": 0,
+      "json_identical": true
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "Brynhand",
+        "--uniques",
+        "--details",
+        "--baseline",
+        "--json",
+        "--limit",
+        "1"
+      ],
+      "exit_code": 0,
+      "json_identical": true
+    }
+  ],
+  "tests": "신규 8개 + 기존 분야 집중 5개 PASS. 손상 CLI는 메모리 격리 후 실제 main() 경로/Markdown/JSON 검사. 실제 subprocess는 정상 저장 입력만 사용."
+}

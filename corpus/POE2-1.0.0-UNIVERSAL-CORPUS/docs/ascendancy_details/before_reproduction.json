@@ -1,0 +1,27 @@
+{
+  "python": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+  "validator_sha256": "cd20696a5a61173d83e3ccef090763f6da0675e63ba5ae03aaf3c7a5436d8a36",
+  "results": [
+    {
+      "case": "normal",
+      "result": "PASS_accepted"
+    },
+    {
+      "case": "table_expression_id",
+      "result": "PASS_accepted"
+    },
+    {
+      "case": "effect_text",
+      "result": "PASS_accepted"
+    }
+  ],
+  "command": [
+    "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-"
+  ],
+  "exit_code": 0,
+  "invocation_note": "표준입력 Python에서 원본/표 ID 변조/효과 text 변조의 verify_page를 호출; 코드 수정 전에 기록한 결과"
+}

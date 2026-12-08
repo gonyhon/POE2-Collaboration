@@ -1,0 +1,54 @@
+[
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/validate_character.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"status\": \"PASS\", \"records\": {\"classes\": 12, \"ascendancies\": 25, \"nodes\": 5153, \"groups\": 1623, \"edges\": 6076, \"skillOverrides\": 80, \"jewelSlots\": 31}, \"relations\": 47570, \"exceptions\": {\"unresolved_reference\": 219, \"edge_adjacency_missing\": 6, \"self_loop\": 1, \"duplicate_node_edge_index\": 1, \"unreferenced_override\": 6}, \"input_sha256\": \"b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642\", \"git_blob_sha1\": \"04f67f6704c9076ddd4ae6ca67174224dfb72899\", \"full_json_reconstructed\": true}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/test_character.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"command\": [\"C:\\\\Users\\\\gonyh\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\python\\\\python.exe\", \"-X\", \"utf8\", \"-B\", \"C:\\\\Users\\\\gonyh\\\\Desktop\\\\POE2-UNIVERSAL-CORPUS\\\\POE2-0.5.5-UNIVERSAL-CORPUS-v0.2\\\\scripts\\\\validate_character.py\", \"--input\", \"C:\\\\Users\\\\gonyh\\\\AppData\\\\Local\\\\Temp\\\\tmpa6u828we\\\\damaged.json\"], \"exit_code\": 1, \"stdout\": \"{\\\"status\\\": \\\"FAIL\\\", \\\"error\\\": \\\"예외 누락/추가/근거 불일치\\\"}\\n\"}\n",
+    "stderr": "test_ambiguous_namespace_and_uninterpreted_top (__main__.CharacterTests.test_ambiguous_namespace_and_uninterpreted_top) ... ok\ntest_cli_failure_exit_and_body (__main__.CharacterTests.test_cli_failure_exit_and_body) ... ok\ntest_fabricated_exception (__main__.CharacterTests.test_fabricated_exception) ... ok\ntest_missing_edge (__main__.CharacterTests.test_missing_edge) ... ok\ntest_missing_exception (__main__.CharacterTests.test_missing_exception) ... ok\ntest_missing_node (__main__.CharacterTests.test_missing_node) ... ok\ntest_missing_override (__main__.CharacterTests.test_missing_override) ... ok\ntest_nested_skill_and_empty_type (__main__.CharacterTests.test_nested_skill_and_empty_type) ... ok\ntest_original_exceptions_pass (__main__.CharacterTests.test_original_exceptions_pass) ... ok\ntest_wrong_owner (__main__.CharacterTests.test_wrong_owner) ... ok\ntest_wrong_target (__main__.CharacterTests.test_wrong_target) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 25.870s\n\nOK\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/normalize_character.py",
+      "--output",
+      "C:\\Users\\gonyh\\AppData\\Local\\Temp\\tmphbb_6m5a"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"status\": \"PASS\", \"records\": {\"classes\": 12, \"ascendancies\": 25, \"nodes\": 5153, \"groups\": 1623, \"edges\": 6076, \"skillOverrides\": 80, \"jewelSlots\": 31}, \"relations\": 47570, \"override_pairs\": 74, \"exceptions\": {\"unresolved_reference\": 219, \"edge_adjacency_missing\": 6, \"self_loop\": 1, \"duplicate_node_edge_index\": 1, \"unreferenced_override\": 6}}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/validate_character.py",
+      "--input",
+      "C:\\Users\\gonyh\\AppData\\Local\\Temp\\tmphbb_6m5a\\normalized.json"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"status\": \"PASS\", \"records\": {\"classes\": 12, \"ascendancies\": 25, \"nodes\": 5153, \"groups\": 1623, \"edges\": 6076, \"skillOverrides\": 80, \"jewelSlots\": 31}, \"relations\": 47570, \"exceptions\": {\"unresolved_reference\": 219, \"edge_adjacency_missing\": 6, \"self_loop\": 1, \"duplicate_node_edge_index\": 1, \"unreferenced_override\": 6}, \"input_sha256\": \"b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642\", \"git_blob_sha1\": \"04f67f6704c9076ddd4ae6ca67174224dfb72899\", \"full_json_reconstructed\": true}\n",
+    "stderr": ""
+  }
+]

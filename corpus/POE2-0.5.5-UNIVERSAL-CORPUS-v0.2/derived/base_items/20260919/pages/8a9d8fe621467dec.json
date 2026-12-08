@@ -1,0 +1,994 @@
+{
+  "record_id": "8a9d8fe621467dec:page",
+  "url": "https://poe2db.tw/kr/Desert_Circlet",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Desert_Circlet",
+    "origin": "new",
+    "collected_at": "2026-09-19T03:28:47.800466+00:00",
+    "version_status": "version_unconfirmed",
+    "final_url": "https://poe2db.tw/kr/Desert_Circlet",
+    "http_status": 200,
+    "bytes": 30626,
+    "sha256": "d9110da06cb832b921b8f948f473f38d856076557f41f873d7c685dc1059f812",
+    "local_path": "collections/poe2db_base_items/20260919/html/8a9d8fe621467dec.html",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:dac20f083e31bfaa:card:13",
+      "ordinal": 13,
+      "category": "Helmets",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Helmets_int",
+        "final_url": "https://poe2db.tw/kr/Helmets_int",
+        "http_status": 200,
+        "collected_at": "2026-09-14T12:20:39.952988+00:00",
+        "bytes": 511998,
+        "sha256": "e173540bc20fb36211be86ca7bb1397113dcdca99d91a827fcba1fbb209e8a7e",
+        "local_path": "collections/poe2db_modifier_pages/html/dac20f083e31bfaa.html",
+        "origin": "reused",
+        "original_manifest": "collections/poe2db_modifier_pages/manifest.json",
+        "version_status": "version_unconfirmed",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 434385,
+        "character_end": 490475
+      },
+      "links": [
+        {
+          "name": "사막 관",
+          "href": "Desert_Circlet",
+          "url": "https://poe2db.tw/kr/Desert_Circlet",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/173b3783168b33d6cbb5f01764f466ae6f96c2f2dbe6c95cf77c70e393ed01f2",
+          "location": {
+            "character_start": 449286,
+            "character_end": 449483
+          },
+          "classes": [
+            "whiteitem",
+            "Helmet"
+          ]
+        }
+      ],
+      "text": "사막 관\n\n에너지 보호막: 75\n\n\n\n요구 사항:  레벨 51, 73 지능",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem Helmet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/173b3783168b33d6cbb5f01764f466ae6f96c2f2dbe6c95cf77c70e393ed01f2\" href=\"Desert_Circlet\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt03.webp\" alt=\"HelmetInt03\" class=\"w2\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem Helmet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/173b3783168b33d6cbb5f01764f466ae6f96c2f2dbe6c95cf77c70e393ed01f2\" href=\"Desert_Circlet\">사막 관</a><div><div class=\"property\"><a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/feed60494eddf21ded67a2ed1caefad5dd0f7bd9bbc19ddebca74ff491144a52\">에너지 보호막</a>: <span class='colourDefault'>75</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 51</span>, <span class=\"colourDefault\">73 지능</span></div></div></div></div></div>",
+      "location": {
+        "character_start": 448834,
+        "character_end": 449954
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "에너지 보호막: 75",
+            "raw_html": "<div class=\"property\"><a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/feed60494eddf21ded67a2ed1caefad5dd0f7bd9bbc19ddebca74ff491144a52\">에너지 보호막</a>: <span class='colourDefault'>75</span></div>",
+            "location": {
+              "character_start": 449488,
+              "character_end": 449779
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 51, 73 지능",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 51</span>, <span class=\"colourDefault\">73 지능</span></div>",
+            "location": {
+              "character_start": 449808,
+              "character_end": 449930
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "HelmetBaseItem",
+        "location": {
+          "character_start": 433910,
+          "character_end": 490489
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "8a9d8fe621467dec:popup:0",
+      "role": "base_expression",
+      "names": [
+        "사막 관"
+      ],
+      "tab_context": null,
+      "text": "사막 관\n        \n\n    \n\n    \n\n        \n\n            \n투구\n\n에너지 보호막: 75\n\n\n\n요구 사항:  레벨 51, 73 지능\n\n        \n\n\n\n\n        \n\n            Desert Circlet",
+      "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">사막 관</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">투구</div><div class=\"property\"><a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/feed60494eddf21ded67a2ed1caefad5dd0f7bd9bbc19ddebca74ff491144a52\">에너지 보호막</a>: <span class='colourDefault'>75</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 51</span>, <span class=\"colourDefault\">73 지능</span></div>\n        </div>\n\n\n\n        <div>\n            Desert Circlet\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 24025,
+        "character_end": 24861
+      },
+      "attributes": {
+        "class": "newItemPopup NormalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "투구",
+            "raw_html": "<div class=\"property\">투구</div>",
+            "location": {
+              "character_start": 24297,
+              "character_end": 24327
+            },
+            "attributes": {
+              "class": "property"
+            }
+          },
+          {
+            "text": "에너지 보호막: 75",
+            "raw_html": "<div class=\"property\"><a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/feed60494eddf21ded67a2ed1caefad5dd0f7bd9bbc19ddebca74ff491144a52\">에너지 보호막</a>: <span class='colourDefault'>75</span></div>",
+            "location": {
+              "character_start": 24327,
+              "character_end": 24618
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 51, 73 지능",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 51</span>, <span class=\"colourDefault\">73 지능</span></div>",
+            "location": {
+              "character_start": 24647,
+              "character_end": 24769
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "8a9d8fe621467dec:table:0",
+      "role": "identity_table",
+      "tab_context": null,
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 25268,
+                "character_end": 25279
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 25279,
+                "character_end": 25296
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 25264,
+            "character_end": 25301
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "51"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25321,
+                "character_end": 25425
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "51",
+              "raw_html": "<td>51</td>",
+              "location": {
+                "character_start": 25425,
+                "character_end": 25436
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 51",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>51</td></tr>",
+          "location": {
+            "character_start": 25317,
+            "character_end": 25441
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Desert Circlet"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25446,
+                "character_end": 25549
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Desert Circlet",
+              "raw_html": "<td>Desert Circlet</td>",
+              "location": {
+                "character_start": 25549,
+                "character_end": 25572
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Desert Circlet",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Desert Circlet</td></tr>",
+          "location": {
+            "character_start": 25442,
+            "character_end": 25577
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "사막 관"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25582,
+                "character_end": 25685
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "사막 관",
+              "raw_html": "<td>사막 관</td>",
+              "location": {
+                "character_start": 25685,
+                "character_end": 25698
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 사막 관",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>사막 관</td></tr>",
+          "location": {
+            "character_start": 25578,
+            "character_end": 25703
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "투구"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25708,
+                "character_end": 25808
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "투구",
+              "raw_html": "<td><a class=\"ItemClasses \" href=\"Helmets\">투구</a></td>",
+              "location": {
+                "character_start": 25808,
+                "character_end": 25862
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 투구",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Helmets\">투구</a></td></tr>",
+          "location": {
+            "character_start": 25704,
+            "character_end": 25867
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 25872,
+                "character_end": 25886
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+              "raw_html": "<td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td>",
+              "location": {
+                "character_start": 25886,
+                "character_end": 26106
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+          "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>",
+          "location": {
+            "character_start": 25868,
+            "character_end": 26111
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/Armours/Helmets/FourHelmetInt3Cruel"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 26116,
+                "character_end": 26129
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/Armours/Helmets/FourHelmetInt3Cruel",
+              "raw_html": "<td>Metadata/Items/Armours/Helmets/FourHelmetInt3Cruel</td>",
+              "location": {
+                "character_start": 26129,
+                "character_end": 26188
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/Armours/Helmets/FourHelmetInt3Cruel",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/Armours/Helmets/FourHelmetInt3Cruel</td></tr>",
+          "location": {
+            "character_start": 26112,
+            "character_end": 26193
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "int_armour, helmet, armour"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 26198,
+                "character_end": 26211
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "int_armour, helmet, armour",
+              "raw_html": "<td>int_armour, helmet, armour</td>",
+              "location": {
+                "character_start": 26211,
+                "character_end": 26246
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagsint_armour, helmet, armour",
+          "raw_html": "<tr><td>Tags</td><td>int_armour, helmet, armour</td></tr>",
+          "location": {
+            "character_start": 26194,
+            "character_end": 26251
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt03"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 26256,
+                "character_end": 26269
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt03",
+              "raw_html": "<td>Art/2DItems/Armours/Helmets/Basetypes/HelmetInt03</td>",
+              "location": {
+                "character_start": 26269,
+                "character_end": 26327
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Armours/Helmets/Basetypes/HelmetInt03",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Armours/Helmets/Basetypes/HelmetInt03</td></tr>",
+          "location": {
+            "character_start": 26252,
+            "character_end": 26332
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 51\n\n\nBaseType Desert Circlet\n\n\nBaseType 사막 관\n\n\nClass 투구\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge\n\n\nTypeMetadata/Items/Armours/Helmets/FourHelmetInt3Cruel\n\n\nTagsint_armour, helmet, armour\n\n\nIconArt/2DItems/Armours/Helmets/Basetypes/HelmetInt03",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>51</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Desert Circlet</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>사막 관</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Helmets\">투구</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Armours/Helmets/FourHelmetInt3Cruel</td></tr>\n<tr><td>Tags</td><td>int_armour, helmet, armour</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Armours/Helmets/Basetypes/HelmetInt03</td></tr></tbody></table>",
+      "location": {
+        "character_start": 25188,
+        "character_end": 26348
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "8a9d8fe621467dec:table:1",
+      "role": "inheritance_parameters",
+      "tab_context": null,
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 26537,
+                "character_end": 26549
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 26549,
+                "character_end": 26561
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 26533,
+            "character_end": 26566
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 26601,
+                "character_end": 26625
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 26625,
+                "character_end": 26635
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 26597,
+            "character_end": 26640
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default, armour, helmet"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 26644,
+                "character_end": 26661
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default, armour, helmet",
+              "raw_html": "<td>default, armour, helmet</td>",
+              "location": {
+                "character_start": 26661,
+                "character_end": 26693
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault, armour, helmet",
+          "raw_html": "<tr><td>Base.tag</td><td>default, armour, helmet</td></tr>",
+          "location": {
+            "character_start": 26640,
+            "character_end": 26698
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Base.x_size",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.x_size",
+              "raw_html": "<td>Base.x_size</td>",
+              "location": {
+                "character_start": 26702,
+                "character_end": 26722
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 26722,
+                "character_end": 26732
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.x_size2",
+          "raw_html": "<tr><td>Base.x_size</td><td>2</td></tr>",
+          "location": {
+            "character_start": 26698,
+            "character_end": 26737
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Base.y_size",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.y_size",
+              "raw_html": "<td>Base.y_size</td>",
+              "location": {
+                "character_start": 26741,
+                "character_end": 26761
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 26761,
+                "character_end": 26771
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.y_size2",
+          "raw_html": "<tr><td>Base.y_size</td><td>2</td></tr>",
+          "location": {
+            "character_start": 26737,
+            "character_end": 26776
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 26780,
+                "character_end": 26815
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 26815,
+                "character_end": 26867
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 26776,
+            "character_end": 26872
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Mods.mod_stat_description_list",
+            "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.mod_stat_description_list",
+              "raw_html": "<td>Mods.mod_stat_description_list</td>",
+              "location": {
+                "character_start": 26876,
+                "character_end": 26915
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 26915,
+                "character_end": 26980
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 26872,
+            "character_end": 26985
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Mods.enable_rarity",
+            "normal, magic, rare, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 26989,
+                "character_end": 27016
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "normal, magic, rare, unique",
+              "raw_html": "<td>normal, magic, rare, unique</td>",
+              "location": {
+                "character_start": 27016,
+                "character_end": 27052
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritynormal, magic, rare, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+          "location": {
+            "character_start": 26985,
+            "character_end": 27057
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Mods.inventory_type",
+            "Helm"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.inventory_type",
+              "raw_html": "<td>Mods.inventory_type</td>",
+              "location": {
+                "character_start": 27061,
+                "character_end": 27089
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Helm",
+              "raw_html": "<td>Helm</td>",
+              "location": {
+                "character_start": 27089,
+                "character_end": 27102
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.inventory_typeHelm",
+          "raw_html": "<tr><td>Mods.inventory_type</td><td>Helm</td></tr>",
+          "location": {
+            "character_start": 27057,
+            "character_end": 27107
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 9,
+          "cells": [
+            "Quality.max_quality",
+            "20"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Quality.max_quality",
+              "raw_html": "<td>Quality.max_quality</td>",
+              "location": {
+                "character_start": 27111,
+                "character_end": 27139
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "20",
+              "raw_html": "<td>20</td>",
+              "location": {
+                "character_start": 27139,
+                "character_end": 27150
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Quality.max_quality20",
+          "raw_html": "<tr><td>Quality.max_quality</td><td>20</td></tr>",
+          "location": {
+            "character_start": 27107,
+            "character_end": 27155
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 10,
+          "cells": [
+            "Sockets.socket_info",
+            "1:5:100"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Sockets.socket_info",
+              "raw_html": "<td>Sockets.socket_info</td>",
+              "location": {
+                "character_start": 27159,
+                "character_end": 27187
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1:5:100",
+              "raw_html": "<td>1:5:100</td>",
+              "location": {
+                "character_start": 27187,
+                "character_end": 27203
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Sockets.socket_info1:5:100",
+          "raw_html": "<tr><td>Sockets.socket_info</td><td>1:5:100</td></tr>",
+          "location": {
+            "character_start": 27155,
+            "character_end": 27208
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, armour, helmet\n\nBase.x_size2\n\nBase.y_size2\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeHelm\n\nQuality.max_quality20\n\nSockets.socket_info1:5:100",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"hja0T2iVJD\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, armour, helmet</td></tr><tr><td>Base.x_size</td><td>2</td></tr><tr><td>Base.y_size</td><td>2</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Helm</td></tr><tr><td>Quality.max_quality</td><td>20</td></tr><tr><td>Sockets.socket_info</td><td>1:5:100</td></tr></tbody></table>",
+      "location": {
+        "character_start": 26457,
+        "character_end": 27224
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/Armours/Helmets/FourHelmetInt3Cruel",
+      "table_id": "8a9d8fe621467dec:table:0",
+      "row_index": 6,
+      "location": {
+        "character_start": 26112,
+        "character_end": 26193
+      },
+      "tab_context": null,
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/Armours/Helmets/FourHelmetInt3Cruel",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1Armours~1Helmets~1FourHelmetInt3Cruel",
+      "raw_value": {
+        "domain": "item",
+        "drop_level": 51,
+        "implicits": [],
+        "inventory_height": 2,
+        "inventory_width": 2,
+        "inherits_from": "Metadata/Items/Armours/Helmets/AbstractHelmet",
+        "item_class": "Helmet",
+        "name": "Desert Circlet",
+        "properties": {
+          "energy_shield": {
+            "max": 75,
+            "min": 75
+          }
+        },
+        "release_state": "released",
+        "tags": [
+          "int_armour",
+          "helmet",
+          "armour",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt03.dds",
+          "id": "FourHelmetInt3"
+        },
+        "requirements": {
+          "dexterity": 0,
+          "intelligence": 73,
+          "level": 51,
+          "strength": 0
+        }
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "사막 관 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "argv": [
+      "scripts/search_corpus.py",
+      "1d53c9402972e0b5:table:25291",
+      "--character",
+      "--limit",
+      "1",
+      "--character-extra-limit",
+      "0",
+      "--json"
+    ],
+    "exit_code": 0,
+    "output": "before_normal.json"
+  },
+  {
+    "argv": [
+      "scripts/search_corpus.py",
+      "1d53c9402972e0b5:table:25291",
+      "--character",
+      "--limit",
+      "1",
+      "--character-extra-limit",
+      "0"
+    ],
+    "exit_code": 0,
+    "output": "before_normal.md"
+  },
+  {
+    "argv": [
+      "scripts/search_corpus.py",
+      "1d53c9402972e0b5:table:25291",
+      "--character",
+      "--limit",
+      "1",
+      "--character-extra-limit",
+      "0",
+      "--json"
+    ],
+    "exit_code": 0,
+    "output": "before_damaged.json"
+  },
+  {
+    "argv": [
+      "scripts/search_corpus.py",
+      "1d53c9402972e0b5:table:25291",
+      "--character",
+      "--limit",
+      "1",
+      "--character-extra-limit",
+      "0"
+    ],
+    "exit_code": 0,
+    "output": "before_damaged.md"
+  },
+  {
+    "argv": [
+      "scripts/search_corpus.py",
+      "1d53c9402972e0b5:table:25291",
+      "--character",
+      "--limit",
+      "1",
+      "--character-extra-limit",
+      "0",
+      "--json"
+    ],
+    "exit_code": 0,
+    "output": "before_restored.json"
+  },
+  {
+    "argv": [
+      "scripts/search_corpus.py",
+      "1d53c9402972e0b5:table:25291",
+      "--character",
+      "--limit",
+      "1",
+      "--character-extra-limit",
+      "0"
+    ],
+    "exit_code": 0,
+    "output": "before_restored.md"
+  }
+]

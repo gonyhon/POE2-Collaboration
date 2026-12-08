@@ -1,0 +1,283 @@
+{
+  "status": "linked",
+  "notice": "AUDITED_PARTIAL. 공식 commit_labeled_0.5.5와 PoE2DB version_unconfirmed를 분리합니다. 식별 문자열 일치는 효과·버전 동일성 및 인게임 검증이 아닙니다. override를 적용하지 않았습니다. baseline 0.5는 이번 조회에 포함하지 않습니다.",
+  "query": "Fire Penetration",
+  "filters": {
+    "kind": "all",
+    "character_class": null,
+    "ascendancy": null
+  },
+  "results": [
+    {
+      "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/11275",
+      "kind": "nodes",
+      "match_evidence": [
+        {
+          "space": "nodes",
+          "field": "name",
+          "value": "Fire Penetration",
+          "match": "exact",
+          "matched_owner": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/11275"
+        }
+      ],
+      "official": {
+        "record": {
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/11275",
+          "pointer": "/nodes/11275",
+          "source_key": "11275",
+          "raw": {
+            "id": "fire_penetration21",
+            "skill": 11275,
+            "name": "Fire Penetration",
+            "icon": "Art/2DArt/SkillIcons/passives/FireDamagenode.png",
+            "keystonesInRadius": [
+              18684
+            ],
+            "stats": [
+              "Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"
+            ],
+            "group": 110,
+            "orbit": 7,
+            "orbitIndex": 12,
+            "x": -10615.2,
+            "y": 3301.94,
+            "out": [
+              "13893"
+            ],
+            "in": [
+              "17348",
+              "27296"
+            ],
+            "edges": [
+              302,
+              429,
+              308
+            ]
+          },
+          "identifiers": {
+            "skill": 11275,
+            "id": "fire_penetration21",
+            "name": "Fire Penetration"
+          }
+        },
+        "source": {
+          "commit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+          "version_status": "commit_labeled_0.5.5",
+          "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+          "git_blob_sha1": "04f67f6704c9076ddd4ae6ca67174224dfb72899",
+          "bytes": 5140821,
+          "local_path": "research/character_source_probe/sources/cb2bea1941d74198815c.bin",
+          "manifest": {
+            "request_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+            "final_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+            "collected_at": "2026-09-16T22:51:32.370314+00:00",
+            "http_status": 200,
+            "content_type": "text/plain; charset=utf-8",
+            "bytes": 5140821,
+            "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+            "path": "sources/cb2bea1941d74198815c.bin",
+            "source_kind": "official_repository",
+            "version_status": "commit_labeled_0.5.5"
+          }
+        },
+        "nested_ascendancies": [],
+        "members": [],
+        "owned_override_pairs": [],
+        "referencing_override_pairs": [],
+        "exceptions": []
+      },
+      "membership": {
+        "classes": [],
+        "ascendancies": [],
+        "evidence": []
+      },
+      "poe2db": [],
+      "poe2db_availability": "not_observed_for_official_record",
+      "matched_local_records": [],
+      "matched_source_rows": []
+    },
+    {
+      "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/23331",
+      "kind": "nodes",
+      "match_evidence": [
+        {
+          "space": "nodes",
+          "field": "name",
+          "value": "Fire Penetration",
+          "match": "exact",
+          "matched_owner": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/23331"
+        }
+      ],
+      "official": {
+        "record": {
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/23331",
+          "pointer": "/nodes/23331",
+          "source_key": "23331",
+          "raw": {
+            "id": "oracle2",
+            "skill": 23331,
+            "name": "Fire Penetration",
+            "icon": "Art/2DArt/SkillIcons/passives/FireDamagenode.png",
+            "keystonesInRadius": [
+              55048
+            ],
+            "stats": [
+              "Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"
+            ],
+            "group": 270,
+            "orbit": 1,
+            "orbitIndex": 3,
+            "x": -7301.29,
+            "y": -7035.15,
+            "out": [
+              "2344"
+            ],
+            "in": [
+              "8145"
+            ],
+            "edges": [
+              963,
+              965
+            ]
+          },
+          "identifiers": {
+            "skill": 23331,
+            "id": "oracle2",
+            "name": "Fire Penetration"
+          }
+        },
+        "source": {
+          "commit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+          "version_status": "commit_labeled_0.5.5",
+          "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+          "git_blob_sha1": "04f67f6704c9076ddd4ae6ca67174224dfb72899",
+          "bytes": 5140821,
+          "local_path": "research/character_source_probe/sources/cb2bea1941d74198815c.bin",
+          "manifest": {
+            "request_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+            "final_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+            "collected_at": "2026-09-16T22:51:32.370314+00:00",
+            "http_status": 200,
+            "content_type": "text/plain; charset=utf-8",
+            "bytes": 5140821,
+            "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+            "path": "sources/cb2bea1941d74198815c.bin",
+            "source_kind": "official_repository",
+            "version_status": "commit_labeled_0.5.5"
+          }
+        },
+        "nested_ascendancies": [],
+        "members": [],
+        "owned_override_pairs": [],
+        "referencing_override_pairs": [],
+        "exceptions": []
+      },
+      "membership": {
+        "classes": [],
+        "ascendancies": [],
+        "evidence": []
+      },
+      "poe2db": [],
+      "poe2db_availability": "not_observed_for_official_record",
+      "matched_local_records": [],
+      "matched_source_rows": []
+    },
+    {
+      "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/28101",
+      "kind": "nodes",
+      "match_evidence": [
+        {
+          "space": "nodes",
+          "field": "name",
+          "value": "Fire Penetration",
+          "match": "exact",
+          "matched_owner": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/28101"
+        }
+      ],
+      "official": {
+        "record": {
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/28101",
+          "pointer": "/nodes/28101",
+          "source_key": "28101",
+          "raw": {
+            "id": "fire_penetration5",
+            "skill": 28101,
+            "name": "Fire Penetration",
+            "icon": "Art/2DArt/SkillIcons/passives/FireDamagenode.png",
+            "stats": [
+              "Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"
+            ],
+            "group": 1525,
+            "orbit": 2,
+            "orbitIndex": 12,
+            "x": 11025.4,
+            "y": -2451.56,
+            "out": [
+              "57571",
+              "43867"
+            ],
+            "in": [
+              "30808"
+            ],
+            "edges": [
+              5714,
+              5799,
+              5800
+            ]
+          },
+          "identifiers": {
+            "skill": 28101,
+            "id": "fire_penetration5",
+            "name": "Fire Penetration"
+          }
+        },
+        "source": {
+          "commit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+          "version_status": "commit_labeled_0.5.5",
+          "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+          "git_blob_sha1": "04f67f6704c9076ddd4ae6ca67174224dfb72899",
+          "bytes": 5140821,
+          "local_path": "research/character_source_probe/sources/cb2bea1941d74198815c.bin",
+          "manifest": {
+            "request_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+            "final_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+            "collected_at": "2026-09-16T22:51:32.370314+00:00",
+            "http_status": 200,
+            "content_type": "text/plain; charset=utf-8",
+            "bytes": 5140821,
+            "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+            "path": "sources/cb2bea1941d74198815c.bin",
+            "source_kind": "official_repository",
+            "version_status": "commit_labeled_0.5.5"
+          }
+        },
+        "nested_ascendancies": [],
+        "members": [],
+        "owned_override_pairs": [],
+        "referencing_override_pairs": [],
+        "exceptions": []
+      },
+      "membership": {
+        "classes": [],
+        "ascendancies": [],
+        "evidence": []
+      },
+      "poe2db": [],
+      "poe2db_availability": "not_observed_for_official_record",
+      "matched_local_records": [],
+      "matched_source_rows": []
+    }
+  ],
+  "diagnostics": [],
+  "total": 13,
+  "shown": 3,
+  "omitted": 10,
+  "corpus_counts": {
+    "classes": 12,
+    "ascendancies": 25,
+    "nodes": 5153,
+    "skillOverrides": 80
+  },
+  "matched_before_filters": 13,
+  "eligible_before_validation": 13
+}

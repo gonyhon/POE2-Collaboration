@@ -1,0 +1,2042 @@
+{
+  "query": "Spark",
+  "total_matches": 1,
+  "returned": 1,
+  "results": [
+    {
+      "current_snapshot": {
+        "slug": "spark",
+        "names_ko": [
+          "전기불꽃"
+        ],
+        "names_en": [
+          "Spark"
+        ],
+        "name_status_en": "present_in_tooltip",
+        "categories": [
+          "Active Skill",
+          "Trigger 관련 (snapshot 태그)"
+        ],
+        "tags": [
+          {
+            "ko": "주문",
+            "keyword": "Spell",
+            "href": "Spells"
+          },
+          {
+            "ko": "투사체",
+            "keyword": "Projectile",
+            "href": "Projectile"
+          },
+          {
+            "ko": "발동",
+            "keyword": "Trigger",
+            "href": "Triggered_Skills"
+          },
+          {
+            "ko": "번개",
+            "keyword": "Lightning",
+            "href": "Lightning_Damage"
+          },
+          {
+            "ko": "냉기",
+            "keyword": "Cold",
+            "href": "Cold_Damage"
+          },
+          {
+            "ko": "지속시간",
+            "keyword": "DurationSkill",
+            "href": "Duration_Skills"
+          },
+          {
+            "ko": "반복 가능",
+            "keyword": "Repeat",
+            "href": "Repeating_Skills"
+          }
+        ],
+        "source_rows": [
+          {
+            "row_id": "skill_gems:128",
+            "dataset": "skill_gems",
+            "source_row": 128,
+            "source_path": "derived/poe2db_live_skill_gems.json",
+            "slug_key": "spark",
+            "name": "전기불꽃",
+            "language": "ko",
+            "source_record": {
+              "dataset": "skill_gems_live",
+              "row_index": 128,
+              "slug": "Spark",
+              "href": "/kr/Spark",
+              "name_ko": "전기불꽃",
+              "gem_level": 1,
+              "color": "blue",
+              "tags": [
+                {
+                  "ko": "주문",
+                  "keyword": "Spell",
+                  "href": "Spells"
+                },
+                {
+                  "ko": "투사체",
+                  "keyword": "Projectile",
+                  "href": "Projectile"
+                },
+                {
+                  "ko": "발동",
+                  "keyword": "Trigger",
+                  "href": "Triggered_Skills"
+                },
+                {
+                  "ko": "번개",
+                  "keyword": "Lightning",
+                  "href": "Lightning_Damage"
+                },
+                {
+                  "ko": "냉기",
+                  "keyword": "Cold",
+                  "href": "Cold_Damage"
+                },
+                {
+                  "ko": "지속시간",
+                  "keyword": "DurationSkill",
+                  "href": "Duration_Skills"
+                },
+                {
+                  "ko": "반복 가능",
+                  "keyword": "Repeat",
+                  "href": "Repeating_Skills"
+                }
+              ],
+              "filters": "주문 투사체 발동 번개 냉기 지속시간 반복 가능 Spark"
+            },
+            "normalized_pointer": "/rows/128"
+          },
+          {
+            "row_id": "skill_gems:137",
+            "dataset": "skill_gems",
+            "source_row": 137,
+            "source_path": "derived/poe2db_live_skill_gems.json",
+            "slug_key": "spark",
+            "name": "전기불꽃",
+            "language": "ko",
+            "source_record": {
+              "dataset": "skill_gems_live",
+              "row_index": 137,
+              "slug": "Spark",
+              "href": "/kr/Spark",
+              "name_ko": "전기불꽃",
+              "gem_level": 1,
+              "color": "blue",
+              "tags": [
+                {
+                  "ko": "주문",
+                  "keyword": "Spell",
+                  "href": "Spells"
+                },
+                {
+                  "ko": "투사체",
+                  "keyword": "Projectile",
+                  "href": "Projectile"
+                },
+                {
+                  "ko": "번개",
+                  "keyword": "Lightning",
+                  "href": "Lightning_Damage"
+                },
+                {
+                  "ko": "지속시간",
+                  "keyword": "DurationSkill",
+                  "href": "Duration_Skills"
+                },
+                {
+                  "ko": "반복 가능",
+                  "keyword": "Repeat",
+                  "href": "Repeating_Skills"
+                }
+              ],
+              "filters": "주문 투사체 번개 지속시간 반복 가능 Spark"
+            },
+            "normalized_pointer": "/rows/137"
+          }
+        ],
+        "variant_ids": [
+          "7911c291b19e1b505ae5b5c17577ed1b3014674c3561d292b4f6f9c8ea21c861:0",
+          "c079fd6cca86ce7b3400271db6070400f91a88e273492090ce97ac7b9b20eaf0:0"
+        ],
+        "row_variant_links": {
+          "skill_gems:128": [
+            "7911c291b19e1b505ae5b5c17577ed1b3014674c3561d292b4f6f9c8ea21c861:0",
+            "c079fd6cca86ce7b3400271db6070400f91a88e273492090ce97ac7b9b20eaf0:0"
+          ],
+          "skill_gems:137": [
+            "7911c291b19e1b505ae5b5c17577ed1b3014674c3561d292b4f6f9c8ea21c861:0",
+            "c079fd6cca86ce7b3400271db6070400f91a88e273492090ce97ac7b9b20eaf0:0"
+          ]
+        },
+        "compatibility": {
+          "current_verified": false,
+          "status": "current_snapshot_pair_matrix_absent",
+          "note": "baseline pairs are not verified current-version compatibility"
+        }
+      },
+      "popups": [
+        {
+          "variant_id": "7911c291b19e1b505ae5b5c17577ed1b3014674c3561d292b4f6f9c8ea21c861:0",
+          "position": 0,
+          "source_url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273",
+          "source_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+          "source_sha256": "c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273",
+          "locale": "ko",
+          "property_availability": {
+            "피해": "text_available_numeric_extraction_unsupported",
+            "비용": "text_available_numeric_extraction_unsupported",
+            "비용 배율": "absent_in_snapshot_numeric_text",
+            "점유": "absent_in_snapshot_numeric_text",
+            "요구 레벨": "text_available_numeric_extraction_unsupported",
+            "속성 요구": "text_available_numeric_extraction_unsupported",
+            "속도": "text_available_numeric_extraction_unsupported",
+            "쿨다운": "absent_in_snapshot_numeric_text",
+            "지속시간": "text_available_numeric_extraction_unsupported"
+          },
+          "english_names": [
+            "Spark"
+          ],
+          "fields": {
+            "effects_conditions": [
+              {
+                "text": "적에게 명중하거나 만료될 때까지 천방지축으로 움직이는 전기불꽃 분사 투사체를 날립니다. 냉기 주입을 소모하여 전기불꽃 여러 개를 나선형으로 발사할 수 있습니다. 가능하면 냉기 주입을 소모해서 원형으로 여러 개의 전기불꽃을 발사합니다.",
+                "classes": [
+                  "secDescrText"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 10,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[10] class=secDescrText",
+                "normalized_pointers": [
+                  "/lines/3106/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "(1—11)~(10—216) 번개 피해",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 12,
+                "section": "기본",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[12] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/3108/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "투사체 (4—9)개 발사",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 13,
+                "section": "기본",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[13] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/3109/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "투사체 지속시간 2초",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 14,
+                "section": "기본",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[14] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/3110/text",
+                  "/lines/3121/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "동시에 발사된 투사체가 동일한 대상에게 0.66초마다 최대 1번 명중 가능",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 15,
+                "section": "기본",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[15] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/3111/text",
+                  "/lines/3112/text",
+                  "/lines/3123/text",
+                  "/lines/3124/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "(7—207)~(11—310) 냉기 피해",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 20,
+                "section": "냉기 주입",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[20] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/3118/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "(1—13)~(10—245) 번개 피해",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 21,
+                "section": "냉기 주입",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[21] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/3119/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "원형으로 투사체 (12—16)개 발사",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 22,
+                "section": "냉기 주입",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[22] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/3120/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "투사체 지속시간 2초",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 23,
+                "section": "냉기 주입",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[23] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/3110/text",
+                  "/lines/3121/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "시전 시간 +0.5초",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 24,
+                "section": "냉기 주입",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[24] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/3122/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "동시에 발사된 투사체가 동일한 대상에게 0.66초마다 최대 1번 명중 가능",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 25,
+                "section": "냉기 주입",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[25] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/3111/text",
+                  "/lines/3112/text",
+                  "/lines/3123/text",
+                  "/lines/3124/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "properties": [
+              {
+                "text": "등급: 1",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 3,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[3] class=property",
+                "normalized_pointers": [
+                  "/lines/3099/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "레벨: (1—20)",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 4,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[4] class=property",
+                "normalized_pointers": [
+                  "/lines/3100/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "소모: 마나 (5—56)",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 5,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[5] class=property",
+                "normalized_pointers": [
+                  "/lines/3101/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "시전 속도: 0.70 초",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 6,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[6] class=property",
+                "normalized_pointers": [
+                  "/lines/3102/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "치명타 명중 확률: 9.00%",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 7,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[7] class=property",
+                "normalized_pointers": [
+                  "/lines/3103/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "투사체 속도: 10 metres per Second",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 8,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[8] class=property",
+                "normalized_pointers": [
+                  "/lines/3104/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "치명타 명중 확률: 11.00%",
+                "classes": [
+                  "hybridProperty"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 19,
+                "section": "냉기 주입",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[19] class=hybridProperty",
+                "normalized_pointers": [
+                  "/lines/3117/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "requirements": [
+              {
+                "text": "요구 사항: 레벨 (1—90), (4—157) 지능",
+                "classes": [
+                  "requirements"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 9,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[9] class=requirements",
+                "normalized_pointers": [
+                  "/lines/3105/text"
+                ],
+                "requirement_types": [
+                  "level",
+                  "attribute"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "quality_general": [
+              {
+                "text": "투사체 속도 (0—30)% 증가",
+                "classes": [
+                  "qualityMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 16,
+                "section": "기본",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[16] class=qualityMod",
+                "normalized_pointers": [
+                  "/lines/3114/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "quality_gemling": [
+              {
+                "text": "투사체 +(0—4)개 발사",
+                "classes": [
+                  "secondaryQualityMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 17,
+                "section": "기본",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[17] class=secondaryQualityMod",
+                "normalized_pointers": [
+                  "/lines/3115/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "tags": [
+              {
+                "text": "주문",
+                "classes": [
+                  "itemName",
+                  "typeLine"
+                ],
+                "has_gem_tags": true,
+                "popup": 0,
+                "block_index": 1,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[1] class=itemName typeLine",
+                "normalized_pointers": [
+                  "/lines/3097/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "투사체, 번개, 지속시간, 반복 가능",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": true,
+                "popup": 0,
+                "block_index": 2,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[2] class=property",
+                "normalized_pointers": [
+                  "/lines/3098/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "other": [
+              {
+                "text": "전기불꽃",
+                "classes": [
+                  "itemName"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 0,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[0] class=itemName",
+                "normalized_pointers": [
+                  "/lines/3096/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "기본",
+                "classes": [
+                  "TextGem",
+                  "TitleBar"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 11,
+                "section": "기본",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[11] class=TextGem TitleBar",
+                "normalized_pointers": [
+                  "/lines/3107/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "냉기 주입",
+                "classes": [
+                  "TextGem",
+                  "TitleBar"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 18,
+                "section": "냉기 주입",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[18] class=TextGem TitleBar",
+                "normalized_pointers": [
+                  "/lines/3116/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "application_restrictions": [],
+            "cost_multiplier": [],
+            "level_conditions": [],
+            "unclassified": [],
+            "instructions": [
+              {
+                "text": "스킬은 스킬 창에서 관리할 수 있습니다.",
+                "classes": [
+                  "default",
+                  "fst-italic"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 26,
+                "section": "냉기 주입",
+                "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+                "raw_locator": "GemPopup[0]/block[26] class=default fst-italic",
+                "normalized_pointers": [
+                  "/lines/3125/text"
+                ],
+                "classification_status": "classified"
+              }
+            ]
+          },
+          "all_blocks": [
+            {
+              "text": "전기불꽃",
+              "classes": [
+                "itemName"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 0,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[0] class=itemName",
+              "normalized_pointers": [
+                "/lines/3096/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "주문",
+              "classes": [
+                "itemName",
+                "typeLine"
+              ],
+              "has_gem_tags": true,
+              "popup": 0,
+              "block_index": 1,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[1] class=itemName typeLine",
+              "normalized_pointers": [
+                "/lines/3097/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "투사체, 번개, 지속시간, 반복 가능",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": true,
+              "popup": 0,
+              "block_index": 2,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[2] class=property",
+              "normalized_pointers": [
+                "/lines/3098/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "등급: 1",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 3,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[3] class=property",
+              "normalized_pointers": [
+                "/lines/3099/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "레벨: (1—20)",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 4,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[4] class=property",
+              "normalized_pointers": [
+                "/lines/3100/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "소모: 마나 (5—56)",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 5,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[5] class=property",
+              "normalized_pointers": [
+                "/lines/3101/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "시전 속도: 0.70 초",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 6,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[6] class=property",
+              "normalized_pointers": [
+                "/lines/3102/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "치명타 명중 확률: 9.00%",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 7,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[7] class=property",
+              "normalized_pointers": [
+                "/lines/3103/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "투사체 속도: 10 metres per Second",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 8,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[8] class=property",
+              "normalized_pointers": [
+                "/lines/3104/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "요구 사항: 레벨 (1—90), (4—157) 지능",
+              "classes": [
+                "requirements"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 9,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[9] class=requirements",
+              "normalized_pointers": [
+                "/lines/3105/text"
+              ],
+              "requirement_types": [
+                "level",
+                "attribute"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "적에게 명중하거나 만료될 때까지 천방지축으로 움직이는 전기불꽃 분사 투사체를 날립니다. 냉기 주입을 소모하여 전기불꽃 여러 개를 나선형으로 발사할 수 있습니다. 가능하면 냉기 주입을 소모해서 원형으로 여러 개의 전기불꽃을 발사합니다.",
+              "classes": [
+                "secDescrText"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 10,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[10] class=secDescrText",
+              "normalized_pointers": [
+                "/lines/3106/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "기본",
+              "classes": [
+                "TextGem",
+                "TitleBar"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 11,
+              "section": "기본",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[11] class=TextGem TitleBar",
+              "normalized_pointers": [
+                "/lines/3107/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "(1—11)~(10—216) 번개 피해",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 12,
+              "section": "기본",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[12] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/3108/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "투사체 (4—9)개 발사",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 13,
+              "section": "기본",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[13] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/3109/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "투사체 지속시간 2초",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 14,
+              "section": "기본",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[14] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/3110/text",
+                "/lines/3121/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "동시에 발사된 투사체가 동일한 대상에게 0.66초마다 최대 1번 명중 가능",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 15,
+              "section": "기본",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[15] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/3111/text",
+                "/lines/3112/text",
+                "/lines/3123/text",
+                "/lines/3124/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "투사체 속도 (0—30)% 증가",
+              "classes": [
+                "qualityMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 16,
+              "section": "기본",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[16] class=qualityMod",
+              "normalized_pointers": [
+                "/lines/3114/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "투사체 +(0—4)개 발사",
+              "classes": [
+                "secondaryQualityMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 17,
+              "section": "기본",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[17] class=secondaryQualityMod",
+              "normalized_pointers": [
+                "/lines/3115/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "냉기 주입",
+              "classes": [
+                "TextGem",
+                "TitleBar"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 18,
+              "section": "냉기 주입",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[18] class=TextGem TitleBar",
+              "normalized_pointers": [
+                "/lines/3116/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "치명타 명중 확률: 11.00%",
+              "classes": [
+                "hybridProperty"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 19,
+              "section": "냉기 주입",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[19] class=hybridProperty",
+              "normalized_pointers": [
+                "/lines/3117/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "(7—207)~(11—310) 냉기 피해",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 20,
+              "section": "냉기 주입",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[20] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/3118/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "(1—13)~(10—245) 번개 피해",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 21,
+              "section": "냉기 주입",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[21] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/3119/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "원형으로 투사체 (12—16)개 발사",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 22,
+              "section": "냉기 주입",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[22] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/3120/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "투사체 지속시간 2초",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 23,
+              "section": "냉기 주입",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[23] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/3110/text",
+                "/lines/3121/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "시전 시간 +0.5초",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 24,
+              "section": "냉기 주입",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[24] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/3122/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "동시에 발사된 투사체가 동일한 대상에게 0.66초마다 최대 1번 명중 가능",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 25,
+              "section": "냉기 주입",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[25] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/3111/text",
+                "/lines/3112/text",
+                "/lines/3123/text",
+                "/lines/3124/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "스킬은 스킬 창에서 관리할 수 있습니다.",
+              "classes": [
+                "default",
+                "fst-italic"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 26,
+              "section": "냉기 주입",
+              "raw_path": "raw/poe2db_hover/c7a14199353ca505fb7cb6e6e33ad8bc0bfdb5768f88fe22ab9cc1a7355bc273.html",
+              "raw_locator": "GemPopup[0]/block[26] class=default fst-italic",
+              "normalized_pointers": [
+                "/lines/3125/text"
+              ],
+              "classification_status": "classified"
+            }
+          ],
+          "verification": "raw_sha256_matches_normalized_and_manifest",
+          "numeric_status": "text_available_numeric_extraction_unsupported",
+          "field_status": {
+            "effects_conditions": "text_available",
+            "properties": "text_available",
+            "requirements": "text_available",
+            "quality_general": "text_available",
+            "quality_gemling": "text_available",
+            "tags": "text_available",
+            "other": "text_available",
+            "application_restrictions": "absent_in_snapshot_popup",
+            "cost_multiplier": "absent_in_snapshot_popup",
+            "level_conditions": "absent_in_snapshot_popup",
+            "unclassified": "absent_in_snapshot_popup",
+            "instructions": "text_available"
+          },
+          "snapshot_target": "0.5.5",
+          "snapshot_generated_at": "2026-09-08T09:48:41.972490+00:00"
+        },
+        {
+          "variant_id": "c079fd6cca86ce7b3400271db6070400f91a88e273492090ce97ac7b9b20eaf0:0",
+          "position": 0,
+          "source_url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1",
+          "source_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+          "source_sha256": "227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1",
+          "locale": "ko",
+          "property_availability": {
+            "피해": "text_available_numeric_extraction_unsupported",
+            "비용": "text_available_numeric_extraction_unsupported",
+            "비용 배율": "absent_in_snapshot_numeric_text",
+            "점유": "absent_in_snapshot_numeric_text",
+            "요구 레벨": "text_available_numeric_extraction_unsupported",
+            "속성 요구": "text_available_numeric_extraction_unsupported",
+            "속도": "text_available_numeric_extraction_unsupported",
+            "쿨다운": "absent_in_snapshot_numeric_text",
+            "지속시간": "text_available_numeric_extraction_unsupported"
+          },
+          "english_names": [
+            "Spark"
+          ],
+          "fields": {
+            "effects_conditions": [
+              {
+                "text": "적에게 명중하거나 만료될 때까지 천방지축으로 움직이는 전기불꽃 분사 투사체를 날립니다. 냉기 주입을 소모하여 전기불꽃 여러 개를 나선형으로 발사할 수 있습니다. 가능하면 냉기 주입을 소모해서 원형으로 여러 개의 전기불꽃을 발사합니다.",
+                "classes": [
+                  "secDescrText"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 9,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[9] class=secDescrText",
+                "normalized_pointers": [
+                  "/lines/2927/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "(1—11)~(10—216) 번개 피해",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 11,
+                "section": "전기불꽃",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[11] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/2929/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "투사체 (4—9)개 발사",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 12,
+                "section": "전기불꽃",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[12] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/2930/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "투사체 지속시간 2초",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 13,
+                "section": "전기불꽃",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[13] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/2931/text",
+                  "/lines/2941/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "동시에 발사된 투사체가 동일한 대상에게 0.66초마다 최대 1번 명중 가능",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 14,
+                "section": "전기불꽃",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[14] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/2932/text",
+                  "/lines/2933/text",
+                  "/lines/2943/text",
+                  "/lines/2944/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "(7—207)~(11—310) 냉기 피해",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 18,
+                "section": "냉기 주입",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[18] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/2938/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "(1—13)~(10—245) 번개 피해",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 19,
+                "section": "냉기 주입",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[19] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/2939/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "원형으로 투사체 (12—16)개 발사",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 20,
+                "section": "냉기 주입",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[20] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/2940/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "투사체 지속시간 2초",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 21,
+                "section": "냉기 주입",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[21] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/2931/text",
+                  "/lines/2941/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "시전 시간 +0.5초",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 22,
+                "section": "냉기 주입",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[22] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/2942/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "동시에 발사된 투사체가 동일한 대상에게 0.66초마다 최대 1번 명중 가능",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 23,
+                "section": "냉기 주입",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[23] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/2932/text",
+                  "/lines/2933/text",
+                  "/lines/2943/text",
+                  "/lines/2944/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "properties": [
+              {
+                "text": "레벨: (1—20)",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 3,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[3] class=property",
+                "normalized_pointers": [
+                  "/lines/2921/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "소모: 마나 (5—56)",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 4,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[4] class=property",
+                "normalized_pointers": [
+                  "/lines/2922/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "시전 속도: 0.70 초",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 5,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[5] class=property",
+                "normalized_pointers": [
+                  "/lines/2923/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "치명타 명중 확률: 9.00%",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 6,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[6] class=property",
+                "normalized_pointers": [
+                  "/lines/2924/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "투사체 속도: 10 metres per Second",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 7,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[7] class=property",
+                "normalized_pointers": [
+                  "/lines/2925/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "치명타 명중 확률: 11.00%",
+                "classes": [
+                  "hybridProperty"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 17,
+                "section": "냉기 주입",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[17] class=hybridProperty",
+                "normalized_pointers": [
+                  "/lines/2937/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "requirements": [
+              {
+                "text": "요구 사항: 레벨 (1—90), (4—157) 지능",
+                "classes": [
+                  "requirements"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 8,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[8] class=requirements",
+                "normalized_pointers": [
+                  "/lines/2926/text"
+                ],
+                "requirement_types": [
+                  "level",
+                  "attribute"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "quality_general": [
+              {
+                "text": "투사체 속도 (0—30)% 증가",
+                "classes": [
+                  "qualityMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 15,
+                "section": "전기불꽃",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[15] class=qualityMod",
+                "normalized_pointers": [
+                  "/lines/2935/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "quality_gemling": [],
+            "tags": [
+              {
+                "text": "주문",
+                "classes": [
+                  "itemName",
+                  "typeLine"
+                ],
+                "has_gem_tags": true,
+                "popup": 0,
+                "block_index": 1,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[1] class=itemName typeLine",
+                "normalized_pointers": [
+                  "/lines/2919/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "투사체, 발동, 번개, 냉기, 지속시간, 반복 가능",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": true,
+                "popup": 0,
+                "block_index": 2,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[2] class=property",
+                "normalized_pointers": [
+                  "/lines/2920/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "other": [
+              {
+                "text": "전기불꽃",
+                "classes": [
+                  "itemName"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 0,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[0] class=itemName",
+                "normalized_pointers": [
+                  "/lines/2918/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "전기불꽃",
+                "classes": [
+                  "TextGem",
+                  "TitleBar"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 10,
+                "section": "전기불꽃",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[10] class=TextGem TitleBar",
+                "normalized_pointers": [
+                  "/lines/2928/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "냉기 주입",
+                "classes": [
+                  "TextGem",
+                  "TitleBar"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 16,
+                "section": "냉기 주입",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[16] class=TextGem TitleBar",
+                "normalized_pointers": [
+                  "/lines/2936/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "application_restrictions": [],
+            "cost_multiplier": [],
+            "level_conditions": [],
+            "unclassified": [],
+            "instructions": [
+              {
+                "text": "스킬은 스킬 창에서 관리할 수 있습니다.",
+                "classes": [
+                  "default",
+                  "fst-italic"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 24,
+                "section": "냉기 주입",
+                "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+                "raw_locator": "GemPopup[0]/block[24] class=default fst-italic",
+                "normalized_pointers": [
+                  "/lines/2945/text"
+                ],
+                "classification_status": "classified"
+              }
+            ]
+          },
+          "all_blocks": [
+            {
+              "text": "전기불꽃",
+              "classes": [
+                "itemName"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 0,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[0] class=itemName",
+              "normalized_pointers": [
+                "/lines/2918/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "주문",
+              "classes": [
+                "itemName",
+                "typeLine"
+              ],
+              "has_gem_tags": true,
+              "popup": 0,
+              "block_index": 1,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[1] class=itemName typeLine",
+              "normalized_pointers": [
+                "/lines/2919/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "투사체, 발동, 번개, 냉기, 지속시간, 반복 가능",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": true,
+              "popup": 0,
+              "block_index": 2,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[2] class=property",
+              "normalized_pointers": [
+                "/lines/2920/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "레벨: (1—20)",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 3,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[3] class=property",
+              "normalized_pointers": [
+                "/lines/2921/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "소모: 마나 (5—56)",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 4,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[4] class=property",
+              "normalized_pointers": [
+                "/lines/2922/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "시전 속도: 0.70 초",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 5,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[5] class=property",
+              "normalized_pointers": [
+                "/lines/2923/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "치명타 명중 확률: 9.00%",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 6,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[6] class=property",
+              "normalized_pointers": [
+                "/lines/2924/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "투사체 속도: 10 metres per Second",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 7,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[7] class=property",
+              "normalized_pointers": [
+                "/lines/2925/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "요구 사항: 레벨 (1—90), (4—157) 지능",
+              "classes": [
+                "requirements"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 8,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[8] class=requirements",
+              "normalized_pointers": [
+                "/lines/2926/text"
+              ],
+              "requirement_types": [
+                "level",
+                "attribute"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "적에게 명중하거나 만료될 때까지 천방지축으로 움직이는 전기불꽃 분사 투사체를 날립니다. 냉기 주입을 소모하여 전기불꽃 여러 개를 나선형으로 발사할 수 있습니다. 가능하면 냉기 주입을 소모해서 원형으로 여러 개의 전기불꽃을 발사합니다.",
+              "classes": [
+                "secDescrText"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 9,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[9] class=secDescrText",
+              "normalized_pointers": [
+                "/lines/2927/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "전기불꽃",
+              "classes": [
+                "TextGem",
+                "TitleBar"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 10,
+              "section": "전기불꽃",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[10] class=TextGem TitleBar",
+              "normalized_pointers": [
+                "/lines/2928/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "(1—11)~(10—216) 번개 피해",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 11,
+              "section": "전기불꽃",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[11] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/2929/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "투사체 (4—9)개 발사",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 12,
+              "section": "전기불꽃",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[12] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/2930/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "투사체 지속시간 2초",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 13,
+              "section": "전기불꽃",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[13] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/2931/text",
+                "/lines/2941/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "동시에 발사된 투사체가 동일한 대상에게 0.66초마다 최대 1번 명중 가능",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 14,
+              "section": "전기불꽃",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[14] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/2932/text",
+                "/lines/2933/text",
+                "/lines/2943/text",
+                "/lines/2944/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "투사체 속도 (0—30)% 증가",
+              "classes": [
+                "qualityMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 15,
+              "section": "전기불꽃",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[15] class=qualityMod",
+              "normalized_pointers": [
+                "/lines/2935/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "냉기 주입",
+              "classes": [
+                "TextGem",
+                "TitleBar"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 16,
+              "section": "냉기 주입",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[16] class=TextGem TitleBar",
+              "normalized_pointers": [
+                "/lines/2936/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "치명타 명중 확률: 11.00%",
+              "classes": [
+                "hybridProperty"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 17,
+              "section": "냉기 주입",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[17] class=hybridProperty",
+              "normalized_pointers": [
+                "/lines/2937/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "(7—207)~(11—310) 냉기 피해",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 18,
+              "section": "냉기 주입",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[18] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/2938/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "(1—13)~(10—245) 번개 피해",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 19,
+              "section": "냉기 주입",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[19] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/2939/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "원형으로 투사체 (12—16)개 발사",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 20,
+              "section": "냉기 주입",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[20] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/2940/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "투사체 지속시간 2초",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 21,
+              "section": "냉기 주입",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[21] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/2931/text",
+                "/lines/2941/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "시전 시간 +0.5초",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 22,
+              "section": "냉기 주입",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[22] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/2942/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "동시에 발사된 투사체가 동일한 대상에게 0.66초마다 최대 1번 명중 가능",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 23,
+              "section": "냉기 주입",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[23] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/2932/text",
+                "/lines/2933/text",
+                "/lines/2943/text",
+                "/lines/2944/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "스킬은 스킬 창에서 관리할 수 있습니다.",
+              "classes": [
+                "default",
+                "fst-italic"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 24,
+              "section": "냉기 주입",
+              "raw_path": "raw/poe2db_hover/227e9e1300aaddc284ff3163597bcb5689bd261dd86b6f307a956a076236d2f1.html",
+              "raw_locator": "GemPopup[0]/block[24] class=default fst-italic",
+              "normalized_pointers": [
+                "/lines/2945/text"
+              ],
+              "classification_status": "classified"
+            }
+          ],
+          "verification": "raw_sha256_matches_normalized_and_manifest",
+          "numeric_status": "text_available_numeric_extraction_unsupported",
+          "field_status": {
+            "effects_conditions": "text_available",
+            "properties": "text_available",
+            "requirements": "text_available",
+            "quality_general": "text_available",
+            "quality_gemling": "absent_in_snapshot_popup",
+            "tags": "text_available",
+            "other": "text_available",
+            "application_restrictions": "absent_in_snapshot_popup",
+            "cost_multiplier": "absent_in_snapshot_popup",
+            "level_conditions": "absent_in_snapshot_popup",
+            "unclassified": "absent_in_snapshot_popup",
+            "instructions": "text_available"
+          },
+          "snapshot_target": "0.5.5",
+          "snapshot_generated_at": "2026-09-08T09:48:41.972490+00:00"
+        }
+      ]
+    }
+  ]
+}

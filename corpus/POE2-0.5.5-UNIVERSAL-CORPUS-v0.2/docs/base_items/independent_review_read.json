@@ -1,0 +1,945 @@
+{
+  "review": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\REVIEW.md",
+  "result": {
+    "product_failures": [],
+    "initial_audit_exit": 1,
+    "initial_audit_checker_issue": "81 original-manifest-relative paths were incorrectly resolved only against project root; followup compares both documented roots and original timestamp/final URL/hash/bytes",
+    "initial_errors_resolved": true,
+    "followup_exit": 0,
+    "cli_review_exit": 0,
+    "counts": {
+      "registry_links": 63,
+      "response_bytes": 104754604,
+      "base_list_card": 1747,
+      "lists": 59,
+      "related_reference_card": 33,
+      "base_expression": 1754,
+      "rows": 40416,
+      "cells": 82152,
+      "tables": 4191,
+      "popups": 1807,
+      "pages": 1703,
+      "mod_tables": 442,
+      "related_skill_or_passive": 45,
+      "granted_skills": 323,
+      "CurrencyPopup": 8,
+      "related_item": 8,
+      "RunicNormalPopup": 613,
+      "NecropolisPopup": 9,
+      "unique_detail_urls": 1703,
+      "distinct_metadata": 1762
+    },
+    "scopes": {
+      "overview": 2,
+      "existing_domain": 11,
+      "include": 36,
+      "scope_pending": 14
+    },
+    "origins": {
+      "reused": 116,
+      "new": 1646
+    },
+    "category_url_sum": 1722,
+    "categories": [
+      {
+        "category": "Items",
+        "scope": "overview",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "/kr/Unique_item",
+        "scope": "existing_domain",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "Cultivated",
+        "scope": "existing_domain",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "/kr/Gem",
+        "scope": "existing_domain",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "Skill_Gems",
+        "scope": "existing_domain",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "Support_Gems",
+        "scope": "existing_domain",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "Meta_Skill_Gem",
+        "scope": "existing_domain",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "Spirit_Gems",
+        "scope": "existing_domain",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "Lineage_Supports",
+        "scope": "existing_domain",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "Claws",
+        "scope": "include",
+        "disabled_in_source": true,
+        "cards": 13,
+        "distinct_urls": 13
+      },
+      {
+        "category": "Daggers",
+        "scope": "include",
+        "disabled_in_source": true,
+        "cards": 14,
+        "distinct_urls": 14
+      },
+      {
+        "category": "Wands",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 18,
+        "distinct_urls": 16
+      },
+      {
+        "category": "One_Hand_Swords",
+        "scope": "include",
+        "disabled_in_source": true,
+        "cards": 16,
+        "distinct_urls": 15
+      },
+      {
+        "category": "One_Hand_Axes",
+        "scope": "include",
+        "disabled_in_source": true,
+        "cards": 13,
+        "distinct_urls": 13
+      },
+      {
+        "category": "One_Hand_Maces",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 44,
+        "distinct_urls": 36
+      },
+      {
+        "category": "Sceptres",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 16,
+        "distinct_urls": 13
+      },
+      {
+        "category": "Spears",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 36,
+        "distinct_urls": 36
+      },
+      {
+        "category": "Flails",
+        "scope": "include",
+        "disabled_in_source": true,
+        "cards": 13,
+        "distinct_urls": 13
+      },
+      {
+        "category": "Bows",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 35,
+        "distinct_urls": 34
+      },
+      {
+        "category": "Staves",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 17,
+        "distinct_urls": 17
+      },
+      {
+        "category": "Two_Hand_Swords",
+        "scope": "include",
+        "disabled_in_source": true,
+        "cards": 14,
+        "distinct_urls": 14
+      },
+      {
+        "category": "Two_Hand_Axes",
+        "scope": "include",
+        "disabled_in_source": true,
+        "cards": 13,
+        "distinct_urls": 13
+      },
+      {
+        "category": "Two_Hand_Maces",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 43,
+        "distinct_urls": 40
+      },
+      {
+        "category": "Quarterstaves",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 38,
+        "distinct_urls": 36
+      },
+      {
+        "category": "Crossbows",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 35,
+        "distinct_urls": 35
+      },
+      {
+        "category": "Traps",
+        "scope": "include",
+        "disabled_in_source": true,
+        "cards": 14,
+        "distinct_urls": 13
+      },
+      {
+        "category": "Talismans",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 31,
+        "distinct_urls": 31
+      },
+      {
+        "category": "Quivers",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 11,
+        "distinct_urls": 11
+      },
+      {
+        "category": "Shields",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 134,
+        "distinct_urls": 132
+      },
+      {
+        "category": "Bucklers",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 52,
+        "distinct_urls": 50
+      },
+      {
+        "category": "Foci",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 51,
+        "distinct_urls": 51
+      },
+      {
+        "category": "Gloves",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 184,
+        "distinct_urls": 184
+      },
+      {
+        "category": "Boots",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 175,
+        "distinct_urls": 175
+      },
+      {
+        "category": "Body_Armours",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 334,
+        "distinct_urls": 315
+      },
+      {
+        "category": "Helmets",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 240,
+        "distinct_urls": 236
+      },
+      {
+        "category": "Amulets",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 25,
+        "distinct_urls": 23
+      },
+      {
+        "category": "Rings",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 29,
+        "distinct_urls": 27
+      },
+      {
+        "category": "Belts",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 20,
+        "distinct_urls": 17
+      },
+      {
+        "category": "/kr/Flasks",
+        "scope": "overview",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "Life_Flasks",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 9,
+        "distinct_urls": 9
+      },
+      {
+        "category": "Mana_Flasks",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 9,
+        "distinct_urls": 9
+      },
+      {
+        "category": "Charms",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 39,
+        "distinct_urls": 36
+      },
+      {
+        "category": "Stackable_Currency",
+        "scope": "scope_pending",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "Augment",
+        "scope": "existing_domain",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "Omen",
+        "scope": "scope_pending",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "Incubators",
+        "scope": "scope_pending",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "Liquid_Emotions",
+        "scope": "existing_domain",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "/kr/Essence",
+        "scope": "existing_domain",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "/kr/Splinter",
+        "scope": "scope_pending",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "/kr/Catalysts",
+        "scope": "scope_pending",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "Waystones",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 20,
+        "distinct_urls": 20
+      },
+      {
+        "category": "Map_Fragments",
+        "scope": "scope_pending",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "Misc_Map_Items",
+        "scope": "scope_pending",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "Inscribed_Ultimatum",
+        "scope": "scope_pending",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "Tablet",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 8,
+        "distinct_urls": 8
+      },
+      {
+        "category": "Trial_Coins",
+        "scope": "scope_pending",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "Pinnacle_Keys",
+        "scope": "scope_pending",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "Jewels",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 10,
+        "distinct_urls": 10
+      },
+      {
+        "category": "Vault_Keys",
+        "scope": "scope_pending",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "Relics",
+        "scope": "include",
+        "disabled_in_source": false,
+        "cards": 7,
+        "distinct_urls": 7
+      },
+      {
+        "category": "/kr/Hideout",
+        "scope": "scope_pending",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "Hideout_Doodads",
+        "scope": "scope_pending",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      },
+      {
+        "category": "/kr/Strongbox",
+        "scope": "scope_pending",
+        "disabled_in_source": false,
+        "cards": 0,
+        "distinct_urls": 0
+      }
+    ],
+    "scoped_before_after_files": 3576,
+    "scoped_changed": [],
+    "protected_baseline_files": 58,
+    "protected_changed": [],
+    "limitations": [
+      "No whole-project inventory audit",
+      "No network or regeneration",
+      "Structure checked exhaustively; game semantics checked only representative cases",
+      "Markdown carries effect text but detailed block raw HTML/coordinates and grants links require JSON",
+      "Missing snapshot raises FileNotFoundError exit 1; no fallback"
+    ]
+  },
+  "manifest_checks": [
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\absent_snapshot.json",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\absent_snapshot.stderr",
+      "bytes": 2008,
+      "sha256": "6ec18f100af820fe00c6cf0d8b9b6621a95721f7121e75a58f841076881257a3",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\audit.py",
+      "bytes": 12067,
+      "sha256": "506c934eb03ed997ece01a4b9c65336b0a6d35996683406e8f3bcd5a11272a90",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\category.json",
+      "bytes": 41514,
+      "sha256": "853c62d9fdbf1b3938b684968959b9bcf09ea1f2ebdeced525b40409114809cc",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\category.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\category_text.md",
+      "bytes": 6649,
+      "sha256": "265379eeadebae1d1785c788f97a386dffa3b7802e3eaad921856e6f817a2ebc",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\category_text.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\charm.json",
+      "bytes": 82384,
+      "sha256": "e99aafd6d8d572a1513dae3ad45914e47902c8317507ca573115c144d64ec9fd",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\charm.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\charm_text.md",
+      "bytes": 9794,
+      "sha256": "67ec07192ce6ebc639b4a9198f3b5fe465a4b8d82b5bd43ca94fd83ea632f666",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\charm_text.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\cli_results.json",
+      "bytes": 4589,
+      "sha256": "6536db4086f7d449a43e501e96c88af2d3a2cbc021a8a06d5958b5bfaf1f71cb",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\cli_review.py",
+      "bytes": 5063,
+      "sha256": "f41ef5041e9e2ad2d3264f26c56db5fb24c3dcf52548be77dd42ce120aed1f7b",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\commands.json",
+      "bytes": 19300,
+      "sha256": "129e2731aa317a6939563f6371aa15fd29cfc9eacb801a1f5020ea7910b4590b",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\end_hashes.json",
+      "bytes": 481112,
+      "sha256": "99ecdbc336d94f386b099b1178977611e6b6abc7583921bf7f50a5afeb1c2d67",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\excluded.json",
+      "bytes": 1008,
+      "sha256": "9071a2c1c8d6c92e047064628643264efd648b6b17e74876cb3f4b8db181f348",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\excluded.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\excluded_text.md",
+      "bytes": 1059,
+      "sha256": "a5da5ce9768d0a47ede9e084be5814c6fbde637a3682cab17f1ba7eb33a98fe0",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\excluded_text.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\final_results.json",
+      "bytes": 11679,
+      "sha256": "ed2fbc63cd94dc919ada13604b91298d0bbe81d75ca4bfd53a04ff75688deb04",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\finalize.py",
+      "bytes": 3030,
+      "sha256": "c1f935a256dc5c9a2bea51e90c1a9eb6a2f13a755295c2c6cdb84a27acefef56",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\flask.json",
+      "bytes": 47881,
+      "sha256": "360a9cb33544a8c6448c8e305bfd48c0cb854c2d97abcfd200141c082b90e7d6",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\flask.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\flask_text.md",
+      "bytes": 7060,
+      "sha256": "7db3edaf00099368afed6606738e018aa10431ed244e387836f74fbbcffd7ddb",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\flask_text.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\followup.py",
+      "bytes": 4975,
+      "sha256": "5db65e597af6a60a4a69e3aa20ef8c493be8c59566702cc9d3899529e49085d3",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\followup_results.json",
+      "bytes": 36374,
+      "sha256": "23793ea64b212dd1e835b7be0b39f8590908098fe3dd5d2c966dbcd1fb742c04",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\invalid.json",
+      "bytes": 1014,
+      "sha256": "5aa06fb7c6d4e76727ae7f0303ca4d7520f689095c1844f2fcad0170b9b10508",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\invalid.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\invalid_text.md",
+      "bytes": 1039,
+      "sha256": "af34bc6df4091dec79076737bce2422e57d5f6d3d36e4d46794108be49c47348",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\invalid_text.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\metadata.json",
+      "bytes": 44387,
+      "sha256": "ae4dc822a03c927a9563cf8d399d380b5548a4da4c891a494d3eaf50c97908cc",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\metadata.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\metadata_text.md",
+      "bytes": 6769,
+      "sha256": "168d7fe770c10bccd6111aafec503a0626ab0b27a2f0c49bfdf4540bfde22415",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\metadata_text.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\missing.json",
+      "bytes": 996,
+      "sha256": "95f28cd10ad5420a7519f8a03465969dbe21e8e465694fa0139751f3ee9da3ae",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\missing.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\missing_text.md",
+      "bytes": 1039,
+      "sha256": "cc4dfdc84f7a3196df87416e6faba617784018134e95666e5b329f167bc2dc30",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\missing_text.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\ref.json",
+      "bytes": 61457,
+      "sha256": "a12111e242edf600a7bd85d0722545d9e12a6f0462d071afbdecff8a01e47f6f",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\ref.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\ref_text.md",
+      "bytes": 7752,
+      "sha256": "374c4e098473bacdb7c957dd3372dd3923745c2ae1732649c926f26994887024",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\ref_text.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\regression_baseline.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\regression_baseline.txt",
+      "bytes": 209,
+      "sha256": "e6e2279931924a477b1678898a565b23cb0680ac54fa29a355451e1a405651f5",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\regression_mace.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\regression_mace.txt",
+      "bytes": 57631,
+      "sha256": "f07432f10658efa2e7731781c0c3aa76ed79b6f02b5a827da31575154e80025d",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\regression_modifier.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\regression_modifier.txt",
+      "bytes": 5994,
+      "sha256": "96eb3574130d7b271c8cdc6d08ad227aed909c3f38fc16e103b727f623d29591",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\representatives.json",
+      "bytes": 1414010,
+      "sha256": "ef99c9921f11c03f0f39a1f50744445791f51548d625ce3c8c56e2bbfc4aaf2c",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\REVIEW.md",
+      "bytes": 8751,
+      "sha256": "ddaeb4891028b267261330b894bf9324c04308e014a79aa0a58e7ad66c4bd58a",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\row.json",
+      "bytes": 44314,
+      "sha256": "9701cab8ef3bc8bb8fca2a3d99e859859b11fe7a5618f6aeca734a9fd0733d78",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\row.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\row_text.md",
+      "bytes": 6719,
+      "sha256": "6a134c3687e0ebd2ea14f366727774f509b3aaf1b58153fbf662f7f41b1a856c",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\row_text.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\runic.json",
+      "bytes": 257167,
+      "sha256": "27ab87ebaa7501ea408d04e50c2d1fa9553e8bf81ad8d7c83a2205f05c19fb5c",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\runic.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\runic_text.md",
+      "bytes": 26561,
+      "sha256": "2f2b95338b2978f309f9cb893e23632bc674fcd82684b45ffbad975296b5a77f",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\runic_text.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\semantic_evidence.json",
+      "bytes": 34323,
+      "sha256": "f7ca006359d155e8c7b2c31124e2337b5c9b60df305fee0f90ec97d6920e33f2",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\snapshot.json",
+      "bytes": 44321,
+      "sha256": "2149e0a6e8ab539c6e83b391de8bf25ce94bfecb7a565629079193d9a8b4f328",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\snapshot.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\snapshot_text.md",
+      "bytes": 6721,
+      "sha256": "47a54db9a96f9ac685a43896fcf39921a5d033e7c74941aec8307ec836de6f28",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\snapshot_text.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\start_hashes.json",
+      "bytes": 481112,
+      "sha256": "99ecdbc336d94f386b099b1178977611e6b6abc7583921bf7f50a5afeb1c2d67",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\structural_results.json",
+      "bytes": 354359,
+      "sha256": "4d89a6132ec75aa50a4655c6bd7f6ac753342478e702792a3da20c56c55f392d",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\wand_en.json",
+      "bytes": 44280,
+      "sha256": "985b66edebc273798e25f6ee65eae8802ddf025cc5cffd2b3cf60e63da543dd9",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\wand_en.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\wand_en_text.md",
+      "bytes": 6699,
+      "sha256": "e3a79a3b18e36d11224eb290fe3e5458be163dfe82f42dae41790e2799dbf812",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\wand_en_text.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\wand_ko.json",
+      "bytes": 44298,
+      "sha256": "b2b5376b0b580d7b6b83be8d36911545c8aaa24c412365bff85078762dd808bf",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\wand_ko.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\wand_ko_text.md",
+      "bytes": 6708,
+      "sha256": "379e208834e90fa2f85f06e00c19640a94022d3403795115649b3836afeecfe7",
+      "matches": true
+    },
+    {
+      "path": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\independent_reviews\\base_items_20260919_b1043388\\wand_ko_text.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    }
+  ],
+  "notice": "기존 독립 증거 직접 열람·manifest 대조. 검증기 재실행·증거 재복제 없음."
+}

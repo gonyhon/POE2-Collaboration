@@ -1,0 +1,373 @@
+{
+  "query": "몬스터의 효율 (10—15)% 증가",
+  "status": "AUDITED_PARTIAL",
+  "search_status": "linked",
+  "notice_ko": "저장 한국어 페이지 조회 · AUDITED_PARTIAL · version_unconfirmed. 효과/버전 동일성·레벨 의미·인게임 적용 미확정. 가중치는 제작 확률이 아닙니다. 영어 미수집, 문장별 stat 대응 미확정.",
+  "version_status": "version_unconfirmed",
+  "english_status": "not_collected",
+  "counts": {
+    "source_rows": 24428,
+    "pages": 78,
+    "categories": 42,
+    "distinct_explicit_ids": 1239
+  },
+  "filters": {
+    "page": null,
+    "category": null,
+    "policy": "같은 출처 행에서 AND. 필터 밖 진단 제외. 범위 식별 불가 진단은 별도 보존. limit은 표시만 제한."
+  },
+  "matched_before_filters": 8,
+  "matched_in_scope": 8,
+  "total": 8,
+  "returned": 1,
+  "omitted": 7,
+  "results": [
+    {
+      "source_row_id": "7e2abe1f7aec4b2a:view:0:/normal/0",
+      "page_id": "7e2abe1f7aec4b2a:view:0",
+      "category": "normal",
+      "ordinal": 0,
+      "source": {
+        "source_id": "7e2abe1f7aec4b2a",
+        "local_path": "collections/poe2db_modifier_pages/html/7e2abe1f7aec4b2a.html",
+        "view_index": 0,
+        "json_pointer": "/normal/0",
+        "character_start": 34955,
+        "character_end": 74216
+      },
+      "raw_value": {
+        "Name": "도전자의",
+        "Level": "1",
+        "ModGenerationTypeID": "1",
+        "ModFamilyList": [
+          "MapMonsterEffectiveness"
+        ],
+        "DropChance": 1,
+        "str": "몬스터의 <a data-keyword=\"MonsterEffectiveness\" href=\"Monster_Effectiveness\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c8f6ebd7e38cc50365fc33ecfe87ec6f9c5c96adc59000f5ed8e675abb1eeb9d\">효율</a> <span class='mod-value'>(10<span class=\"ndash\">—</span>15)</span>% 증가",
+        "fossil_no": [],
+        "adds_no": [],
+        "spawn_no": [
+          "default"
+        ],
+        "mod_no": [],
+        "mod_fossil_item": [],
+        "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/b47250f43cb58b844de953be5539d6fcdab61669901ef8a02514bf1e131dda5d"
+      },
+      "identification": {
+        "evidence": [],
+        "mod_id": null,
+        "status": "field_absent",
+        "name_role": "display_name",
+        "name_raw": "도전자의",
+        "name_links": []
+      },
+      "source_record": {
+        "request_url": "https://poe2db.tw/kr/Abyss_Tablet",
+        "candidate_status": "success",
+        "version_status": "version_unconfirmed",
+        "acquisition": "new",
+        "collected_at": "2026-09-14T12:19:40.333079+00:00",
+        "http_status": 200,
+        "final_url": "https://poe2db.tw/kr/Abyss_Tablet",
+        "content_type": "text/html; charset=utf-8",
+        "path": "html/7e2abe1f7aec4b2a.html",
+        "sha256": "732d0589e2998850b0f53833cee8191fb952cd1a9d189287690ed16f23861f91",
+        "bytes": 100054,
+        "http_success": true,
+        "data_status": "embedded_data_validated",
+        "title": "심연 서판 - PoE2DB, Path of Exile Wiki kr",
+        "modsview_calls": 1,
+        "source_id": "7e2abe1f7aec4b2a",
+        "local_path": "collections/poe2db_modifier_pages/html/7e2abe1f7aec4b2a.html",
+        "manifest_pointer": "/records/0"
+      },
+      "page_context": {
+        "page_id": "7e2abe1f7aec4b2a:view:0",
+        "source_id": "7e2abe1f7aec4b2a",
+        "url": "https://poe2db.tw/kr/Abyss_Tablet",
+        "view_index": 0,
+        "language": "kr",
+        "character_start": 34955,
+        "character_end": 74216,
+        "object_key_order": [
+          "baseitem",
+          "ids",
+          "config",
+          "gen",
+          "opt",
+          "normal",
+          "corrupted",
+          "desecrated",
+          "breach_otherworldly",
+          "breach_minion",
+          "breach_caster",
+          "corruption_upgrade",
+          "master",
+          "essence",
+          "delve",
+          "incursion",
+          "elder",
+          "shaper",
+          "crusader",
+          "redeemer",
+          "hunter",
+          "warlord",
+          "veiled",
+          "scourgeup",
+          "scourgedown",
+          "bestiary",
+          "haunted",
+          "sentinel",
+          "synthesis",
+          "synthesis_corrupted",
+          "infamous",
+          "searing",
+          "eater",
+          "enchant",
+          "warbands",
+          "graft_corrupted",
+          "perfect_essence",
+          "liquid",
+          "chronomancy",
+          "marksman",
+          "decay",
+          "soul",
+          "destruction",
+          "berserking",
+          "rotmother",
+          "socketable",
+          "bonded"
+        ],
+        "context": {
+          "baseitem": {
+            "ItemType": "Metadata/Items/TowerAugment/AbyssAugment",
+            "Code": "Abyss Tablet",
+            "ModDomainsID": "34",
+            "ItemVisualIdentityID": "16514",
+            "ItemClassesID": "107",
+            "cn": "TowerAugmentation",
+            "IconPath": "",
+            "link_name": "<a class=\"whiteitem TowerAugmentation\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/505403e9c5ba2c10be82d9775e999b423c8445e4efdcbc1c55bebad6060f79f8\" href=\"Abyss_Tablet\">심연 서판</a><span data-tabname=\"심연 서판 Modifiers\"></span>",
+            "attr": [],
+            "tags": null
+          },
+          "ids": [
+            1091,
+            1129,
+            1129
+          ],
+          "config": {
+            "normal": {
+              "icon": "",
+              "title": "기본"
+            },
+            "rotmother": {
+              "icon": "",
+              "title": "Rotmother's Ducat"
+            },
+            "breach_otherworldly": {
+              "title": "<span class=\"KeywordPopups\" data-bs-toggle=\"tooltip\" title=\"&lt;a class=&quot;item_currency StackableCurrency&quot; data-hover=&quot;https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ba1cb28e43d067d6c4fa299031b98fd286e8b5c6fb327077d6f060ee8be99b5b&quot; href=&quot;Altered_Collarbone&quot;&gt;&lt;img loading=&quot;lazy&quot; src=&quot;https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachDesecration.webp&quot; alt=&quot;BreachDesecration&quot; height=&quot;16&quot; /&gt;뒤바뀐 빗장뼈&lt;/a&gt; / &lt;span class=&quot;MinimapIcons&quot;&gt;&lt;img loading=&quot;lazy&quot; src=&quot;https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp&quot; alt=&quot;GenesisTree&quot; height=&quot;24&quot; /&gt;기원의 나무&lt;/span&gt;\">Otherworldly</span>"
+            },
+            "breach_minion": {
+              "title": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp\" alt=\"GenesisTree\" height=\"24\" />기원의 나무</span> 소환수"
+            },
+            "breach_caster": {
+              "title": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp\" alt=\"GenesisTree\" height=\"24\" />기원의 나무</span> 시전"
+            },
+            "misc": {
+              "title": "Misc"
+            },
+            "chronomancy": {
+              "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneTime.webp\" alt=\"GameWarpRuneTime\" width=\"32\" />",
+              "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/414cebd593e40aeb5ba920c895bafe12584a54781a97b8654aad0efb65d0ff7d\" href=\"Uhtreds_Sidereus\">우트레드의 성좌</a>"
+            },
+            "marksman": {
+              "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneDex.webp\" alt=\"GameWarpRuneDex\" width=\"32\" />",
+              "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/11e5a1ad94a11c918e318abcaddda3e90b4410b2fd6b16bd552d0f5edf922ef8\" href=\"Kolrs_Hunt\">콜르의 사냥</a>"
+            },
+            "decay": {
+              "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneChaos.webp\" alt=\"GameWarpRuneChaos\" width=\"32\" />",
+              "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/4d44113bdf128b92b6be33fff1680e55ce2f672e9548577a2a5adb09320d5376\" href=\"Katlas_Gloom\">카틀라의 순흑</a>"
+            },
+            "soul": {
+              "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneCold.webp\" alt=\"GameWarpRuneCold\" width=\"32\" />",
+              "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2f40390897ab97fad07e6ed313a02bb524f4349512029cb56faa1098c4ff7fd9\" href=\"Medveds_Tending\">메드베드의 보살핌</a>"
+            },
+            "destruction": {
+              "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneFire.webp\" alt=\"GameWarpRuneFire\" width=\"32\" />",
+              "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/3dbb1b0eb2a539be4fa82e926a950eae778f9239dcf94a8482fa7629c53287c7\" href=\"Thruds_Might\">스루드의 완력</a>"
+            },
+            "berserking": {
+              "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRunePhysical.webp\" alt=\"GameWarpRunePhysical\" width=\"32\" />",
+              "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ae95d9979b889eecefe9a9ec41d6f61cb851be8b4c1aa71053c6d572fd490e59\" href=\"Voranas_Carnage\">보라나의 학살</a>"
+            },
+            "liquid": {
+              "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DilutedDistilledIre.webp\" alt=\"DilutedDistilledIre\" width=\"32\" />",
+              "title": "<a class=\"KeywordPopups\" data-keyword=\"DistilledEmotion\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/5a56b352c6b3bc4c0c5d4d282644482c64644e943d3f090fb436e4e8645dd9c8\" href=\"Liquid_Emotions\">액체 감정</a>"
+            },
+            "shaper": {
+              "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/shaper-symbol.webp\" alt=\"shapersymbol\" width=\"32\" />",
+              "title": "The Shaper"
+            },
+            "elder": {
+              "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/elder-symbol.webp\" alt=\"eldersymbol\" width=\"32\" />",
+              "title": "The Elder"
+            },
+            "crusader": {
+              "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/crusader-symbol.webp\" alt=\"crusadersymbol\" width=\"32\" />",
+              "title": "십자군"
+            },
+            "redeemer": {
+              "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/redeemer-symbol.webp\" alt=\"redeemersymbol\" width=\"32\" />",
+              "title": "대속자"
+            },
+            "hunter": {
+              "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/hunter-symbol.webp\" alt=\"huntersymbol\" width=\"32\" />",
+              "title": "사냥꾼"
+            },
+            "warlord": {
+              "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/warlord-symbol.webp\" alt=\"warlordsymbol\" width=\"32\" />",
+              "title": "전쟁군주"
+            },
+            "delve": {
+              "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/DelveMineralVein.webp\" alt=\"DelveMineralVein\" width=\"32\" /></span>",
+              "title": "탐광"
+            },
+            "incursion": {
+              "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/IncursionCraftingBench.webp\" alt=\"IncursionCraftingBench\" width=\"32\" /></span>",
+              "title": "기습"
+            },
+            "desecrated": {
+              "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup2/desecrated-symbol.webp\" alt=\"desecratedsymbol\" width=\"32\" />",
+              "title": "<a class=\"KeywordPopups\" data-keyword=\"Abyssalify\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4e52311cca294f4c44c5cb3cba06cce63cc60b5b33c6e9eec9a9311e6f7a5450\" href=\"Desecrated_Modifiers\">훼손된 속성</a>"
+            },
+            "veiled": {
+              "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/veiled-symbol.webp\" alt=\"veiledsymbol\" width=\"32\" />",
+              "title": "장막"
+            },
+            "master": {
+              "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/CraftingUnlockObject.webp\" alt=\"CraftingUnlockObject\" width=\"32\" /></span>",
+              "title": "작업대"
+            },
+            "essence": {
+              "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp\" alt=\"Essence\" width=\"32\" /></span>",
+              "title": "에센스"
+            },
+            "perfect_essence": {
+              "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp\" alt=\"Essence\" width=\"32\" /></span>",
+              "title": "Perfect 에센스 / Alloy"
+            },
+            "bestiary": {
+              "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/BestiaryRareMonster.webp\" alt=\"BestiaryRareMonster\" width=\"32\" /></span>",
+              "title": "야수 도감"
+            },
+            "warbands": {
+              "title": "군벌"
+            },
+            "sentinel": {
+              "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Sentinel/ArmourRecombinator.webp\" alt=\"ArmourRecombinator\" width=\"32\" />",
+              "title": "재조합기"
+            },
+            "infamous": {
+              "title": "Infamous",
+              "icon": ""
+            },
+            "haunted": {
+              "icon": "<span >NecropolisCorpse</span>",
+              "title": "Haunted Modifiers"
+            },
+            "socketable": {
+              "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/FireRune.webp\" alt=\"FireRune\" width=\"32\" />",
+              "title": "<a class=\"ItemClasses  KeywordPopups\" href=\"Augment\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/dab7d4e3cb2ec86418a0741aad33dc409847df6e745c990862a9496d7f0ba259\">증강물</a>",
+              "class": "enchantMod"
+            },
+            "bonded": {
+              "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Shaman/ShamanRunesTalismans.webp\" alt=\"ShamanRunesTalismans\" width=\"32\" />",
+              "title": "<a class=\"KeywordPopups\" data-keyword=\"ShamanOnlyMods\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2b7806469e6bb303239d2b3193b2b2d289e8ce7314646cf90a9b7bb36b5c0f5\" href=\"Bonded_Modifiers\">결속된 속성</a>",
+              "class": "bondedMod"
+            },
+            "enchant": {
+              "title": "인챈트",
+              "class": "enchantMod"
+            },
+            "corrupted": {
+              "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyVaal.webp\" alt=\"CurrencyVaal\" width=\"32\" />",
+              "title": "<a data-keyword=\"Corrupted\" href=\"Corrupted_Items\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c2f95588828f008ac49afc179f62b1c0b20a845a30dbcaa4e5e598fe0e855f38\">타락</a>",
+              "class": "enchantMod"
+            },
+            "corruption_upgrade": {
+              "title": "Orb of Sacrifice",
+              "class": "enchantMod"
+            },
+            "graft_corrupted": {
+              "title": "Unstable Implant"
+            },
+            "searing": {
+              "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/CleansingFireAltar.webp\" alt=\"CleansingFireAltar\" width=\"32\" /></span>",
+              "title": "The Searing Exarch"
+            },
+            "eater": {
+              "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/TangleAltar.webp\" alt=\"TangleAltar\" width=\"32\" /></span>",
+              "title": "The Eater of Worlds"
+            },
+            "synthesis": {
+              "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/SynthesisFragmentEntrance.webp\" alt=\"SynthesisFragmentEntrance\" width=\"32\" />",
+              "title": "결합",
+              "class": "enchantMod"
+            },
+            "synthesis_corrupted": {
+              "title": "결합 <a data-keyword=\"Corrupted\" href=\"Corrupted_Items\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c2f95588828f008ac49afc179f62b1c0b20a845a30dbcaa4e5e598fe0e855f38\">타락</a>",
+              "class": "enchantMod"
+            },
+            "scourgeup": {
+              "title": "스컬지 Beneficial",
+              "class": "scourged"
+            },
+            "scourgedown": {
+              "title": "스컬지 Detrimental",
+              "class": "scourged"
+            }
+          },
+          "gen": {
+            "1": "접두어",
+            "2": "접미어"
+          },
+          "opt": {
+            "ModDomainsID": "34",
+            "ids": [
+              1091,
+              1129,
+              1129
+            ],
+            "ItemClassesID": "107",
+            "ItemClassesCode": "TowerAugmentation",
+            "tags": null,
+            "BaseItemName": "Abyss Tablet"
+          }
+        }
+      },
+      "relationships": [],
+      "interpretation_diagnostics": [
+        {
+          "status": "field_absent",
+          "reference": "7e2abe1f7aec4b2a:view:0:/normal/0",
+          "scope": "identification"
+        }
+      ],
+      "explicit_id_groups": [],
+      "display": {
+        "name": "도전자의",
+        "effect": "몬스터의 효율 (10—15)% 증가"
+      },
+      "linkage_status": "linked",
+      "version_status": "version_unconfirmed",
+      "effect_equivalence": "unconfirmed",
+      "in_game_validation": "unverified",
+      "effect_channel": "source_category",
+      "relationship_notice_ko": "관계는 사이트 행 기재 또는 단순 링크입니다. 부여·장착·효과 동일성을 확정하지 않습니다.",
+      "interpretation_notice_ko": "저장 한국어 페이지 조회 · AUDITED_PARTIAL · version_unconfirmed. 효과/버전 동일성·레벨 의미·인게임 적용 미확정. 가중치는 제작 확률이 아닙니다. 영어 미수집, 문장별 stat 대응 미확정."
+    }
+  ],
+  "diagnostics": [],
+  "diagnostics_omitted": 0
+}

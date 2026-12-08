@@ -1,0 +1,99 @@
+[
+  {
+    "label": "tactician_python_json",
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "tactician:1",
+      "--json"
+    ],
+    "exit_code": 0,
+    "output": "research/release_1_0_followup/20261208/queries_134357/tactician_python_json.json",
+    "bytes": 6864,
+    "sha256": "5d6206732a544a93a18969e1c90effc49142aeb35f73267a64681bfbe9542e2f",
+    "body_checked": true
+  },
+  {
+    "label": "tactician_python_markdown",
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "tactician:1"
+    ],
+    "exit_code": 0,
+    "output": "research/release_1_0_followup/20261208/queries_134357/tactician_python_markdown.md",
+    "bytes": 1583,
+    "sha256": "1dec2d21e8645080d2b268c1e7e4ed3800e7e0dfc65239a7acb5c19110348ea0",
+    "body_checked": true
+  },
+  {
+    "label": "tactician_node_json",
+    "command": [
+      "C:/Program Files/nodejs/node.exe",
+      "scripts/search_release.cjs",
+      "tactician:1",
+      "--json"
+    ],
+    "exit_code": 0,
+    "output": "research/release_1_0_followup/20261208/queries_134357/tactician_node_json.json",
+    "bytes": 6715,
+    "sha256": "9cdd11aea256e6874e70c5c898efc442a7601cc9b22bc78b4fee34e8e390cc6e",
+    "body_checked": true
+  },
+  {
+    "label": "tactician_node_markdown",
+    "command": [
+      "C:/Program Files/nodejs/node.exe",
+      "scripts/search_release.cjs",
+      "tactician:1"
+    ],
+    "exit_code": 0,
+    "output": "research/release_1_0_followup/20261208/queries_134357/tactician_node_markdown.md",
+    "bytes": 1547,
+    "sha256": "9ecf82982ae364488a1ee8ae009afeeda9bc6802f51e24159a48bf203336d2c1",
+    "body_checked": true
+  },
+  {
+    "label": "glory_python_json",
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Glory",
+      "--limit",
+      "1",
+      "--json"
+    ],
+    "exit_code": 0,
+    "output": "research/release_1_0_followup/20261208/queries_134357/glory_python_json.json",
+    "bytes": 5895,
+    "sha256": "914fba7e736eb5c4a0ae21c5d5d7babb1e86a837770f3c6ae74e2866b53f2b64",
+    "body_checked": true
+  },
+  {
+    "label": "glory_python_markdown",
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Glory",
+      "--limit",
+      "1"
+    ],
+    "exit_code": 0,
+    "output": "research/release_1_0_followup/20261208/queries_134357/glory_python_markdown.md",
+    "bytes": 1241,
+    "sha256": "3ae2103c355e1d3fc4eaa9fc421a2ad55d21e48511ad2daed403865bb28e9e51",
+    "body_checked": false
+  }
+]

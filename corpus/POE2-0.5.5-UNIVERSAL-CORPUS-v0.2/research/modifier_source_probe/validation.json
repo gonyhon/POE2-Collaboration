@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "corpus_status": "AUDITED_PARTIAL",
+  "source_responses": {
+    "200": 28,
+    "403": 7
+  },
+  "source_files": 35,
+  "protected_files": 3856,
+  "protected_unchanged": true,
+  "class_candidate_pages": 78,
+  "samples": 6,
+  "item_language_pairs": 3,
+  "python": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+  "command": [
+    "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "research/modifier_source_probe/analyze.py"
+  ],
+  "exit_code": 0
+}

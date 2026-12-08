@@ -1,0 +1,103 @@
+{
+  "status": "found",
+  "query": "ko-tree:20260918:root",
+  "snapshot": "20260918",
+  "total": 1,
+  "shown": 1,
+  "omitted": 0,
+  "source": {
+    "request_url": "https://poe2db.tw/data/passive-skill-tree/4.5/data_kr.json?5",
+    "discovery_reason": "트리 HTML lang=kr 및 직접 script getUrl의 /data/${t}/${s}/${n}_${e}.json?5, poe2version=4.5, type=data로 산출",
+    "collected_at_utc": "2026-09-18T05:04:36.216262+00:00",
+    "version_status": "version_unconfirmed",
+    "snapshot": "20260918",
+    "final_url": "https://poe2db.tw/data/passive-skill-tree/4.5/data_kr.json?5",
+    "http_status": 200,
+    "content_type": "application/json",
+    "response_headers": {
+      "Date": "Fri, 18 Sep 2026 05:04:36 GMT",
+      "Content-Type": "application/json",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Server": "cloudflare",
+      "Last-Modified": "Sat, 05 Sep 2026 11:25:53 GMT",
+      "Vary": "Accept-Encoding",
+      "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Cache-Control": "max-age=31536000, public",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=m57UMYrFNZWwY3ivQx77zy7SaQWBjomCiRoHOMjr2rX5K9VIQFsoHNEu9IViC9TBzjSHlAvh%2FqRNaU9JMoSBVQiX6XT1zLqtzGi%2FLeuzb3n4BmyBmVx%2BEk9gGak%3D\"}]}",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "cf-cache-status": "DYNAMIC",
+      "ETag": "W/\"1ed2db-65abaa5dbbdba-br\"",
+      "CF-RAY": "a3cdcf93b84ed748-NRT",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "status": "http_success_content_unchecked",
+    "path": "collections/poe2db_korean_passives/20260918/responses/77fa7debd25626bdf0c1.bin",
+    "bytes": 2020059,
+    "sha256": "745fb4c358bed25ba6d3f41ceca53df6eb457af358010d68b128b5ed93696963"
+  },
+  "official_source": {
+    "commit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+    "version_status": "commit_labeled_0.5.5",
+    "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+    "git_blob_sha1": "04f67f6704c9076ddd4ae6ca67174224dfb72899",
+    "bytes": 5140821,
+    "local_path": "research/character_source_probe/sources/cb2bea1941d74198815c.bin",
+    "manifest": {
+      "request_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+      "final_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+      "collected_at": "2026-09-16T22:51:32.370314+00:00",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 5140821,
+      "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+      "path": "sources/cb2bea1941d74198815c.bin",
+      "source_kind": "official_repository",
+      "version_status": "commit_labeled_0.5.5"
+    }
+  },
+  "limitations": [
+    "식별 문자열 대응은 효과·버전 동일성이나 인게임 인증이 아님",
+    "stats는 출처 표시 문자열이며 내부 stat ID/수치 모델이 아님",
+    "공식 대체 레이어를 적용하지 않음",
+    "root·빈 효과·DNT를 사용 가능 노드나 효과 0으로 해석하지 않음"
+  ],
+  "results": [
+    {
+      "source_row_id": "ko-tree:20260918:root",
+      "pointer": "/nodes/root",
+      "source_key": "root",
+      "raw": {
+        "group": 0,
+        "orbit": 0,
+        "orbitIndex": 0,
+        "in": [],
+        "out": [
+          "50459",
+          "47175",
+          "50986",
+          "61525",
+          "54447",
+          "44683"
+        ]
+      },
+      "name": null,
+      "effects": [],
+      "stats_state": "absent",
+      "source_scope": "root",
+      "korean_name_observed": false,
+      "placeholder_observed": false,
+      "effect_attribution": "no_display_effects_extracted",
+      "official_match_status": "identifier_absent",
+      "official_candidates": [],
+      "search_evidence": [
+        {
+          "field": "source_row_id",
+          "raw": "ko-tree:20260918:root",
+          "mode": "exact_casefold"
+        }
+      ]
+    }
+  ]
+}

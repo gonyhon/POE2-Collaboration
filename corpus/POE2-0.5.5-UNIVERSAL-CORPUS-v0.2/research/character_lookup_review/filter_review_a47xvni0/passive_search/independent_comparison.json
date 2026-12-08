@@ -1,0 +1,56 @@
+[
+  {
+    "query": "bow damage",
+    "scope": null,
+    "flags": [],
+    "expected_records": 0,
+    "match": true
+  },
+  {
+    "query": "Grants 1 Passive Skill Point",
+    "scope": null,
+    "flags": [],
+    "expected_records": 4,
+    "match": true
+  },
+  {
+    "query": "Damage",
+    "scope": "override",
+    "flags": [],
+    "expected_records": 36,
+    "match": true
+  },
+  {
+    "query": "*",
+    "scope": "general",
+    "flags": [
+      "isKeystone"
+    ],
+    "expected_records": 33,
+    "match": true
+  },
+  {
+    "query": "*",
+    "scope": "general",
+    "flags": [
+      "isJewelSocket"
+    ],
+    "expected_records": 1,
+    "match": true
+  },
+  {
+    "query": "nothing_987_없는문구",
+    "scope": null,
+    "flags": [],
+    "expected_records": 0,
+    "match": true
+  },
+  {
+    "query": "*",
+    "scope": "ascendancy",
+    "class_filter": "Warrior",
+    "ascendancy": "Warrior3",
+    "expected_records": 23,
+    "match": true
+  }
+]

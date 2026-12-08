@@ -1,0 +1,311 @@
+{
+  "query": "Unleash",
+  "supported_by_snapshot": {
+    "query": "Unleash",
+    "direction": "reverse",
+    "status": "AUDITED_PARTIAL",
+    "version": "version_unconfirmed",
+    "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+    "limitations_ko": [
+      "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다.",
+      "0.5 baseline과 별도 자료입니다. 추천 보조젬 목록은 포함하지 않습니다.",
+      "전체 수집·Corpus 연결·변형 연결이 불완전하면 그 상태가 우선입니다. 목록에서 관측되지 않음은 장착 불가가 아닙니다."
+    ],
+    "collection_coverage": {
+      "candidate_count": 407,
+      "recorded_pages": 407,
+      "collected_at_range": [
+        "2026-09-08T21:57:30.433091+00:00",
+        "2026-09-08T22:11:17.885531+00:00"
+      ],
+      "manifest_path": "collections/poe2db_supported_by/manifest.json",
+      "unresolved_pages": [],
+      "corpus_link_status": "unconfirmed",
+      "equip_verification": "unconfirmed",
+      "effect_verification": "unconfirmed"
+    },
+    "filters": {
+      "skill_id": null,
+      "support": null
+    },
+    "pages": [
+      {
+        "page_url": "https://poe2db.tw/us/Unleash",
+        "page_status": "success",
+        "response": {
+          "requested_url": "https://poe2db.tw/us/Unleash",
+          "collected_at": "2026-09-08T22:10:03.966256+00:00",
+          "version": "version_unconfirmed",
+          "response_status": 200,
+          "final_url": "https://poe2db.tw/us/Unleash",
+          "error": null,
+          "headers": {
+            "Date": "Tue, 08 Sep 2026 22:10:04 GMT",
+            "Content-Type": "text/html; charset=utf-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "close",
+            "Server": "cloudflare",
+            "Expires": "Wed, 09 Sep 2026 22:10:04 GMT",
+            "Pragma": "cache",
+            "Cache-Control": "max-age=86400",
+            "Set-Cookie": "PHPSESSID=c6udqgtcvrdr9lsmftg46urauc; path=/",
+            "Vary": "Accept-Encoding",
+            "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+            "X-Frame-Options": "SAMEORIGIN",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=sEj%2BLyqala5CQTfKKFJkuJyGLFaUfQYEw2%2ByMlx5oMZaGICHeLXsvxJ3yGWKjHlfvX4inctBml9RgApOHF9Yd57oH3YjUkstmZnbfzRPBeVYAIuqsPcyLRuyT40%3D\"}]}",
+            "cf-cache-status": "DYNAMIC",
+            "CF-RAY": "a38147f83d522114-HKG",
+            "alt-svc": "h3=\":443\"; ma=86400"
+          },
+          "sha256": "7ab5451c30f7b971b090ea94ea1e070bddaedbbecd4848d97ce124b47a5cbff9",
+          "bytes": 268326,
+          "local_path": "collections/poe2db_supported_by/html/b61058dd1d8eae992bd97deeb8376653fe90d24982b54a14c1f1ca3a3ca30be1.html"
+        },
+        "version": "version_unconfirmed",
+        "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+        "corpus_link_status": "page_candidate",
+        "corpus_link_explanation_ko": "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다.",
+        "variants": [
+          {
+            "page_url": "https://poe2db.tw/us/Unleash",
+            "variant": {
+              "tab_id": "UnleashSupportGemUnleash",
+              "identity": {
+                "Id": "UnleashSupport",
+                "ItemType": "Metadata/Items/Gems/SupportGemUnleash"
+              },
+              "line": 210
+            },
+            "list_status": "list_absent",
+            "equip_verification": "unconfirmed",
+            "effect_verification": "unconfirmed",
+            "explanation_ko": "해당 변형의 Supported By 목록이 없습니다. 장착 불가나 관련 정보 전체 부재를 뜻하지 않습니다."
+          },
+          {
+            "page_url": "https://poe2db.tw/us/Unleash",
+            "variant": {
+              "tab_id": "UnleashSkillGemStaffUnleash",
+              "identity": {
+                "Id": "Unleash",
+                "ItemType": "Metadata/items/Gems/SkillGemStaffUnleash",
+                "ActiveSkillsCode": "unleash"
+              },
+              "line": 316
+            },
+            "list_status": "container_present",
+            "equip_verification": "unconfirmed",
+            "effect_verification": "unconfirmed",
+            "explanation_ko": "원문 목록 컨테이너 확보; 내부 효과 동일성·인게임 적용 미확정"
+          },
+          {
+            "page_url": "https://poe2db.tw/us/Unleash",
+            "variant": {
+              "tab_id": "UnleashSkillGemAscendancyUnleash",
+              "identity": {
+                "Id": "AscendancyUnleash",
+                "ItemType": "Metadata/Items/Gem/SkillGemAscendancyUnleash",
+                "ActiveSkillsCode": "unleash"
+              },
+              "line": 430
+            },
+            "list_status": "container_present",
+            "equip_verification": "unconfirmed",
+            "effect_verification": "unconfirmed",
+            "explanation_ko": "원문 목록 컨테이너 확보; 내부 효과 동일성·인게임 적용 미확정"
+          }
+        ],
+        "follow_up_sources": [
+          {
+            "header_original": "Supported Gem /51",
+            "source_path": "collections/poe2db_supported_by/html/b61058dd1d8eae992bd97deeb8376653fe90d24982b54a14c1f1ca3a3ca30be1.html",
+            "line": 305,
+            "url": "https://poe2db.tw/us/Unleash",
+            "collected_at": "2026-09-08T22:10:03.966256+00:00",
+            "version": "version_unconfirmed",
+            "status": "not_imported",
+            "explanation_ko": "후속 대조 출처입니다. Supported By와 다른 목록이며 이번 관계에 추가하지 않았습니다."
+          }
+        ]
+      }
+    ],
+    "total_relations": 51,
+    "displayed_relations": 2,
+    "support_page_candidates": [
+      {
+        "url": "https://poe2db.tw/us/Unleash",
+        "name_original": "Unleash",
+        "status": "page_candidate"
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "979abb84c8bacaf8351583ed071b9cd7c991c51975f181e26d08fa1519b13b56",
+        "page_url": "https://poe2db.tw/us/Abyssal_Pact",
+        "final_url": "https://poe2db.tw/us/Abyssal_Pact",
+        "source_path": "collections/poe2db_supported_by/html/d194492ddc17e7ec4a1e30e4a72dd502f69136c657d41f8985952ef5812815d5.html",
+        "source_sha256": "8b2d4c0941dae9853591ae84e00ad333065f2cd4f009ea15c482e0dbf0568b33",
+        "collected_at": "2026-09-08T21:58:53.149272+00:00",
+        "container_id": "SupportedBy",
+        "variant": {
+          "tab_id": "AbyssalPactSkillGemAbyssalPact",
+          "identity": {
+            "Id": "AbyssalPact",
+            "ItemType": "Metadata/Items/Gems/SkillGemAbyssalPact",
+            "ActiveSkillsCode": "abyssal_pact"
+          },
+          "line": 210
+        },
+        "variant_linkage": "source_tab_order",
+        "row": 118,
+        "line": 329,
+        "original_text": "Unleash Supports Repeatable Spells you cast yourself, Sealing them over time. The Seals are broken when cast, each causing the Spell to Repeat . Cannot support skills with a Cooldown or which already gain Seals.",
+        "anchor_count": 2,
+        "support": {
+          "url": "https://poe2db.tw/us/Unleash",
+          "hover_url": "https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/bae16b64990a5a370f5928f408af67545cda91a155ca4501212e03789b038ce0",
+          "name": "Unleash"
+        },
+        "observation": "source_listed",
+        "version": "version_unconfirmed",
+        "equip_verification": "unconfirmed",
+        "effect_verification": "unconfirmed",
+        "corpus_link": {
+          "status": "unconfirmed",
+          "candidate_rows": [
+            {
+              "row_id": "support_gems:405",
+              "location": "derived/gems_normalized.json#/rows/885",
+              "dataset": "support_gems",
+              "original_href": "/kr/Unleash"
+            }
+          ],
+          "basis": "Exact source URL slug candidate only; no support internal ID in list",
+          "needed": "Verify list hover identity against corpus variant identity"
+        },
+        "section_status": "success",
+        "source_rows": [
+          118
+        ],
+        "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+        "status_ko": {
+          "version": "버전 미확정",
+          "corpus_link": "미확정 — 원본 후보 근거만 보존",
+          "variant_linkage": "원문 탭 순서 근거만 확보",
+          "equip_verification": "인게임 장착 미검증 (unconfirmed)",
+          "effect_verification": "인게임 효과 미검증 (unconfirmed)"
+        },
+        "source_variant_candidate": {
+          "tab_id": "AbyssalPactSkillGemAbyssalPact",
+          "identity": {
+            "Id": "AbyssalPact",
+            "ItemType": "Metadata/Items/Gems/SkillGemAbyssalPact",
+            "ActiveSkillsCode": "abyssal_pact"
+          },
+          "line": 210
+        },
+        "assigned_variant": {
+          "tab_id": "AbyssalPactSkillGemAbyssalPact",
+          "identity": {
+            "Id": "AbyssalPact",
+            "ItemType": "Metadata/Items/Gems/SkillGemAbyssalPact",
+            "ActiveSkillsCode": "abyssal_pact"
+          },
+          "line": 210
+        },
+        "assignment_scope_ko": "수집 페이지 내부 목록 구분만 적용; Corpus 팝업에 확정 연결하지 않음",
+        "corpus_skill_link": {
+          "status": "page_candidate",
+          "explanation_ko": "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다."
+        }
+      },
+      {
+        "relation_id": "b5a0f3fc920d6754d0e219cb5a2a67ecab771414f910c7761462326b4d65de61",
+        "page_url": "https://poe2db.tw/us/Arc",
+        "final_url": "https://poe2db.tw/us/Arc",
+        "source_path": "collections/poe2db_supported_by/html/9628b25b758b91bd50952aa5f65ee8c47d24dfc10817e82facc4ddf9493e2002.html",
+        "source_sha256": "5e30f17aa2a693dd40d4a8b541febd4769ed94ccf76c828de3d7089b6cacc933",
+        "collected_at": "2026-09-08T21:59:06.277655+00:00",
+        "container_id": "SupportedBy",
+        "variant": {
+          "tab_id": "ArcSkillGemArc",
+          "identity": {
+            "Id": "Arc",
+            "ItemType": "Metadata/Items/Gems/SkillGemArc",
+            "ActiveSkillsCode": "projectile_arc"
+          },
+          "line": 211
+        },
+        "variant_linkage": "source_tab_order",
+        "row": 140,
+        "line": 338,
+        "original_text": "Unleash Supports Repeatable Spells you cast yourself, Sealing them over time. The Seals are broken when cast, each causing the Spell to Repeat . Cannot support skills with a Cooldown or which already gain Seals.",
+        "anchor_count": 2,
+        "support": {
+          "url": "https://poe2db.tw/us/Unleash",
+          "hover_url": "https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/bae16b64990a5a370f5928f408af67545cda91a155ca4501212e03789b038ce0",
+          "name": "Unleash"
+        },
+        "observation": "source_listed",
+        "version": "version_unconfirmed",
+        "equip_verification": "unconfirmed",
+        "effect_verification": "unconfirmed",
+        "corpus_link": {
+          "status": "unconfirmed",
+          "candidate_rows": [
+            {
+              "row_id": "support_gems:405",
+              "location": "derived/gems_normalized.json#/rows/885",
+              "dataset": "support_gems",
+              "original_href": "/kr/Unleash"
+            }
+          ],
+          "basis": "Exact source URL slug candidate only; no support internal ID in list",
+          "needed": "Verify list hover identity against corpus variant identity"
+        },
+        "section_status": "success",
+        "source_rows": [
+          140
+        ],
+        "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+        "status_ko": {
+          "version": "버전 미확정",
+          "corpus_link": "미확정 — 원본 후보 근거만 보존",
+          "variant_linkage": "원문 탭 순서 근거만 확보",
+          "equip_verification": "인게임 장착 미검증 (unconfirmed)",
+          "effect_verification": "인게임 효과 미검증 (unconfirmed)"
+        },
+        "source_variant_candidate": {
+          "tab_id": "ArcSkillGemArc",
+          "identity": {
+            "Id": "Arc",
+            "ItemType": "Metadata/Items/Gems/SkillGemArc",
+            "ActiveSkillsCode": "projectile_arc"
+          },
+          "line": 211
+        },
+        "assigned_variant": {
+          "tab_id": "ArcSkillGemArc",
+          "identity": {
+            "Id": "Arc",
+            "ItemType": "Metadata/Items/Gems/SkillGemArc",
+            "ActiveSkillsCode": "projectile_arc"
+          },
+          "line": 211
+        },
+        "assignment_scope_ko": "수집 페이지 내부 목록 구분만 적용; Corpus 팝업에 확정 연결하지 않음",
+        "corpus_skill_link": {
+          "status": "page_candidate",
+          "explanation_ko": "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다."
+        }
+      }
+    ],
+    "total_pages": 1,
+    "displayed_pages": 1,
+    "query_status": "source_listed_with_unconfirmed_linkage",
+    "unresolved_variant_relations": 1,
+    "unresolved_variant_notice_ko": "변형 연결 미확정 관계는 --skill-id 지정 시에도 별도 후보로 남습니다. 특정 변형의 확정 결과가 아닙니다.",
+    "omitted_relations": 49,
+    "display_notice_ko": "생략된 관계가 없는 관계를 뜻하지 않습니다. --relation-limit과 --limit을 늘려 확인하세요."
+  }
+}

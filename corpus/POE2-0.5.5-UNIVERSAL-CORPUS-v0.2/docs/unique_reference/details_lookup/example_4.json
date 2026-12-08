@@ -1,0 +1,2686 @@
+{
+  "query": "Grand Spectrum",
+  "status": "AUDITED_PARTIAL",
+  "version": "version_unconfirmed",
+  "total_matches": 1,
+  "returned": 1,
+  "count_notice_ko": "조회 그룹·표현 변형·문서 수는 고유 게임 아이템 수가 아닙니다.",
+  "results": [
+    {
+      "current_snapshot": {
+        "group_id": "dbd4afefdab19036b937",
+        "page_url": "https://poe2db.tw/kr/Grand_Spectrum",
+        "slug": "Grand_Spectrum",
+        "names_ko": [
+          "장대한 파장"
+        ],
+        "english_name_candidates": [
+          {
+            "name": "Grand Spectrum",
+            "source_path": "raw/gemling_table/uniques.json",
+            "pointer": "/items/143",
+            "version": "0.5",
+            "status": "link_unconfirmed",
+            "basis_ko": "영문명과 페이지 slug 정규화 일치; 검색 후보이며 효과/변형 동일성 미확정"
+          },
+          {
+            "name": "Grand Spectrum",
+            "source_path": "raw/gemling_table/uniques.json",
+            "pointer": "/items/144",
+            "version": "0.5",
+            "status": "link_unconfirmed",
+            "basis_ko": "영문명과 페이지 slug 정규화 일치; 검색 후보이며 효과/변형 동일성 미확정"
+          },
+          {
+            "name": "Grand Spectrum",
+            "source_path": "raw/gemling_table/uniques.json",
+            "pointer": "/items/145",
+            "version": "0.5",
+            "status": "link_unconfirmed",
+            "basis_ko": "영문명과 페이지 slug 정규화 일치; 검색 후보이며 효과/변형 동일성 미확정"
+          }
+        ],
+        "categories": [
+          "other"
+        ],
+        "variant_ids": [
+          "other:2"
+        ],
+        "source_row_ids": [
+          "other:2"
+        ],
+        "identity_scope": "source_page",
+        "game_item_link": "link_unconfirmed"
+      },
+      "variants": [
+        {
+          "variant_id": "other:2",
+          "representation": "standard_listing",
+          "game_variant_status": "link_unconfirmed",
+          "source_row_id": "other:2",
+          "source": {
+            "path": "raw/poe2db_kr/unique_items.html",
+            "url": "https://poe2db.tw/kr/Unique_item",
+            "collected_at": "2026-09-08T04:55:28.942837+00:00",
+            "sha256": "ce1a85fe1d2097dac7549958cf4c9c090eab722fd73a391b7823d59c5263e35f",
+            "version": "version_unconfirmed",
+            "snapshot_target": "0.5.5"
+          },
+          "line": 244,
+          "page_url": "https://poe2db.tw/kr/Grand_Spectrum",
+          "hover_url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/554b492ab7a3584d2177114fd083a60d0d0340f212b9c1c6c6e4c08c87b77a84",
+          "fields": {
+            "name": [
+              {
+                "order": 0,
+                "field": "name",
+                "text": "장대한 파장",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[0]",
+                "classes": "uniqueName",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "base": [
+              {
+                "order": 1,
+                "field": "base",
+                "text": "루비",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[2]",
+                "classes": "uniqueTypeLine",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "requirements": [
+              {
+                "order": 2,
+                "field": "requirements",
+                "text": "요구 사항: 레벨 20",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[1]",
+                "classes": "requirements",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "implicit": [],
+            "explicit": [
+              {
+                "order": 3,
+                "field": "explicit",
+                "text": "장대한 파장 하나당 최대 생명력 2 % 증가",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[2]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "2"
+                ],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              },
+              {
+                "order": 4,
+                "field": "explicit",
+                "text": "number of stackable unique jewels [1]",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[3]",
+                "classes": "explicitMod",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "cultivated_options": [],
+            "base_stats": [],
+            "corruption": [],
+            "unclassified": []
+          },
+          "field_status": {
+            "name": "available",
+            "base": "available",
+            "requirements": "available",
+            "implicit": "not_stated",
+            "explicit": "available",
+            "cultivated_options": "not_stated",
+            "base_stats": "not_stated",
+            "corruption": "not_stated",
+            "unclassified": "not_stated"
+          },
+          "ordered_blocks": [
+            {
+              "order": 0,
+              "field": "name",
+              "text": "장대한 파장",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[0]",
+              "classes": "uniqueName",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 1,
+              "field": "base",
+              "text": "루비",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[2]",
+              "classes": "uniqueTypeLine",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 2,
+              "field": "requirements",
+              "text": "요구 사항: 레벨 20",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[1]",
+              "classes": "requirements",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 3,
+              "field": "explicit",
+              "text": "장대한 파장 하나당 최대 생명력 2 % 증가",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[2]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "2"
+              ],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 4,
+              "field": "explicit",
+              "text": "number of stackable unique jewels [1]",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[3]",
+              "classes": "explicitMod",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            }
+          ],
+          "requirements": {
+            "raw": "요구 사항: 레벨 20",
+            "level": 20,
+            "attributes": {},
+            "status": "available",
+            "level_status": "available",
+            "attribute_status": "not_stated",
+            "notice_ko": "원문 숫자만 보존합니다. 표기 없음은 요구치 0이 아니며 소수값의 인게임 반올림 규칙은 미검증입니다.",
+            "unparsed": ""
+          },
+          "internal_id": {
+            "status": "not_stated",
+            "value": null
+          },
+          "baseline_link_status": "link_unconfirmed"
+        }
+      ],
+      "additional_live_details": {
+        "version": "version_unconfirmed",
+        "status": "AUDITED_PARTIAL",
+        "notice_ko": "저장된 PoE2DB 추가 live 상세 자료. 출처 행과 URL의 페이지 수준 연결이며 표현 동일성·고유 내부 ID·계산 조건·공식 영문명 대조는 미확정입니다. 표기 없음은 게임상 0이 아닙니다.",
+        "page_link_status": "page_source_only",
+        "page_link_evidence": {
+          "candidate": {
+            "page_url": "https://poe2db.tw/kr/Grand_Spectrum",
+            "slug": "Grand_Spectrum",
+            "group_id": "dbd4afefdab19036b937",
+            "source_rows": [
+              "other:2"
+            ],
+            "hover_urls": [
+              "https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/554b492ab7a3584d2177114fd083a60d0d0340f212b9c1c6c6e4c08c87b77a84"
+            ],
+            "representations": [
+              {
+                "row_id": "other:2",
+                "representation": "standard_listing"
+              }
+            ],
+            "status": "candidate_not_collected_by_this_probe"
+          },
+          "collection_status": "success",
+          "response": {
+            "requested_url": "https://poe2db.tw/kr/Grand_Spectrum",
+            "final_url": "https://poe2db.tw/kr/Grand_Spectrum",
+            "collected_at": "2026-09-09T11:24:08.334234+00:00",
+            "response_status": 200,
+            "version": "version_unconfirmed",
+            "headers": {
+              "Date": "Wed, 09 Sep 2026 11:24:09 GMT",
+              "Content-Type": "text/html; charset=utf-8",
+              "Transfer-Encoding": "chunked",
+              "Connection": "close",
+              "Server": "cloudflare",
+              "Expires": "Thu, 10 Sep 2026 11:24:09 GMT",
+              "Pragma": "cache",
+              "Cache-Control": "max-age=86400",
+              "Set-Cookie": "PHPSESSID=1ch4vebbvvutn174dkmf1ocjne; path=/",
+              "Vary": "Accept-Encoding",
+              "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+              "X-Frame-Options": "SAMEORIGIN",
+              "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+              "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=xhseC4uludqCW002VcAe1ki4UGu7MXrgFb2R8v7uVSQ38lEj3MH4PymykFLXdmvsSKhYmJghkUy3V%2F3gxJAV70%2FTVxdAj3TqePw2kfpg0j2dFV4WAR3thKH4rjo%3D\"}]}",
+              "cf-cache-status": "DYNAMIC",
+              "CF-RAY": "a385d330683774bd-HKG",
+              "alt-svc": "h3=\":443\"; ma=86400"
+            },
+            "path": "collections/poe2db_unique_details/html/dbd4afefdab19036b93788a6c0ddf98d2135491297584833795da254b0ae33b7.html",
+            "sha256": "baea006b017f9a1c471962637e31eb74af56fed7aceb448c61fc753403e82765",
+            "bytes": 36164,
+            "reused_from": "research/unique_detail_probe/html/dbd4afefdab19036b93788a6c0ddf98d2135491297584833795da254b0ae33b7.html",
+            "role": "representative_reused"
+          },
+          "representation_linkage": "연결 미확정",
+          "normalized_page_url": "https://poe2db.tw/kr/Grand_Spectrum",
+          "source_row_links": [
+            {
+              "source_row": {
+                "row_id": "other:2",
+                "representation": "standard_listing"
+              },
+              "linkage": "page_source_only",
+              "candidate_popup_ids": [
+                "dbd4afefdab19036:popup:0",
+                "dbd4afefdab19036:popup:1",
+                "dbd4afefdab19036:popup:2"
+              ],
+              "observed_cultivated_row_lines": [],
+              "limit": "이전 snapshot 행에서 상세 URL로의 연결만 확정. 현재 팝업/일반/Cultivated의 게임 동일성 미확정."
+            }
+          ]
+        },
+        "link_error": null,
+        "representation_link_status": "link_unconfirmed",
+        "unique_internal_id_status": "link_unconfirmed",
+        "calculation_status": "interpretation_unconfirmed",
+        "official_english_status": "link_unconfirmed",
+        "primary_page": {
+          "status": "success",
+          "cultivated_rows": [],
+          "embedded_item_examples": [
+            {
+              "line": 359,
+              "value": {
+                "realm": "poe2",
+                "w": 1,
+                "h": 1,
+                "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1VuaXF1ZXMvR3JhbmRTcGVjdHJ1bV9TYXBwaGlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/514d06d40e/GrandSpectrum_Sapphire.png",
+                "league": "Runes of Aldur",
+                "name": "Grand Spectrum",
+                "typeLine": "Sapphire",
+                "baseType": "Sapphire",
+                "rarity": "Unique",
+                "ilvl": 80,
+                "properties": [
+                  {
+                    "name": "[Jewel]",
+                    "values": [],
+                    "displayMode": 0,
+                    "type": 109
+                  },
+                  {
+                    "name": "Limited to",
+                    "values": [
+                      [
+                        "3",
+                        0
+                      ]
+                    ],
+                    "displayMode": 0
+                  }
+                ],
+                "explicitMods": [
+                  "+6% to all [Resistances|Elemental Resistances] per socketed Grand Spectrum"
+                ],
+                "descrText": "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+                "flavourText": [
+                  "Skin like steel tempered by bright flames."
+                ],
+                "frameType": 3,
+                "frameTypeId": "Unique"
+              },
+              "role": "embedded_item_example",
+              "limit": "개별 품질/ilvl/roll 예시. 일반 고유 또는 베이스 수치에 합치지 않음."
+            }
+          ],
+          "table_rows": [
+            {
+              "line": 345,
+              "class": "",
+              "text": "이름 상세 설명 표시",
+              "links": [],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "이름",
+              "value": "상세 설명 표시"
+            },
+            {
+              "line": 346,
+              "class": "",
+              "text": "Limit 「 시간의 자로크 」Dropped by",
+              "links": [
+                {
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_MonsterVarieties_hover/b486a105e18c930eee8ccb087a31a820588e65cb3c144667c3528a695b9cc180",
+                  "href": "/kr/Zarokh%2C_the_Temporal"
+                }
+              ],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "Limit",
+              "value": "「 시간의 자로크 」Dropped by"
+            },
+            {
+              "line": 347,
+              "class": "",
+              "text": "시장 시장",
+              "links": [
+                {
+                  "target": "_blank",
+                  "href": "https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur?q=%7B%22query%22%3A%7B%22name%22%3A%22Grand+Spectrum%22%7D%7D"
+                }
+              ],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "시장",
+              "value": "시장"
+            },
+            {
+              "line": 348,
+              "class": "",
+              "text": "Acronym 생명력",
+              "links": [
+                {
+                  "href": "/kr/Life"
+                }
+              ],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "Acronym",
+              "value": "생명력"
+            },
+            {
+              "line": 349,
+              "class": "",
+              "text": "Icon Art/2DItems/Jewels/Uniques/GrandSpectrum_Ruby",
+              "links": [],
+              "numeric_tokens": [
+                "2"
+              ],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "Icon",
+              "value": "Art/2DItems/Jewels/Uniques/GrandSpectrum_Ruby"
+            },
+            {
+              "line": 350,
+              "class": "",
+              "text": "Release Version Version 0.1.0",
+              "links": [
+                {
+                  "href": "Version_0.1.0_league"
+                }
+              ],
+              "numeric_tokens": [
+                "0.1",
+                "0"
+              ],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "Release Version",
+              "value": "Version 0.1.0"
+            },
+            {
+              "line": 351,
+              "class": "",
+              "text": "BaseType 루비",
+              "links": [
+                {
+                  "class": "whiteitem Jewel",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/3361d5bdbe330c3354cfd6c1fdf822b9fa5cf14fd67593357367b2de97e846d3",
+                  "href": "Ruby"
+                }
+              ],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "BaseType",
+              "value": "루비"
+            }
+          ],
+          "mutation_comparison_rows": [],
+          "base_metadata": [],
+          "identity_rows_unscoped": [],
+          "unique_internal_id": {
+            "status": "정상 페이지에 명시 ID 행 없음",
+            "value": null
+          },
+          "base_links": [
+            {
+              "line": 351,
+              "class": "",
+              "text": "BaseType 루비",
+              "links": [
+                {
+                  "class": "whiteitem Jewel",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/3361d5bdbe330c3354cfd6c1fdf822b9fa5cf14fd67593357367b2de97e846d3",
+                  "href": "Ruby"
+                }
+              ],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "BaseType",
+              "value": "루비"
+            }
+          ],
+          "version_mentions": [
+            {
+              "line": 350,
+              "class": "",
+              "text": "Release Version Version 0.1.0",
+              "links": [
+                {
+                  "href": "Version_0.1.0_league"
+                }
+              ],
+              "numeric_tokens": [
+                "0.1",
+                "0"
+              ],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "Release Version",
+              "value": "Version 0.1.0"
+            }
+          ],
+          "english_name": {
+            "status": "PoE2DB 팝업 하단 영문 후보: 무표제 원문, 공식 대조 별도",
+            "values": [
+              {
+                "representation_id": "dbd4afefdab19036:popup:0",
+                "evidence": [
+                  {
+                    "line": 240,
+                    "class": "",
+                    "text": "Grand Spectrum",
+                    "links": [],
+                    "numeric_tokens": [],
+                    "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함."
+                  }
+                ]
+              },
+              {
+                "representation_id": "dbd4afefdab19036:popup:1",
+                "evidence": [
+                  {
+                    "line": 284,
+                    "class": "",
+                    "text": "Grand Spectrum",
+                    "links": [],
+                    "numeric_tokens": [],
+                    "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함."
+                  }
+                ]
+              },
+              {
+                "representation_id": "dbd4afefdab19036:popup:2",
+                "evidence": [
+                  {
+                    "line": 328,
+                    "class": "",
+                    "text": "Grand Spectrum",
+                    "links": [],
+                    "numeric_tokens": [],
+                    "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함."
+                  }
+                ]
+              }
+            ],
+            "official_status": "공식 출처 대조 미완료"
+          },
+          "errors": [],
+          "version": "version_unconfirmed",
+          "unclassified_mutated_blocks": [],
+          "source": {
+            "requested_url": "https://poe2db.tw/kr/Grand_Spectrum",
+            "final_url": "https://poe2db.tw/kr/Grand_Spectrum",
+            "collected_at": "2026-09-09T11:24:08.334234+00:00",
+            "response_status": 200,
+            "version": "version_unconfirmed",
+            "headers": {
+              "Date": "Wed, 09 Sep 2026 11:24:09 GMT",
+              "Content-Type": "text/html; charset=utf-8",
+              "Transfer-Encoding": "chunked",
+              "Connection": "close",
+              "Server": "cloudflare",
+              "Expires": "Thu, 10 Sep 2026 11:24:09 GMT",
+              "Pragma": "cache",
+              "Cache-Control": "max-age=86400",
+              "Set-Cookie": "PHPSESSID=1ch4vebbvvutn174dkmf1ocjne; path=/",
+              "Vary": "Accept-Encoding",
+              "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+              "X-Frame-Options": "SAMEORIGIN",
+              "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+              "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=xhseC4uludqCW002VcAe1ki4UGu7MXrgFb2R8v7uVSQ38lEj3MH4PymykFLXdmvsSKhYmJghkUy3V%2F3gxJAV70%2FTVxdAj3TqePw2kfpg0j2dFV4WAR3thKH4rjo%3D\"}]}",
+              "cf-cache-status": "DYNAMIC",
+              "CF-RAY": "a385d330683774bd-HKG",
+              "alt-svc": "h3=\":443\"; ma=86400"
+            },
+            "path": "collections/poe2db_unique_details/html/dbd4afefdab19036b93788a6c0ddf98d2135491297584833795da254b0ae33b7.html",
+            "sha256": "baea006b017f9a1c471962637e31eb74af56fed7aceb448c61fc753403e82765",
+            "bytes": 36164,
+            "reused_from": "research/unique_detail_probe/html/dbd4afefdab19036b93788a6c0ddf98d2135491297584833795da254b0ae33b7.html",
+            "role": "representative_reused"
+          },
+          "source_row_linkage": "페이지 수준 출처 연결. 팝업별 게임 표현 확정 연결 아님.",
+          "all_popup_source_text_preserved": true,
+          "field_status": {
+            "itemName": "원문 확보",
+            "typeLine": "원문 확보",
+            "property": "원문 확보",
+            "requirements": "원문 확보",
+            "implicitMod": "정상 페이지에 해당 블록 표기 없음",
+            "explicitMod": "원문 확보",
+            "base_metadata": "베이스 상세 추가 확인 필요",
+            "unique_internal_id": "정상 페이지에 명시 ID 행 없음",
+            "calculation_context": "추출/해석 미확정",
+            "game_representation": "연결 미확정",
+            "official_english": "공식 대조 미완료",
+            "embedded_example": "원문 확보"
+          },
+          "unique_displays": [
+            {
+              "line": 214,
+              "class": "newItemPopup UniquePopup item-popup--poe2 ",
+              "text": "장대한 파장 루비 주얼 중복 사용 제한: 3 요구 사항: 레벨 20 장대한 파장 하나당 최대 생명력 2 % 증가 number of stackable unique jewels [1] 활력의 샘이 안에서 솟아난다. 패시브 스킬 트리에서 포인트를 할당한 주얼 슬롯에 장착하십시오. 우클릭하면 슬롯에서 제거됩니다. Grand Spectrum",
+              "links": [],
+              "numeric_tokens": [
+                "3",
+                "20",
+                "2",
+                "1"
+              ],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "source_representation_id": "dbd4afefdab19036:popup:0",
+              "role": "unique_display",
+              "unlabelled_footer_text": [
+                {
+                  "line": 240,
+                  "class": "",
+                  "text": "Grand Spectrum",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함."
+                }
+              ],
+              "fields": [
+                {
+                  "line": 218,
+                  "class": "itemName",
+                  "text": "장대한 파장",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "itemName",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 221,
+                  "class": "itemName typeLine",
+                  "text": "루비",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "typeLine",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 227,
+                  "class": "property",
+                  "text": "주얼",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "property",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                  "display_kind": "context_unconfirmed"
+                },
+                {
+                  "line": 227,
+                  "class": "property",
+                  "text": "중복 사용 제한: 3",
+                  "links": [],
+                  "numeric_tokens": [
+                    "3"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "property",
+                  "colour_markers": [
+                    "colourDefault"
+                  ],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                  "display_kind": "context_unconfirmed"
+                },
+                {
+                  "line": 227,
+                  "class": "requirements",
+                  "text": "요구 사항: 레벨 20",
+                  "links": [],
+                  "numeric_tokens": [
+                    "20"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "requirements",
+                  "colour_markers": [
+                    "colourDefault"
+                  ],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 227,
+                  "class": "explicitMod",
+                  "text": "장대한 파장 하나당 최대 생명력 2 % 증가",
+                  "links": [],
+                  "numeric_tokens": [
+                    "2"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "explicitMod",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 227,
+                  "class": "explicitMod",
+                  "text": "number of stackable unique jewels [1]",
+                  "links": [],
+                  "numeric_tokens": [
+                    "1"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "explicitMod",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                }
+              ],
+              "container_path": [
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "d-flex flex-wrap"
+                },
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "my-2"
+                },
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "page-content theme-showcase container"
+                },
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "page poe2"
+                },
+                {
+                  "tag": "body",
+                  "id": null,
+                  "class": null
+                }
+              ],
+              "game_identity_status": "연결 미확정",
+              "calculation_status": "기본값/옵션 반영 범위 미확정. colourAugmented는 사이트 표시 근거이며 전체 계산 검증이 아님.",
+              "quality_context": "표기된 원문/개별 예시 외 미확정",
+              "unclassified_blocks": [
+                {
+                  "line": 227,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 227,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 230,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 231,
+                  "class": "FlavourText",
+                  "text": "활력의 샘이 안에서 솟아난다."
+                },
+                {
+                  "line": 235,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 236,
+                  "class": "default fst-italic",
+                  "text": "패시브 스킬 트리에서 포인트를 할당한 주얼 슬롯에 장착하십시오. 우클릭하면 슬롯에서 제거됩니다."
+                }
+              ]
+            },
+            {
+              "line": 258,
+              "class": "newItemPopup UniquePopup item-popup--poe2 ",
+              "text": "장대한 파장 에메랄드 주얼 중복 사용 제한: 3 요구 사항: 레벨 20 장대한 파장 하나당 정신력 2 % 증가 number of stackable unique jewels [1] 불굴의 통제력. 패시브 스킬 트리에서 포인트를 할당한 주얼 슬롯에 장착하십시오. 우클릭하면 슬롯에서 제거됩니다. Grand Spectrum",
+              "links": [
+                {
+                  "data-keyword": "Spirit",
+                  "href": "Spirit",
+                  "class": "KeywordPopups",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e8b1264c70120635d624f7b0669fcb6cdb947b3b477e01d465f4aff664efd8f8"
+                }
+              ],
+              "numeric_tokens": [
+                "3",
+                "20",
+                "2",
+                "1"
+              ],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "source_representation_id": "dbd4afefdab19036:popup:1",
+              "role": "unique_display",
+              "unlabelled_footer_text": [
+                {
+                  "line": 284,
+                  "class": "",
+                  "text": "Grand Spectrum",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함."
+                }
+              ],
+              "fields": [
+                {
+                  "line": 262,
+                  "class": "itemName",
+                  "text": "장대한 파장",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "itemName",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 265,
+                  "class": "itemName typeLine",
+                  "text": "에메랄드",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "typeLine",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 271,
+                  "class": "property",
+                  "text": "주얼",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "property",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                  "display_kind": "context_unconfirmed"
+                },
+                {
+                  "line": 271,
+                  "class": "property",
+                  "text": "중복 사용 제한: 3",
+                  "links": [],
+                  "numeric_tokens": [
+                    "3"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "property",
+                  "colour_markers": [
+                    "colourDefault"
+                  ],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                  "display_kind": "context_unconfirmed"
+                },
+                {
+                  "line": 271,
+                  "class": "requirements",
+                  "text": "요구 사항: 레벨 20",
+                  "links": [],
+                  "numeric_tokens": [
+                    "20"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "requirements",
+                  "colour_markers": [
+                    "colourDefault"
+                  ],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 271,
+                  "class": "explicitMod",
+                  "text": "장대한 파장 하나당 정신력 2 % 증가",
+                  "links": [
+                    {
+                      "data-keyword": "Spirit",
+                      "href": "Spirit",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e8b1264c70120635d624f7b0669fcb6cdb947b3b477e01d465f4aff664efd8f8"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "2"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "explicitMod",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 271,
+                  "class": "explicitMod",
+                  "text": "number of stackable unique jewels [1]",
+                  "links": [],
+                  "numeric_tokens": [
+                    "1"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "explicitMod",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                }
+              ],
+              "container_path": [
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "d-flex flex-wrap"
+                },
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "my-2"
+                },
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "page-content theme-showcase container"
+                },
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "page poe2"
+                },
+                {
+                  "tag": "body",
+                  "id": null,
+                  "class": null
+                }
+              ],
+              "game_identity_status": "연결 미확정",
+              "calculation_status": "기본값/옵션 반영 범위 미확정. colourAugmented는 사이트 표시 근거이며 전체 계산 검증이 아님.",
+              "quality_context": "표기된 원문/개별 예시 외 미확정",
+              "unclassified_blocks": [
+                {
+                  "line": 271,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 271,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 274,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 275,
+                  "class": "FlavourText",
+                  "text": "불굴의 통제력."
+                },
+                {
+                  "line": 279,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 280,
+                  "class": "default fst-italic",
+                  "text": "패시브 스킬 트리에서 포인트를 할당한 주얼 슬롯에 장착하십시오. 우클릭하면 슬롯에서 제거됩니다."
+                }
+              ]
+            },
+            {
+              "line": 302,
+              "class": "newItemPopup UniquePopup item-popup--poe2 ",
+              "text": "장대한 파장 사파이어 주얼 중복 사용 제한: 3 요구 사항: 레벨 20 장대한 파장 하나당 모든 원소 저항 +6 % number of stackable unique jewels [1] 환한 불길에 단련된 강철 같은 피부. 패시브 스킬 트리에서 포인트를 할당한 주얼 슬롯에 장착하십시오. 우클릭하면 슬롯에서 제거됩니다. Grand Spectrum",
+              "links": [
+                {
+                  "data-keyword": "Resistances",
+                  "href": "Resistances",
+                  "class": "KeywordPopups",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62afbf295e5c688776e7f75994b4366d90867195644ccfb049bb6ca38aaaf8ae"
+                }
+              ],
+              "numeric_tokens": [
+                "3",
+                "20",
+                "+6",
+                "1"
+              ],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "source_representation_id": "dbd4afefdab19036:popup:2",
+              "role": "unique_display",
+              "unlabelled_footer_text": [
+                {
+                  "line": 328,
+                  "class": "",
+                  "text": "Grand Spectrum",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함."
+                }
+              ],
+              "fields": [
+                {
+                  "line": 306,
+                  "class": "itemName",
+                  "text": "장대한 파장",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "itemName",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 309,
+                  "class": "itemName typeLine",
+                  "text": "사파이어",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "typeLine",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 315,
+                  "class": "property",
+                  "text": "주얼",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "property",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                  "display_kind": "context_unconfirmed"
+                },
+                {
+                  "line": 315,
+                  "class": "property",
+                  "text": "중복 사용 제한: 3",
+                  "links": [],
+                  "numeric_tokens": [
+                    "3"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "property",
+                  "colour_markers": [
+                    "colourDefault"
+                  ],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                  "display_kind": "context_unconfirmed"
+                },
+                {
+                  "line": 315,
+                  "class": "requirements",
+                  "text": "요구 사항: 레벨 20",
+                  "links": [],
+                  "numeric_tokens": [
+                    "20"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "requirements",
+                  "colour_markers": [
+                    "colourDefault"
+                  ],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 315,
+                  "class": "explicitMod",
+                  "text": "장대한 파장 하나당 모든 원소 저항 +6 %",
+                  "links": [
+                    {
+                      "data-keyword": "Resistances",
+                      "href": "Resistances",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62afbf295e5c688776e7f75994b4366d90867195644ccfb049bb6ca38aaaf8ae"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "+6"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "explicitMod",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 315,
+                  "class": "explicitMod",
+                  "text": "number of stackable unique jewels [1]",
+                  "links": [],
+                  "numeric_tokens": [
+                    "1"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "explicitMod",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                }
+              ],
+              "container_path": [
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "d-flex flex-wrap"
+                },
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "my-2"
+                },
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "page-content theme-showcase container"
+                },
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "page poe2"
+                },
+                {
+                  "tag": "body",
+                  "id": null,
+                  "class": null
+                }
+              ],
+              "game_identity_status": "연결 미확정",
+              "calculation_status": "기본값/옵션 반영 범위 미확정. colourAugmented는 사이트 표시 근거이며 전체 계산 검증이 아님.",
+              "quality_context": "표기된 원문/개별 예시 외 미확정",
+              "unclassified_blocks": [
+                {
+                  "line": 315,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 315,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 318,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 319,
+                  "class": "FlavourText",
+                  "text": "환한 불길에 단련된 강철 같은 피부."
+                },
+                {
+                  "line": 323,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 324,
+                  "class": "default fst-italic",
+                  "text": "패시브 스킬 트리에서 포인트를 할당한 주얼 슬롯에 장착하십시오. 우클릭하면 슬롯에서 제거됩니다."
+                }
+              ]
+            }
+          ],
+          "base_displays": [],
+          "related_source_popups": [],
+          "shown_popup_count": 3,
+          "total_popup_count": 3,
+          "notice_ko": "저장된 PoE2DB 추가 live 상세 자료. 출처 행과 URL의 페이지 수준 연결이며 표현 동일성·고유 내부 ID·계산 조건·공식 영문명 대조는 미확정입니다. 표기 없음은 게임상 0이 아닙니다."
+        },
+        "historical_official_english_evidence": {
+          "path": "research/unique_detail_probe/official_english_note.md",
+          "names": [
+            "Brynhand's Mark",
+            "Bramblejack"
+          ],
+          "scope": "과거 공식 패치노트 영문 사용 확인. 현행 레코드/표현 확정 연결 아님."
+        },
+        "related_language_pages": [
+          {
+            "link_evidence": {
+              "href": "/us/Grand_Spectrum",
+              "line": 168,
+              "from_source": {
+                "requested_url": "https://poe2db.tw/kr/Grand_Spectrum",
+                "final_url": "https://poe2db.tw/kr/Grand_Spectrum",
+                "collected_at": "2026-09-09T11:24:08.334234+00:00",
+                "response_status": 200,
+                "version": "version_unconfirmed",
+                "headers": {
+                  "Date": "Wed, 09 Sep 2026 11:24:09 GMT",
+                  "Content-Type": "text/html; charset=utf-8",
+                  "Transfer-Encoding": "chunked",
+                  "Connection": "close",
+                  "Server": "cloudflare",
+                  "Expires": "Thu, 10 Sep 2026 11:24:09 GMT",
+                  "Pragma": "cache",
+                  "Cache-Control": "max-age=86400",
+                  "Set-Cookie": "PHPSESSID=1ch4vebbvvutn174dkmf1ocjne; path=/",
+                  "Vary": "Accept-Encoding",
+                  "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+                  "X-Frame-Options": "SAMEORIGIN",
+                  "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+                  "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=xhseC4uludqCW002VcAe1ki4UGu7MXrgFb2R8v7uVSQ38lEj3MH4PymykFLXdmvsSKhYmJghkUy3V%2F3gxJAV70%2FTVxdAj3TqePw2kfpg0j2dFV4WAR3thKH4rjo%3D\"}]}",
+                  "cf-cache-status": "DYNAMIC",
+                  "CF-RAY": "a385d330683774bd-HKG",
+                  "alt-svc": "h3=\":443\"; ma=86400"
+                },
+                "path": "collections/poe2db_unique_details/html/dbd4afefdab19036b93788a6c0ddf98d2135491297584833795da254b0ae33b7.html",
+                "sha256": "baea006b017f9a1c471962637e31eb74af56fed7aceb448c61fc753403e82765",
+                "bytes": 36164,
+                "reused_from": "research/unique_detail_probe/html/dbd4afefdab19036b93788a6c0ddf98d2135491297584833795da254b0ae33b7.html",
+                "role": "representative_reused"
+              },
+              "scope": "실제 저장 페이지 탐색 링크. 언어/표현 동일성 미확정"
+            },
+            "page": {
+              "status": "success",
+              "cultivated_rows": [],
+              "embedded_item_examples": [
+                {
+                  "line": 360,
+                  "value": {
+                    "realm": "poe2",
+                    "w": 1,
+                    "h": 1,
+                    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1VuaXF1ZXMvR3JhbmRTcGVjdHJ1bV9TYXBwaGlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/514d06d40e/GrandSpectrum_Sapphire.png",
+                    "league": "Runes of Aldur",
+                    "name": "Grand Spectrum",
+                    "typeLine": "Sapphire",
+                    "baseType": "Sapphire",
+                    "rarity": "Unique",
+                    "ilvl": 80,
+                    "properties": [
+                      {
+                        "name": "[Jewel]",
+                        "values": [],
+                        "displayMode": 0,
+                        "type": 109
+                      },
+                      {
+                        "name": "Limited to",
+                        "values": [
+                          [
+                            "3",
+                            0
+                          ]
+                        ],
+                        "displayMode": 0
+                      }
+                    ],
+                    "explicitMods": [
+                      "+6% to all [Resistances|Elemental Resistances] per socketed Grand Spectrum"
+                    ],
+                    "descrText": "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+                    "flavourText": [
+                      "Skin like steel tempered by bright flames."
+                    ],
+                    "frameType": 3,
+                    "frameTypeId": "Unique"
+                  },
+                  "role": "embedded_item_example",
+                  "limit": "개별 품질/ilvl/roll 예시. 일반 고유 또는 베이스 수치에 합치지 않음."
+                }
+              ],
+              "table_rows": [
+                {
+                  "line": 345,
+                  "class": "",
+                  "text": "Name Show Full Descriptions",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Name",
+                  "value": "Show Full Descriptions"
+                },
+                {
+                  "line": 346,
+                  "class": "",
+                  "text": "Limit 「 Zarokh, the Temporal 」Dropped by",
+                  "links": [
+                    {
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_MonsterVarieties_hover/6e4b0953e65eefb26d202a8facc39aacff86beaabdf5689c701837b9d215a21b",
+                      "href": "/us/Zarokh%2C_the_Temporal"
+                    }
+                  ],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Limit",
+                  "value": "「 Zarokh, the Temporal 」Dropped by"
+                },
+                {
+                  "line": 347,
+                  "class": "",
+                  "text": "The Market The Market",
+                  "links": [
+                    {
+                      "target": "_blank",
+                      "href": "https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur?q=%7B%22query%22%3A%7B%22name%22%3A%22Grand+Spectrum%22%7D%7D"
+                    }
+                  ],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "The Market",
+                  "value": "The Market"
+                },
+                {
+                  "line": 348,
+                  "class": "",
+                  "text": "Acronym Life",
+                  "links": [
+                    {
+                      "href": "/us/Life"
+                    }
+                  ],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Acronym",
+                  "value": "Life"
+                },
+                {
+                  "line": 349,
+                  "class": "",
+                  "text": "Icon Art/2DItems/Jewels/Uniques/GrandSpectrum_Ruby",
+                  "links": [],
+                  "numeric_tokens": [
+                    "2"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Icon",
+                  "value": "Art/2DItems/Jewels/Uniques/GrandSpectrum_Ruby"
+                },
+                {
+                  "line": 350,
+                  "class": "",
+                  "text": "Release Version Version 0.1.0",
+                  "links": [
+                    {
+                      "href": "Version_0.1.0_league"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "0.1",
+                    "0"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Release Version",
+                  "value": "Version 0.1.0"
+                },
+                {
+                  "line": 351,
+                  "class": "",
+                  "text": "BaseType Ruby",
+                  "links": [
+                    {
+                      "class": "whiteitem Jewel",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/8d9706c0a4c0b81941b48bed1e5909b013c2ff147388dfd7578cda9597b73cc6",
+                      "href": "Ruby"
+                    }
+                  ],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "BaseType",
+                  "value": "Ruby"
+                },
+                {
+                  "line": 352,
+                  "class": "",
+                  "text": "Version Changes",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Version",
+                  "value": "Changes"
+                },
+                {
+                  "line": 352,
+                  "class": "",
+                  "text": "0.4.0 Grand Spectrums now roll \"6% to all Elemental Resistances per socketed Grand Spectrum\" on their Sapphire variant (previously 4%).",
+                  "links": [
+                    {
+                      "href": "Version_0.4.0"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "0.4",
+                    "0",
+                    "6",
+                    "4"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "0.4.0",
+                  "value": "Grand Spectrums now roll \"6% to all Elemental Resistances per socketed Grand Spectrum\" on their Sapphire variant (previously 4%)."
+                }
+              ],
+              "mutation_comparison_rows": [],
+              "base_metadata": [],
+              "identity_rows_unscoped": [],
+              "unique_internal_id": {
+                "status": "정상 페이지에 명시 ID 행 없음",
+                "value": null
+              },
+              "base_links": [
+                {
+                  "line": 351,
+                  "class": "",
+                  "text": "BaseType Ruby",
+                  "links": [
+                    {
+                      "class": "whiteitem Jewel",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/8d9706c0a4c0b81941b48bed1e5909b013c2ff147388dfd7578cda9597b73cc6",
+                      "href": "Ruby"
+                    }
+                  ],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "BaseType",
+                  "value": "Ruby"
+                }
+              ],
+              "version_mentions": [
+                {
+                  "line": 350,
+                  "class": "",
+                  "text": "Release Version Version 0.1.0",
+                  "links": [
+                    {
+                      "href": "Version_0.1.0_league"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "0.1",
+                    "0"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Release Version",
+                  "value": "Version 0.1.0"
+                }
+              ],
+              "english_name": {
+                "status": "PoE2DB 영문 페이지 원문",
+                "values": [],
+                "official_status": "공식 출처 대조 미완료"
+              },
+              "errors": [],
+              "version": "version_unconfirmed",
+              "unclassified_mutated_blocks": [],
+              "source": {
+                "requested_url": "https://poe2db.tw/us/Grand_Spectrum",
+                "final_url": "https://poe2db.tw/us/Grand_Spectrum",
+                "collected_at": "2026-09-09T11:22:47.341801+00:00",
+                "response_status": 200,
+                "version": "version_unconfirmed",
+                "headers": {
+                  "Date": "Wed, 09 Sep 2026 11:22:48 GMT",
+                  "Content-Type": "text/html; charset=utf-8",
+                  "Transfer-Encoding": "chunked",
+                  "Connection": "close",
+                  "Server": "cloudflare",
+                  "Expires": "Thu, 10 Sep 2026 11:22:48 GMT",
+                  "Pragma": "cache",
+                  "Cache-Control": "max-age=86400",
+                  "Set-Cookie": "PHPSESSID=tn7pevq2vtj0afbtt317jqcbdr; path=/",
+                  "Vary": "Accept-Encoding",
+                  "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+                  "X-Frame-Options": "SAMEORIGIN",
+                  "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+                  "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Z0SQRmaOcbeIQB4JJpsfIFjYkYWu7ZezdLopn2xXtxioV7H1Bb8gGLbI59NbmHx1xvmq6QQR43aA8l9h%2B%2BUUqrIBXR83RVZBXE0mz9pv7YmaDfu6C8LGOpkFEV0%3D\"}]}",
+                  "cf-cache-status": "DYNAMIC",
+                  "CF-RAY": "a385d135c8e3e011-NRT",
+                  "alt-svc": "h3=\":443\"; ma=86400"
+                },
+                "path": "collections/poe2db_unique_details/html/a15856e8d5ee76f6b7ce82035fba024105f3a8a56255d0470ea5bcd5c57f3a13.html",
+                "sha256": "6ff75cadf0c606ac5955c792b782f8bd88ece84379809101b4631207f009f33e",
+                "bytes": 36515,
+                "reused_from": "research/unique_detail_probe/html/a15856e8d5ee76f6b7ce82035fba024105f3a8a56255d0470ea5bcd5c57f3a13.html",
+                "role": "representative_reused"
+              },
+              "source_row_linkage": "페이지 수준 출처 연결. 팝업별 게임 표현 확정 연결 아님.",
+              "all_popup_source_text_preserved": true,
+              "field_status": {
+                "itemName": "원문 확보",
+                "typeLine": "원문 확보",
+                "property": "원문 확보",
+                "requirements": "원문 확보",
+                "implicitMod": "정상 페이지에 해당 블록 표기 없음",
+                "explicitMod": "원문 확보",
+                "base_metadata": "베이스 상세 추가 확인 필요",
+                "unique_internal_id": "정상 페이지에 명시 ID 행 없음",
+                "calculation_context": "추출/해석 미확정",
+                "game_representation": "연결 미확정",
+                "official_english": "공식 대조 미완료",
+                "embedded_example": "원문 확보"
+              },
+              "unique_displays": [
+                {
+                  "line": 214,
+                  "class": "newItemPopup UniquePopup item-popup--poe2 ",
+                  "text": "Grand Spectrum Ruby Jewels Limited To: 3 Requires: Level 20 2 % increased Maximum Life per socketed Grand Spectrum number of stackable unique jewels [1] A wellspring of vitality bubbling from within. Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+                  "links": [],
+                  "numeric_tokens": [
+                    "3",
+                    "20",
+                    "2",
+                    "1"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "source_representation_id": "a15856e8d5ee76f6:popup:0",
+                  "role": "unique_display",
+                  "unlabelled_footer_text": [],
+                  "fields": [
+                    {
+                      "line": 218,
+                      "class": "itemName",
+                      "text": "Grand Spectrum",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "itemName",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 221,
+                      "class": "itemName typeLine",
+                      "text": "Ruby",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "typeLine",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 227,
+                      "class": "property",
+                      "text": "Jewels",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "property",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                      "display_kind": "context_unconfirmed"
+                    },
+                    {
+                      "line": 227,
+                      "class": "property",
+                      "text": "Limited To: 3",
+                      "links": [],
+                      "numeric_tokens": [
+                        "3"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "property",
+                      "colour_markers": [
+                        "colourDefault"
+                      ],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                      "display_kind": "context_unconfirmed"
+                    },
+                    {
+                      "line": 227,
+                      "class": "requirements",
+                      "text": "Requires: Level 20",
+                      "links": [],
+                      "numeric_tokens": [
+                        "20"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "requirements",
+                      "colour_markers": [
+                        "colourDefault"
+                      ],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 227,
+                      "class": "explicitMod",
+                      "text": "2 % increased Maximum Life per socketed Grand Spectrum",
+                      "links": [],
+                      "numeric_tokens": [
+                        "2"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "explicitMod",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 227,
+                      "class": "explicitMod",
+                      "text": "number of stackable unique jewels [1]",
+                      "links": [],
+                      "numeric_tokens": [
+                        "1"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "explicitMod",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    }
+                  ],
+                  "container_path": [
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "d-flex flex-wrap"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "my-2"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "page-content theme-showcase container"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "page poe2"
+                    },
+                    {
+                      "tag": "body",
+                      "id": null,
+                      "class": null
+                    }
+                  ],
+                  "game_identity_status": "연결 미확정",
+                  "calculation_status": "기본값/옵션 반영 범위 미확정. colourAugmented는 사이트 표시 근거이며 전체 계산 검증이 아님.",
+                  "quality_context": "표기된 원문/개별 예시 외 미확정",
+                  "unclassified_blocks": [
+                    {
+                      "line": 227,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 227,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 230,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 231,
+                      "class": "FlavourText",
+                      "text": "A wellspring of vitality bubbling from within."
+                    },
+                    {
+                      "line": 235,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 236,
+                      "class": "default fst-italic",
+                      "text": "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket."
+                    }
+                  ]
+                },
+                {
+                  "line": 258,
+                  "class": "newItemPopup UniquePopup item-popup--poe2 ",
+                  "text": "Grand Spectrum Emerald Jewels Limited To: 3 Requires: Level 20 2 % increased Spirit per socketed Grand Spectrum number of stackable unique jewels [1] An indomitable force of control. Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+                  "links": [
+                    {
+                      "data-keyword": "Spirit",
+                      "href": "Spirit",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/0ba37aeec43462498eae858db9ba1aa919fe6a53037cbccf734926e8ff09492c"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "3",
+                    "20",
+                    "2",
+                    "1"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "source_representation_id": "a15856e8d5ee76f6:popup:1",
+                  "role": "unique_display",
+                  "unlabelled_footer_text": [],
+                  "fields": [
+                    {
+                      "line": 262,
+                      "class": "itemName",
+                      "text": "Grand Spectrum",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "itemName",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 265,
+                      "class": "itemName typeLine",
+                      "text": "Emerald",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "typeLine",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 271,
+                      "class": "property",
+                      "text": "Jewels",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "property",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                      "display_kind": "context_unconfirmed"
+                    },
+                    {
+                      "line": 271,
+                      "class": "property",
+                      "text": "Limited To: 3",
+                      "links": [],
+                      "numeric_tokens": [
+                        "3"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "property",
+                      "colour_markers": [
+                        "colourDefault"
+                      ],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                      "display_kind": "context_unconfirmed"
+                    },
+                    {
+                      "line": 271,
+                      "class": "requirements",
+                      "text": "Requires: Level 20",
+                      "links": [],
+                      "numeric_tokens": [
+                        "20"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "requirements",
+                      "colour_markers": [
+                        "colourDefault"
+                      ],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 271,
+                      "class": "explicitMod",
+                      "text": "2 % increased Spirit per socketed Grand Spectrum",
+                      "links": [
+                        {
+                          "data-keyword": "Spirit",
+                          "href": "Spirit",
+                          "class": "KeywordPopups",
+                          "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/0ba37aeec43462498eae858db9ba1aa919fe6a53037cbccf734926e8ff09492c"
+                        }
+                      ],
+                      "numeric_tokens": [
+                        "2"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "explicitMod",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 271,
+                      "class": "explicitMod",
+                      "text": "number of stackable unique jewels [1]",
+                      "links": [],
+                      "numeric_tokens": [
+                        "1"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "explicitMod",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    }
+                  ],
+                  "container_path": [
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "d-flex flex-wrap"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "my-2"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "page-content theme-showcase container"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "page poe2"
+                    },
+                    {
+                      "tag": "body",
+                      "id": null,
+                      "class": null
+                    }
+                  ],
+                  "game_identity_status": "연결 미확정",
+                  "calculation_status": "기본값/옵션 반영 범위 미확정. colourAugmented는 사이트 표시 근거이며 전체 계산 검증이 아님.",
+                  "quality_context": "표기된 원문/개별 예시 외 미확정",
+                  "unclassified_blocks": [
+                    {
+                      "line": 271,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 271,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 274,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 275,
+                      "class": "FlavourText",
+                      "text": "An indomitable force of control."
+                    },
+                    {
+                      "line": 279,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 280,
+                      "class": "default fst-italic",
+                      "text": "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket."
+                    }
+                  ]
+                },
+                {
+                  "line": 302,
+                  "class": "newItemPopup UniquePopup item-popup--poe2 ",
+                  "text": "Grand Spectrum Sapphire Jewels Limited To: 3 Requires: Level 20 +6 % to all Elemental Resistances per socketed Grand Spectrum number of stackable unique jewels [1] Skin like steel tempered by bright flames. Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+                  "links": [
+                    {
+                      "data-keyword": "Resistances",
+                      "href": "Resistances",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/db4c6abcef93529140785545e1f998e1af1cab37c19b8c87e99ef4f74952266a"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "3",
+                    "20",
+                    "+6",
+                    "1"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "source_representation_id": "a15856e8d5ee76f6:popup:2",
+                  "role": "unique_display",
+                  "unlabelled_footer_text": [],
+                  "fields": [
+                    {
+                      "line": 306,
+                      "class": "itemName",
+                      "text": "Grand Spectrum",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "itemName",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 309,
+                      "class": "itemName typeLine",
+                      "text": "Sapphire",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "typeLine",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 315,
+                      "class": "property",
+                      "text": "Jewels",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "property",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                      "display_kind": "context_unconfirmed"
+                    },
+                    {
+                      "line": 315,
+                      "class": "property",
+                      "text": "Limited To: 3",
+                      "links": [],
+                      "numeric_tokens": [
+                        "3"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "property",
+                      "colour_markers": [
+                        "colourDefault"
+                      ],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                      "display_kind": "context_unconfirmed"
+                    },
+                    {
+                      "line": 315,
+                      "class": "requirements",
+                      "text": "Requires: Level 20",
+                      "links": [],
+                      "numeric_tokens": [
+                        "20"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "requirements",
+                      "colour_markers": [
+                        "colourDefault"
+                      ],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 315,
+                      "class": "explicitMod",
+                      "text": "+6 % to all Elemental Resistances per socketed Grand Spectrum",
+                      "links": [
+                        {
+                          "data-keyword": "Resistances",
+                          "href": "Resistances",
+                          "class": "KeywordPopups",
+                          "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/db4c6abcef93529140785545e1f998e1af1cab37c19b8c87e99ef4f74952266a"
+                        }
+                      ],
+                      "numeric_tokens": [
+                        "+6"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "explicitMod",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 315,
+                      "class": "explicitMod",
+                      "text": "number of stackable unique jewels [1]",
+                      "links": [],
+                      "numeric_tokens": [
+                        "1"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "explicitMod",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    }
+                  ],
+                  "container_path": [
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "d-flex flex-wrap"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "my-2"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "page-content theme-showcase container"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "page poe2"
+                    },
+                    {
+                      "tag": "body",
+                      "id": null,
+                      "class": null
+                    }
+                  ],
+                  "game_identity_status": "연결 미확정",
+                  "calculation_status": "기본값/옵션 반영 범위 미확정. colourAugmented는 사이트 표시 근거이며 전체 계산 검증이 아님.",
+                  "quality_context": "표기된 원문/개별 예시 외 미확정",
+                  "unclassified_blocks": [
+                    {
+                      "line": 315,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 315,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 318,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 319,
+                      "class": "FlavourText",
+                      "text": "Skin like steel tempered by bright flames."
+                    },
+                    {
+                      "line": 323,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 324,
+                      "class": "default fst-italic",
+                      "text": "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket."
+                    }
+                  ]
+                }
+              ],
+              "base_displays": [],
+              "related_source_popups": [],
+              "shown_popup_count": 3,
+              "total_popup_count": 3,
+              "notice_ko": "저장된 PoE2DB 추가 live 상세 자료. 출처 행과 URL의 페이지 수준 연결이며 표현 동일성·고유 내부 ID·계산 조건·공식 영문명 대조는 미확정입니다. 표기 없음은 게임상 0이 아닙니다."
+            }
+          }
+        ],
+        "base_source_pages": [
+          {
+            "page": {
+              "status": "success",
+              "cultivated_rows": [],
+              "embedded_item_examples": [],
+              "table_rows": [
+                {
+                  "line": 604,
+                  "class": "",
+                  "text": "Name Show Full Descriptions",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Name",
+                  "value": "Show Full Descriptions"
+                },
+                {
+                  "line": 605,
+                  "class": "",
+                  "text": "DropLevel 20",
+                  "links": [],
+                  "numeric_tokens": [
+                    "20"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "DropLevel",
+                  "value": "20"
+                },
+                {
+                  "line": 606,
+                  "class": "",
+                  "text": "BaseType Ruby",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "BaseType",
+                  "value": "Ruby"
+                },
+                {
+                  "line": 607,
+                  "class": "",
+                  "text": "Class Jewels",
+                  "links": [
+                    {
+                      "class": "ItemClasses  KeywordPopups",
+                      "href": "Jewels",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/b169cac9b762f1e4a18d857c3d5bdd473ce1b97620851fd145b21abf35dd7410"
+                    }
+                  ],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Class",
+                  "value": "Jewels"
+                },
+                {
+                  "line": 608,
+                  "class": "",
+                  "text": "Flags AlwaysAllocate , CanHaveInfluence , CanBeCorrupted",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Flags",
+                  "value": "AlwaysAllocate , CanHaveInfluence , CanBeCorrupted"
+                },
+                {
+                  "line": 609,
+                  "class": "",
+                  "text": "Type Metadata/Items/Jewels/JewelStr",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Type",
+                  "value": "Metadata/Items/Jewels/JewelStr"
+                },
+                {
+                  "line": 610,
+                  "class": "",
+                  "text": "Tags jewel, strjewel",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Tags",
+                  "value": "jewel, strjewel"
+                },
+                {
+                  "line": 611,
+                  "class": "",
+                  "text": "Icon Art/2DItems/Jewels/RubyJewel",
+                  "links": [],
+                  "numeric_tokens": [
+                    "2"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Icon",
+                  "value": "Art/2DItems/Jewels/RubyJewel"
+                },
+                {
+                  "line": 612,
+                  "class": "",
+                  "text": "key val",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "key",
+                  "value": "val"
+                },
+                {
+                  "line": 612,
+                  "class": "",
+                  "text": "Base.base_level 1",
+                  "links": [],
+                  "numeric_tokens": [
+                    "1"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Base.base_level",
+                  "value": "1"
+                },
+                {
+                  "line": 612,
+                  "class": "",
+                  "text": "Base.tag default",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Base.tag",
+                  "value": "default"
+                },
+                {
+                  "line": 612,
+                  "class": "",
+                  "text": "Base.x_size 1",
+                  "links": [],
+                  "numeric_tokens": [
+                    "1"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Base.x_size",
+                  "value": "1"
+                },
+                {
+                  "line": 612,
+                  "class": "",
+                  "text": "Base.y_size 1",
+                  "links": [],
+                  "numeric_tokens": [
+                    "1"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Base.y_size",
+                  "value": "1"
+                },
+                {
+                  "line": 612,
+                  "class": "",
+                  "text": "Base.description_text ItemDescriptionPassiveJewel",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Base.description_text",
+                  "value": "ItemDescriptionPassiveJewel"
+                },
+                {
+                  "line": 612,
+                  "class": "",
+                  "text": "Mods.stat_description_list Data/StatDescriptions/stat_descriptions.csd",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Mods.stat_description_list",
+                  "value": "Data/StatDescriptions/stat_descriptions.csd"
+                },
+                {
+                  "line": 612,
+                  "class": "",
+                  "text": "Mods.mod_stat_description_list Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Mods.mod_stat_description_list",
+                  "value": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+                },
+                {
+                  "line": 612,
+                  "class": "",
+                  "text": "Mods.enable_rarity magic, rare, unique",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Mods.enable_rarity",
+                  "value": "magic, rare, unique"
+                },
+                {
+                  "line": 612,
+                  "class": "",
+                  "text": "Mods.inventory_type passivejewels",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Mods.inventory_type",
+                  "value": "passivejewels"
+                }
+              ],
+              "mutation_comparison_rows": [],
+              "base_metadata": [
+                {
+                  "line": 609,
+                  "class": "",
+                  "text": "Type Metadata/Items/Jewels/JewelStr",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Type",
+                  "value": "Metadata/Items/Jewels/JewelStr"
+                }
+              ],
+              "identity_rows_unscoped": [],
+              "unique_internal_id": {
+                "status": "정상 페이지에 명시 ID 행 없음",
+                "value": null
+              },
+              "base_links": [
+                {
+                  "line": 606,
+                  "class": "",
+                  "text": "BaseType Ruby",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "BaseType",
+                  "value": "Ruby"
+                }
+              ],
+              "version_mentions": [],
+              "english_name": {
+                "status": "PoE2DB 영문 페이지 원문",
+                "values": [],
+                "official_status": "공식 출처 대조 미완료"
+              },
+              "errors": [],
+              "version": "version_unconfirmed",
+              "unclassified_mutated_blocks": [],
+              "source": {
+                "requested_url": "https://poe2db.tw/us/Ruby",
+                "final_url": "https://poe2db.tw/us/Ruby",
+                "collected_at": "2026-09-09T11:24:04.127063+00:00",
+                "response_status": 200,
+                "version": "version_unconfirmed",
+                "headers": {
+                  "Date": "Wed, 09 Sep 2026 11:24:05 GMT",
+                  "Content-Type": "text/html; charset=utf-8",
+                  "Transfer-Encoding": "chunked",
+                  "Connection": "close",
+                  "Server": "cloudflare",
+                  "Expires": "Thu, 10 Sep 2026 11:24:05 GMT",
+                  "Pragma": "cache",
+                  "Cache-Control": "max-age=86400",
+                  "Set-Cookie": "PHPSESSID=m2hc5d94mnebqma8e5sbn90qkg; path=/",
+                  "Vary": "Accept-Encoding",
+                  "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+                  "X-Frame-Options": "SAMEORIGIN",
+                  "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+                  "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=mJLY8tQbx%2BNdMPC9cHuNLW1qE0qouPcU6LE0Fnm6AWe6dVmyJQqJTBJhbpL3OhlxANYVSEosmAOA5c5p%2BT9L6DPbYxfBFXhx0lb5fzmbrdwidLtMWykwvxnQx4c%3D\"}]}",
+                  "cf-cache-status": "DYNAMIC",
+                  "CF-RAY": "a385d315cafa78c1-NRT",
+                  "alt-svc": "h3=\":443\"; ma=86400"
+                },
+                "path": "collections/poe2db_unique_details/html/a8a3a12c97d91edf669b8b9752e278e11a94fde1e14d9aa340d740fce93ab13f.html",
+                "sha256": "d1055b4a7f60928b3151bba68f4b8e3ec96552d75f7948dd4db70443fc9d5356",
+                "bytes": 192175,
+                "reused_from": "research/unique_detail_probe/html/a8a3a12c97d91edf669b8b9752e278e11a94fde1e14d9aa340d740fce93ab13f.html",
+                "role": "representative_reused"
+              },
+              "source_row_linkage": "페이지 수준 출처 연결. 팝업별 게임 표현 확정 연결 아님.",
+              "all_popup_source_text_preserved": true,
+              "field_status": {
+                "itemName": "정상 페이지에 해당 블록 표기 없음",
+                "typeLine": "정상 페이지에 해당 블록 표기 없음",
+                "property": "정상 페이지에 해당 블록 표기 없음",
+                "requirements": "정상 페이지에 해당 블록 표기 없음",
+                "implicitMod": "정상 페이지에 해당 블록 표기 없음",
+                "explicitMod": "정상 페이지에 해당 블록 표기 없음",
+                "base_metadata": "직접 표기 확보",
+                "unique_internal_id": "정상 페이지에 명시 ID 행 없음",
+                "calculation_context": "추출/해석 미확정",
+                "game_representation": "연결 미확정",
+                "official_english": "공식 대조 미완료",
+                "embedded_example": "표기 없음"
+              },
+              "unique_displays": [],
+              "base_displays": [
+                {
+                  "line": 568,
+                  "class": "newItemPopup NormalPopup item-popup--poe2 ",
+                  "text": "Ruby Jewels Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "source_representation_id": "a8a3a12c97d91edf:popup:1",
+                  "role": "base_display",
+                  "unlabelled_footer_text": [],
+                  "fields": [
+                    {
+                      "line": 572,
+                      "class": "itemName typeLine",
+                      "text": "Ruby",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "typeLine",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 578,
+                      "class": "property",
+                      "text": "Jewels",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "property",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                      "display_kind": "base_display"
+                    }
+                  ],
+                  "container_path": [
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "d-flex flex-wrap"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "py-2"
+                    },
+                    {
+                      "tag": "div",
+                      "id": "RubyJewelStr",
+                      "class": "tab-pane fade"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "tab-content"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "page-content theme-showcase container"
+                    }
+                  ],
+                  "game_identity_status": "연결 미확정",
+                  "calculation_status": "기본값/옵션 반영 범위 미확정. colourAugmented는 사이트 표시 근거이며 전체 계산 검증이 아님.",
+                  "quality_context": "표기된 원문/개별 예시 외 미확정",
+                  "unclassified_blocks": [
+                    {
+                      "line": 582,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 583,
+                      "class": "default fst-italic",
+                      "text": "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket."
+                    }
+                  ]
+                }
+              ],
+              "related_source_popups": [
+                {
+                  "line": 338,
+                  "class": "newItemPopup normalPopup item-popup--poe2 ",
+                  "text": "Crafting Project Item Level :",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "source_representation_id": "a8a3a12c97d91edf:popup:0",
+                  "role": "context_unconfirmed",
+                  "unlabelled_footer_text": [],
+                  "fields": [
+                    {
+                      "line": 340,
+                      "class": "itemName typeLine",
+                      "text": "Crafting Project",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "typeLine",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 345,
+                      "class": "property",
+                      "text": "Item Level :",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "property",
+                      "colour_markers": [
+                        "colourDefault"
+                      ],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                      "display_kind": "context_unconfirmed"
+                    }
+                  ],
+                  "container_path": [
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "col-lg-4 fontinSmallCaps"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "row"
+                    },
+                    {
+                      "tag": "div",
+                      "id": "ModifiersCalc",
+                      "class": "tab-pane fade show active"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "tab-content"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "page-content theme-showcase container"
+                    }
+                  ],
+                  "game_identity_status": "연결 미확정",
+                  "calculation_status": "기본값/옵션 반영 범위 미확정. colourAugmented는 사이트 표시 근거이며 전체 계산 검증이 아님.",
+                  "quality_context": "표기된 원문/개별 예시 외 미확정",
+                  "unclassified_blocks": [
+                    {
+                      "line": 346,
+                      "class": "Stats",
+                      "text": ""
+                    }
+                  ]
+                }
+              ],
+              "shown_popup_count": 2,
+              "total_popup_count": 2,
+              "notice_ko": "저장된 PoE2DB 추가 live 상세 자료. 출처 행과 URL의 페이지 수준 연결이며 표현 동일성·고유 내부 ID·계산 조건·공식 영문명 대조는 미확정입니다. 표기 없음은 게임상 0이 아닙니다."
+            },
+            "link_evidence": [
+              {
+                "from_source": {
+                  "requested_url": "https://poe2db.tw/us/Grand_Spectrum",
+                  "final_url": "https://poe2db.tw/us/Grand_Spectrum",
+                  "collected_at": "2026-09-09T11:22:47.341801+00:00",
+                  "response_status": 200,
+                  "version": "version_unconfirmed",
+                  "headers": {
+                    "Date": "Wed, 09 Sep 2026 11:22:48 GMT",
+                    "Content-Type": "text/html; charset=utf-8",
+                    "Transfer-Encoding": "chunked",
+                    "Connection": "close",
+                    "Server": "cloudflare",
+                    "Expires": "Thu, 10 Sep 2026 11:22:48 GMT",
+                    "Pragma": "cache",
+                    "Cache-Control": "max-age=86400",
+                    "Set-Cookie": "PHPSESSID=tn7pevq2vtj0afbtt317jqcbdr; path=/",
+                    "Vary": "Accept-Encoding",
+                    "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+                    "X-Frame-Options": "SAMEORIGIN",
+                    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+                    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Z0SQRmaOcbeIQB4JJpsfIFjYkYWu7ZezdLopn2xXtxioV7H1Bb8gGLbI59NbmHx1xvmq6QQR43aA8l9h%2B%2BUUqrIBXR83RVZBXE0mz9pv7YmaDfu6C8LGOpkFEV0%3D\"}]}",
+                    "cf-cache-status": "DYNAMIC",
+                    "CF-RAY": "a385d135c8e3e011-NRT",
+                    "alt-svc": "h3=\":443\"; ma=86400"
+                  },
+                  "path": "collections/poe2db_unique_details/html/a15856e8d5ee76f6b7ce82035fba024105f3a8a56255d0470ea5bcd5c57f3a13.html",
+                  "sha256": "6ff75cadf0c606ac5955c792b782f8bd88ece84379809101b4631207f009f33e",
+                  "bytes": 36515,
+                  "reused_from": "research/unique_detail_probe/html/a15856e8d5ee76f6b7ce82035fba024105f3a8a56255d0470ea5bcd5c57f3a13.html",
+                  "role": "representative_reused"
+                },
+                "table_row": {
+                  "line": 351,
+                  "class": "",
+                  "text": "BaseType Ruby",
+                  "links": [
+                    {
+                      "class": "whiteitem Jewel",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/8d9706c0a4c0b81941b48bed1e5909b013c2ff147388dfd7578cda9597b73cc6",
+                      "href": "Ruby"
+                    }
+                  ],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "BaseType",
+                  "value": "Ruby"
+                },
+                "scope": "페이지 BaseType 직접 링크. 모든 고유 팝업에 상속하지 않음."
+              }
+            ],
+            "representation_link_status": "link_unconfirmed"
+          }
+        ],
+        "base_source_status": "직접 링크로 연결된 저장 베이스 자료"
+      }
+    }
+  ],
+  "baseline_0_5": {
+    "version": "0.5",
+    "source": "repoe-fork/pob-data PoB export",
+    "status": "link_unconfirmed",
+    "notice_ko": "0.5 과거 원문 보충. 현재 값으로 채우지 않으며 이름 후보의 동일성·패치 변경을 확정하지 않습니다.",
+    "records": [
+      {
+        "pointer": "/items/143",
+        "path": "raw/gemling_table/uniques.json",
+        "value": {
+          "name": "Grand Spectrum",
+          "slot": "jewel",
+          "baseType": "Ruby",
+          "requirements": {},
+          "implicits": [],
+          "explicits": [
+            "2% increased Maximum Life per socketed Grand Spectrum"
+          ],
+          "source": "",
+          "league": "",
+          "tags": [
+            "limited:3"
+          ],
+          "limitedTo": 3
+        }
+      },
+      {
+        "pointer": "/items/144",
+        "path": "raw/gemling_table/uniques.json",
+        "value": {
+          "name": "Grand Spectrum",
+          "slot": "jewel",
+          "baseType": "Emerald",
+          "requirements": {},
+          "implicits": [],
+          "explicits": [
+            "2% increased Spirit per socketed Grand Spectrum"
+          ],
+          "source": "",
+          "league": "",
+          "tags": [
+            "limited:3"
+          ],
+          "limitedTo": 3
+        }
+      },
+      {
+        "pointer": "/items/145",
+        "path": "raw/gemling_table/uniques.json",
+        "value": {
+          "name": "Grand Spectrum",
+          "slot": "jewel",
+          "baseType": "Sapphire",
+          "requirements": {},
+          "implicits": [],
+          "explicits": [
+            "+6% to all Elemental Resistances per socketed Grand Spectrum"
+          ],
+          "source": "",
+          "league": "",
+          "tags": [
+            "limited:3"
+          ],
+          "limitedTo": 3
+        }
+      }
+    ]
+  }
+}

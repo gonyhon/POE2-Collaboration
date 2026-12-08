@@ -1,0 +1,1018 @@
+{
+  "record_id": "f8d1a315737b7993:page",
+  "url": "https://poe2db.tw/kr/Desert_Cap",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Desert_Cap",
+    "origin": "new",
+    "collected_at": "2026-09-19T03:27:36.324645+00:00",
+    "version_status": "version_unconfirmed",
+    "final_url": "https://poe2db.tw/kr/Desert_Cap",
+    "http_status": 200,
+    "bytes": 34829,
+    "sha256": "942ef1ebaa0b3d73ef105c0953a469ebf0014ca2967cb582ae1ea12417518ccd",
+    "local_path": "collections/poe2db_base_items/20260919/html/f8d1a315737b7993.html",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:8621ce4dcc8150d9:card:17",
+      "ordinal": 17,
+      "category": "Helmets",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Helmets_dex",
+        "final_url": "https://poe2db.tw/kr/Helmets_dex",
+        "http_status": 200,
+        "collected_at": "2026-09-14T12:20:36.938924+00:00",
+        "bytes": 519991,
+        "sha256": "05ba427ace1acd1f6bde6940f84596ff875c7f34dd2a26ee19cb6ccec9349539",
+        "local_path": "collections/poe2db_modifier_pages/html/8621ce4dcc8150d9.html",
+        "origin": "reused",
+        "original_manifest": "collections/poe2db_modifier_pages/manifest.json",
+        "version_status": "version_unconfirmed",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 444368,
+        "character_end": 499044
+      },
+      "links": [
+        {
+          "name": "사막 모자",
+          "href": "Desert_Cap",
+          "url": "https://poe2db.tw/kr/Desert_Cap",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/bdefccd1a7aaf8e2cdc8c0909c260bb3141a00884c573ed5e03145e52e567872",
+          "location": {
+            "character_start": 463429,
+            "character_end": 463623
+          },
+          "classes": [
+            "whiteitem",
+            "Helmet"
+          ]
+        }
+      ],
+      "text": "사막 모자\n\n회피: 311\n\n\n\n요구 사항:  레벨 70, 99 민첩",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem Helmet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/bdefccd1a7aaf8e2cdc8c0909c260bb3141a00884c573ed5e03145e52e567872\" href=\"Desert_Cap\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex04.webp\" alt=\"HelmetDex04\" class=\"w2\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem Helmet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/bdefccd1a7aaf8e2cdc8c0909c260bb3141a00884c573ed5e03145e52e567872\" href=\"Desert_Cap\">사막 모자</a><div><div class=\"property\"><a data-keyword=\"Evasion\" href=\"Evasion\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e85b02599c727d8e1b2b5a0dac11582a68188805e7c4da3e2d9732b0340f8af0\">회피</a>: <span class='colourDefault'>311</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 70</span>, <span class=\"colourDefault\">99 민첩</span></div></div></div></div></div>",
+      "location": {
+        "character_start": 462981,
+        "character_end": 464079
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "회피: 311",
+            "raw_html": "<div class=\"property\"><a data-keyword=\"Evasion\" href=\"Evasion\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e85b02599c727d8e1b2b5a0dac11582a68188805e7c4da3e2d9732b0340f8af0\">회피</a>: <span class='colourDefault'>311</span></div>",
+            "location": {
+              "character_start": 463628,
+              "character_end": 463904
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 70, 99 민첩",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 70</span>, <span class=\"colourDefault\">99 민첩</span></div>",
+            "location": {
+              "character_start": 463933,
+              "character_end": 464055
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "HelmetBaseItem",
+        "location": {
+          "character_start": 443893,
+          "character_end": 499058
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "f8d1a315737b7993:popup:0",
+      "role": "base_expression",
+      "names": [
+        "사막 모자"
+      ],
+      "tab_context": {
+        "id": "사막모자FourHelmetDex4Endgame",
+        "location": {
+          "character_start": 24247,
+          "character_end": 29434
+        }
+      },
+      "text": "사막 모자\n        \n\n    \n\n    \n\n        \n\n            \n투구\n\n회피: 311\n\n\n\n요구 사항:  레벨 70, 99 민첩\n\n        \n\n\n\n\n        \n\n            Desert Cap",
+      "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">사막 모자</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">투구</div><div class=\"property\"><a data-keyword=\"Evasion\" href=\"Evasion\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e85b02599c727d8e1b2b5a0dac11582a68188805e7c4da3e2d9732b0340f8af0\">회피</a>: <span class='colourDefault'>311</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 70</span>, <span class=\"colourDefault\">99 민첩</span></div>\n        </div>\n\n\n\n        <div>\n            Desert Cap\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 24438,
+        "character_end": 25256
+      },
+      "attributes": {
+        "class": "newItemPopup NormalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "투구",
+            "raw_html": "<div class=\"property\">투구</div>",
+            "location": {
+              "character_start": 24711,
+              "character_end": 24741
+            },
+            "attributes": {
+              "class": "property"
+            }
+          },
+          {
+            "text": "회피: 311",
+            "raw_html": "<div class=\"property\"><a data-keyword=\"Evasion\" href=\"Evasion\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e85b02599c727d8e1b2b5a0dac11582a68188805e7c4da3e2d9732b0340f8af0\">회피</a>: <span class='colourDefault'>311</span></div>",
+            "location": {
+              "character_start": 24741,
+              "character_end": 25017
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 70, 99 민첩",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 70</span>, <span class=\"colourDefault\">99 민첩</span></div>",
+            "location": {
+              "character_start": 25046,
+              "character_end": 25168
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "f8d1a315737b7993:table:0",
+      "role": "identity_table",
+      "tab_context": {
+        "id": "사막모자FourHelmetDex4Endgame",
+        "location": {
+          "character_start": 24247,
+          "character_end": 29434
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 27459,
+                "character_end": 27470
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 27470,
+                "character_end": 27487
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 27455,
+            "character_end": 27492
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "70"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 27512,
+                "character_end": 27616
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "70",
+              "raw_html": "<td>70</td>",
+              "location": {
+                "character_start": 27616,
+                "character_end": 27627
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 70",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>70</td></tr>",
+          "location": {
+            "character_start": 27508,
+            "character_end": 27632
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Desert Cap"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 27637,
+                "character_end": 27740
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Desert Cap",
+              "raw_html": "<td>Desert Cap</td>",
+              "location": {
+                "character_start": 27740,
+                "character_end": 27759
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Desert Cap",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Desert Cap</td></tr>",
+          "location": {
+            "character_start": 27633,
+            "character_end": 27764
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "사막 모자"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 27769,
+                "character_end": 27872
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "사막 모자",
+              "raw_html": "<td>사막 모자</td>",
+              "location": {
+                "character_start": 27872,
+                "character_end": 27886
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 사막 모자",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>사막 모자</td></tr>",
+          "location": {
+            "character_start": 27765,
+            "character_end": 27891
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "투구"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 27896,
+                "character_end": 27996
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "투구",
+              "raw_html": "<td><a class=\"ItemClasses \" href=\"Helmets\">투구</a></td>",
+              "location": {
+                "character_start": 27996,
+                "character_end": 28050
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 투구",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Helmets\">투구</a></td></tr>",
+          "location": {
+            "character_start": 27892,
+            "character_end": 28055
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 28060,
+                "character_end": 28074
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+              "raw_html": "<td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td>",
+              "location": {
+                "character_start": 28074,
+                "character_end": 28294
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+          "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>",
+          "location": {
+            "character_start": 28056,
+            "character_end": 28299
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/Armours/Helmets/FourHelmetDex4Endgame"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 28304,
+                "character_end": 28317
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/Armours/Helmets/FourHelmetDex4Endgame",
+              "raw_html": "<td>Metadata/Items/Armours/Helmets/FourHelmetDex4Endgame</td>",
+              "location": {
+                "character_start": 28317,
+                "character_end": 28378
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/Armours/Helmets/FourHelmetDex4Endgame",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/Armours/Helmets/FourHelmetDex4Endgame</td></tr>",
+          "location": {
+            "character_start": 28300,
+            "character_end": 28383
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "dex_armour, helmet, armour"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 28388,
+                "character_end": 28401
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "dex_armour, helmet, armour",
+              "raw_html": "<td>dex_armour, helmet, armour</td>",
+              "location": {
+                "character_start": 28401,
+                "character_end": 28436
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagsdex_armour, helmet, armour",
+          "raw_html": "<tr><td>Tags</td><td>dex_armour, helmet, armour</td></tr>",
+          "location": {
+            "character_start": 28384,
+            "character_end": 28441
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex04"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 28446,
+                "character_end": 28459
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex04",
+              "raw_html": "<td>Art/2DItems/Armours/Helmets/Basetypes/HelmetDex04</td>",
+              "location": {
+                "character_start": 28459,
+                "character_end": 28517
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Armours/Helmets/Basetypes/HelmetDex04",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Armours/Helmets/Basetypes/HelmetDex04</td></tr>",
+          "location": {
+            "character_start": 28442,
+            "character_end": 28522
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 70\n\n\nBaseType Desert Cap\n\n\nBaseType 사막 모자\n\n\nClass 투구\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge\n\n\nTypeMetadata/Items/Armours/Helmets/FourHelmetDex4Endgame\n\n\nTagsdex_armour, helmet, armour\n\n\nIconArt/2DItems/Armours/Helmets/Basetypes/HelmetDex04",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>70</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Desert Cap</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>사막 모자</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Helmets\">투구</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Armours/Helmets/FourHelmetDex4Endgame</td></tr>\n<tr><td>Tags</td><td>dex_armour, helmet, armour</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Armours/Helmets/Basetypes/HelmetDex04</td></tr></tbody></table>",
+      "location": {
+        "character_start": 27379,
+        "character_end": 28538
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "f8d1a315737b7993:table:1",
+      "role": "inheritance_parameters",
+      "tab_context": {
+        "id": "사막모자FourHelmetDex4Endgame",
+        "location": {
+          "character_start": 24247,
+          "character_end": 29434
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 28727,
+                "character_end": 28739
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 28739,
+                "character_end": 28751
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 28723,
+            "character_end": 28756
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 28791,
+                "character_end": 28815
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 28815,
+                "character_end": 28825
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 28787,
+            "character_end": 28830
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default, armour, helmet"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 28834,
+                "character_end": 28851
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default, armour, helmet",
+              "raw_html": "<td>default, armour, helmet</td>",
+              "location": {
+                "character_start": 28851,
+                "character_end": 28883
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault, armour, helmet",
+          "raw_html": "<tr><td>Base.tag</td><td>default, armour, helmet</td></tr>",
+          "location": {
+            "character_start": 28830,
+            "character_end": 28888
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Base.x_size",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.x_size",
+              "raw_html": "<td>Base.x_size</td>",
+              "location": {
+                "character_start": 28892,
+                "character_end": 28912
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 28912,
+                "character_end": 28922
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.x_size2",
+          "raw_html": "<tr><td>Base.x_size</td><td>2</td></tr>",
+          "location": {
+            "character_start": 28888,
+            "character_end": 28927
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Base.y_size",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.y_size",
+              "raw_html": "<td>Base.y_size</td>",
+              "location": {
+                "character_start": 28931,
+                "character_end": 28951
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 28951,
+                "character_end": 28961
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.y_size2",
+          "raw_html": "<tr><td>Base.y_size</td><td>2</td></tr>",
+          "location": {
+            "character_start": 28927,
+            "character_end": 28966
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 28970,
+                "character_end": 29005
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 29005,
+                "character_end": 29057
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 28966,
+            "character_end": 29062
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Mods.mod_stat_description_list",
+            "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.mod_stat_description_list",
+              "raw_html": "<td>Mods.mod_stat_description_list</td>",
+              "location": {
+                "character_start": 29066,
+                "character_end": 29105
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 29105,
+                "character_end": 29170
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 29062,
+            "character_end": 29175
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Mods.enable_rarity",
+            "normal, magic, rare, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 29179,
+                "character_end": 29206
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "normal, magic, rare, unique",
+              "raw_html": "<td>normal, magic, rare, unique</td>",
+              "location": {
+                "character_start": 29206,
+                "character_end": 29242
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritynormal, magic, rare, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+          "location": {
+            "character_start": 29175,
+            "character_end": 29247
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Mods.inventory_type",
+            "Helm"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.inventory_type",
+              "raw_html": "<td>Mods.inventory_type</td>",
+              "location": {
+                "character_start": 29251,
+                "character_end": 29279
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Helm",
+              "raw_html": "<td>Helm</td>",
+              "location": {
+                "character_start": 29279,
+                "character_end": 29292
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.inventory_typeHelm",
+          "raw_html": "<tr><td>Mods.inventory_type</td><td>Helm</td></tr>",
+          "location": {
+            "character_start": 29247,
+            "character_end": 29297
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 9,
+          "cells": [
+            "Quality.max_quality",
+            "20"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Quality.max_quality",
+              "raw_html": "<td>Quality.max_quality</td>",
+              "location": {
+                "character_start": 29301,
+                "character_end": 29329
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "20",
+              "raw_html": "<td>20</td>",
+              "location": {
+                "character_start": 29329,
+                "character_end": 29340
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Quality.max_quality20",
+          "raw_html": "<tr><td>Quality.max_quality</td><td>20</td></tr>",
+          "location": {
+            "character_start": 29297,
+            "character_end": 29345
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 10,
+          "cells": [
+            "Sockets.socket_info",
+            "1:5:100"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Sockets.socket_info",
+              "raw_html": "<td>Sockets.socket_info</td>",
+              "location": {
+                "character_start": 29349,
+                "character_end": 29377
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1:5:100",
+              "raw_html": "<td>1:5:100</td>",
+              "location": {
+                "character_start": 29377,
+                "character_end": 29393
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Sockets.socket_info1:5:100",
+          "raw_html": "<tr><td>Sockets.socket_info</td><td>1:5:100</td></tr>",
+          "location": {
+            "character_start": 29345,
+            "character_end": 29398
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, armour, helmet\n\nBase.x_size2\n\nBase.y_size2\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeHelm\n\nQuality.max_quality20\n\nSockets.socket_info1:5:100",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"abY5l2rezL\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, armour, helmet</td></tr><tr><td>Base.x_size</td><td>2</td></tr><tr><td>Base.y_size</td><td>2</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Helm</td></tr><tr><td>Quality.max_quality</td><td>20</td></tr><tr><td>Sockets.socket_info</td><td>1:5:100</td></tr></tbody></table>",
+      "location": {
+        "character_start": 28647,
+        "character_end": 29414
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/Armours/Helmets/FourHelmetDex4Endgame",
+      "table_id": "f8d1a315737b7993:table:0",
+      "row_index": 6,
+      "location": {
+        "character_start": 28300,
+        "character_end": 28383
+      },
+      "tab_context": {
+        "id": "사막모자FourHelmetDex4Endgame",
+        "location": {
+          "character_start": 24247,
+          "character_end": 29434
+        }
+      },
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/Armours/Helmets/FourHelmetDex4Endgame",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1Armours~1Helmets~1FourHelmetDex4Endgame",
+      "raw_value": {
+        "domain": "item",
+        "drop_level": 70,
+        "implicits": [],
+        "inventory_height": 2,
+        "inventory_width": 2,
+        "inherits_from": "Metadata/Items/Armours/Helmets/AbstractHelmet",
+        "item_class": "Helmet",
+        "name": "Desert Cap",
+        "properties": {
+          "evasion": {
+            "max": 311,
+            "min": 311
+          }
+        },
+        "release_state": "released",
+        "tags": [
+          "dex_armour",
+          "helmet",
+          "armour",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex04.dds",
+          "id": "FourHelmetDex4"
+        },
+        "requirements": {
+          "dexterity": 99,
+          "intelligence": 0,
+          "level": 70,
+          "strength": 0
+        }
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "사막 모자 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

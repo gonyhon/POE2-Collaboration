@@ -1,0 +1,901 @@
+{
+  "status": "found",
+  "notice": "저장 한손 철퇴 출처 조회 · AUDITED_PARTIAL · version_unconfirmed. 목록→상세는 URL 수준, Metadata는 명시 Type의 페이지 후보입니다. 표현 동일성·계산 조건·버전·게임 적용 미확정. baseline 0.5 보충/수치 환산 없음.",
+  "query": "모닝스타",
+  "unit": "상세 URL 출처 묶음; 카드/표현은 내부에서 모두 유지",
+  "total": 2,
+  "shown": 1,
+  "omitted": 1,
+  "list_source": {
+    "url": "https://poe2db.tw/kr/One_Hand_Maces",
+    "collected_at": "2026-09-19T01:59:36.267671+00:00",
+    "version_status": "version_unconfirmed",
+    "status": 200,
+    "final_url": "https://poe2db.tw/kr/One_Hand_Maces",
+    "sha256": "e8f144df3acde6771c480190b577776881a8e54746968c13b4fb5c0e5a246876",
+    "bytes": 675191,
+    "path": "sources/be67c1622fad95fc.bin",
+    "content_type": "text/html; charset=utf-8",
+    "local_path": "research\\base_source_probe\\sources\\be67c1622fad95fc.bin"
+  },
+  "repoe_source": {
+    "ok": true,
+    "url": "https://repoe-fork.github.io/poe2/base_items.min.json",
+    "path": "raw\\repoe\\base_items.min.json",
+    "bytes": 3097514,
+    "sha256": "c95315f5198e37c162b154c167a4c2c7deed98d751c628e7fd4327286e430a9f",
+    "fetched_at": "2026-09-08T04:55:06.386702+00:00",
+    "version_status": "version_unconfirmed"
+  },
+  "results": [
+    {
+      "match_evidence": [
+        {
+          "kind": "name_exact",
+          "value": "모닝스타"
+        }
+      ],
+      "record_id": "1f9d8127a5d5ffbc:page",
+      "url": "https://poe2db.tw/kr/Morning_Star",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Morning_Star",
+        "origin": "new",
+        "version_status": "version_unconfirmed",
+        "collected_at": "2026-09-19T02:16:25.715568+00:00",
+        "final_url": "https://poe2db.tw/kr/Morning_Star",
+        "http_status": 200,
+        "bytes": 1181512,
+        "sha256": "de8d49a6e4fdfd35ead389fa612ec84a5b7d15a17e3d47e7e2947bc150babab6",
+        "local_path": "collections/poe2db_mace_bases/20260919/html/1f9d8127a5d5ffbc.html",
+        "content_type": "text/html; charset=utf-8",
+        "structure": {
+          "status": "base_detail_observed",
+          "title": "모닝스타 - PoE2DB, Path of Exile Wiki kr",
+          "normal_popups": 1,
+          "type_rows": 1
+        },
+        "status": "base_detail_observed",
+        "source_row_ids": [
+          "base-probe:e8f144df3acde677:8"
+        ]
+      },
+      "status": "base_detail_observed",
+      "list_cards": [
+        {
+          "source_row_id": "base-probe:e8f144df3acde677:8",
+          "ordinal": 8,
+          "links": [
+            {
+              "name": "모닝스타",
+              "href": "Morning_Star",
+              "url": "https://poe2db.tw/kr/Morning_Star",
+              "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/145841459cec87c9f6d04c493cbaa33b8c0e8e76a5d15f112ab09f317e79928a",
+              "location": {
+                "character_start": 73933,
+                "character_end": 74133
+              }
+            }
+          ],
+          "text": "모닝스타\n\n물리 피해: 33-49\n\n치명타 명중 확률: 6.5%\n\n초당 공격 횟수: 1.45\n\n무기 범위: 1.3\n\n\n\n요구 사항:  레벨 45, 80 힘",
+          "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem OneHandMace\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/145841459cec87c9f6d04c493cbaa33b8c0e8e76a5d15f112ab09f317e79928a\" href=\"Morning_Star\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Basetypes/1HMace09.webp\" alt=\"1HMace09\" class=\"w2\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem OneHandMace\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/145841459cec87c9f6d04c493cbaa33b8c0e8e76a5d15f112ab09f317e79928a\" href=\"Morning_Star\">모닝스타</a><div><div class=\"property\"><a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d25f7df2ee8b7becfbff177402e14a4121b97bba3bb7215099c04f58588080bf\">물리</a> 피해: <span class='colourPhysicalDamage'>33-49</span></div><div class=\"property\"><a data-keyword=\"Critical\" href=\"Critical_Hits\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/fa3dda354722b6fb82a7722cd4867105689835cc9b41fab746f7f1fdfe930465\">치명타 명중</a> 확률: <span class='colourDefault'>6.5%</span></div><div class=\"property\">초당 공격 횟수: <span class='colourDefault'>1.45</span></div><div class=\"property\">무기 범위: <span class='colourDefault'>1.3</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 45</span>, <span class=\"colourDefault\">80 힘</span></div></div></div></div></div>",
+          "location": {
+            "character_start": 73464,
+            "character_end": 75050
+          },
+          "attributes": {
+            "class": "col"
+          },
+          "fields": {
+            "display_properties": [
+              {
+                "text": "물리 피해: 33-49",
+                "raw_html": "<div class=\"property\"><a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d25f7df2ee8b7becfbff177402e14a4121b97bba3bb7215099c04f58588080bf\">물리</a> 피해: <span class='colourPhysicalDamage'>33-49</span></div>",
+                "location": {
+                  "character_start": 74138,
+                  "character_end": 74435
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              },
+              {
+                "text": "치명타 명중 확률: 6.5%",
+                "raw_html": "<div class=\"property\"><a data-keyword=\"Critical\" href=\"Critical_Hits\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/fa3dda354722b6fb82a7722cd4867105689835cc9b41fab746f7f1fdfe930465\">치명타 명중</a> 확률: <span class='colourDefault'>6.5%</span></div>",
+                "location": {
+                  "character_start": 74435,
+                  "character_end": 74726
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              },
+              {
+                "text": "초당 공격 횟수: 1.45",
+                "raw_html": "<div class=\"property\">초당 공격 횟수: <span class='colourDefault'>1.45</span></div>",
+                "location": {
+                  "character_start": 74726,
+                  "character_end": 74803
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              },
+              {
+                "text": "무기 범위: 1.3",
+                "raw_html": "<div class=\"property\">무기 범위: <span class='colourDefault'>1.3</span></div>",
+                "location": {
+                  "character_start": 74803,
+                  "character_end": 74876
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              }
+            ],
+            "wear_requirements": [
+              {
+                "text": "요구 사항:  레벨 45, 80 힘",
+                "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 45</span>, <span class=\"colourDefault\">80 힘</span></div>",
+                "location": {
+                  "character_start": 74905,
+                  "character_end": 75026
+                },
+                "attributes": {
+                  "class": "requirements"
+                }
+              }
+            ],
+            "fixed_effects": [],
+            "granted_skills": [],
+            "unclassified_blocks": [],
+            "requirements_state": "source_present",
+            "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음"
+          },
+          "detail_link_status": "exact_source_url_page_candidate",
+          "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+        }
+      ],
+      "detail_expressions": [
+        {
+          "record_id": "1f9d8127a5d5ffbc:popup:0",
+          "role": "related_passive",
+          "names": [
+            "모닝스타"
+          ],
+          "tab_context": {
+            "id": "flail11",
+            "location": {
+              "character_start": 24609,
+              "character_end": 1164126
+            }
+          },
+          "text": "모닝스타\n        \n\n    \n\n    \n\n        \n\n            \n도리깨 사용 시 치명타 명중 확률 30% 증가\n\n도리깨 사용 시 치명타 피해 보너스 20% 증가\n\n        \n\n\n\n\n        \n\n            Morning Star",
+          "raw_html": "<div class=\"newItemPopup notablePopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">모닝스타</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"implicitMod\">도리깨 사용 시 <a data-keyword=\"Critical\" href=\"Critical_Hits\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/fa3dda354722b6fb82a7722cd4867105689835cc9b41fab746f7f1fdfe930465\">치명타 명중 확률</a> <span class='mod-value'>30</span>% 증가</div><div class=\"implicitMod\">도리깨 사용 시 <a data-keyword=\"CriticalDamageBonus\" href=\"Critical_Damage_Bonus\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/cde17c32e06462fc6d6a50e75b85f403b09cf4c60d73d963ff51b66c0e62b155\">치명타 피해 보너스</a> <span class='mod-value'>20</span>% 증가</div>\n        </div>\n\n\n\n        <div>\n            Morning Star\n        </div>\n    </div>\n</div>",
+          "location": {
+            "character_start": 24711,
+            "character_end": 25694
+          },
+          "attributes": {
+            "class": "newItemPopup notablePopup item-popup--poe2 "
+          },
+          "fields": {
+            "display_properties": [],
+            "wear_requirements": [],
+            "fixed_effects": [
+              {
+                "text": "도리깨 사용 시 치명타 명중 확률 30% 증가",
+                "raw_html": "<div class=\"implicitMod\">도리깨 사용 시 <a data-keyword=\"Critical\" href=\"Critical_Hits\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/fa3dda354722b6fb82a7722cd4867105689835cc9b41fab746f7f1fdfe930465\">치명타 명중 확률</a> <span class='mod-value'>30</span>% 증가</div>",
+                "location": {
+                  "character_start": 24984,
+                  "character_end": 25284
+                },
+                "attributes": {
+                  "class": "implicitMod"
+                }
+              },
+              {
+                "text": "도리깨 사용 시 치명타 피해 보너스 20% 증가",
+                "raw_html": "<div class=\"implicitMod\">도리깨 사용 시 <a data-keyword=\"CriticalDamageBonus\" href=\"Critical_Damage_Bonus\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/cde17c32e06462fc6d6a50e75b85f403b09cf4c60d73d963ff51b66c0e62b155\">치명타 피해 보너스</a> <span class='mod-value'>20</span>% 증가</div>",
+                "location": {
+                  "character_start": 25284,
+                  "character_end": 25604
+                },
+                "attributes": {
+                  "class": "implicitMod"
+                }
+              }
+            ],
+            "granted_skills": [],
+            "unclassified_blocks": [],
+            "requirements_state": "not_recorded",
+            "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음"
+          },
+          "metadata_attribution": "page_candidate_only; 페이지 Type를 이 표현에 배정하지 않음"
+        },
+        {
+          "record_id": "1f9d8127a5d5ffbc:popup:1",
+          "role": "base_expression",
+          "names": [
+            "모닝스타"
+          ],
+          "tab_context": {
+            "id": "모닝스타FourOneHandMace9",
+            "location": {
+              "character_start": 1164126,
+              "character_end": 1171443
+            }
+          },
+          "text": "모닝스타\n        \n\n    \n\n    \n\n        \n\n            \n한손 철퇴\n\n물리 피해: 33-49\n\n치명타 명중 확률: 6.5%\n\n초당 공격 횟수: 1.45\n\n무기 범위: 1.3\n\n\n\n요구 사항:  레벨 45, 80 힘\n\n        \n\n\n\n\n        \n\n            Morning Star",
+          "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">모닝스타</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">한손 철퇴</div><div class=\"property\"><a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d25f7df2ee8b7becfbff177402e14a4121b97bba3bb7215099c04f58588080bf\">물리</a> 피해: <span class='colourPhysicalDamage'>33-49</span></div><div class=\"property\"><a data-keyword=\"Critical\" href=\"Critical_Hits\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/fa3dda354722b6fb82a7722cd4867105689835cc9b41fab746f7f1fdfe930465\">치명타 명중</a> 확률: <span class='colourDefault'>6.5%</span></div><div class=\"property\">초당 공격 횟수: <span class='colourDefault'>1.45</span></div><div class=\"property\">무기 범위: <span class='colourDefault'>1.3</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 45</span>, <span class=\"colourDefault\">80 힘</span></div>\n        </div>\n\n\n\n        <div>\n            Morning Star\n        </div>\n    </div>\n</div>",
+          "location": {
+            "character_start": 1164294,
+            "character_end": 1165577
+          },
+          "attributes": {
+            "class": "newItemPopup NormalPopup item-popup--poe2 "
+          },
+          "fields": {
+            "display_properties": [
+              {
+                "text": "한손 철퇴",
+                "raw_html": "<div class=\"property\">한손 철퇴</div>",
+                "location": {
+                  "character_start": 1164566,
+                  "character_end": 1164599
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              },
+              {
+                "text": "물리 피해: 33-49",
+                "raw_html": "<div class=\"property\"><a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d25f7df2ee8b7becfbff177402e14a4121b97bba3bb7215099c04f58588080bf\">물리</a> 피해: <span class='colourPhysicalDamage'>33-49</span></div>",
+                "location": {
+                  "character_start": 1164599,
+                  "character_end": 1164896
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              },
+              {
+                "text": "치명타 명중 확률: 6.5%",
+                "raw_html": "<div class=\"property\"><a data-keyword=\"Critical\" href=\"Critical_Hits\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/fa3dda354722b6fb82a7722cd4867105689835cc9b41fab746f7f1fdfe930465\">치명타 명중</a> 확률: <span class='colourDefault'>6.5%</span></div>",
+                "location": {
+                  "character_start": 1164896,
+                  "character_end": 1165187
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              },
+              {
+                "text": "초당 공격 횟수: 1.45",
+                "raw_html": "<div class=\"property\">초당 공격 횟수: <span class='colourDefault'>1.45</span></div>",
+                "location": {
+                  "character_start": 1165187,
+                  "character_end": 1165264
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              },
+              {
+                "text": "무기 범위: 1.3",
+                "raw_html": "<div class=\"property\">무기 범위: <span class='colourDefault'>1.3</span></div>",
+                "location": {
+                  "character_start": 1165264,
+                  "character_end": 1165337
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              }
+            ],
+            "wear_requirements": [
+              {
+                "text": "요구 사항:  레벨 45, 80 힘",
+                "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 45</span>, <span class=\"colourDefault\">80 힘</span></div>",
+                "location": {
+                  "character_start": 1165366,
+                  "character_end": 1165487
+                },
+                "attributes": {
+                  "class": "requirements"
+                }
+              }
+            ],
+            "fixed_effects": [],
+            "granted_skills": [],
+            "unclassified_blocks": [],
+            "requirements_state": "source_present",
+            "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음"
+          },
+          "metadata_attribution": "page_candidate_only; 페이지 Type를 이 표현에 배정하지 않음"
+        }
+      ],
+      "context_tables": [
+        {
+          "record_id": "1f9d8127a5d5ffbc:table:0",
+          "role": "modifier_or_other_context",
+          "tab_context": {
+            "id": "flail11",
+            "location": {
+              "character_start": 24609,
+              "character_end": 1164126
+            }
+          },
+          "rows": [
+            {
+              "ordinal": 0,
+              "cells": [
+                "이름",
+                "상세 설명 표시"
+              ],
+              "text": "이름상세 설명 표시",
+              "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+              "location": {
+                "character_start": 26254,
+                "character_end": 26291
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 1,
+              "cells": [
+                "ID",
+                "flail11"
+              ],
+              "text": "IDflail11",
+              "raw_html": "<tr><td>ID</td><td>flail11</td></tr>",
+              "location": {
+                "character_start": 26307,
+                "character_end": 26343
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 2,
+              "cells": [
+                "Icon",
+                ""
+              ],
+              "text": "Icon",
+              "raw_html": "<tr><td>Icon</td><td><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/macedmg.webp\" alt=\"macedmg\" /></td></tr>",
+              "location": {
+                "character_start": 26344,
+                "character_end": 26488
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 3,
+              "cells": [
+                "PassiveSkillsHash",
+                "49370"
+              ],
+              "text": "PassiveSkillsHash49370",
+              "raw_html": "<tr><td>PassiveSkillsHash</td><td>49370</td></tr>",
+              "location": {
+                "character_start": 26489,
+                "character_end": 26538
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 4,
+              "cells": [
+                "Tags",
+                "isNotable: true isUsed: true"
+              ],
+              "text": "TagsisNotable: true isUsed: true",
+              "raw_html": "<tr><td>Tags</td><td><span class=\"badge bg-info\">isNotable: true</span> <span class=\"badge bg-info\">isUsed: true</span></td></tr>",
+              "location": {
+                "character_start": 26539,
+                "character_end": 26668
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시\n\n\nIDflail11\n\n\nIcon\n\n\nPassiveSkillsHash49370\n\n\nTagsisNotable: true isUsed: true",
+          "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>ID</td><td>flail11</td></tr>\n<tr><td>Icon</td><td><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/macedmg.webp\" alt=\"macedmg\" /></td></tr>\n<tr><td>PassiveSkillsHash</td><td>49370</td></tr>\n<tr><td>Tags</td><td><span class=\"badge bg-info\">isNotable: true</span> <span class=\"badge bg-info\">isUsed: true</span></td></tr></tbody></table>",
+          "location": {
+            "character_start": 26178,
+            "character_end": 26684
+          },
+          "attributes": {
+            "class": "table table-hover table-striped mb-0 filters bg-dark "
+          }
+        },
+        {
+          "record_id": "1f9d8127a5d5ffbc:table:1",
+          "role": "identity_table",
+          "tab_context": {
+            "id": "모닝스타FourOneHandMace9",
+            "location": {
+              "character_start": 1164126,
+              "character_end": 1171443
+            }
+          },
+          "rows": [
+            {
+              "ordinal": 0,
+              "cells": [
+                "이름",
+                "상세 설명 표시"
+              ],
+              "text": "이름상세 설명 표시",
+              "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+              "location": {
+                "character_start": 1168533,
+                "character_end": 1168570
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 1,
+              "cells": [
+                "DropLevel",
+                "45"
+              ],
+              "text": "DropLevel 45",
+              "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>45</td></tr>",
+              "location": {
+                "character_start": 1168586,
+                "character_end": 1168710
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 2,
+              "cells": [
+                "BaseType",
+                "Morning Star"
+              ],
+              "text": "BaseType Morning Star",
+              "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Morning Star</td></tr>",
+              "location": {
+                "character_start": 1168711,
+                "character_end": 1168844
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 3,
+              "cells": [
+                "BaseType",
+                "모닝스타"
+              ],
+              "text": "BaseType 모닝스타",
+              "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>모닝스타</td></tr>",
+              "location": {
+                "character_start": 1168845,
+                "character_end": 1168970
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 4,
+              "cells": [
+                "Class",
+                "한손 철퇴"
+              ],
+              "text": "Class 한손 철퇴",
+              "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"One_Hand_Maces\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/ff7d5accc2a14914ef9e679c6ce9a1f5f1db86983ba040b1176b5106c3cc5c7d\">한손 철퇴</a></td></tr>",
+              "location": {
+                "character_start": 1168971,
+                "character_end": 1169297
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 5,
+              "cells": [
+                "Flags",
+                "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge"
+              ],
+              "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+              "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>",
+              "location": {
+                "character_start": 1169298,
+                "character_end": 1169541
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 6,
+              "cells": [
+                "Type",
+                "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9"
+              ],
+              "text": "TypeMetadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9",
+              "raw_html": "<tr><td>Type</td><td>Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9</td></tr>",
+              "location": {
+                "character_start": 1169542,
+                "character_end": 1169640
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 7,
+              "cells": [
+                "Tags",
+                "karui_basetype, mace, one_hand_weapon, onehand, weapon"
+              ],
+              "text": "Tagskarui_basetype, mace, one_hand_weapon, onehand, weapon",
+              "raw_html": "<tr><td>Tags</td><td>karui_basetype, mace, one_hand_weapon, onehand, weapon</td></tr>",
+              "location": {
+                "character_start": 1169641,
+                "character_end": 1169726
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 8,
+              "cells": [
+                "Icon",
+                "Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Basetypes/1HMace09"
+              ],
+              "text": "IconArt/2DItems/Weapons/OneHandWeapons/OneHandMaces/Basetypes/1HMace09",
+              "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Basetypes/1HMace09</td></tr>",
+              "location": {
+                "character_start": 1169727,
+                "character_end": 1169824
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시\n\n\nDropLevel 45\n\n\nBaseType Morning Star\n\n\nBaseType 모닝스타\n\n\nClass 한손 철퇴\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge\n\n\nTypeMetadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9\n\n\nTagskarui_basetype, mace, one_hand_weapon, onehand, weapon\n\n\nIconArt/2DItems/Weapons/OneHandWeapons/OneHandMaces/Basetypes/1HMace09",
+          "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>45</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Morning Star</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>모닝스타</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"One_Hand_Maces\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/ff7d5accc2a14914ef9e679c6ce9a1f5f1db86983ba040b1176b5106c3cc5c7d\">한손 철퇴</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9</td></tr>\n<tr><td>Tags</td><td>karui_basetype, mace, one_hand_weapon, onehand, weapon</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Basetypes/1HMace09</td></tr></tbody></table>",
+          "location": {
+            "character_start": 1168457,
+            "character_end": 1169840
+          },
+          "attributes": {
+            "class": "table table-hover table-striped mb-0 filters bg-dark "
+          }
+        },
+        {
+          "record_id": "1f9d8127a5d5ffbc:table:2",
+          "role": "inheritance_parameters",
+          "tab_context": {
+            "id": "모닝스타FourOneHandMace9",
+            "location": {
+              "character_start": 1164126,
+              "character_end": 1171443
+            }
+          },
+          "rows": [
+            {
+              "ordinal": 0,
+              "cells": [
+                "key",
+                "val"
+              ],
+              "text": "keyval",
+              "raw_html": "<tr><th>key</th><th>val</th></tr>",
+              "location": {
+                "character_start": 1170251,
+                "character_end": 1170284
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 1,
+              "cells": [
+                "Base.base_level",
+                "1"
+              ],
+              "text": "Base.base_level1",
+              "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+              "location": {
+                "character_start": 1170315,
+                "character_end": 1170358
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 2,
+              "cells": [
+                "Base.tag",
+                "default, weapon, onehand, mace, one_hand_weapon"
+              ],
+              "text": "Base.tagdefault, weapon, onehand, mace, one_hand_weapon",
+              "raw_html": "<tr><td>Base.tag</td><td>default, weapon, onehand, mace, one_hand_weapon</td></tr>",
+              "location": {
+                "character_start": 1170358,
+                "character_end": 1170440
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 3,
+              "cells": [
+                "Mods.stat_description_list",
+                "Data/StatDescriptions/stat_descriptions.csd"
+              ],
+              "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+              "location": {
+                "character_start": 1170440,
+                "character_end": 1170536
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 4,
+              "cells": [
+                "Mods.mod_stat_description_list",
+                "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+              ],
+              "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+              "location": {
+                "character_start": 1170536,
+                "character_end": 1170649
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 5,
+              "cells": [
+                "Mods.enable_rarity",
+                "normal, magic, rare, unique"
+              ],
+              "text": "Mods.enable_raritynormal, magic, rare, unique",
+              "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+              "location": {
+                "character_start": 1170649,
+                "character_end": 1170721
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 6,
+              "cells": [
+                "Mods.inventory_type",
+                "Weapon"
+              ],
+              "text": "Mods.inventory_typeWeapon",
+              "raw_html": "<tr><td>Mods.inventory_type</td><td>Weapon</td></tr>",
+              "location": {
+                "character_start": 1170721,
+                "character_end": 1170773
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 7,
+              "cells": [
+                "AttributeRequirements.strength_requirement",
+                "100"
+              ],
+              "text": "AttributeRequirements.strength_requirement100",
+              "raw_html": "<tr><td>AttributeRequirements.strength_requirement</td><td>100</td></tr>",
+              "location": {
+                "character_start": 1170773,
+                "character_end": 1170845
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 8,
+              "cells": [
+                "AttributeRequirements.dexterity_requirement",
+                "0"
+              ],
+              "text": "AttributeRequirements.dexterity_requirement0",
+              "raw_html": "<tr><td>AttributeRequirements.dexterity_requirement</td><td>0</td></tr>",
+              "location": {
+                "character_start": 1170845,
+                "character_end": 1170916
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 9,
+              "cells": [
+                "AttributeRequirements.intelligence_requirement",
+                "0"
+              ],
+              "text": "AttributeRequirements.intelligence_requirement0",
+              "raw_html": "<tr><td>AttributeRequirements.intelligence_requirement</td><td>0</td></tr>",
+              "location": {
+                "character_start": 1170916,
+                "character_end": 1170990
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 10,
+              "cells": [
+                "Weapon.minimum_attack_distance",
+                "0"
+              ],
+              "text": "Weapon.minimum_attack_distance0",
+              "raw_html": "<tr><td>Weapon.minimum_attack_distance</td><td>0</td></tr>",
+              "location": {
+                "character_start": 1170990,
+                "character_end": 1171048
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 11,
+              "cells": [
+                "Weapon.maximum_attack_distance",
+                "3"
+              ],
+              "text": "Weapon.maximum_attack_distance3",
+              "raw_html": "<tr><td>Weapon.maximum_attack_distance</td><td>3</td></tr>",
+              "location": {
+                "character_start": 1171048,
+                "character_end": 1171106
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 12,
+              "cells": [
+                "Weapon.minimum_damage",
+                "5"
+              ],
+              "text": "Weapon.minimum_damage5",
+              "raw_html": "<tr><td>Weapon.minimum_damage</td><td>5</td></tr>",
+              "location": {
+                "character_start": 1171106,
+                "character_end": 1171155
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 13,
+              "cells": [
+                "Weapon.maximum_damage",
+                "10"
+              ],
+              "text": "Weapon.maximum_damage10",
+              "raw_html": "<tr><td>Weapon.maximum_damage</td><td>10</td></tr>",
+              "location": {
+                "character_start": 1171155,
+                "character_end": 1171205
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 14,
+              "cells": [
+                "Weapon.weapon_speed",
+                "833"
+              ],
+              "text": "Weapon.weapon_speed833",
+              "raw_html": "<tr><td>Weapon.weapon_speed</td><td>833</td></tr>",
+              "location": {
+                "character_start": 1171205,
+                "character_end": 1171254
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 15,
+              "cells": [
+                "Weapon.critical_chance",
+                "500"
+              ],
+              "text": "Weapon.critical_chance500",
+              "raw_html": "<tr><td>Weapon.critical_chance</td><td>500</td></tr>",
+              "location": {
+                "character_start": 1171254,
+                "character_end": 1171306
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 16,
+              "cells": [
+                "Quality.max_quality",
+                "20"
+              ],
+              "text": "Quality.max_quality20",
+              "raw_html": "<tr><td>Quality.max_quality</td><td>20</td></tr>",
+              "location": {
+                "character_start": 1171306,
+                "character_end": 1171354
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 17,
+              "cells": [
+                "Sockets.socket_info",
+                "1:5:100"
+              ],
+              "text": "Sockets.socket_info1:5:100",
+              "raw_html": "<tr><td>Sockets.socket_info</td><td>1:5:100</td></tr>",
+              "location": {
+                "character_start": 1171354,
+                "character_end": 1171407
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, weapon, onehand, mace, one_hand_weapon\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeWeapon\n\nAttributeRequirements.strength_requirement100\n\nAttributeRequirements.dexterity_requirement0\n\nAttributeRequirements.intelligence_requirement0\n\nWeapon.minimum_attack_distance0\n\nWeapon.maximum_attack_distance3\n\nWeapon.minimum_damage5\n\nWeapon.maximum_damage10\n\nWeapon.weapon_speed833\n\nWeapon.critical_chance500\n\nQuality.max_quality20\n\nSockets.socket_info1:5:100",
+          "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"XJWBXutRi5\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, weapon, onehand, mace, one_hand_weapon</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Weapon</td></tr><tr><td>AttributeRequirements.strength_requirement</td><td>100</td></tr><tr><td>AttributeRequirements.dexterity_requirement</td><td>0</td></tr><tr><td>AttributeRequirements.intelligence_requirement</td><td>0</td></tr><tr><td>Weapon.minimum_attack_distance</td><td>0</td></tr><tr><td>Weapon.maximum_attack_distance</td><td>3</td></tr><tr><td>Weapon.minimum_damage</td><td>5</td></tr><tr><td>Weapon.maximum_damage</td><td>10</td></tr><tr><td>Weapon.weapon_speed</td><td>833</td></tr><tr><td>Weapon.critical_chance</td><td>500</td></tr><tr><td>Quality.max_quality</td><td>20</td></tr><tr><td>Sockets.socket_info</td><td>1:5:100</td></tr></tbody></table>",
+          "location": {
+            "character_start": 1170175,
+            "character_end": 1171423
+          },
+          "attributes": {
+            "class": "table table-hover table-striped mb-0 filters bg-dark "
+          }
+        }
+      ],
+      "metadata_evidence": [
+        {
+          "metadata": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9",
+          "table_id": "1f9d8127a5d5ffbc:table:1",
+          "row_index": 6,
+          "location": {
+            "character_start": 1169542,
+            "character_end": 1169640
+          },
+          "tab_context": {
+            "id": "모닝스타FourOneHandMace9",
+            "location": {
+              "character_start": 1164126,
+              "character_end": 1171443
+            }
+          },
+          "basis": "explicit_Type_Metadata",
+          "level": "page_candidate",
+          "repoe_match": true
+        }
+      ],
+      "repoe_candidates": [
+        {
+          "metadata": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9",
+          "status": "explicit_metadata_string_match_page_level",
+          "pointer": "/Metadata~1Items~1Weapons~1OneHandWeapons~1OneHandMaces~1FourOneHandMace9",
+          "raw_value": {
+            "domain": "item",
+            "drop_level": 45,
+            "implicits": [],
+            "inventory_height": 3,
+            "inventory_width": 2,
+            "inherits_from": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/AbstractOneHandMace",
+            "item_class": "One Hand Mace",
+            "name": "Morning Star",
+            "properties": {
+              "attack_time": 690,
+              "critical_strike_chance": 650,
+              "physical_damage_max": 49,
+              "physical_damage_min": 33,
+              "range": 13
+            },
+            "release_state": "released",
+            "tags": [
+              "karui_basetype",
+              "mace",
+              "one_hand_weapon",
+              "onehand",
+              "weapon",
+              "default"
+            ],
+            "visual_identity": {
+              "dds_file": "Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Basetypes/1HMace09.dds",
+              "id": "FourOneHandMace9"
+            },
+            "requirements": {
+              "dexterity": 0,
+              "intelligence": 0,
+              "level": 45,
+              "strength": 80
+            }
+          }
+        }
+      ],
+      "unmatched_metadata": [],
+      "link_limit": "페이지 Type와 표현의 귀속·목록카드와 상세팝업 동일성 미확정; 이름/순서/수치로 확정하지 않음"
+    }
+  ]
+}

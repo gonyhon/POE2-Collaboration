@@ -1,0 +1,553 @@
+{
+  "query": "Unleash",
+  "supported_by_snapshot": {
+    "query": "Unleash",
+    "direction": "forward",
+    "status": "AUDITED_PARTIAL",
+    "version": "version_unconfirmed",
+    "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+    "limitations_ko": [
+      "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다.",
+      "0.5 baseline과 별도 자료입니다. 추천 보조젬 목록은 포함하지 않습니다.",
+      "전체 수집·Corpus 연결·변형 연결이 불완전하면 그 상태가 우선입니다. 목록에서 관측되지 않음은 장착 불가가 아닙니다."
+    ],
+    "collection_coverage": {
+      "candidate_count": 407,
+      "recorded_pages": 407,
+      "collected_at_range": [
+        "2026-09-08T21:57:30.433091+00:00",
+        "2026-09-08T22:11:17.885531+00:00"
+      ],
+      "manifest_path": "collections/poe2db_supported_by/manifest.json",
+      "unresolved_pages": [],
+      "corpus_link_status": "unconfirmed",
+      "equip_verification": "unconfirmed",
+      "effect_verification": "unconfirmed"
+    },
+    "filters": {
+      "skill_id": null,
+      "support": null
+    },
+    "pages": [
+      {
+        "page_url": "https://poe2db.tw/us/Unleash",
+        "page_status": "success",
+        "response": {
+          "requested_url": "https://poe2db.tw/us/Unleash",
+          "collected_at": "2026-09-08T22:10:03.966256+00:00",
+          "version": "version_unconfirmed",
+          "response_status": 200,
+          "final_url": "https://poe2db.tw/us/Unleash",
+          "error": null,
+          "headers": {
+            "Date": "Tue, 08 Sep 2026 22:10:04 GMT",
+            "Content-Type": "text/html; charset=utf-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "close",
+            "Server": "cloudflare",
+            "Expires": "Wed, 09 Sep 2026 22:10:04 GMT",
+            "Pragma": "cache",
+            "Cache-Control": "max-age=86400",
+            "Set-Cookie": "PHPSESSID=c6udqgtcvrdr9lsmftg46urauc; path=/",
+            "Vary": "Accept-Encoding",
+            "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+            "X-Frame-Options": "SAMEORIGIN",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=sEj%2BLyqala5CQTfKKFJkuJyGLFaUfQYEw2%2ByMlx5oMZaGICHeLXsvxJ3yGWKjHlfvX4inctBml9RgApOHF9Yd57oH3YjUkstmZnbfzRPBeVYAIuqsPcyLRuyT40%3D\"}]}",
+            "cf-cache-status": "DYNAMIC",
+            "CF-RAY": "a38147f83d522114-HKG",
+            "alt-svc": "h3=\":443\"; ma=86400"
+          },
+          "sha256": "7ab5451c30f7b971b090ea94ea1e070bddaedbbecd4848d97ce124b47a5cbff9",
+          "bytes": 268326,
+          "local_path": "collections/poe2db_supported_by/html/b61058dd1d8eae992bd97deeb8376653fe90d24982b54a14c1f1ca3a3ca30be1.html"
+        },
+        "version": "version_unconfirmed",
+        "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+        "corpus_link_status": "page_candidate",
+        "corpus_link_explanation_ko": "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다.",
+        "variants": [
+          {
+            "page_url": "https://poe2db.tw/us/Unleash",
+            "variant": {
+              "tab_id": "UnleashSupportGemUnleash",
+              "identity": {
+                "Id": "UnleashSupport",
+                "ItemType": "Metadata/Items/Gems/SupportGemUnleash"
+              },
+              "line": 210
+            },
+            "list_status": "list_absent",
+            "equip_verification": "unconfirmed",
+            "effect_verification": "unconfirmed",
+            "explanation_ko": "해당 변형의 Supported By 목록이 없습니다. 장착 불가나 관련 정보 전체 부재를 뜻하지 않습니다."
+          },
+          {
+            "page_url": "https://poe2db.tw/us/Unleash",
+            "variant": {
+              "tab_id": "UnleashSkillGemStaffUnleash",
+              "identity": {
+                "Id": "Unleash",
+                "ItemType": "Metadata/items/Gems/SkillGemStaffUnleash",
+                "ActiveSkillsCode": "unleash"
+              },
+              "line": 316
+            },
+            "list_status": "container_present",
+            "equip_verification": "unconfirmed",
+            "effect_verification": "unconfirmed",
+            "explanation_ko": "원문 목록 컨테이너 확보; 내부 효과 동일성·인게임 적용 미확정"
+          },
+          {
+            "page_url": "https://poe2db.tw/us/Unleash",
+            "variant": {
+              "tab_id": "UnleashSkillGemAscendancyUnleash",
+              "identity": {
+                "Id": "AscendancyUnleash",
+                "ItemType": "Metadata/Items/Gem/SkillGemAscendancyUnleash",
+                "ActiveSkillsCode": "unleash"
+              },
+              "line": 430
+            },
+            "list_status": "container_present",
+            "equip_verification": "unconfirmed",
+            "effect_verification": "unconfirmed",
+            "explanation_ko": "원문 목록 컨테이너 확보; 내부 효과 동일성·인게임 적용 미확정"
+          }
+        ],
+        "follow_up_sources": [
+          {
+            "header_original": "Supported Gem /51",
+            "source_path": "collections/poe2db_supported_by/html/b61058dd1d8eae992bd97deeb8376653fe90d24982b54a14c1f1ca3a3ca30be1.html",
+            "line": 305,
+            "url": "https://poe2db.tw/us/Unleash",
+            "collected_at": "2026-09-08T22:10:03.966256+00:00",
+            "version": "version_unconfirmed",
+            "status": "not_imported",
+            "explanation_ko": "후속 대조 출처입니다. Supported By와 다른 목록이며 이번 관계에 추가하지 않았습니다."
+          }
+        ],
+        "sections": [
+          {
+            "container_id": "SupportedBy",
+            "line": 418,
+            "header": "Supported By /37",
+            "declared_count": 37,
+            "raw_row_count": 37,
+            "variant": {
+              "tab_id": "UnleashSkillGemStaffUnleash",
+              "identity": {
+                "Id": "Unleash",
+                "ItemType": "Metadata/items/Gems/SkillGemStaffUnleash",
+                "ActiveSkillsCode": "unleash"
+              },
+              "line": 316
+            },
+            "variant_linkage": "source_tab_order",
+            "variant_linkage_limit": "DOM tab adjacency; no inferred merging across containers",
+            "status": "success",
+            "errors": [],
+            "assigned_variant": {
+              "tab_id": "UnleashSkillGemStaffUnleash",
+              "identity": {
+                "Id": "Unleash",
+                "ItemType": "Metadata/items/Gems/SkillGemStaffUnleash",
+                "ActiveSkillsCode": "unleash"
+              },
+              "line": 316
+            },
+            "source_variant_candidate": {
+              "tab_id": "UnleashSkillGemStaffUnleash",
+              "identity": {
+                "Id": "Unleash",
+                "ItemType": "Metadata/items/Gems/SkillGemStaffUnleash",
+                "ActiveSkillsCode": "unleash"
+              },
+              "line": 316
+            },
+            "total_relations": 37,
+            "displayed_relations": 2,
+            "omitted_relations": 35,
+            "relations": [
+              {
+                "relation_id": "ec766b1c4220d59bdac2d735260a1041f3b6987413d04af3be80f7390c722711",
+                "page_url": "https://poe2db.tw/us/Unleash",
+                "final_url": "https://poe2db.tw/us/Unleash",
+                "source_path": "collections/poe2db_supported_by/html/b61058dd1d8eae992bd97deeb8376653fe90d24982b54a14c1f1ca3a3ca30be1.html",
+                "source_sha256": "7ab5451c30f7b971b090ea94ea1e070bddaedbbecd4848d97ce124b47a5cbff9",
+                "collected_at": "2026-09-08T22:10:03.966256+00:00",
+                "container_id": "SupportedBy",
+                "variant": {
+                  "tab_id": "UnleashSkillGemStaffUnleash",
+                  "identity": {
+                    "Id": "Unleash",
+                    "ItemType": "Metadata/items/Gems/SkillGemStaffUnleash",
+                    "ActiveSkillsCode": "unleash"
+                  },
+                  "line": 316
+                },
+                "variant_linkage": "source_tab_order",
+                "row": 0,
+                "line": 430,
+                "original_text": "Efficiency I Supports any skill, making it cost less to use. Cannot support skills which reserve Spirit .",
+                "anchor_count": 2,
+                "support": {
+                  "url": "https://poe2db.tw/us/Efficiency_I",
+                  "hover_url": "https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/711354edc049ff61bbba21b7205593815760939ec46606e51b9c0d254ffb4ae3",
+                  "name": "Efficiency I"
+                },
+                "observation": "source_listed",
+                "version": "version_unconfirmed",
+                "equip_verification": "unconfirmed",
+                "effect_verification": "unconfirmed",
+                "corpus_link": {
+                  "status": "unconfirmed",
+                  "candidate_rows": [
+                    {
+                      "row_id": "support_gems:34",
+                      "location": "derived/gems_normalized.json#/rows/514",
+                      "dataset": "support_gems",
+                      "original_href": "/kr/Efficiency_I"
+                    }
+                  ],
+                  "basis": "Exact source URL slug candidate only; no support internal ID in list",
+                  "needed": "Verify list hover identity against corpus variant identity"
+                },
+                "section_status": "success",
+                "source_rows": [
+                  0
+                ],
+                "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+                "status_ko": {
+                  "version": "버전 미확정",
+                  "corpus_link": "미확정 — 원본 후보 근거만 보존",
+                  "variant_linkage": "원문 탭 순서 근거만 확보",
+                  "equip_verification": "인게임 장착 미검증 (unconfirmed)",
+                  "effect_verification": "인게임 효과 미검증 (unconfirmed)"
+                },
+                "source_variant_candidate": {
+                  "tab_id": "UnleashSkillGemStaffUnleash",
+                  "identity": {
+                    "Id": "Unleash",
+                    "ItemType": "Metadata/items/Gems/SkillGemStaffUnleash",
+                    "ActiveSkillsCode": "unleash"
+                  },
+                  "line": 316
+                },
+                "assigned_variant": {
+                  "tab_id": "UnleashSkillGemStaffUnleash",
+                  "identity": {
+                    "Id": "Unleash",
+                    "ItemType": "Metadata/items/Gems/SkillGemStaffUnleash",
+                    "ActiveSkillsCode": "unleash"
+                  },
+                  "line": 316
+                },
+                "assignment_scope_ko": "수집 페이지 내부 목록 구분만 적용; Corpus 팝업에 확정 연결하지 않음",
+                "corpus_skill_link": {
+                  "status": "page_candidate",
+                  "explanation_ko": "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다."
+                }
+              },
+              {
+                "relation_id": "f87124dbb4125e7933d4d04cdcf90598e73692f0a9d9cfbdcdecc23f93049733",
+                "page_url": "https://poe2db.tw/us/Unleash",
+                "final_url": "https://poe2db.tw/us/Unleash",
+                "source_path": "collections/poe2db_supported_by/html/b61058dd1d8eae992bd97deeb8376653fe90d24982b54a14c1f1ca3a3ca30be1.html",
+                "source_sha256": "7ab5451c30f7b971b090ea94ea1e070bddaedbbecd4848d97ce124b47a5cbff9",
+                "collected_at": "2026-09-08T22:10:03.966256+00:00",
+                "container_id": "SupportedBy",
+                "variant": {
+                  "tab_id": "UnleashSkillGemStaffUnleash",
+                  "identity": {
+                    "Id": "Unleash",
+                    "ItemType": "Metadata/items/Gems/SkillGemStaffUnleash",
+                    "ActiveSkillsCode": "unleash"
+                  },
+                  "line": 316
+                },
+                "variant_linkage": "source_tab_order",
+                "row": 1,
+                "line": 430,
+                "original_text": "Efficiency II Supports any skill, making it cost less to use. Cannot support skills which reserve Spirit .",
+                "anchor_count": 2,
+                "support": {
+                  "url": "https://poe2db.tw/us/Efficiency_II",
+                  "hover_url": "https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/0a0d49d3dc95d080b4ac3d9ee238ea77e0565b41dc5425aba04733f90eaa6cc7",
+                  "name": "Efficiency II"
+                },
+                "observation": "source_listed",
+                "version": "version_unconfirmed",
+                "equip_verification": "unconfirmed",
+                "effect_verification": "unconfirmed",
+                "corpus_link": {
+                  "status": "unconfirmed",
+                  "candidate_rows": [
+                    {
+                      "row_id": "support_gems:134",
+                      "location": "derived/gems_normalized.json#/rows/614",
+                      "dataset": "support_gems",
+                      "original_href": "/kr/Efficiency_II"
+                    }
+                  ],
+                  "basis": "Exact source URL slug candidate only; no support internal ID in list",
+                  "needed": "Verify list hover identity against corpus variant identity"
+                },
+                "section_status": "success",
+                "source_rows": [
+                  1
+                ],
+                "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+                "status_ko": {
+                  "version": "버전 미확정",
+                  "corpus_link": "미확정 — 원본 후보 근거만 보존",
+                  "variant_linkage": "원문 탭 순서 근거만 확보",
+                  "equip_verification": "인게임 장착 미검증 (unconfirmed)",
+                  "effect_verification": "인게임 효과 미검증 (unconfirmed)"
+                },
+                "source_variant_candidate": {
+                  "tab_id": "UnleashSkillGemStaffUnleash",
+                  "identity": {
+                    "Id": "Unleash",
+                    "ItemType": "Metadata/items/Gems/SkillGemStaffUnleash",
+                    "ActiveSkillsCode": "unleash"
+                  },
+                  "line": 316
+                },
+                "assigned_variant": {
+                  "tab_id": "UnleashSkillGemStaffUnleash",
+                  "identity": {
+                    "Id": "Unleash",
+                    "ItemType": "Metadata/items/Gems/SkillGemStaffUnleash",
+                    "ActiveSkillsCode": "unleash"
+                  },
+                  "line": 316
+                },
+                "assignment_scope_ko": "수집 페이지 내부 목록 구분만 적용; Corpus 팝업에 확정 연결하지 않음",
+                "corpus_skill_link": {
+                  "status": "page_candidate",
+                  "explanation_ko": "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다."
+                }
+              }
+            ],
+            "explanation_ko": "수집 페이지의 내부 식별자별 목록입니다. Corpus 팝업 확정 연결은 아닙니다."
+          },
+          {
+            "container_id": "SupportedBy_Data\\GemEffects6",
+            "line": 531,
+            "header": "Supported By /37",
+            "declared_count": 37,
+            "raw_row_count": 37,
+            "variant": {
+              "tab_id": "UnleashSkillGemAscendancyUnleash",
+              "identity": {
+                "Id": "AscendancyUnleash",
+                "ItemType": "Metadata/Items/Gem/SkillGemAscendancyUnleash",
+                "ActiveSkillsCode": "unleash"
+              },
+              "line": 430
+            },
+            "variant_linkage": "source_tab_order",
+            "variant_linkage_limit": "DOM tab adjacency; no inferred merging across containers",
+            "status": "success",
+            "errors": [],
+            "assigned_variant": {
+              "tab_id": "UnleashSkillGemAscendancyUnleash",
+              "identity": {
+                "Id": "AscendancyUnleash",
+                "ItemType": "Metadata/Items/Gem/SkillGemAscendancyUnleash",
+                "ActiveSkillsCode": "unleash"
+              },
+              "line": 430
+            },
+            "source_variant_candidate": {
+              "tab_id": "UnleashSkillGemAscendancyUnleash",
+              "identity": {
+                "Id": "AscendancyUnleash",
+                "ItemType": "Metadata/Items/Gem/SkillGemAscendancyUnleash",
+                "ActiveSkillsCode": "unleash"
+              },
+              "line": 430
+            },
+            "total_relations": 37,
+            "displayed_relations": 2,
+            "omitted_relations": 35,
+            "relations": [
+              {
+                "relation_id": "b6784d83d45142a73c2b1f0554d492e843cbbc5f85377b3cfe36be00cc717231",
+                "page_url": "https://poe2db.tw/us/Unleash",
+                "final_url": "https://poe2db.tw/us/Unleash",
+                "source_path": "collections/poe2db_supported_by/html/b61058dd1d8eae992bd97deeb8376653fe90d24982b54a14c1f1ca3a3ca30be1.html",
+                "source_sha256": "7ab5451c30f7b971b090ea94ea1e070bddaedbbecd4848d97ce124b47a5cbff9",
+                "collected_at": "2026-09-08T22:10:03.966256+00:00",
+                "container_id": "SupportedBy_Data\\GemEffects6",
+                "variant": {
+                  "tab_id": "UnleashSkillGemAscendancyUnleash",
+                  "identity": {
+                    "Id": "AscendancyUnleash",
+                    "ItemType": "Metadata/Items/Gem/SkillGemAscendancyUnleash",
+                    "ActiveSkillsCode": "unleash"
+                  },
+                  "line": 430
+                },
+                "variant_linkage": "source_tab_order",
+                "row": 0,
+                "line": 543,
+                "original_text": "Efficiency I Supports any skill, making it cost less to use. Cannot support skills which reserve Spirit .",
+                "anchor_count": 2,
+                "support": {
+                  "url": "https://poe2db.tw/us/Efficiency_I",
+                  "hover_url": "https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/711354edc049ff61bbba21b7205593815760939ec46606e51b9c0d254ffb4ae3",
+                  "name": "Efficiency I"
+                },
+                "observation": "source_listed",
+                "version": "version_unconfirmed",
+                "equip_verification": "unconfirmed",
+                "effect_verification": "unconfirmed",
+                "corpus_link": {
+                  "status": "unconfirmed",
+                  "candidate_rows": [
+                    {
+                      "row_id": "support_gems:34",
+                      "location": "derived/gems_normalized.json#/rows/514",
+                      "dataset": "support_gems",
+                      "original_href": "/kr/Efficiency_I"
+                    }
+                  ],
+                  "basis": "Exact source URL slug candidate only; no support internal ID in list",
+                  "needed": "Verify list hover identity against corpus variant identity"
+                },
+                "section_status": "success",
+                "source_rows": [
+                  0
+                ],
+                "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+                "status_ko": {
+                  "version": "버전 미확정",
+                  "corpus_link": "미확정 — 원본 후보 근거만 보존",
+                  "variant_linkage": "원문 탭 순서 근거만 확보",
+                  "equip_verification": "인게임 장착 미검증 (unconfirmed)",
+                  "effect_verification": "인게임 효과 미검증 (unconfirmed)"
+                },
+                "source_variant_candidate": {
+                  "tab_id": "UnleashSkillGemAscendancyUnleash",
+                  "identity": {
+                    "Id": "AscendancyUnleash",
+                    "ItemType": "Metadata/Items/Gem/SkillGemAscendancyUnleash",
+                    "ActiveSkillsCode": "unleash"
+                  },
+                  "line": 430
+                },
+                "assigned_variant": {
+                  "tab_id": "UnleashSkillGemAscendancyUnleash",
+                  "identity": {
+                    "Id": "AscendancyUnleash",
+                    "ItemType": "Metadata/Items/Gem/SkillGemAscendancyUnleash",
+                    "ActiveSkillsCode": "unleash"
+                  },
+                  "line": 430
+                },
+                "assignment_scope_ko": "수집 페이지 내부 목록 구분만 적용; Corpus 팝업에 확정 연결하지 않음",
+                "corpus_skill_link": {
+                  "status": "page_candidate",
+                  "explanation_ko": "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다."
+                }
+              },
+              {
+                "relation_id": "e6ac741c33697f3be4e9dd712b610bd57f847ede07098e589503003a9819518c",
+                "page_url": "https://poe2db.tw/us/Unleash",
+                "final_url": "https://poe2db.tw/us/Unleash",
+                "source_path": "collections/poe2db_supported_by/html/b61058dd1d8eae992bd97deeb8376653fe90d24982b54a14c1f1ca3a3ca30be1.html",
+                "source_sha256": "7ab5451c30f7b971b090ea94ea1e070bddaedbbecd4848d97ce124b47a5cbff9",
+                "collected_at": "2026-09-08T22:10:03.966256+00:00",
+                "container_id": "SupportedBy_Data\\GemEffects6",
+                "variant": {
+                  "tab_id": "UnleashSkillGemAscendancyUnleash",
+                  "identity": {
+                    "Id": "AscendancyUnleash",
+                    "ItemType": "Metadata/Items/Gem/SkillGemAscendancyUnleash",
+                    "ActiveSkillsCode": "unleash"
+                  },
+                  "line": 430
+                },
+                "variant_linkage": "source_tab_order",
+                "row": 1,
+                "line": 543,
+                "original_text": "Efficiency II Supports any skill, making it cost less to use. Cannot support skills which reserve Spirit .",
+                "anchor_count": 2,
+                "support": {
+                  "url": "https://poe2db.tw/us/Efficiency_II",
+                  "hover_url": "https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/0a0d49d3dc95d080b4ac3d9ee238ea77e0565b41dc5425aba04733f90eaa6cc7",
+                  "name": "Efficiency II"
+                },
+                "observation": "source_listed",
+                "version": "version_unconfirmed",
+                "equip_verification": "unconfirmed",
+                "effect_verification": "unconfirmed",
+                "corpus_link": {
+                  "status": "unconfirmed",
+                  "candidate_rows": [
+                    {
+                      "row_id": "support_gems:134",
+                      "location": "derived/gems_normalized.json#/rows/614",
+                      "dataset": "support_gems",
+                      "original_href": "/kr/Efficiency_II"
+                    }
+                  ],
+                  "basis": "Exact source URL slug candidate only; no support internal ID in list",
+                  "needed": "Verify list hover identity against corpus variant identity"
+                },
+                "section_status": "success",
+                "source_rows": [
+                  1
+                ],
+                "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+                "status_ko": {
+                  "version": "버전 미확정",
+                  "corpus_link": "미확정 — 원본 후보 근거만 보존",
+                  "variant_linkage": "원문 탭 순서 근거만 확보",
+                  "equip_verification": "인게임 장착 미검증 (unconfirmed)",
+                  "effect_verification": "인게임 효과 미검증 (unconfirmed)"
+                },
+                "source_variant_candidate": {
+                  "tab_id": "UnleashSkillGemAscendancyUnleash",
+                  "identity": {
+                    "Id": "AscendancyUnleash",
+                    "ItemType": "Metadata/Items/Gem/SkillGemAscendancyUnleash",
+                    "ActiveSkillsCode": "unleash"
+                  },
+                  "line": 430
+                },
+                "assigned_variant": {
+                  "tab_id": "UnleashSkillGemAscendancyUnleash",
+                  "identity": {
+                    "Id": "AscendancyUnleash",
+                    "ItemType": "Metadata/Items/Gem/SkillGemAscendancyUnleash",
+                    "ActiveSkillsCode": "unleash"
+                  },
+                  "line": 430
+                },
+                "assignment_scope_ko": "수집 페이지 내부 목록 구분만 적용; Corpus 팝업에 확정 연결하지 않음",
+                "corpus_skill_link": {
+                  "status": "page_candidate",
+                  "explanation_ko": "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다."
+                }
+              }
+            ],
+            "explanation_ko": "수집 페이지의 내부 식별자별 목록입니다. Corpus 팝업 확정 연결은 아닙니다."
+          }
+        ],
+        "page_total_relations": 74,
+        "page_displayed_relations": 4
+      }
+    ],
+    "total_relations": 74,
+    "displayed_relations": 4,
+    "support_filter_candidates": null,
+    "total_pages": 1,
+    "displayed_pages": 1,
+    "query_status": "source_listed_with_unconfirmed_linkage",
+    "omitted_relations": 70,
+    "display_notice_ko": "생략된 관계가 없는 관계를 뜻하지 않습니다. --relation-limit과 --limit을 늘려 확인하세요."
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "patch": "0.5.5",
+  "source": "https://www.pathofexile.com/forum/view-thread/4000864",
+  "verification_status": "official_patch_confirmed",
+  "new_soul_cores": [
+    "Jiquani's Soul Core of Abundance",
+    "Jiquani's Soul Core of Automation",
+    "Jiquani's Soul Core of Malediction",
+    "Jiquani's Soul Core of Munitions",
+    "Jiquani's Soul Core of Quaking",
+    "Jiquani's Soul Core of Radiance",
+    "Jiquani's Soul Core of Rallying",
+    "Jiquani's Soul Core of Rippling",
+    "Jiquani's Soul Core of Severing",
+    "Jiquani's Soul Core of Snares",
+    "Jiquani's Soul Core of Squalls",
+    "Jiquani's Soul Core of Targeting",
+    "Jiquani's Soul Core of Thundering",
+    "Atziri's Soul Core of Devotion",
+    "Atziri's Soul Core of Alacrity",
+    "Atziri's Soul Core of Inoculation",
+    "Atziri's Soul Core of Vitality"
+  ],
+  "changes": [
+    {
+      "category": "soul_core",
+      "entity": "Atmohua's Soul Core of Retreat",
+      "change_type": "effect_changed",
+      "new_value": {
+        "body_armour": "40% increased Maximum Energy Shield from Focus",
+        "focus": "30% increased Maximum Energy Shield from Body Armour"
+      },
+      "old_value": "Ailment Threshold / Stun Threshold based on 15% of maximum Energy Shield"
+    },
+    {
+      "category": "soul_core",
+      "entity": "Cholotl's Soul Core of War",
+      "change_type": "effect_changed",
+      "new_value": {
+        "bow": "20% chance to Chain an additional time from terrain"
+      },
+      "old_value": {
+        "bow": "20% increased Projectile Speed"
+      }
+    },
+    {
+      "category": "soul_core",
+      "entity": "Estazunti's Soul Core of Convalescence",
+      "change_type": "values_changed",
+      "new_value": {
+        "boots": "15% increased speed of Recoup Effects",
+        "helmet": "10% of Damage taken Recouped as Life"
+      },
+      "old_value": {
+        "boots": "12%",
+        "helmet": "8%"
+      }
+    },
+    {
+      "category": "soul_core",
+      "entity": "Jiquani's Thesis Soul Core",
+      "change_type": "effect_changed",
+      "new_value": {
+        "helmet": "+1 Maximum Mana per 3 Item Armour on Equipped Helmet"
+      },
+      "old_value": {
+        "helmet": "+1 Maximum Mana per 2 Item Energy Shield on Equipped Helmet"
+      }
+    },
+    {
+      "category": "soul_core",
+      "entity": "Uromoti's Soul Core of Attenuation",
+      "change_type": "values_changed",
+      "new_value": [
+        "20% increased Curse Duration",
+        "20% increased Poison Duration"
+      ],
+      "old_value": [
+        "15% increased Curse Duration",
+        "15% increased Poison Duration"
+      ]
+    },
+    {
+      "category": "soul_core",
+      "entity": "Soul Core of Atmohua",
+      "change_type": "value_changed",
+      "new_value": "Convert 40% of Requirements to Strength",
+      "old_value": "20%"
+    },
+    {
+      "category": "soul_core",
+      "entity": "Soul Core of Cholotl",
+      "change_type": "value_changed",
+      "new_value": "Convert 40% of Requirements to Dexterity",
+      "old_value": "20%"
+    },
+    {
+      "category": "soul_core",
+      "entity": "Soul Core of Citaqualotl",
+      "change_type": "values_changed",
+      "new_value": {
+        "martial_weapon": "40% increased Elemental Damage with Attacks",
+        "armour": "6% to all Elemental Resistances"
+      },
+      "old_value": {
+        "martial_weapon": "30%",
+        "armour": "5%"
+      }
+    },
+    {
+      "category": "soul_core",
+      "entity": "Soul Core of Jiquani",
+      "change_type": "limit_and_values_changed",
+      "new_value": {
+        "limit": 1,
+        "martial_weapon": "Recover 5% of Maximum Life on Kill",
+        "body_armour": "5% increased Maximum Life"
+      },
+      "old_value": {
+        "martial_weapon": "2%",
+        "body_armour": "3%"
+      }
+    },
+    {
+      "category": "soul_core",
+      "entity": "Soul Core of Opiloti",
+      "change_type": "limit_and_effect_changed",
+      "new_value": {
+        "limit": 1,
+        "martial_weapon": "40% increased Magnitude of Bleed",
+        "helmet": "25% increased Pin Duration"
+      },
+      "old_value": {
+        "martial_weapon": "15% chance to cause Bleeding on Hit",
+        "helmet": "20% increased Charm Charges Gained"
+      }
+    },
+    {
+      "category": "soul_core",
+      "entity": "Soul Core of Puhuarte",
+      "change_type": "limit_and_effect_changed",
+      "new_value": {
+        "limit": 1,
+        "martial_weapon": "40% increased Ignite Magnitude",
+        "gloves": "+2% to Maximum Fire Resistance"
+      },
+      "old_value": {
+        "martial_weapon": "30% increased Flammability Magnitude",
+        "gloves": "+1%"
+      }
+    },
+    {
+      "category": "soul_core",
+      "entity": "Soul Core of Tacati",
+      "change_type": "values_and_effect_changed",
+      "new_value": {
+        "armour": "+13% Chaos Resistance",
+        "martial_weapon": "25% increased Magnitude of Poison"
+      },
+      "old_value": {
+        "armour": "+11%",
+        "martial_weapon": "15% chance to Poison on Hit with this Weapon"
+      }
+    },
+    {
+      "category": "soul_core",
+      "entity": "Soul Core of Ticaba",
+      "change_type": "limit_and_value_changed",
+      "new_value": {
+        "limit": 1,
+        "body_armour_or_shield": "Hits against you have 50% reduced Critical Damage Bonus"
+      },
+      "old_value": "20%"
+    },
+    {
+      "category": "soul_core",
+      "entity": "Soul Core of Topotante",
+      "change_type": "limit_and_effect_changed",
+      "new_value": {
+        "limit": 1,
+        "martial_weapon": "Attacks with this Weapon Penetrate 25% Elemental Resistances",
+        "boots": "25% reduced Effect of Non-Damaging Ailments on you"
+      },
+      "old_value": {
+        "martial_weapon": "15% penetration",
+        "boots": "25% increased Elemental Ailment Threshold"
+      }
+    },
+    {
+      "category": "soul_core",
+      "entity": "Soul Core of Tzamoto",
+      "change_type": "limit_and_values_changed",
+      "new_value": {
+        "limit": 1,
+        "martial_weapon": "60% increased Freeze Buildup",
+        "helmet": "+2% to Maximum Cold Resistance"
+      },
+      "old_value": {
+        "martial_weapon": "30%",
+        "helmet": "+1%"
+      }
+    },
+    {
+      "category": "soul_core",
+      "entity": "Soul Core of Xopec",
+      "change_type": "limit_and_effect_changed",
+      "new_value": {
+        "limit": 1,
+        "martial_weapon": "25% increased Magnitude of Shocks you inflict",
+        "boots": "+2% to Maximum Lightning Resistance"
+      },
+      "old_value": {
+        "martial_weapon": "30% increased chance to Shock",
+        "boots": "+1%"
+      }
+    },
+    {
+      "category": "soul_core",
+      "entity": "Soul Core of Zalatl",
+      "change_type": "limit_and_values_changed",
+      "new_value": {
+        "limit": 1,
+        "martial_weapon": "Recover 4% of maximum Mana on Kill",
+        "helmet": "5% increased Maximum Mana"
+      },
+      "old_value": {
+        "martial_weapon": "2%",
+        "helmet": "3%"
+      }
+    },
+    {
+      "category": "soul_core",
+      "entity": "Soul Core of Zantipi",
+      "change_type": "value_changed",
+      "new_value": "Convert 40% of Requirements to Intelligence",
+      "old_value": "20%"
+    },
+    {
+      "category": "boss",
+      "entity": "The Arbiter of Ash",
+      "change_type": "resistance_structure_changed",
+      "new_value": "No longer All Elemental Resistances; now Fire Resistance and Cold Vulnerability"
+    },
+    {
+      "category": "boss",
+      "entity": "The Arbiter of Divinity",
+      "change_type": "resistance_structure_changed",
+      "new_value": "No longer All Elemental Resistances; now Lightning Resistance and Fire Vulnerability"
+    },
+    {
+      "category": "boss",
+      "entity": "Omniphobia, Fear Manifest",
+      "change_type": "resistance_structure_changed",
+      "new_value": "No longer has All Elemental Resistances"
+    },
+    {
+      "category": "boss",
+      "entity": "The Raven Trickster",
+      "change_type": "resistance_structure_changed",
+      "new_value": "No longer has All Elemental Resistances"
+    },
+    {
+      "category": "bugfix",
+      "entity": "Flash Grenade / Advanced Thaumaturgy",
+      "change_type": "display_bug_fixed",
+      "new_value": "Quality display now shows both extra Lightning and extra Cold Damage granted by Advanced Thaumaturgy"
+    }
+  ]
+}

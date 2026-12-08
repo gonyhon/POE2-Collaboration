@@ -1,0 +1,14 @@
+[
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/test_modifier_pilot.py"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "test_all_rings_rows_fields_and_empty_categories (__main__.PilotTests.test_all_rings_rows_fields_and_empty_categories) ... ok\ntest_augments_all_fields_relations_and_no_invented_values (__main__.PilotTests.test_augments_all_fields_relations_and_no_invented_values) ... ok\ntest_essence_all_class_rows_and_metadata (__main__.PilotTests.test_essence_all_class_rows_and_metadata) ... ok\ntest_failure_states_and_determinism (__main__.PilotTests.test_failure_states_and_determinism) ... FAIL\ntest_isolated_conflict_multiple_candidates_and_no_fabrication (__main__.PilotTests.test_isolated_conflict_multiple_candidates_and_no_fabrication) ... ok\ntest_item_html_offsets_and_effect_channels (__main__.PilotTests.test_item_html_offsets_and_effect_channels) ... ok\ntest_language_relations_not_ordinal_or_name_confirmation (__main__.PilotTests.test_language_relations_not_ordinal_or_name_confirmation) ... ok\ntest_name_and_direct_ids (__main__.PilotTests.test_name_and_direct_ids) ... ok\ntest_safe_json_no_javascript_evaluation (__main__.PilotTests.test_safe_json_no_javascript_evaluation) ... ok\ntest_translation_all_rules_handlers_and_empty_reference (__main__.PilotTests.test_translation_all_rules_handlers_and_empty_reference) ... ok\n\n======================================================================\nFAIL: test_failure_states_and_determinism (__main__.PilotTests.test_failure_states_and_determinism)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\POE2-0.5.5-UNIVERSAL-CORPUS-v0.2\\scripts\\test_modifier_pilot.py\", line 142, in test_failure_states_and_determinism\n    self.assertEqual(self.data,p.read(p.OUTPUT/'pilot.json'))\nAssertionError: {'sch[2444450 chars]ce': '397ff18e28a8434d:view:0:essence:3', 'rea[100335 chars]아님'}} != {'sch[2444450 chars]ce': ['03b9f1b29baf1673:view:0:normal:193'], '[3295 chars]아님'}}\nDiff is 5406388 characters long. Set self.maxDiff to None to see it.\n\n----------------------------------------------------------------------\nRan 10 tests in 4.378s\n\nFAILED (failures=1)\n"
+  }
+]

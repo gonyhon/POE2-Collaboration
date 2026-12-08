@@ -1,0 +1,387 @@
+{
+  "query": "브린핸드의 징표",
+  "status": "AUDITED_PARTIAL",
+  "version": "version_unconfirmed",
+  "total_matches": 1,
+  "returned": 1,
+  "count_notice_ko": "조회 그룹·표현 변형·문서 수는 고유 게임 아이템 수가 아닙니다.",
+  "results": [
+    {
+      "current_snapshot": {
+        "group_id": "dd49a4ec0f787cb249cf",
+        "page_url": "https://poe2db.tw/kr/Brynhands_Mark",
+        "slug": "Brynhands_Mark",
+        "names_ko": [
+          "브린핸드의 징표"
+        ],
+        "english_name_candidates": [
+          {
+            "name": "Brynhand's Mark",
+            "source_path": "raw/gemling_table/uniques.json",
+            "pointer": "/items/51",
+            "version": "0.5",
+            "status": "link_unconfirmed",
+            "basis_ko": "영문명과 페이지 slug 정규화 일치; 검색 후보이며 효과/변형 동일성 미확정"
+          }
+        ],
+        "categories": [
+          "weapon"
+        ],
+        "variant_ids": [
+          "weapon:0"
+        ],
+        "source_row_ids": [
+          "weapon:0"
+        ],
+        "identity_scope": "source_page",
+        "game_item_link": "link_unconfirmed"
+      },
+      "variants": [
+        {
+          "variant_id": "weapon:0",
+          "representation": "standard_listing",
+          "game_variant_status": "link_unconfirmed",
+          "source_row_id": "weapon:0",
+          "source": {
+            "path": "raw/poe2db_kr/unique_items.html",
+            "url": "https://poe2db.tw/kr/Unique_item",
+            "collected_at": "2026-09-08T04:55:28.942837+00:00",
+            "sha256": "ce1a85fe1d2097dac7549958cf4c9c090eab722fd73a391b7823d59c5263e35f",
+            "version": "version_unconfirmed",
+            "snapshot_target": "0.5.5"
+          },
+          "line": 220,
+          "page_url": "https://poe2db.tw/kr/Brynhands_Mark",
+          "hover_url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/e685cb1a8ffab9dc154d53fe1d2227d8d22fbde27426038e4303af1ad3025898",
+          "fields": {
+            "name": [
+              {
+                "order": 0,
+                "field": "name",
+                "text": "브린핸드의 징표",
+                "line": 220,
+                "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[0]",
+                "classes": "uniqueName",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "base": [
+              {
+                "order": 1,
+                "field": "base",
+                "text": "목재 곤봉",
+                "line": 220,
+                "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[2]",
+                "classes": "uniqueTypeLine",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "requirements": [
+              {
+                "order": 2,
+                "field": "requirements",
+                "text": "요구 사항: 레벨 1",
+                "line": 220,
+                "dom_path": "row/div[0]/div[1]/div[1]",
+                "classes": "requirements",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "implicit": [],
+            "explicit": [
+              {
+                "order": 3,
+                "field": "explicit",
+                "text": "물리 피해 (10 — 14) ~ (16 — 20) 추가",
+                "line": 220,
+                "dom_path": "row/div[0]/div[1]/div[2]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "(10 — 14)",
+                  "(16 — 20)"
+                ],
+                "range_tokens": [
+                  "(10 — 14)",
+                  "(16 — 20)"
+                ],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "물리",
+                    "href": "Physical_Damage",
+                    "keyword": "Physical"
+                  }
+                ]
+              },
+              {
+                "order": 4,
+                "field": "explicit",
+                "text": "정확도 +(30 — 50)",
+                "line": 220,
+                "dom_path": "row/div[0]/div[1]/div[3]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "+(30 — 50)"
+                ],
+                "range_tokens": [
+                  "(30 — 50)"
+                ],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "정확도",
+                    "href": "Accuracy",
+                    "keyword": "Accuracy"
+                  }
+                ]
+              },
+              {
+                "order": 5,
+                "field": "explicit",
+                "text": "공격 속도 20 % 감소",
+                "line": 220,
+                "dom_path": "row/div[0]/div[1]/div[4]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "20"
+                ],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "공격",
+                    "href": "Attacks",
+                    "keyword": "Attack"
+                  }
+                ]
+              },
+              {
+                "order": 6,
+                "field": "explicit",
+                "text": "힘 +(10 — 20)",
+                "line": 220,
+                "dom_path": "row/div[0]/div[1]/div[5]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "+(10 — 20)"
+                ],
+                "range_tokens": [
+                  "(10 — 20)"
+                ],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "힘",
+                    "href": "Strength",
+                    "keyword": "Strength"
+                  }
+                ]
+              },
+              {
+                "order": 7,
+                "field": "explicit",
+                "text": "기절 축적 2배 유발",
+                "line": 220,
+                "dom_path": "row/div[0]/div[1]/div[6]",
+                "classes": "explicitMod",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "기절",
+                    "href": "Stun",
+                    "keyword": "Stun"
+                  }
+                ]
+              }
+            ],
+            "cultivated_options": [],
+            "base_stats": [],
+            "corruption": [],
+            "unclassified": []
+          },
+          "field_status": {
+            "name": "available",
+            "base": "available",
+            "requirements": "available",
+            "implicit": "not_stated",
+            "explicit": "available",
+            "cultivated_options": "not_stated",
+            "base_stats": "not_stated",
+            "corruption": "not_stated",
+            "unclassified": "not_stated"
+          },
+          "ordered_blocks": [
+            {
+              "order": 0,
+              "field": "name",
+              "text": "브린핸드의 징표",
+              "line": 220,
+              "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[0]",
+              "classes": "uniqueName",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 1,
+              "field": "base",
+              "text": "목재 곤봉",
+              "line": 220,
+              "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[2]",
+              "classes": "uniqueTypeLine",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 2,
+              "field": "requirements",
+              "text": "요구 사항: 레벨 1",
+              "line": 220,
+              "dom_path": "row/div[0]/div[1]/div[1]",
+              "classes": "requirements",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 3,
+              "field": "explicit",
+              "text": "물리 피해 (10 — 14) ~ (16 — 20) 추가",
+              "line": 220,
+              "dom_path": "row/div[0]/div[1]/div[2]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "(10 — 14)",
+                "(16 — 20)"
+              ],
+              "range_tokens": [
+                "(10 — 14)",
+                "(16 — 20)"
+              ],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "물리",
+                  "href": "Physical_Damage",
+                  "keyword": "Physical"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "field": "explicit",
+              "text": "정확도 +(30 — 50)",
+              "line": 220,
+              "dom_path": "row/div[0]/div[1]/div[3]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "+(30 — 50)"
+              ],
+              "range_tokens": [
+                "(30 — 50)"
+              ],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "정확도",
+                  "href": "Accuracy",
+                  "keyword": "Accuracy"
+                }
+              ]
+            },
+            {
+              "order": 5,
+              "field": "explicit",
+              "text": "공격 속도 20 % 감소",
+              "line": 220,
+              "dom_path": "row/div[0]/div[1]/div[4]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "20"
+              ],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "공격",
+                  "href": "Attacks",
+                  "keyword": "Attack"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "field": "explicit",
+              "text": "힘 +(10 — 20)",
+              "line": 220,
+              "dom_path": "row/div[0]/div[1]/div[5]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "+(10 — 20)"
+              ],
+              "range_tokens": [
+                "(10 — 20)"
+              ],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "힘",
+                  "href": "Strength",
+                  "keyword": "Strength"
+                }
+              ]
+            },
+            {
+              "order": 7,
+              "field": "explicit",
+              "text": "기절 축적 2배 유발",
+              "line": 220,
+              "dom_path": "row/div[0]/div[1]/div[6]",
+              "classes": "explicitMod",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "기절",
+                  "href": "Stun",
+                  "keyword": "Stun"
+                }
+              ]
+            }
+          ],
+          "requirements": {
+            "raw": "요구 사항: 레벨 1",
+            "level": 1,
+            "attributes": {},
+            "status": "available",
+            "level_status": "available",
+            "attribute_status": "not_stated",
+            "notice_ko": "원문 숫자만 보존합니다. 표기 없음은 요구치 0이 아니며 소수값의 인게임 반올림 규칙은 미검증입니다.",
+            "unparsed": ""
+          },
+          "internal_id": {
+            "status": "not_stated",
+            "value": null
+          },
+          "baseline_link_status": "link_unconfirmed"
+        }
+      ]
+    }
+  ]
+}

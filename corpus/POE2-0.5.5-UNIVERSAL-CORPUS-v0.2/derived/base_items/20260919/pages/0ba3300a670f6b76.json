@@ -1,0 +1,3623 @@
+{
+  "record_id": "0ba3300a670f6b76:page",
+  "url": "https://poe2db.tw/kr/Vase_Relic",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Vase_Relic",
+    "final_url": "https://poe2db.tw/kr/Vase_Relic",
+    "http_status": 200,
+    "collected_at": "2026-09-14T12:21:34.019319+00:00",
+    "bytes": 104577,
+    "sha256": "47147fd5710f026bf79eb0ab500c4dc88f3aa6c5bd32d707196c4f6eb66e645b",
+    "local_path": "collections/poe2db_modifier_pages/html/0ba3300a670f6b76.html",
+    "origin": "reused",
+    "original_manifest": "collections/poe2db_modifier_pages/manifest.json",
+    "version_status": "version_unconfirmed",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:98b88e8270b7bf48:card:2",
+      "ordinal": 2,
+      "category": "Relics",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Relics",
+        "origin": "new",
+        "collected_at": "2026-09-19T03:06:34.493734+00:00",
+        "version_status": "version_unconfirmed",
+        "final_url": "https://poe2db.tw/kr/Relics",
+        "http_status": 200,
+        "bytes": 154710,
+        "sha256": "10f4f0de7b940472c88d02c974ef6209cfd477ecc0702b26bc5a8895c889fa19",
+        "local_path": "collections/poe2db_base_items/20260919/html/98b88e8270b7bf48.html",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 39698,
+        "character_end": 44348
+      },
+      "links": [
+        {
+          "name": "화병 유물",
+          "href": "Vase_Relic",
+          "url": "https://poe2db.tw/kr/Vase_Relic",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/c2aa88908714d7f5acce7c4524e6d8471ef7cd8980e79caac1d88897f4560983",
+          "location": {
+            "character_start": 41495,
+            "character_end": 41688
+          },
+          "classes": [
+            "whiteitem",
+            "Relic"
+          ]
+        }
+      ],
+      "text": "화병 유물",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem Relic\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/c2aa88908714d7f5acce7c4524e6d8471ef7cd8980e79caac1d88897f4560983\" href=\"Vase_Relic\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Relics/RelicBase1x4.webp\" alt=\"RelicBase1x4\" class=\"w1\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem Relic\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/c2aa88908714d7f5acce7c4524e6d8471ef7cd8980e79caac1d88897f4560983\" href=\"Vase_Relic\">화병 유물</a><div></div></div></div></div>",
+      "location": {
+        "character_start": 41065,
+        "character_end": 41717
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [],
+        "wear_requirements": [],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "not_recorded",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "유물아이템",
+        "location": {
+          "character_start": 39073,
+          "character_end": 44362
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "0ba3300a670f6b76:popup:0",
+      "role": "related_skill_or_passive",
+      "names": [
+        "Crafting Project"
+      ],
+      "tab_context": {
+        "id": "ModifiersCalc",
+        "location": {
+          "character_start": 24492,
+          "character_end": 73515
+        }
+      },
+      "text": "Crafting Project\n                \n\n            \n\n            \n\n                \nItem Level:",
+      "raw_html": "<div id=\"craftPopup\" class=\"newItemPopup normalPopup item-popup--poe2 \">\n            <div class=\"itemHeader singleLine\">\n                <div class=\"itemName typeLine\">\n                    <span class=\"lc\">Crafting Project</span>\n                </div>\n            </div>\n            <div class=\"content\">\n                <div class=\"property\"><span data-i18n=\"ClientStrings|ItemDisplayStringItemLevel|Name\">Item Level</span>: <span class=\"colourDefault\" data-val=\"max_mod_lv\"></span></div>\n                <div class=\"Stats\" id=\"crafted\"></div>\n            </div>\n        </div>",
+      "location": {
+        "character_start": 32202,
+        "character_end": 32781
+      },
+      "attributes": {
+        "id": "craftPopup",
+        "class": "newItemPopup normalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "Item Level:",
+            "raw_html": "<div class=\"property\"><span data-i18n=\"ClientStrings|ItemDisplayStringItemLevel|Name\">Item Level</span>: <span class=\"colourDefault\" data-val=\"max_mod_lv\"></span></div>",
+            "location": {
+              "character_start": 32524,
+              "character_end": 32692
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "not_recorded",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    },
+    {
+      "record_id": "0ba3300a670f6b76:popup:1",
+      "role": "base_expression",
+      "names": [
+        "화병 유물"
+      ],
+      "tab_context": {
+        "id": "화병유물SanctumRelic1x4",
+        "location": {
+          "character_start": 73515,
+          "character_end": 76361
+        }
+      },
+      "text": "화병 유물\n        \n\n    \n\n    \n\n        \n\n            \n유물\n\n        \n\n\n\n        \n\n\n        \n\n            세케마의 시련을 시작할 때 유물 제단에 이 아이템을 놓으십시오\n        \n\n\n        \n\n            Vase Relic",
+      "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">화병 유물</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">유물</div>\n        </div>\n\n\n        <div class=\"separator\"></div>\n        <div class=\"default fst-italic\">\n            세케마의 시련을 시작할 때 유물 제단에 이 아이템을 놓으십시오\n        </div>\n\n        <div>\n            Vase Relic\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 73682,
+        "character_end": 74214
+      },
+      "attributes": {
+        "class": "newItemPopup NormalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "유물",
+            "raw_html": "<div class=\"property\">유물</div>",
+            "location": {
+              "character_start": 73955,
+              "character_end": 73985
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "not_recorded",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": [
+          {
+            "text": "세케마의 시련을 시작할 때 유물 제단에 이 아이템을 놓으십시오",
+            "raw_html": "<div class=\"default fst-italic\">\n            세케마의 시련을 시작할 때 유물 제단에 이 아이템을 놓으십시오\n        </div>",
+            "location": {
+              "character_start": 74049,
+              "character_end": 74143
+            },
+            "attributes": {
+              "class": "default fst-italic"
+            }
+          }
+        ]
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "0ba3300a670f6b76:table:0",
+      "role": "identity_table",
+      "tab_context": {
+        "id": "화병유물SanctumRelic1x4",
+        "location": {
+          "character_start": 73515,
+          "character_end": 76361
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 74600,
+                "character_end": 74611
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 74611,
+                "character_end": 74628
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 74596,
+            "character_end": 74633
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "65"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 74653,
+                "character_end": 74757
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "65",
+              "raw_html": "<td>65</td>",
+              "location": {
+                "character_start": 74757,
+                "character_end": 74768
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 65",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>65</td></tr>",
+          "location": {
+            "character_start": 74649,
+            "character_end": 74773
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Vase Relic"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 74778,
+                "character_end": 74881
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Vase Relic",
+              "raw_html": "<td>Vase Relic</td>",
+              "location": {
+                "character_start": 74881,
+                "character_end": 74900
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Vase Relic",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Vase Relic</td></tr>",
+          "location": {
+            "character_start": 74774,
+            "character_end": 74905
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "화병 유물"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 74910,
+                "character_end": 75013
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "화병 유물",
+              "raw_html": "<td>화병 유물</td>",
+              "location": {
+                "character_start": 75013,
+                "character_end": 75027
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 화병 유물",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>화병 유물</td></tr>",
+          "location": {
+            "character_start": 74906,
+            "character_end": 75032
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "유물"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 75037,
+                "character_end": 75137
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "유물",
+              "raw_html": "<td><a class=\"ItemClasses  KeywordPopups\" href=\"Relics\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/fb49b9e9830501f6ec0f192838eb1e5ff667d39b80af0667e0149950c76ccbdd\">유물</a></td>",
+              "location": {
+                "character_start": 75137,
+                "character_end": 75343
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 유물",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"Relics\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/fb49b9e9830501f6ec0f192838eb1e5ff667d39b80af0667e0149950c76ccbdd\">유물</a></td></tr>",
+          "location": {
+            "character_start": 75033,
+            "character_end": 75348
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "AllocateToMapMaker, AlwaysAllocate"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 75353,
+                "character_end": 75367
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "AllocateToMapMaker, AlwaysAllocate",
+              "raw_html": "<td><span>AllocateToMapMaker</span>, <span>AlwaysAllocate</span></td>",
+              "location": {
+                "character_start": 75367,
+                "character_end": 75436
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsAllocateToMapMaker, AlwaysAllocate",
+          "raw_html": "<tr><td>Flags</td><td><span>AllocateToMapMaker</span>, <span>AlwaysAllocate</span></td></tr>",
+          "location": {
+            "character_start": 75349,
+            "character_end": 75441
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/Relics/SanctumRelic1x4"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 75446,
+                "character_end": 75459
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/Relics/SanctumRelic1x4",
+              "raw_html": "<td>Metadata/Items/Relics/SanctumRelic1x4</td>",
+              "location": {
+                "character_start": 75459,
+                "character_end": 75505
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/Relics/SanctumRelic1x4",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/Relics/SanctumRelic1x4</td></tr>",
+          "location": {
+            "character_start": 75442,
+            "character_end": 75510
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "large_sanctum_relic"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 75515,
+                "character_end": 75528
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic",
+              "raw_html": "<td>large_sanctum_relic</td>",
+              "location": {
+                "character_start": 75528,
+                "character_end": 75556
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagslarge_sanctum_relic",
+          "raw_html": "<tr><td>Tags</td><td>large_sanctum_relic</td></tr>",
+          "location": {
+            "character_start": 75511,
+            "character_end": 75561
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Relics/RelicBase1x4"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 75566,
+                "character_end": 75579
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Relics/RelicBase1x4",
+              "raw_html": "<td>Art/2DItems/Relics/RelicBase1x4</td>",
+              "location": {
+                "character_start": 75579,
+                "character_end": 75619
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Relics/RelicBase1x4",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Relics/RelicBase1x4</td></tr>",
+          "location": {
+            "character_start": 75562,
+            "character_end": 75624
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 65\n\n\nBaseType Vase Relic\n\n\nBaseType 화병 유물\n\n\nClass 유물\n\n\nFlagsAllocateToMapMaker, AlwaysAllocate\n\n\nTypeMetadata/Items/Relics/SanctumRelic1x4\n\n\nTagslarge_sanctum_relic\n\n\nIconArt/2DItems/Relics/RelicBase1x4",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>65</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Vase Relic</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>화병 유물</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"Relics\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/fb49b9e9830501f6ec0f192838eb1e5ff667d39b80af0667e0149950c76ccbdd\">유물</a></td></tr>\n<tr><td>Flags</td><td><span>AllocateToMapMaker</span>, <span>AlwaysAllocate</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Relics/SanctumRelic1x4</td></tr>\n<tr><td>Tags</td><td>large_sanctum_relic</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Relics/RelicBase1x4</td></tr></tbody></table>",
+      "location": {
+        "character_start": 74520,
+        "character_end": 75640
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "0ba3300a670f6b76:table:1",
+      "role": "inheritance_parameters",
+      "tab_context": {
+        "id": "화병유물SanctumRelic1x4",
+        "location": {
+          "character_start": 73515,
+          "character_end": 76361
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 75829,
+                "character_end": 75841
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 75841,
+                "character_end": 75853
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 75825,
+            "character_end": 75858
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 75893,
+                "character_end": 75917
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 75917,
+                "character_end": 75927
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 75889,
+            "character_end": 75932
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 75936,
+                "character_end": 75953
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default",
+              "raw_html": "<td>default</td>",
+              "location": {
+                "character_start": 75953,
+                "character_end": 75969
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault",
+          "raw_html": "<tr><td>Base.tag</td><td>default</td></tr>",
+          "location": {
+            "character_start": 75932,
+            "character_end": 75974
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Base.description_text",
+            "ItemDescriptionSanctumRelic"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.description_text",
+              "raw_html": "<td>Base.description_text</td>",
+              "location": {
+                "character_start": 75978,
+                "character_end": 76008
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "ItemDescriptionSanctumRelic",
+              "raw_html": "<td>ItemDescriptionSanctumRelic</td>",
+              "location": {
+                "character_start": 76008,
+                "character_end": 76044
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.description_textItemDescriptionSanctumRelic",
+          "raw_html": "<tr><td>Base.description_text</td><td>ItemDescriptionSanctumRelic</td></tr>",
+          "location": {
+            "character_start": 75974,
+            "character_end": 76049
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/sanctum_relic_stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 76053,
+                "character_end": 76088
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/sanctum_relic_stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/sanctum_relic_stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 76088,
+                "character_end": 76154
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/sanctum_relic_stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/sanctum_relic_stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 76049,
+            "character_end": 76159
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Mods.inventory_type",
+            "Relics"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.inventory_type",
+              "raw_html": "<td>Mods.inventory_type</td>",
+              "location": {
+                "character_start": 76163,
+                "character_end": 76191
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Relics",
+              "raw_html": "<td>Relics</td>",
+              "location": {
+                "character_start": 76191,
+                "character_end": 76206
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.inventory_typeRelics",
+          "raw_html": "<tr><td>Mods.inventory_type</td><td>Relics</td></tr>",
+          "location": {
+            "character_start": 76159,
+            "character_end": 76211
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Mods.enable_rarity",
+            "magic, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 76215,
+                "character_end": 76242
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "magic, unique",
+              "raw_html": "<td>magic, unique</td>",
+              "location": {
+                "character_start": 76242,
+                "character_end": 76264
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritymagic, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>magic, unique</td></tr>",
+          "location": {
+            "character_start": 76211,
+            "character_end": 76269
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Mods.no_level_requirement",
+            "true"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.no_level_requirement",
+              "raw_html": "<td>Mods.no_level_requirement</td>",
+              "location": {
+                "character_start": 76273,
+                "character_end": 76307
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "true",
+              "raw_html": "<td>true</td>",
+              "location": {
+                "character_start": 76307,
+                "character_end": 76320
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.no_level_requirementtrue",
+          "raw_html": "<tr><td>Mods.no_level_requirement</td><td>true</td></tr>",
+          "location": {
+            "character_start": 76269,
+            "character_end": 76325
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault\n\nBase.description_textItemDescriptionSanctumRelic\n\nMods.stat_description_listData/StatDescriptions/sanctum_relic_stat_descriptions.csd\n\nMods.inventory_typeRelics\n\nMods.enable_raritymagic, unique\n\nMods.no_level_requirementtrue",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"WeRazb0s3A\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default</td></tr><tr><td>Base.description_text</td><td>ItemDescriptionSanctumRelic</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/sanctum_relic_stat_descriptions.csd</td></tr><tr><td>Mods.inventory_type</td><td>Relics</td></tr><tr><td>Mods.enable_rarity</td><td>magic, unique</td></tr><tr><td>Mods.no_level_requirement</td><td>true</td></tr></tbody></table>",
+      "location": {
+        "character_start": 75749,
+        "character_end": 76341
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "0ba3300a670f6b76:table:2",
+      "role": "modifier_or_other_context",
+      "tab_context": {
+        "id": "RelicMods",
+        "location": {
+          "character_start": 77651,
+          "character_end": 97713
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "레벨",
+            "Pre/Suf",
+            "Description",
+            "Weight"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 78106,
+                "character_end": 78117
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "레벨",
+              "raw_html": "<th>레벨</th>",
+              "location": {
+                "character_start": 78117,
+                "character_end": 78128
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Pre/Suf",
+              "raw_html": "<th>Pre/Suf</th>",
+              "location": {
+                "character_start": 78128,
+                "character_end": 78144
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Description",
+              "raw_html": "<th>Description</th>",
+              "location": {
+                "character_start": 78144,
+                "character_end": 78164
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Weight",
+              "raw_html": "<th>Weight</th>",
+              "location": {
+                "character_start": 78164,
+                "character_end": 78179
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름레벨Pre/SufDescriptionWeight",
+          "raw_html": "<tr><th>이름</th><th>레벨</th><th>Pre/Suf</th><th>Description</th><th>Weight</th></tr>",
+          "location": {
+            "character_start": 78102,
+            "character_end": 78184
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "- 우물",
+            "1",
+            "접미어",
+            "방 완료 시 신성한 물 (11—15) 획득",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "- 우물",
+              "raw_html": "<td>- 우물</td>",
+              "location": {
+                "character_start": 78219,
+                "character_end": 78232
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 78232,
+                "character_end": 78242
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접미어",
+              "raw_html": "<td>접미어</td>",
+              "location": {
+                "character_start": 78242,
+                "character_end": 78254
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "방 완료 시 신성한 물 (11—15) 획득",
+              "raw_html": "<td><span class=\"explicitMod\">방 완료 시 <a data-keyword=\"SacredWater\" href=\"Sacred_Water\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f17b7768709a9420fdf9d78e4590a8d5a584f9d600962e996d7c2aca92e3f20e\">신성한 물</a> <span class='mod-value'>(11<span class=\"ndash\">—</span>15)</span> 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumGoldOnRoomCompletion1\"></i></td>",
+              "location": {
+                "character_start": 78254,
+                "character_end": 78686
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 78686,
+                "character_end": 78747
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "- 우물1접미어방 완료 시 신성한 물 (11—15) 획득 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>- 우물</td><td>1</td><td>접미어</td><td><span class=\"explicitMod\">방 완료 시 <a data-keyword=\"SacredWater\" href=\"Sacred_Water\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f17b7768709a9420fdf9d78e4590a8d5a584f9d600962e996d7c2aca92e3f20e\">신성한 물</a> <span class='mod-value'>(11<span class=\"ndash\">—</span>15)</span> 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumGoldOnRoomCompletion1\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 78215,
+            "character_end": 78752
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "- 화수분",
+            "56",
+            "접미어",
+            "방 완료 시 신성한 물 (16—20) 획득",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "- 화수분",
+              "raw_html": "<td>- 화수분</td>",
+              "location": {
+                "character_start": 78756,
+                "character_end": 78770
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "56",
+              "raw_html": "<td>56</td>",
+              "location": {
+                "character_start": 78770,
+                "character_end": 78781
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접미어",
+              "raw_html": "<td>접미어</td>",
+              "location": {
+                "character_start": 78781,
+                "character_end": 78793
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "방 완료 시 신성한 물 (16—20) 획득",
+              "raw_html": "<td><span class=\"explicitMod\">방 완료 시 <a data-keyword=\"SacredWater\" href=\"Sacred_Water\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f17b7768709a9420fdf9d78e4590a8d5a584f9d600962e996d7c2aca92e3f20e\">신성한 물</a> <span class='mod-value'>(16<span class=\"ndash\">—</span>20)</span> 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumGoldOnRoomCompletion2\"></i></td>",
+              "location": {
+                "character_start": 78793,
+                "character_end": 79225
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 79225,
+                "character_end": 79286
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "- 화수분56접미어방 완료 시 신성한 물 (16—20) 획득 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>- 화수분</td><td>56</td><td>접미어</td><td><span class=\"explicitMod\">방 완료 시 <a data-keyword=\"SacredWater\" href=\"Sacred_Water\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f17b7768709a9420fdf9d78e4590a8d5a584f9d600962e996d7c2aca92e3f20e\">신성한 물</a> <span class='mod-value'>(16<span class=\"ndash\">—</span>20)</span> 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumGoldOnRoomCompletion2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 78752,
+            "character_end": 79291
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "- 오아시스",
+            "77",
+            "접미어",
+            "방 완료 시 신성한 물 (21—30) 획득",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "- 오아시스",
+              "raw_html": "<td>- 오아시스</td>",
+              "location": {
+                "character_start": 79295,
+                "character_end": 79310
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "77",
+              "raw_html": "<td>77</td>",
+              "location": {
+                "character_start": 79310,
+                "character_end": 79321
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접미어",
+              "raw_html": "<td>접미어</td>",
+              "location": {
+                "character_start": 79321,
+                "character_end": 79333
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "방 완료 시 신성한 물 (21—30) 획득",
+              "raw_html": "<td><span class=\"explicitMod\">방 완료 시 <a data-keyword=\"SacredWater\" href=\"Sacred_Water\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f17b7768709a9420fdf9d78e4590a8d5a584f9d600962e996d7c2aca92e3f20e\">신성한 물</a> <span class='mod-value'>(21<span class=\"ndash\">—</span>30)</span> 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumGoldOnRoomCompletion3\"></i></td>",
+              "location": {
+                "character_start": 79333,
+                "character_end": 79765
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 79765,
+                "character_end": 79826
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "- 오아시스77접미어방 완료 시 신성한 물 (21—30) 획득 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>- 오아시스</td><td>77</td><td>접미어</td><td><span class=\"explicitMod\">방 완료 시 <a data-keyword=\"SacredWater\" href=\"Sacred_Water\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f17b7768709a9420fdf9d78e4590a8d5a584f9d600962e996d7c2aca92e3f20e\">신성한 물</a> <span class='mod-value'>(21<span class=\"ndash\">—</span>30)</span> 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumGoldOnRoomCompletion3\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 79291,
+            "character_end": 79831
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "- 진보",
+            "60",
+            "접미어",
+            "방 완료 시 명예 (10—14) 회복",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "- 진보",
+              "raw_html": "<td>- 진보</td>",
+              "location": {
+                "character_start": 79835,
+                "character_end": 79848
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "60",
+              "raw_html": "<td>60</td>",
+              "location": {
+                "character_start": 79848,
+                "character_end": 79859
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접미어",
+              "raw_html": "<td>접미어</td>",
+              "location": {
+                "character_start": 79859,
+                "character_end": 79871
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "방 완료 시 명예 (10—14) 회복",
+              "raw_html": "<td><span class=\"explicitMod\">방 완료 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(10<span class=\"ndash\">—</span>14)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumResolveOnRoomComplete1\"></i></td>",
+              "location": {
+                "character_start": 79871,
+                "character_end": 80290
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 80290,
+                "character_end": 80351
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "- 진보60접미어방 완료 시 명예 (10—14) 회복 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>- 진보</td><td>60</td><td>접미어</td><td><span class=\"explicitMod\">방 완료 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(10<span class=\"ndash\">—</span>14)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumResolveOnRoomComplete1\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 79831,
+            "character_end": 80356
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "- 발전",
+            "70",
+            "접미어",
+            "방 완료 시 명예 (15—19) 회복",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "- 발전",
+              "raw_html": "<td>- 발전</td>",
+              "location": {
+                "character_start": 80360,
+                "character_end": 80373
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "70",
+              "raw_html": "<td>70</td>",
+              "location": {
+                "character_start": 80373,
+                "character_end": 80384
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접미어",
+              "raw_html": "<td>접미어</td>",
+              "location": {
+                "character_start": 80384,
+                "character_end": 80396
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "방 완료 시 명예 (15—19) 회복",
+              "raw_html": "<td><span class=\"explicitMod\">방 완료 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(15<span class=\"ndash\">—</span>19)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumResolveOnRoomComplete2\"></i></td>",
+              "location": {
+                "character_start": 80396,
+                "character_end": 80815
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 80815,
+                "character_end": 80876
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "- 발전70접미어방 완료 시 명예 (15—19) 회복 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>- 발전</td><td>70</td><td>접미어</td><td><span class=\"explicitMod\">방 완료 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(15<span class=\"ndash\">—</span>19)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumResolveOnRoomComplete2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 80356,
+            "character_end": 80881
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "- 전진",
+            "75",
+            "접미어",
+            "방 완료 시 명예 (20—24) 회복",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "- 전진",
+              "raw_html": "<td>- 전진</td>",
+              "location": {
+                "character_start": 80885,
+                "character_end": 80898
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "75",
+              "raw_html": "<td>75</td>",
+              "location": {
+                "character_start": 80898,
+                "character_end": 80909
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접미어",
+              "raw_html": "<td>접미어</td>",
+              "location": {
+                "character_start": 80909,
+                "character_end": 80921
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "방 완료 시 명예 (20—24) 회복",
+              "raw_html": "<td><span class=\"explicitMod\">방 완료 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(20<span class=\"ndash\">—</span>24)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumResolveOnRoomComplete3\"></i></td>",
+              "location": {
+                "character_start": 80921,
+                "character_end": 81340
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 81340,
+                "character_end": 81401
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "- 전진75접미어방 완료 시 명예 (20—24) 회복 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>- 전진</td><td>75</td><td>접미어</td><td><span class=\"explicitMod\">방 완료 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(20<span class=\"ndash\">—</span>24)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumResolveOnRoomComplete3\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 80881,
+            "character_end": 81406
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "- 향상",
+            "80",
+            "접미어",
+            "방 완료 시 명예 (25—30) 회복",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "- 향상",
+              "raw_html": "<td>- 향상</td>",
+              "location": {
+                "character_start": 81410,
+                "character_end": 81423
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "80",
+              "raw_html": "<td>80</td>",
+              "location": {
+                "character_start": 81423,
+                "character_end": 81434
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접미어",
+              "raw_html": "<td>접미어</td>",
+              "location": {
+                "character_start": 81434,
+                "character_end": 81446
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "방 완료 시 명예 (25—30) 회복",
+              "raw_html": "<td><span class=\"explicitMod\">방 완료 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(25<span class=\"ndash\">—</span>30)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumResolveOnRoomComplete4\"></i></td>",
+              "location": {
+                "character_start": 81446,
+                "character_end": 81865
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 81865,
+                "character_end": 81926
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "- 향상80접미어방 완료 시 명예 (25—30) 회복 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>- 향상</td><td>80</td><td>접미어</td><td><span class=\"explicitMod\">방 완료 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(25<span class=\"ndash\">—</span>30)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumResolveOnRoomComplete4\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 81406,
+            "character_end": 81931
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "- 계도",
+            "1",
+            "접미어",
+            "시련 지도에서 방 (2—3)개가 추가로 드러남",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "- 계도",
+              "raw_html": "<td>- 계도</td>",
+              "location": {
+                "character_start": 81935,
+                "character_end": 81948
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 81948,
+                "character_end": 81958
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접미어",
+              "raw_html": "<td>접미어</td>",
+              "location": {
+                "character_start": 81958,
+                "character_end": 81970
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "시련 지도에서 방 (2—3)개가 추가로 드러남",
+              "raw_html": "<td><span class=\"explicitMod\">시련 지도에서 방 <span class='mod-value'>(2<span class=\"ndash\">—</span>3)</span>개가 추가로 드러남</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumRevealExtraRoomEachFloorLarge1\"></i></td>",
+              "location": {
+                "character_start": 81970,
+                "character_end": 82198
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 82198,
+                "character_end": 82259
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "- 계도1접미어시련 지도에서 방 (2—3)개가 추가로 드러남 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>- 계도</td><td>1</td><td>접미어</td><td><span class=\"explicitMod\">시련 지도에서 방 <span class='mod-value'>(2<span class=\"ndash\">—</span>3)</span>개가 추가로 드러남</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumRevealExtraRoomEachFloorLarge1\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 81931,
+            "character_end": 82264
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 9,
+          "cells": [
+            "- 예지력",
+            "76",
+            "접미어",
+            "시련 지도에서 방 4개가 추가로 드러남",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "- 예지력",
+              "raw_html": "<td>- 예지력</td>",
+              "location": {
+                "character_start": 82268,
+                "character_end": 82282
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "76",
+              "raw_html": "<td>76</td>",
+              "location": {
+                "character_start": 82282,
+                "character_end": 82293
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접미어",
+              "raw_html": "<td>접미어</td>",
+              "location": {
+                "character_start": 82293,
+                "character_end": 82305
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "시련 지도에서 방 4개가 추가로 드러남",
+              "raw_html": "<td><span class=\"explicitMod\">시련 지도에서 방 <span class='mod-value'>4</span>개가 추가로 드러남</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumRevealExtraRoomEachFloorLarge2\"></i></td>",
+              "location": {
+                "character_start": 82305,
+                "character_end": 82502
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 82502,
+                "character_end": 82563
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "- 예지력76접미어시련 지도에서 방 4개가 추가로 드러남 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>- 예지력</td><td>76</td><td>접미어</td><td><span class=\"explicitMod\">시련 지도에서 방 <span class='mod-value'>4</span>개가 추가로 드러남</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumRevealExtraRoomEachFloorLarge2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 82264,
+            "character_end": 82568
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 10,
+          "cells": [
+            "- 존엄",
+            "1",
+            "접미어",
+            "고난을 획득해야 할 때 (6—7)%의 확률로 긴급회피",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "- 존엄",
+              "raw_html": "<td>- 존엄</td>",
+              "location": {
+                "character_start": 82572,
+                "character_end": 82585
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 82585,
+                "character_end": 82595
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접미어",
+              "raw_html": "<td>접미어</td>",
+              "location": {
+                "character_start": 82595,
+                "character_end": 82607
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "고난을 획득해야 할 때 (6—7)%의 확률로 긴급회피",
+              "raw_html": "<td><span class=\"explicitMod\"><a data-keyword=\"Afflictions\" href=\"Afflictions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/b528919b202baba163bee80d2356be83ed1811866cd4d9da655a25c1f45e251d\">고난</a>을 획득해야 할 때 <span class='mod-value'>(6<span class=\"ndash\">—</span>7)</span>%의 확률로 긴급회피</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumAvoidAfflictionChance1\"></i></td>",
+              "location": {
+                "character_start": 82607,
+                "character_end": 83045
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 83045,
+                "character_end": 83106
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "- 존엄1접미어고난을 획득해야 할 때 (6—7)%의 확률로 긴급회피 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>- 존엄</td><td>1</td><td>접미어</td><td><span class=\"explicitMod\"><a data-keyword=\"Afflictions\" href=\"Afflictions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/b528919b202baba163bee80d2356be83ed1811866cd4d9da655a25c1f45e251d\">고난</a>을 획득해야 할 때 <span class='mod-value'>(6<span class=\"ndash\">—</span>7)</span>%의 확률로 긴급회피</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumAvoidAfflictionChance1\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 82568,
+            "character_end": 83111
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 11,
+          "cells": [
+            "- 위신",
+            "55",
+            "접미어",
+            "고난을 획득해야 할 때 (8—9)%의 확률로 긴급회피",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "- 위신",
+              "raw_html": "<td>- 위신</td>",
+              "location": {
+                "character_start": 83115,
+                "character_end": 83128
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "55",
+              "raw_html": "<td>55</td>",
+              "location": {
+                "character_start": 83128,
+                "character_end": 83139
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접미어",
+              "raw_html": "<td>접미어</td>",
+              "location": {
+                "character_start": 83139,
+                "character_end": 83151
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "고난을 획득해야 할 때 (8—9)%의 확률로 긴급회피",
+              "raw_html": "<td><span class=\"explicitMod\"><a data-keyword=\"Afflictions\" href=\"Afflictions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/b528919b202baba163bee80d2356be83ed1811866cd4d9da655a25c1f45e251d\">고난</a>을 획득해야 할 때 <span class='mod-value'>(8<span class=\"ndash\">—</span>9)</span>%의 확률로 긴급회피</span> <i class=\"fas fa-info-circle\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/8668e4626fcb2bec2dc06bb7ba0b99f72eb9b74c35a1ac18e17fae18321a35d5\"></i></td>",
+              "location": {
+                "character_start": 83151,
+                "character_end": 83659
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 83659,
+                "character_end": 83720
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "- 위신55접미어고난을 획득해야 할 때 (8—9)%의 확률로 긴급회피 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>- 위신</td><td>55</td><td>접미어</td><td><span class=\"explicitMod\"><a data-keyword=\"Afflictions\" href=\"Afflictions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/b528919b202baba163bee80d2356be83ed1811866cd4d9da655a25c1f45e251d\">고난</a>을 획득해야 할 때 <span class='mod-value'>(8<span class=\"ndash\">—</span>9)</span>%의 확률로 긴급회피</span> <i class=\"fas fa-info-circle\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/8668e4626fcb2bec2dc06bb7ba0b99f72eb9b74c35a1ac18e17fae18321a35d5\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 83111,
+            "character_end": 83725
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 12,
+          "cells": [
+            "- 영광",
+            "69",
+            "접미어",
+            "고난을 획득해야 할 때 (10—11)%의 확률로 긴급회피",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "- 영광",
+              "raw_html": "<td>- 영광</td>",
+              "location": {
+                "character_start": 83729,
+                "character_end": 83742
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "69",
+              "raw_html": "<td>69</td>",
+              "location": {
+                "character_start": 83742,
+                "character_end": 83753
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접미어",
+              "raw_html": "<td>접미어</td>",
+              "location": {
+                "character_start": 83753,
+                "character_end": 83765
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "고난을 획득해야 할 때 (10—11)%의 확률로 긴급회피",
+              "raw_html": "<td><span class=\"explicitMod\"><a data-keyword=\"Afflictions\" href=\"Afflictions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/b528919b202baba163bee80d2356be83ed1811866cd4d9da655a25c1f45e251d\">고난</a>을 획득해야 할 때 <span class='mod-value'>(10<span class=\"ndash\">—</span>11)</span>%의 확률로 긴급회피</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumAvoidAfflictionChance3\"></i></td>",
+              "location": {
+                "character_start": 83765,
+                "character_end": 84205
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 84205,
+                "character_end": 84266
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "- 영광69접미어고난을 획득해야 할 때 (10—11)%의 확률로 긴급회피 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>- 영광</td><td>69</td><td>접미어</td><td><span class=\"explicitMod\"><a data-keyword=\"Afflictions\" href=\"Afflictions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/b528919b202baba163bee80d2356be83ed1811866cd4d9da655a25c1f45e251d\">고난</a>을 획득해야 할 때 <span class='mod-value'>(10<span class=\"ndash\">—</span>11)</span>%의 확률로 긴급회피</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumAvoidAfflictionChance3\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 83725,
+            "character_end": 84271
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 13,
+          "cells": [
+            "- 명예",
+            "78",
+            "접미어",
+            "고난을 획득해야 할 때 (12—15)%의 확률로 긴급회피",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "- 명예",
+              "raw_html": "<td>- 명예</td>",
+              "location": {
+                "character_start": 84275,
+                "character_end": 84288
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "78",
+              "raw_html": "<td>78</td>",
+              "location": {
+                "character_start": 84288,
+                "character_end": 84299
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접미어",
+              "raw_html": "<td>접미어</td>",
+              "location": {
+                "character_start": 84299,
+                "character_end": 84311
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "고난을 획득해야 할 때 (12—15)%의 확률로 긴급회피",
+              "raw_html": "<td><span class=\"explicitMod\"><a data-keyword=\"Afflictions\" href=\"Afflictions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/b528919b202baba163bee80d2356be83ed1811866cd4d9da655a25c1f45e251d\">고난</a>을 획득해야 할 때 <span class='mod-value'>(12<span class=\"ndash\">—</span>15)</span>%의 확률로 긴급회피</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumAvoidAfflictionChance4\"></i></td>",
+              "location": {
+                "character_start": 84311,
+                "character_end": 84751
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 84751,
+                "character_end": 84812
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "- 명예78접미어고난을 획득해야 할 때 (12—15)%의 확률로 긴급회피 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>- 명예</td><td>78</td><td>접미어</td><td><span class=\"explicitMod\"><a data-keyword=\"Afflictions\" href=\"Afflictions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/b528919b202baba163bee80d2356be83ed1811866cd4d9da655a25c1f45e251d\">고난</a>을 획득해야 할 때 <span class='mod-value'>(12<span class=\"ndash\">—</span>15)</span>%의 확률로 긴급회피</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumAvoidAfflictionChance4\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 84271,
+            "character_end": 84817
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 14,
+          "cells": [
+            "타쇄하는",
+            "1",
+            "접두어",
+            "몬스터가 받는 피해 (11—15)% 증가",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "타쇄하는",
+              "raw_html": "<td>타쇄하는</td>",
+              "location": {
+                "character_start": 84821,
+                "character_end": 84834
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 84834,
+                "character_end": 84844
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접두어",
+              "raw_html": "<td>접두어</td>",
+              "location": {
+                "character_start": 84844,
+                "character_end": 84856
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "몬스터가 받는 피해 (11—15)% 증가",
+              "raw_html": "<td><span class=\"explicitMod\">몬스터가 받는 피해 <span class='mod-value'>(11<span class=\"ndash\">—</span>15)</span>% 증가</span> <i class=\"fas fa-info-circle\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/22f0af9eedae6c2b709cb63bafea3f1252e0235c0f4a8f3935552fb2324ae1fc\"></i></td>",
+              "location": {
+                "character_start": 84856,
+                "character_end": 85143
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 85143,
+                "character_end": 85204
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "타쇄하는1접두어몬스터가 받는 피해 (11—15)% 증가 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>타쇄하는</td><td>1</td><td>접두어</td><td><span class=\"explicitMod\">몬스터가 받는 피해 <span class='mod-value'>(11<span class=\"ndash\">—</span>15)</span>% 증가</span> <i class=\"fas fa-info-circle\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/22f0af9eedae6c2b709cb63bafea3f1252e0235c0f4a8f3935552fb2324ae1fc\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 84817,
+            "character_end": 85209
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 15,
+          "cells": [
+            "응징하는",
+            "56",
+            "접두어",
+            "몬스터가 받는 피해 (16—20)% 증가",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "응징하는",
+              "raw_html": "<td>응징하는</td>",
+              "location": {
+                "character_start": 85213,
+                "character_end": 85226
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "56",
+              "raw_html": "<td>56</td>",
+              "location": {
+                "character_start": 85226,
+                "character_end": 85237
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접두어",
+              "raw_html": "<td>접두어</td>",
+              "location": {
+                "character_start": 85237,
+                "character_end": 85249
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "몬스터가 받는 피해 (16—20)% 증가",
+              "raw_html": "<td><span class=\"explicitMod\">몬스터가 받는 피해 <span class='mod-value'>(16<span class=\"ndash\">—</span>20)</span>% 증가</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMonstersIncreasedDamageTaken2\"></i></td>",
+              "location": {
+                "character_start": 85249,
+                "character_end": 85473
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 85473,
+                "character_end": 85534
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "응징하는56접두어몬스터가 받는 피해 (16—20)% 증가 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>응징하는</td><td>56</td><td>접두어</td><td><span class=\"explicitMod\">몬스터가 받는 피해 <span class='mod-value'>(16<span class=\"ndash\">—</span>20)</span>% 증가</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMonstersIncreasedDamageTaken2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 85209,
+            "character_end": 85539
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 16,
+          "cells": [
+            "절멸의",
+            "77",
+            "접두어",
+            "몬스터가 받는 피해 (21—30)% 증가",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "절멸의",
+              "raw_html": "<td>절멸의</td>",
+              "location": {
+                "character_start": 85543,
+                "character_end": 85555
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "77",
+              "raw_html": "<td>77</td>",
+              "location": {
+                "character_start": 85555,
+                "character_end": 85566
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접두어",
+              "raw_html": "<td>접두어</td>",
+              "location": {
+                "character_start": 85566,
+                "character_end": 85578
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "몬스터가 받는 피해 (21—30)% 증가",
+              "raw_html": "<td><span class=\"explicitMod\">몬스터가 받는 피해 <span class='mod-value'>(21<span class=\"ndash\">—</span>30)</span>% 증가</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMonstersIncreasedDamageTaken3\"></i></td>",
+              "location": {
+                "character_start": 85578,
+                "character_end": 85802
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 85802,
+                "character_end": 85863
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "절멸의77접두어몬스터가 받는 피해 (21—30)% 증가 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>절멸의</td><td>77</td><td>접두어</td><td><span class=\"explicitMod\">몬스터가 받는 피해 <span class='mod-value'>(21<span class=\"ndash\">—</span>30)</span>% 증가</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMonstersIncreasedDamageTaken3\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 85539,
+            "character_end": 85868
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 17,
+          "cells": [
+            "탄력적인",
+            "1",
+            "접두어",
+            "몬스터가 주는 피해 6% 감소",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "탄력적인",
+              "raw_html": "<td>탄력적인</td>",
+              "location": {
+                "character_start": 85872,
+                "character_end": 85885
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 85885,
+                "character_end": 85895
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접두어",
+              "raw_html": "<td>접두어</td>",
+              "location": {
+                "character_start": 85895,
+                "character_end": 85907
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "몬스터가 주는 피해 6% 감소",
+              "raw_html": "<td><span class=\"explicitMod\">몬스터가 주는 피해 <span class='mod-value'>6</span>% 감소</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMonstersReducedDamage1\"></i></td>",
+              "location": {
+                "character_start": 85907,
+                "character_end": 86091
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 86091,
+                "character_end": 86152
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "탄력적인1접두어몬스터가 주는 피해 6% 감소 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>탄력적인</td><td>1</td><td>접두어</td><td><span class=\"explicitMod\">몬스터가 주는 피해 <span class='mod-value'>6</span>% 감소</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMonstersReducedDamage1\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 85868,
+            "character_end": 86157
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 18,
+          "cells": [
+            "강화된",
+            "56",
+            "접두어",
+            "몬스터가 주는 피해 (7—8)% 감소",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "강화된",
+              "raw_html": "<td>강화된</td>",
+              "location": {
+                "character_start": 86161,
+                "character_end": 86173
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "56",
+              "raw_html": "<td>56</td>",
+              "location": {
+                "character_start": 86173,
+                "character_end": 86184
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접두어",
+              "raw_html": "<td>접두어</td>",
+              "location": {
+                "character_start": 86184,
+                "character_end": 86196
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "몬스터가 주는 피해 (7—8)% 감소",
+              "raw_html": "<td><span class=\"explicitMod\">몬스터가 주는 피해 <span class='mod-value'>(7<span class=\"ndash\">—</span>8)</span>% 감소</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMonstersReducedDamage2\"></i></td>",
+              "location": {
+                "character_start": 86196,
+                "character_end": 86411
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 86411,
+                "character_end": 86472
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "강화된56접두어몬스터가 주는 피해 (7—8)% 감소 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>강화된</td><td>56</td><td>접두어</td><td><span class=\"explicitMod\">몬스터가 주는 피해 <span class='mod-value'>(7<span class=\"ndash\">—</span>8)</span>% 감소</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMonstersReducedDamage2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 86157,
+            "character_end": 86477
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 19,
+          "cells": [
+            "중갑의",
+            "77",
+            "접두어",
+            "몬스터가 주는 피해 (9—12)% 감소",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "중갑의",
+              "raw_html": "<td>중갑의</td>",
+              "location": {
+                "character_start": 86481,
+                "character_end": 86493
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "77",
+              "raw_html": "<td>77</td>",
+              "location": {
+                "character_start": 86493,
+                "character_end": 86504
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접두어",
+              "raw_html": "<td>접두어</td>",
+              "location": {
+                "character_start": 86504,
+                "character_end": 86516
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "몬스터가 주는 피해 (9—12)% 감소",
+              "raw_html": "<td><span class=\"explicitMod\">몬스터가 주는 피해 <span class='mod-value'>(9<span class=\"ndash\">—</span>12)</span>% 감소</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMonstersReducedDamage3\"></i></td>",
+              "location": {
+                "character_start": 86516,
+                "character_end": 86732
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 86732,
+                "character_end": 86793
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "중갑의77접두어몬스터가 주는 피해 (9—12)% 감소 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>중갑의</td><td>77</td><td>접두어</td><td><span class=\"explicitMod\">몬스터가 주는 피해 <span class='mod-value'>(9<span class=\"ndash\">—</span>12)</span>% 감소</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMonstersReducedDamage3\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 86477,
+            "character_end": 86798
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 20,
+          "cells": [
+            "좀도둑의",
+            "1",
+            "접두어",
+            "열쇠 획득 시 (7—9)%의 확률로 1개 더 획득",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "좀도둑의",
+              "raw_html": "<td>좀도둑의</td>",
+              "location": {
+                "character_start": 86802,
+                "character_end": 86815
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 86815,
+                "character_end": 86825
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접두어",
+              "raw_html": "<td>접두어</td>",
+              "location": {
+                "character_start": 86825,
+                "character_end": 86837
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "열쇠 획득 시 (7—9)%의 확률로 1개 더 획득",
+              "raw_html": "<td><span class=\"explicitMod\"><a data-keyword=\"SekhemaKeys\" href=\"Trial_of_the_Sekhema_Keys\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f6bf6fe2e8d297182e47fa8a4be3733d98ea9a1ca71fb189d7c2ce3e4c76a8ce\">열쇠</a> 획득 시 <span class='mod-value'>(7<span class=\"ndash\">—</span>9)</span>%의 확률로 1개 더 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumAdditionalKeyChance1\"></i></td>",
+              "location": {
+                "character_start": 86837,
+                "character_end": 87285
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 87285,
+                "character_end": 87346
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "좀도둑의1접두어열쇠 획득 시 (7—9)%의 확률로 1개 더 획득 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>좀도둑의</td><td>1</td><td>접두어</td><td><span class=\"explicitMod\"><a data-keyword=\"SekhemaKeys\" href=\"Trial_of_the_Sekhema_Keys\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f6bf6fe2e8d297182e47fa8a4be3733d98ea9a1ca71fb189d7c2ce3e4c76a8ce\">열쇠</a> 획득 시 <span class='mod-value'>(7<span class=\"ndash\">—</span>9)</span>%의 확률로 1개 더 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumAdditionalKeyChance1\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 86798,
+            "character_end": 87351
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 21,
+          "cells": [
+            "털이의",
+            "60",
+            "접두어",
+            "열쇠 획득 시 (10—12)%의 확률로 1개 더 획득",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "털이의",
+              "raw_html": "<td>털이의</td>",
+              "location": {
+                "character_start": 87355,
+                "character_end": 87367
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "60",
+              "raw_html": "<td>60</td>",
+              "location": {
+                "character_start": 87367,
+                "character_end": 87378
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접두어",
+              "raw_html": "<td>접두어</td>",
+              "location": {
+                "character_start": 87378,
+                "character_end": 87390
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "열쇠 획득 시 (10—12)%의 확률로 1개 더 획득",
+              "raw_html": "<td><span class=\"explicitMod\"><a data-keyword=\"SekhemaKeys\" href=\"Trial_of_the_Sekhema_Keys\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f6bf6fe2e8d297182e47fa8a4be3733d98ea9a1ca71fb189d7c2ce3e4c76a8ce\">열쇠</a> 획득 시 <span class='mod-value'>(10<span class=\"ndash\">—</span>12)</span>%의 확률로 1개 더 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumAdditionalKeyChance2\"></i></td>",
+              "location": {
+                "character_start": 87390,
+                "character_end": 87840
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 87840,
+                "character_end": 87901
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "털이의60접두어열쇠 획득 시 (10—12)%의 확률로 1개 더 획득 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>털이의</td><td>60</td><td>접두어</td><td><span class=\"explicitMod\"><a data-keyword=\"SekhemaKeys\" href=\"Trial_of_the_Sekhema_Keys\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f6bf6fe2e8d297182e47fa8a4be3733d98ea9a1ca71fb189d7c2ce3e4c76a8ce\">열쇠</a> 획득 시 <span class='mod-value'>(10<span class=\"ndash\">—</span>12)</span>%의 확률로 1개 더 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumAdditionalKeyChance2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 87351,
+            "character_end": 87906
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 22,
+          "cells": [
+            "도둑의",
+            "78",
+            "접두어",
+            "열쇠 획득 시 (13—16)%의 확률로 1개 더 획득",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "도둑의",
+              "raw_html": "<td>도둑의</td>",
+              "location": {
+                "character_start": 87910,
+                "character_end": 87922
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "78",
+              "raw_html": "<td>78</td>",
+              "location": {
+                "character_start": 87922,
+                "character_end": 87933
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접두어",
+              "raw_html": "<td>접두어</td>",
+              "location": {
+                "character_start": 87933,
+                "character_end": 87945
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "열쇠 획득 시 (13—16)%의 확률로 1개 더 획득",
+              "raw_html": "<td><span class=\"explicitMod\"><a data-keyword=\"SekhemaKeys\" href=\"Trial_of_the_Sekhema_Keys\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f6bf6fe2e8d297182e47fa8a4be3733d98ea9a1ca71fb189d7c2ce3e4c76a8ce\">열쇠</a> 획득 시 <span class='mod-value'>(13<span class=\"ndash\">—</span>16)</span>%의 확률로 1개 더 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumAdditionalKeyChance3\"></i></td>",
+              "location": {
+                "character_start": 87945,
+                "character_end": 88395
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 88395,
+                "character_end": 88456
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "도둑의78접두어열쇠 획득 시 (13—16)%의 확률로 1개 더 획득 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>도둑의</td><td>78</td><td>접두어</td><td><span class=\"explicitMod\"><a data-keyword=\"SekhemaKeys\" href=\"Trial_of_the_Sekhema_Keys\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f6bf6fe2e8d297182e47fa8a4be3733d98ea9a1ca71fb189d7c2ce3e4c76a8ce\">열쇠</a> 획득 시 <span class='mod-value'>(13<span class=\"ndash\">—</span>16)</span>%의 확률로 1개 더 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumAdditionalKeyChance3\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 87906,
+            "character_end": 88461
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 23,
+          "cells": [
+            "- 기부",
+            "1",
+            "접미어",
+            "열쇠 획득 시 명예 (25—35) 회복",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "- 기부",
+              "raw_html": "<td>- 기부</td>",
+              "location": {
+                "character_start": 88465,
+                "character_end": 88478
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 88478,
+                "character_end": 88488
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접미어",
+              "raw_html": "<td>접미어</td>",
+              "location": {
+                "character_start": 88488,
+                "character_end": 88500
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "열쇠 획득 시 명예 (25—35) 회복",
+              "raw_html": "<td><span class=\"explicitMod\">열쇠 획득 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(25<span class=\"ndash\">—</span>35)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumHonourOnGainKey1\"></i></td>",
+              "location": {
+                "character_start": 88500,
+                "character_end": 88914
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 88914,
+                "character_end": 88975
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "- 기부1접미어열쇠 획득 시 명예 (25—35) 회복 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>- 기부</td><td>1</td><td>접미어</td><td><span class=\"explicitMod\">열쇠 획득 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(25<span class=\"ndash\">—</span>35)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumHonourOnGainKey1\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 88461,
+            "character_end": 88980
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 24,
+          "cells": [
+            "- 공물",
+            "45",
+            "접미어",
+            "열쇠 획득 시 명예 (30—39) 회복",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "- 공물",
+              "raw_html": "<td>- 공물</td>",
+              "location": {
+                "character_start": 88984,
+                "character_end": 88997
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "45",
+              "raw_html": "<td>45</td>",
+              "location": {
+                "character_start": 88997,
+                "character_end": 89008
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접미어",
+              "raw_html": "<td>접미어</td>",
+              "location": {
+                "character_start": 89008,
+                "character_end": 89020
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "열쇠 획득 시 명예 (30—39) 회복",
+              "raw_html": "<td><span class=\"explicitMod\">열쇠 획득 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(30<span class=\"ndash\">—</span>39)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumHonourOnGainKey2\"></i></td>",
+              "location": {
+                "character_start": 89020,
+                "character_end": 89434
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 89434,
+                "character_end": 89495
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "- 공물45접미어열쇠 획득 시 명예 (30—39) 회복 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>- 공물</td><td>45</td><td>접미어</td><td><span class=\"explicitMod\">열쇠 획득 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(30<span class=\"ndash\">—</span>39)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumHonourOnGainKey2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 88980,
+            "character_end": 89500
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 25,
+          "cells": [
+            "- 의탁",
+            "60",
+            "접미어",
+            "열쇠 획득 시 명예 (40—49) 회복",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "- 의탁",
+              "raw_html": "<td>- 의탁</td>",
+              "location": {
+                "character_start": 89504,
+                "character_end": 89517
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "60",
+              "raw_html": "<td>60</td>",
+              "location": {
+                "character_start": 89517,
+                "character_end": 89528
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접미어",
+              "raw_html": "<td>접미어</td>",
+              "location": {
+                "character_start": 89528,
+                "character_end": 89540
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "열쇠 획득 시 명예 (40—49) 회복",
+              "raw_html": "<td><span class=\"explicitMod\">열쇠 획득 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(40<span class=\"ndash\">—</span>49)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumHonourOnGainKey3\"></i></td>",
+              "location": {
+                "character_start": 89540,
+                "character_end": 89954
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 89954,
+                "character_end": 90015
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "- 의탁60접미어열쇠 획득 시 명예 (40—49) 회복 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>- 의탁</td><td>60</td><td>접미어</td><td><span class=\"explicitMod\">열쇠 획득 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(40<span class=\"ndash\">—</span>49)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumHonourOnGainKey3\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 89500,
+            "character_end": 90020
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 26,
+          "cells": [
+            "- 수여",
+            "72",
+            "접미어",
+            "열쇠 획득 시 명예 (50—59) 회복",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "- 수여",
+              "raw_html": "<td>- 수여</td>",
+              "location": {
+                "character_start": 90024,
+                "character_end": 90037
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "72",
+              "raw_html": "<td>72</td>",
+              "location": {
+                "character_start": 90037,
+                "character_end": 90048
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접미어",
+              "raw_html": "<td>접미어</td>",
+              "location": {
+                "character_start": 90048,
+                "character_end": 90060
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "열쇠 획득 시 명예 (50—59) 회복",
+              "raw_html": "<td><span class=\"explicitMod\">열쇠 획득 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(50<span class=\"ndash\">—</span>59)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumHonourOnGainKey4\"></i></td>",
+              "location": {
+                "character_start": 90060,
+                "character_end": 90474
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 90474,
+                "character_end": 90535
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "- 수여72접미어열쇠 획득 시 명예 (50—59) 회복 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>- 수여</td><td>72</td><td>접미어</td><td><span class=\"explicitMod\">열쇠 획득 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(50<span class=\"ndash\">—</span>59)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumHonourOnGainKey4\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 90020,
+            "character_end": 90540
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 27,
+          "cells": [
+            "- 유증",
+            "78",
+            "접미어",
+            "열쇠 획득 시 명예 (60—75) 회복",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "- 유증",
+              "raw_html": "<td>- 유증</td>",
+              "location": {
+                "character_start": 90544,
+                "character_end": 90557
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "78",
+              "raw_html": "<td>78</td>",
+              "location": {
+                "character_start": 90557,
+                "character_end": 90568
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접미어",
+              "raw_html": "<td>접미어</td>",
+              "location": {
+                "character_start": 90568,
+                "character_end": 90580
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "열쇠 획득 시 명예 (60—75) 회복",
+              "raw_html": "<td><span class=\"explicitMod\">열쇠 획득 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(60<span class=\"ndash\">—</span>75)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumHonourOnGainKey5\"></i></td>",
+              "location": {
+                "character_start": 90580,
+                "character_end": 90994
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 90994,
+                "character_end": 91055
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "- 유증78접미어열쇠 획득 시 명예 (60—75) 회복 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>- 유증</td><td>78</td><td>접미어</td><td><span class=\"explicitMod\">열쇠 획득 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(60<span class=\"ndash\">—</span>75)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumHonourOnGainKey5\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 90540,
+            "character_end": 91060
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 28,
+          "cells": [
+            "시간 왜곡",
+            "1",
+            "접두어",
+            "몬스터의 공격, 시전 및 이동 속도 4% 감소",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "시간 왜곡",
+              "raw_html": "<td>시간 왜곡</td>",
+              "location": {
+                "character_start": 91064,
+                "character_end": 91078
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 91078,
+                "character_end": 91088
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접두어",
+              "raw_html": "<td>접두어</td>",
+              "location": {
+                "character_start": 91088,
+                "character_end": 91100
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "몬스터의 공격, 시전 및 이동 속도 4% 감소",
+              "raw_html": "<td><span class=\"explicitMod\">몬스터의 <a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f0417cc1244986b8ff045d649792b8afbc512893e892d0c0baad82ceb3d54f31\">공격</a>, 시전 및 이동 속도 <span class='mod-value'>4</span>% 감소</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMonsterSpeed1\"></i></td>",
+              "location": {
+                "character_start": 91100,
+                "character_end": 91489
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 91489,
+                "character_end": 91550
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "시간 왜곡1접두어몬스터의 공격, 시전 및 이동 속도 4% 감소 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>시간 왜곡</td><td>1</td><td>접두어</td><td><span class=\"explicitMod\">몬스터의 <a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f0417cc1244986b8ff045d649792b8afbc512893e892d0c0baad82ceb3d54f31\">공격</a>, 시전 및 이동 속도 <span class='mod-value'>4</span>% 감소</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMonsterSpeed1\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 91060,
+            "character_end": 91555
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 29,
+          "cells": [
+            "시간술",
+            "60",
+            "접두어",
+            "몬스터의 공격, 시전 및 이동 속도 5% 감소",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "시간술",
+              "raw_html": "<td>시간술</td>",
+              "location": {
+                "character_start": 91559,
+                "character_end": 91571
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "60",
+              "raw_html": "<td>60</td>",
+              "location": {
+                "character_start": 91571,
+                "character_end": 91582
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접두어",
+              "raw_html": "<td>접두어</td>",
+              "location": {
+                "character_start": 91582,
+                "character_end": 91594
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "몬스터의 공격, 시전 및 이동 속도 5% 감소",
+              "raw_html": "<td><span class=\"explicitMod\">몬스터의 <a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f0417cc1244986b8ff045d649792b8afbc512893e892d0c0baad82ceb3d54f31\">공격</a>, 시전 및 이동 속도 <span class='mod-value'>5</span>% 감소</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMonsterSpeed2\"></i></td>",
+              "location": {
+                "character_start": 91594,
+                "character_end": 91983
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 91983,
+                "character_end": 92044
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "시간술60접두어몬스터의 공격, 시전 및 이동 속도 5% 감소 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>시간술</td><td>60</td><td>접두어</td><td><span class=\"explicitMod\">몬스터의 <a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f0417cc1244986b8ff045d649792b8afbc512893e892d0c0baad82ceb3d54f31\">공격</a>, 시전 및 이동 속도 <span class='mod-value'>5</span>% 감소</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMonsterSpeed2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 91555,
+            "character_end": 92049
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 30,
+          "cells": [
+            "시간의",
+            "78",
+            "접두어",
+            "몬스터의 공격, 시전 및 이동 속도 (6—7)% 감소",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "시간의",
+              "raw_html": "<td>시간의</td>",
+              "location": {
+                "character_start": 92053,
+                "character_end": 92065
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "78",
+              "raw_html": "<td>78</td>",
+              "location": {
+                "character_start": 92065,
+                "character_end": 92076
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접두어",
+              "raw_html": "<td>접두어</td>",
+              "location": {
+                "character_start": 92076,
+                "character_end": 92088
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "몬스터의 공격, 시전 및 이동 속도 (6—7)% 감소",
+              "raw_html": "<td><span class=\"explicitMod\">몬스터의 <a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f0417cc1244986b8ff045d649792b8afbc512893e892d0c0baad82ceb3d54f31\">공격</a>, 시전 및 이동 속도 <span class='mod-value'>(6<span class=\"ndash\">—</span>7)</span>% 감소</span> <i class=\"fas fa-info-circle\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/9a556751fa56b51f0eced14f85762de80f27361a93b9655258b10f61f76d8e13\"></i></td>",
+              "location": {
+                "character_start": 92088,
+                "character_end": 92587
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 92587,
+                "character_end": 92648
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "시간의78접두어몬스터의 공격, 시전 및 이동 속도 (6—7)% 감소 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>시간의</td><td>78</td><td>접두어</td><td><span class=\"explicitMod\">몬스터의 <a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f0417cc1244986b8ff045d649792b8afbc512893e892d0c0baad82ceb3d54f31\">공격</a>, 시전 및 이동 속도 <span class='mod-value'>(6<span class=\"ndash\">—</span>7)</span>% 감소</span> <i class=\"fas fa-info-circle\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/9a556751fa56b51f0eced14f85762de80f27361a93b9655258b10f61f76d8e13\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 92049,
+            "character_end": 92653
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 31,
+          "cells": [
+            "- 탁월함",
+            "60",
+            "접미어",
+            "최대 명예 저항 +(2—3)%",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "- 탁월함",
+              "raw_html": "<td>- 탁월함</td>",
+              "location": {
+                "character_start": 92657,
+                "character_end": 92671
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "60",
+              "raw_html": "<td>60</td>",
+              "location": {
+                "character_start": 92671,
+                "character_end": 92682
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접미어",
+              "raw_html": "<td>접미어</td>",
+              "location": {
+                "character_start": 92682,
+                "character_end": 92694
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "최대 명예 저항 +(2—3)%",
+              "raw_html": "<td><span class=\"explicitMod\">최대 <a data-keyword=\"HonourResistance\" href=\"Honour_Resistance\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f4052ba752a87651fca52fd652e4491db21e278adaad845ff81089a4b2e4de23\">명예 저항</a> <span class='mod-value'>+(2<span class=\"ndash\">—</span>3)</span>%</span> <i class=\"fas fa-info-circle\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/9b69327f0c66591d779695f99980295621f1c63b65e864665a03c635a23be12a\"></i></td>",
+              "location": {
+                "character_start": 92694,
+                "character_end": 93200
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 93200,
+                "character_end": 93261
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "- 탁월함60접미어최대 명예 저항 +(2—3)% large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>- 탁월함</td><td>60</td><td>접미어</td><td><span class=\"explicitMod\">최대 <a data-keyword=\"HonourResistance\" href=\"Honour_Resistance\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f4052ba752a87651fca52fd652e4491db21e278adaad845ff81089a4b2e4de23\">명예 저항</a> <span class='mod-value'>+(2<span class=\"ndash\">—</span>3)</span>%</span> <i class=\"fas fa-info-circle\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/9b69327f0c66591d779695f99980295621f1c63b65e864665a03c635a23be12a\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 92653,
+            "character_end": 93266
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 32,
+          "cells": [
+            "- 광채",
+            "78",
+            "접미어",
+            "최대 명예 저항 +(4—5)%",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "- 광채",
+              "raw_html": "<td>- 광채</td>",
+              "location": {
+                "character_start": 93270,
+                "character_end": 93283
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "78",
+              "raw_html": "<td>78</td>",
+              "location": {
+                "character_start": 93283,
+                "character_end": 93294
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접미어",
+              "raw_html": "<td>접미어</td>",
+              "location": {
+                "character_start": 93294,
+                "character_end": 93306
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "최대 명예 저항 +(4—5)%",
+              "raw_html": "<td><span class=\"explicitMod\">최대 <a data-keyword=\"HonourResistance\" href=\"Honour_Resistance\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f4052ba752a87651fca52fd652e4491db21e278adaad845ff81089a4b2e4de23\">명예 저항</a> <span class='mod-value'>+(4<span class=\"ndash\">—</span>5)</span>%</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMaximumHonourResistance2\"></i></td>",
+              "location": {
+                "character_start": 93306,
+                "character_end": 93744
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 93744,
+                "character_end": 93805
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "- 광채78접미어최대 명예 저항 +(4—5)% large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>- 광채</td><td>78</td><td>접미어</td><td><span class=\"explicitMod\">최대 <a data-keyword=\"HonourResistance\" href=\"Honour_Resistance\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f4052ba752a87651fca52fd652e4491db21e278adaad845ff81089a4b2e4de23\">명예 저항</a> <span class='mod-value'>+(4<span class=\"ndash\">—</span>5)</span>%</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMaximumHonourResistance2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 93266,
+            "character_end": 93810
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 33,
+          "cells": [
+            "반칙자의",
+            "1",
+            "접두어",
+            "명예를 모두 잃게 될 경우 (5—8)% 확률로 대신 명예 1 획득",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "반칙자의",
+              "raw_html": "<td>반칙자의</td>",
+              "location": {
+                "character_start": 93814,
+                "character_end": 93827
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 93827,
+                "character_end": 93837
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접두어",
+              "raw_html": "<td>접두어</td>",
+              "location": {
+                "character_start": 93837,
+                "character_end": 93849
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "명예를 모두 잃게 될 경우 (5—8)% 확률로 대신 명예 1 획득",
+              "raw_html": "<td><span class=\"explicitMod\"><a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a>를 모두 잃게 될 경우 <span class='mod-value'>(5<span class=\"ndash\">—</span>8)</span>% 확률로 대신 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> 1 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumChanceToPreventHonourDeath1\"></i></td>",
+              "location": {
+                "character_start": 93849,
+                "character_end": 94493
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 94493,
+                "character_end": 94554
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "반칙자의1접두어명예를 모두 잃게 될 경우 (5—8)% 확률로 대신 명예 1 획득 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>반칙자의</td><td>1</td><td>접두어</td><td><span class=\"explicitMod\"><a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a>를 모두 잃게 될 경우 <span class='mod-value'>(5<span class=\"ndash\">—</span>8)</span>% 확률로 대신 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> 1 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumChanceToPreventHonourDeath1\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 93810,
+            "character_end": 94559
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 34,
+          "cells": [
+            "사기꾼의",
+            "75",
+            "접두어",
+            "명예를 모두 잃게 될 경우 (9—12)% 확률로 대신 명예 1 획득",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "사기꾼의",
+              "raw_html": "<td>사기꾼의</td>",
+              "location": {
+                "character_start": 94563,
+                "character_end": 94576
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "75",
+              "raw_html": "<td>75</td>",
+              "location": {
+                "character_start": 94576,
+                "character_end": 94587
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접두어",
+              "raw_html": "<td>접두어</td>",
+              "location": {
+                "character_start": 94587,
+                "character_end": 94599
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "명예를 모두 잃게 될 경우 (9—12)% 확률로 대신 명예 1 획득",
+              "raw_html": "<td><span class=\"explicitMod\"><a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a>를 모두 잃게 될 경우 <span class='mod-value'>(9<span class=\"ndash\">—</span>12)</span>% 확률로 대신 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> 1 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumChanceToPreventHonourDeath2\"></i></td>",
+              "location": {
+                "character_start": 94599,
+                "character_end": 95244
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 95244,
+                "character_end": 95305
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "사기꾼의75접두어명예를 모두 잃게 될 경우 (9—12)% 확률로 대신 명예 1 획득 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>사기꾼의</td><td>75</td><td>접두어</td><td><span class=\"explicitMod\"><a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a>를 모두 잃게 될 경우 <span class='mod-value'>(9<span class=\"ndash\">—</span>12)</span>% 확률로 대신 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> 1 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumChanceToPreventHonourDeath2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 94559,
+            "character_end": 95310
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 35,
+          "cells": [
+            "향상하는",
+            "1",
+            "접두어",
+            "층 완료 시 각각의 열쇠가 (3—4)% 확률로 업그레이드",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "향상하는",
+              "raw_html": "<td>향상하는</td>",
+              "location": {
+                "character_start": 95314,
+                "character_end": 95327
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 95327,
+                "character_end": 95337
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접두어",
+              "raw_html": "<td>접두어</td>",
+              "location": {
+                "character_start": 95337,
+                "character_end": 95349
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "층 완료 시 각각의 열쇠가 (3—4)% 확률로 업그레이드",
+              "raw_html": "<td><span class=\"explicitMod\">층 완료 시 각각의 <a data-keyword=\"SekhemaKeys\" href=\"Trial_of_the_Sekhema_Keys\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f6bf6fe2e8d297182e47fa8a4be3733d98ea9a1ca71fb189d7c2ce3e4c76a8ce\">열쇠</a>가 <span class='mod-value'>(3<span class=\"ndash\">—</span>4)</span>% 확률로 업그레이드</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumKeyUpgradeChance1\"></i></td>",
+              "location": {
+                "character_start": 95349,
+                "character_end": 95798
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 95798,
+                "character_end": 95859
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "향상하는1접두어층 완료 시 각각의 열쇠가 (3—4)% 확률로 업그레이드 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>향상하는</td><td>1</td><td>접두어</td><td><span class=\"explicitMod\">층 완료 시 각각의 <a data-keyword=\"SekhemaKeys\" href=\"Trial_of_the_Sekhema_Keys\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f6bf6fe2e8d297182e47fa8a4be3733d98ea9a1ca71fb189d7c2ce3e4c76a8ce\">열쇠</a>가 <span class='mod-value'>(3<span class=\"ndash\">—</span>4)</span>% 확률로 업그레이드</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumKeyUpgradeChance1\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 95310,
+            "character_end": 95864
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 36,
+          "cells": [
+            "재련하는",
+            "60",
+            "접두어",
+            "층 완료 시 각각의 열쇠가 (5—6)% 확률로 업그레이드",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "재련하는",
+              "raw_html": "<td>재련하는</td>",
+              "location": {
+                "character_start": 95868,
+                "character_end": 95881
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "60",
+              "raw_html": "<td>60</td>",
+              "location": {
+                "character_start": 95881,
+                "character_end": 95892
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접두어",
+              "raw_html": "<td>접두어</td>",
+              "location": {
+                "character_start": 95892,
+                "character_end": 95904
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "층 완료 시 각각의 열쇠가 (5—6)% 확률로 업그레이드",
+              "raw_html": "<td><span class=\"explicitMod\">층 완료 시 각각의 <a data-keyword=\"SekhemaKeys\" href=\"Trial_of_the_Sekhema_Keys\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f6bf6fe2e8d297182e47fa8a4be3733d98ea9a1ca71fb189d7c2ce3e4c76a8ce\">열쇠</a>가 <span class='mod-value'>(5<span class=\"ndash\">—</span>6)</span>% 확률로 업그레이드</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumKeyUpgradeChance2\"></i></td>",
+              "location": {
+                "character_start": 95904,
+                "character_end": 96353
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 96353,
+                "character_end": 96414
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "재련하는60접두어층 완료 시 각각의 열쇠가 (5—6)% 확률로 업그레이드 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>재련하는</td><td>60</td><td>접두어</td><td><span class=\"explicitMod\">층 완료 시 각각의 <a data-keyword=\"SekhemaKeys\" href=\"Trial_of_the_Sekhema_Keys\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f6bf6fe2e8d297182e47fa8a4be3733d98ea9a1ca71fb189d7c2ce3e4c76a8ce\">열쇠</a>가 <span class='mod-value'>(5<span class=\"ndash\">—</span>6)</span>% 확률로 업그레이드</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumKeyUpgradeChance2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 95864,
+            "character_end": 96419
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 37,
+          "cells": [
+            "승격의",
+            "77",
+            "접두어",
+            "층 완료 시 각각의 열쇠가 (7—9)% 확률로 업그레이드",
+            "large_sanctum_relic 1\ndefault 0"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "승격의",
+              "raw_html": "<td>승격의</td>",
+              "location": {
+                "character_start": 96423,
+                "character_end": 96435
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "77",
+              "raw_html": "<td>77</td>",
+              "location": {
+                "character_start": 96435,
+                "character_end": 96446
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "접두어",
+              "raw_html": "<td>접두어</td>",
+              "location": {
+                "character_start": 96446,
+                "character_end": 96458
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "층 완료 시 각각의 열쇠가 (7—9)% 확률로 업그레이드",
+              "raw_html": "<td><span class=\"explicitMod\">층 완료 시 각각의 <a data-keyword=\"SekhemaKeys\" href=\"Trial_of_the_Sekhema_Keys\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f6bf6fe2e8d297182e47fa8a4be3733d98ea9a1ca71fb189d7c2ce3e4c76a8ce\">열쇠</a>가 <span class='mod-value'>(7<span class=\"ndash\">—</span>9)</span>% 확률로 업그레이드</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumKeyUpgradeChance3\"></i></td>",
+              "location": {
+                "character_start": 96458,
+                "character_end": 96907
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "large_sanctum_relic 1\ndefault 0",
+              "raw_html": "<td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td>",
+              "location": {
+                "character_start": 96907,
+                "character_end": 96968
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "승격의77접두어층 완료 시 각각의 열쇠가 (7—9)% 확률로 업그레이드 large_sanctum_relic 1\ndefault 0",
+          "raw_html": "<tr><td>승격의</td><td>77</td><td>접두어</td><td><span class=\"explicitMod\">층 완료 시 각각의 <a data-keyword=\"SekhemaKeys\" href=\"Trial_of_the_Sekhema_Keys\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f6bf6fe2e8d297182e47fa8a4be3733d98ea9a1ca71fb189d7c2ce3e4c76a8ce\">열쇠</a>가 <span class='mod-value'>(7<span class=\"ndash\">—</span>9)</span>% 확률로 업그레이드</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumKeyUpgradeChance3\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr>",
+          "location": {
+            "character_start": 96419,
+            "character_end": 96973
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 38,
+          "cells": [
+            "",
+            "1",
+            "타락",
+            "명예 회복량 (8—10)% 증가",
+            "default 1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "",
+              "raw_html": "<td></td>",
+              "location": {
+                "character_start": 96977,
+                "character_end": 96986
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 96986,
+                "character_end": 96996
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "타락",
+              "raw_html": "<td><a data-keyword=\"Corrupted\" href=\"Corrupted_Items\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c2f95588828f008ac49afc179f62b1c0b20a845a30dbcaa4e5e598fe0e855f38\">타락</a></td>",
+              "location": {
+                "character_start": 96996,
+                "character_end": 97223
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "명예 회복량 (8—10)% 증가",
+              "raw_html": "<td><span class=\"explicitMod\"><a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> 회복량 <span class='mod-value'>(8<span class=\"ndash\">—</span>10)</span>% 증가</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumCorruptionResolveRecovered\"></i></td>",
+              "location": {
+                "character_start": 97223,
+                "character_end": 97643
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default 1",
+              "raw_html": "<td><i>default</i> 1<br></td>",
+              "location": {
+                "character_start": 97643,
+                "character_end": 97672
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "1타락명예 회복량 (8—10)% 증가 default 1",
+          "raw_html": "<tr><td></td><td>1</td><td><a data-keyword=\"Corrupted\" href=\"Corrupted_Items\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c2f95588828f008ac49afc179f62b1c0b20a845a30dbcaa4e5e598fe0e855f38\">타락</a></td><td><span class=\"explicitMod\"><a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> 회복량 <span class='mod-value'>(8<span class=\"ndash\">—</span>10)</span>% 증가</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumCorruptionResolveRecovered\"></i></td><td><i>default</i> 1<br></td></tr>",
+          "location": {
+            "character_start": 96973,
+            "character_end": 97677
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름레벨Pre/SufDescriptionWeight\n\n- 우물1접미어방 완료 시 신성한 물 (11—15) 획득 large_sanctum_relic 1\ndefault 0\n\n\n- 화수분56접미어방 완료 시 신성한 물 (16—20) 획득 large_sanctum_relic 1\ndefault 0\n\n\n- 오아시스77접미어방 완료 시 신성한 물 (21—30) 획득 large_sanctum_relic 1\ndefault 0\n\n\n- 진보60접미어방 완료 시 명예 (10—14) 회복 large_sanctum_relic 1\ndefault 0\n\n\n- 발전70접미어방 완료 시 명예 (15—19) 회복 large_sanctum_relic 1\ndefault 0\n\n\n- 전진75접미어방 완료 시 명예 (20—24) 회복 large_sanctum_relic 1\ndefault 0\n\n\n- 향상80접미어방 완료 시 명예 (25—30) 회복 large_sanctum_relic 1\ndefault 0\n\n\n- 계도1접미어시련 지도에서 방 (2—3)개가 추가로 드러남 large_sanctum_relic 1\ndefault 0\n\n\n- 예지력76접미어시련 지도에서 방 4개가 추가로 드러남 large_sanctum_relic 1\ndefault 0\n\n\n- 존엄1접미어고난을 획득해야 할 때 (6—7)%의 확률로 긴급회피 large_sanctum_relic 1\ndefault 0\n\n\n- 위신55접미어고난을 획득해야 할 때 (8—9)%의 확률로 긴급회피 large_sanctum_relic 1\ndefault 0\n\n\n- 영광69접미어고난을 획득해야 할 때 (10—11)%의 확률로 긴급회피 large_sanctum_relic 1\ndefault 0\n\n\n- 명예78접미어고난을 획득해야 할 때 (12—15)%의 확률로 긴급회피 large_sanctum_relic 1\ndefault 0\n\n\n타쇄하는1접두어몬스터가 받는 피해 (11—15)% 증가 large_sanctum_relic 1\ndefault 0\n\n\n응징하는56접두어몬스터가 받는 피해 (16—20)% 증가 large_sanctum_relic 1\ndefault 0\n\n\n절멸의77접두어몬스터가 받는 피해 (21—30)% 증가 large_sanctum_relic 1\ndefault 0\n\n\n탄력적인1접두어몬스터가 주는 피해 6% 감소 large_sanctum_relic 1\ndefault 0\n\n\n강화된56접두어몬스터가 주는 피해 (7—8)% 감소 large_sanctum_relic 1\ndefault 0\n\n\n중갑의77접두어몬스터가 주는 피해 (9—12)% 감소 large_sanctum_relic 1\ndefault 0\n\n\n좀도둑의1접두어열쇠 획득 시 (7—9)%의 확률로 1개 더 획득 large_sanctum_relic 1\ndefault 0\n\n\n털이의60접두어열쇠 획득 시 (10—12)%의 확률로 1개 더 획득 large_sanctum_relic 1\ndefault 0\n\n\n도둑의78접두어열쇠 획득 시 (13—16)%의 확률로 1개 더 획득 large_sanctum_relic 1\ndefault 0\n\n\n- 기부1접미어열쇠 획득 시 명예 (25—35) 회복 large_sanctum_relic 1\ndefault 0\n\n\n- 공물45접미어열쇠 획득 시 명예 (30—39) 회복 large_sanctum_relic 1\ndefault 0\n\n\n- 의탁60접미어열쇠 획득 시 명예 (40—49) 회복 large_sanctum_relic 1\ndefault 0\n\n\n- 수여72접미어열쇠 획득 시 명예 (50—59) 회복 large_sanctum_relic 1\ndefault 0\n\n\n- 유증78접미어열쇠 획득 시 명예 (60—75) 회복 large_sanctum_relic 1\ndefault 0\n\n\n시간 왜곡1접두어몬스터의 공격, 시전 및 이동 속도 4% 감소 large_sanctum_relic 1\ndefault 0\n\n\n시간술60접두어몬스터의 공격, 시전 및 이동 속도 5% 감소 large_sanctum_relic 1\ndefault 0\n\n\n시간의78접두어몬스터의 공격, 시전 및 이동 속도 (6—7)% 감소 large_sanctum_relic 1\ndefault 0\n\n\n- 탁월함60접미어최대 명예 저항 +(2—3)% large_sanctum_relic 1\ndefault 0\n\n\n- 광채78접미어최대 명예 저항 +(4—5)% large_sanctum_relic 1\ndefault 0\n\n\n반칙자의1접두어명예를 모두 잃게 될 경우 (5—8)% 확률로 대신 명예 1 획득 large_sanctum_relic 1\ndefault 0\n\n\n사기꾼의75접두어명예를 모두 잃게 될 경우 (9—12)% 확률로 대신 명예 1 획득 large_sanctum_relic 1\ndefault 0\n\n\n향상하는1접두어층 완료 시 각각의 열쇠가 (3—4)% 확률로 업그레이드 large_sanctum_relic 1\ndefault 0\n\n\n재련하는60접두어층 완료 시 각각의 열쇠가 (5—6)% 확률로 업그레이드 large_sanctum_relic 1\ndefault 0\n\n\n승격의77접두어층 완료 시 각각의 열쇠가 (7—9)% 확률로 업그레이드 large_sanctum_relic 1\ndefault 0\n\n\n1타락명예 회복량 (8—10)% 증가 default 1",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>레벨</th><th>Pre/Suf</th><th>Description</th><th>Weight</th></tr></thead><tbody id=\"hi01QVnibv\"><tr><td>- 우물</td><td>1</td><td>접미어</td><td><span class=\"explicitMod\">방 완료 시 <a data-keyword=\"SacredWater\" href=\"Sacred_Water\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f17b7768709a9420fdf9d78e4590a8d5a584f9d600962e996d7c2aca92e3f20e\">신성한 물</a> <span class='mod-value'>(11<span class=\"ndash\">—</span>15)</span> 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumGoldOnRoomCompletion1\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>- 화수분</td><td>56</td><td>접미어</td><td><span class=\"explicitMod\">방 완료 시 <a data-keyword=\"SacredWater\" href=\"Sacred_Water\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f17b7768709a9420fdf9d78e4590a8d5a584f9d600962e996d7c2aca92e3f20e\">신성한 물</a> <span class='mod-value'>(16<span class=\"ndash\">—</span>20)</span> 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumGoldOnRoomCompletion2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>- 오아시스</td><td>77</td><td>접미어</td><td><span class=\"explicitMod\">방 완료 시 <a data-keyword=\"SacredWater\" href=\"Sacred_Water\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f17b7768709a9420fdf9d78e4590a8d5a584f9d600962e996d7c2aca92e3f20e\">신성한 물</a> <span class='mod-value'>(21<span class=\"ndash\">—</span>30)</span> 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumGoldOnRoomCompletion3\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>- 진보</td><td>60</td><td>접미어</td><td><span class=\"explicitMod\">방 완료 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(10<span class=\"ndash\">—</span>14)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumResolveOnRoomComplete1\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>- 발전</td><td>70</td><td>접미어</td><td><span class=\"explicitMod\">방 완료 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(15<span class=\"ndash\">—</span>19)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumResolveOnRoomComplete2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>- 전진</td><td>75</td><td>접미어</td><td><span class=\"explicitMod\">방 완료 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(20<span class=\"ndash\">—</span>24)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumResolveOnRoomComplete3\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>- 향상</td><td>80</td><td>접미어</td><td><span class=\"explicitMod\">방 완료 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(25<span class=\"ndash\">—</span>30)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumResolveOnRoomComplete4\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>- 계도</td><td>1</td><td>접미어</td><td><span class=\"explicitMod\">시련 지도에서 방 <span class='mod-value'>(2<span class=\"ndash\">—</span>3)</span>개가 추가로 드러남</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumRevealExtraRoomEachFloorLarge1\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>- 예지력</td><td>76</td><td>접미어</td><td><span class=\"explicitMod\">시련 지도에서 방 <span class='mod-value'>4</span>개가 추가로 드러남</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumRevealExtraRoomEachFloorLarge2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>- 존엄</td><td>1</td><td>접미어</td><td><span class=\"explicitMod\"><a data-keyword=\"Afflictions\" href=\"Afflictions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/b528919b202baba163bee80d2356be83ed1811866cd4d9da655a25c1f45e251d\">고난</a>을 획득해야 할 때 <span class='mod-value'>(6<span class=\"ndash\">—</span>7)</span>%의 확률로 긴급회피</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumAvoidAfflictionChance1\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>- 위신</td><td>55</td><td>접미어</td><td><span class=\"explicitMod\"><a data-keyword=\"Afflictions\" href=\"Afflictions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/b528919b202baba163bee80d2356be83ed1811866cd4d9da655a25c1f45e251d\">고난</a>을 획득해야 할 때 <span class='mod-value'>(8<span class=\"ndash\">—</span>9)</span>%의 확률로 긴급회피</span> <i class=\"fas fa-info-circle\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/8668e4626fcb2bec2dc06bb7ba0b99f72eb9b74c35a1ac18e17fae18321a35d5\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>- 영광</td><td>69</td><td>접미어</td><td><span class=\"explicitMod\"><a data-keyword=\"Afflictions\" href=\"Afflictions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/b528919b202baba163bee80d2356be83ed1811866cd4d9da655a25c1f45e251d\">고난</a>을 획득해야 할 때 <span class='mod-value'>(10<span class=\"ndash\">—</span>11)</span>%의 확률로 긴급회피</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumAvoidAfflictionChance3\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>- 명예</td><td>78</td><td>접미어</td><td><span class=\"explicitMod\"><a data-keyword=\"Afflictions\" href=\"Afflictions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/b528919b202baba163bee80d2356be83ed1811866cd4d9da655a25c1f45e251d\">고난</a>을 획득해야 할 때 <span class='mod-value'>(12<span class=\"ndash\">—</span>15)</span>%의 확률로 긴급회피</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumAvoidAfflictionChance4\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>타쇄하는</td><td>1</td><td>접두어</td><td><span class=\"explicitMod\">몬스터가 받는 피해 <span class='mod-value'>(11<span class=\"ndash\">—</span>15)</span>% 증가</span> <i class=\"fas fa-info-circle\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/22f0af9eedae6c2b709cb63bafea3f1252e0235c0f4a8f3935552fb2324ae1fc\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>응징하는</td><td>56</td><td>접두어</td><td><span class=\"explicitMod\">몬스터가 받는 피해 <span class='mod-value'>(16<span class=\"ndash\">—</span>20)</span>% 증가</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMonstersIncreasedDamageTaken2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>절멸의</td><td>77</td><td>접두어</td><td><span class=\"explicitMod\">몬스터가 받는 피해 <span class='mod-value'>(21<span class=\"ndash\">—</span>30)</span>% 증가</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMonstersIncreasedDamageTaken3\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>탄력적인</td><td>1</td><td>접두어</td><td><span class=\"explicitMod\">몬스터가 주는 피해 <span class='mod-value'>6</span>% 감소</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMonstersReducedDamage1\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>강화된</td><td>56</td><td>접두어</td><td><span class=\"explicitMod\">몬스터가 주는 피해 <span class='mod-value'>(7<span class=\"ndash\">—</span>8)</span>% 감소</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMonstersReducedDamage2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>중갑의</td><td>77</td><td>접두어</td><td><span class=\"explicitMod\">몬스터가 주는 피해 <span class='mod-value'>(9<span class=\"ndash\">—</span>12)</span>% 감소</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMonstersReducedDamage3\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>좀도둑의</td><td>1</td><td>접두어</td><td><span class=\"explicitMod\"><a data-keyword=\"SekhemaKeys\" href=\"Trial_of_the_Sekhema_Keys\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f6bf6fe2e8d297182e47fa8a4be3733d98ea9a1ca71fb189d7c2ce3e4c76a8ce\">열쇠</a> 획득 시 <span class='mod-value'>(7<span class=\"ndash\">—</span>9)</span>%의 확률로 1개 더 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumAdditionalKeyChance1\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>털이의</td><td>60</td><td>접두어</td><td><span class=\"explicitMod\"><a data-keyword=\"SekhemaKeys\" href=\"Trial_of_the_Sekhema_Keys\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f6bf6fe2e8d297182e47fa8a4be3733d98ea9a1ca71fb189d7c2ce3e4c76a8ce\">열쇠</a> 획득 시 <span class='mod-value'>(10<span class=\"ndash\">—</span>12)</span>%의 확률로 1개 더 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumAdditionalKeyChance2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>도둑의</td><td>78</td><td>접두어</td><td><span class=\"explicitMod\"><a data-keyword=\"SekhemaKeys\" href=\"Trial_of_the_Sekhema_Keys\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f6bf6fe2e8d297182e47fa8a4be3733d98ea9a1ca71fb189d7c2ce3e4c76a8ce\">열쇠</a> 획득 시 <span class='mod-value'>(13<span class=\"ndash\">—</span>16)</span>%의 확률로 1개 더 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumAdditionalKeyChance3\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>- 기부</td><td>1</td><td>접미어</td><td><span class=\"explicitMod\">열쇠 획득 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(25<span class=\"ndash\">—</span>35)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumHonourOnGainKey1\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>- 공물</td><td>45</td><td>접미어</td><td><span class=\"explicitMod\">열쇠 획득 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(30<span class=\"ndash\">—</span>39)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumHonourOnGainKey2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>- 의탁</td><td>60</td><td>접미어</td><td><span class=\"explicitMod\">열쇠 획득 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(40<span class=\"ndash\">—</span>49)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumHonourOnGainKey3\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>- 수여</td><td>72</td><td>접미어</td><td><span class=\"explicitMod\">열쇠 획득 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(50<span class=\"ndash\">—</span>59)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumHonourOnGainKey4\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>- 유증</td><td>78</td><td>접미어</td><td><span class=\"explicitMod\">열쇠 획득 시 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> <span class='mod-value'>(60<span class=\"ndash\">—</span>75)</span> 회복</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumHonourOnGainKey5\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>시간 왜곡</td><td>1</td><td>접두어</td><td><span class=\"explicitMod\">몬스터의 <a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f0417cc1244986b8ff045d649792b8afbc512893e892d0c0baad82ceb3d54f31\">공격</a>, 시전 및 이동 속도 <span class='mod-value'>4</span>% 감소</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMonsterSpeed1\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>시간술</td><td>60</td><td>접두어</td><td><span class=\"explicitMod\">몬스터의 <a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f0417cc1244986b8ff045d649792b8afbc512893e892d0c0baad82ceb3d54f31\">공격</a>, 시전 및 이동 속도 <span class='mod-value'>5</span>% 감소</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMonsterSpeed2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>시간의</td><td>78</td><td>접두어</td><td><span class=\"explicitMod\">몬스터의 <a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f0417cc1244986b8ff045d649792b8afbc512893e892d0c0baad82ceb3d54f31\">공격</a>, 시전 및 이동 속도 <span class='mod-value'>(6<span class=\"ndash\">—</span>7)</span>% 감소</span> <i class=\"fas fa-info-circle\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/9a556751fa56b51f0eced14f85762de80f27361a93b9655258b10f61f76d8e13\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>- 탁월함</td><td>60</td><td>접미어</td><td><span class=\"explicitMod\">최대 <a data-keyword=\"HonourResistance\" href=\"Honour_Resistance\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f4052ba752a87651fca52fd652e4491db21e278adaad845ff81089a4b2e4de23\">명예 저항</a> <span class='mod-value'>+(2<span class=\"ndash\">—</span>3)</span>%</span> <i class=\"fas fa-info-circle\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/9b69327f0c66591d779695f99980295621f1c63b65e864665a03c635a23be12a\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>- 광채</td><td>78</td><td>접미어</td><td><span class=\"explicitMod\">최대 <a data-keyword=\"HonourResistance\" href=\"Honour_Resistance\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f4052ba752a87651fca52fd652e4491db21e278adaad845ff81089a4b2e4de23\">명예 저항</a> <span class='mod-value'>+(4<span class=\"ndash\">—</span>5)</span>%</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumMaximumHonourResistance2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>반칙자의</td><td>1</td><td>접두어</td><td><span class=\"explicitMod\"><a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a>를 모두 잃게 될 경우 <span class='mod-value'>(5<span class=\"ndash\">—</span>8)</span>% 확률로 대신 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> 1 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumChanceToPreventHonourDeath1\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>사기꾼의</td><td>75</td><td>접두어</td><td><span class=\"explicitMod\"><a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a>를 모두 잃게 될 경우 <span class='mod-value'>(9<span class=\"ndash\">—</span>12)</span>% 확률로 대신 <a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> 1 획득</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumChanceToPreventHonourDeath2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>향상하는</td><td>1</td><td>접두어</td><td><span class=\"explicitMod\">층 완료 시 각각의 <a data-keyword=\"SekhemaKeys\" href=\"Trial_of_the_Sekhema_Keys\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f6bf6fe2e8d297182e47fa8a4be3733d98ea9a1ca71fb189d7c2ce3e4c76a8ce\">열쇠</a>가 <span class='mod-value'>(3<span class=\"ndash\">—</span>4)</span>% 확률로 업그레이드</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumKeyUpgradeChance1\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>재련하는</td><td>60</td><td>접두어</td><td><span class=\"explicitMod\">층 완료 시 각각의 <a data-keyword=\"SekhemaKeys\" href=\"Trial_of_the_Sekhema_Keys\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f6bf6fe2e8d297182e47fa8a4be3733d98ea9a1ca71fb189d7c2ce3e4c76a8ce\">열쇠</a>가 <span class='mod-value'>(5<span class=\"ndash\">—</span>6)</span>% 확률로 업그레이드</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumKeyUpgradeChance2\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td>승격의</td><td>77</td><td>접두어</td><td><span class=\"explicitMod\">층 완료 시 각각의 <a data-keyword=\"SekhemaKeys\" href=\"Trial_of_the_Sekhema_Keys\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f6bf6fe2e8d297182e47fa8a4be3733d98ea9a1ca71fb189d7c2ce3e4c76a8ce\">열쇠</a>가 <span class='mod-value'>(7<span class=\"ndash\">—</span>9)</span>% 확률로 업그레이드</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumKeyUpgradeChance3\"></i></td><td><i>large_sanctum_relic</i> 1<br><i>default</i> 0<br></td></tr><tr><td></td><td>1</td><td><a data-keyword=\"Corrupted\" href=\"Corrupted_Items\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c2f95588828f008ac49afc179f62b1c0b20a845a30dbcaa4e5e598fe0e855f38\">타락</a></td><td><span class=\"explicitMod\"><a data-keyword=\"Honour\" href=\"Honour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2de3271e1e39fba1f2a22a46e195231bcacbe25cf8b8e437d3a8973a0240b78\">명예</a> 회복량 <span class='mod-value'>(8<span class=\"ndash\">—</span>10)</span>% 증가</span> <i class=\"fas fa-info-circle\" data-hover=\"?s=Data%5CMods%2FSanctumCorruptionResolveRecovered\"></i></td><td><i>default</i> 1<br></td></tr></tbody></table>",
+      "location": {
+        "character_start": 78026,
+        "character_end": 97693
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/Relics/SanctumRelic1x4",
+      "table_id": "0ba3300a670f6b76:table:0",
+      "row_index": 6,
+      "location": {
+        "character_start": 75442,
+        "character_end": 75510
+      },
+      "tab_context": {
+        "id": "화병유물SanctumRelic1x4",
+        "location": {
+          "character_start": 73515,
+          "character_end": 76361
+        }
+      },
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/Relics/SanctumRelic1x4",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1Relics~1SanctumRelic1x4",
+      "raw_value": {
+        "domain": "sanctum_relic",
+        "drop_level": 65,
+        "implicits": [],
+        "inventory_height": 4,
+        "inventory_width": 1,
+        "inherits_from": "Metadata/Items/Relics/AbstractRelic",
+        "item_class": "Relic",
+        "name": "Vase Relic",
+        "properties": {},
+        "release_state": "released",
+        "tags": [
+          "large_sanctum_relic",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Relics/RelicBase1x4.dds",
+          "id": "SanctumRelic1x4"
+        }
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "화병 유물 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

@@ -1,0 +1,2571 @@
+{
+  "status": "found",
+  "notice": "AUDITED_PARTIAL · version_unconfirmed. 기재 대상은 실제 장착 가능성이 아닙니다. Metadata 문자열 일치는 효과·버전 동일성 인증이 아닙니다. 한국어 문장별 stat 대응·인게임 검증 미확정. baseline 0.5 보충·수치 역산 없음.",
+  "query": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+  "search_mode": "exact_metadata",
+  "total": 1,
+  "shown": 1,
+  "omitted": 0,
+  "sources": {
+    "377f3c756b65f6f2": {
+      "url": "https://poe2db.tw/kr/Helmets_str",
+      "final_url": "https://poe2db.tw/kr/Helmets_str",
+      "local_path": "collections/poe2db_modifier_pages/html/377f3c756b65f6f2.html",
+      "collected_at": "2026-09-14T12:20:41.468360+00:00",
+      "collection_time_status": "recorded",
+      "version_status": "version_unconfirmed",
+      "sha256": "3750e6ce6fb47cb6d96802c8113eb0c5a8e4e6f9bf87d3546d97e7cf3a195990",
+      "http_status": 200,
+      "bytes": 518721,
+      "recording_status": {
+        "url": "recorded",
+        "final_url": "recorded",
+        "local_path": "recorded",
+        "collected_at": "recorded",
+        "sha256": "recorded",
+        "http_status": "recorded",
+        "bytes": "recorded"
+      },
+      "version_basis": "source_manifest"
+    },
+    "7af62c31ca3fc08a": {
+      "url": "https://poe2db.tw/kr/Helmets_str_dex",
+      "final_url": "https://poe2db.tw/kr/Helmets_str_dex",
+      "local_path": "collections/poe2db_modifier_pages/html/7af62c31ca3fc08a.html",
+      "collected_at": "2026-09-14T12:20:42.984152+00:00",
+      "collection_time_status": "recorded",
+      "version_status": "version_unconfirmed",
+      "sha256": "18283d48c22bd85a95e1efd0713939cdc4adef7b629cc67546b5fde21aaf8387",
+      "http_status": 200,
+      "bytes": 546268,
+      "recording_status": {
+        "url": "recorded",
+        "final_url": "recorded",
+        "local_path": "recorded",
+        "collected_at": "recorded",
+        "sha256": "recorded",
+        "http_status": "recorded",
+        "bytes": "recorded"
+      },
+      "version_basis": "source_manifest"
+    },
+    "8621ce4dcc8150d9": {
+      "url": "https://poe2db.tw/kr/Helmets_dex",
+      "final_url": "https://poe2db.tw/kr/Helmets_dex",
+      "local_path": "collections/poe2db_modifier_pages/html/8621ce4dcc8150d9.html",
+      "collected_at": "2026-09-14T12:20:36.938924+00:00",
+      "collection_time_status": "recorded",
+      "version_status": "version_unconfirmed",
+      "sha256": "05ba427ace1acd1f6bde6940f84596ff875c7f34dd2a26ee19cb6ccec9349539",
+      "http_status": 200,
+      "bytes": 519991,
+      "recording_status": {
+        "url": "recorded",
+        "final_url": "recorded",
+        "local_path": "recorded",
+        "collected_at": "recorded",
+        "sha256": "recorded",
+        "http_status": "recorded",
+        "bytes": "recorded"
+      },
+      "version_basis": "source_manifest"
+    },
+    "90fb3db51786f938": {
+      "url": "https://poe2db.tw/kr/Helmets_dex_int",
+      "final_url": "https://poe2db.tw/kr/Helmets_dex_int",
+      "local_path": "collections/poe2db_modifier_pages/html/90fb3db51786f938.html",
+      "collected_at": "2026-09-14T12:20:38.441288+00:00",
+      "collection_time_status": "recorded",
+      "version_status": "version_unconfirmed",
+      "sha256": "e638412237f60b80625f0141e5928aac582ee35ed88239ac549a03720f1a8e5c",
+      "http_status": 200,
+      "bytes": 533720,
+      "recording_status": {
+        "url": "recorded",
+        "final_url": "recorded",
+        "local_path": "recorded",
+        "collected_at": "recorded",
+        "sha256": "recorded",
+        "http_status": "recorded",
+        "bytes": "recorded"
+      },
+      "version_basis": "source_manifest"
+    },
+    "augment": {
+      "url": "https://repoe-fork.github.io/poe2/augments.min.json",
+      "final_url": "https://repoe-fork.github.io/poe2/augments.min.json",
+      "local_path": "research/modifier_source_probe/sources/a17f3a4f283e71aa.bin",
+      "collected_at": "2026-09-12T13:17:07.951952+00:00",
+      "collection_time_status": "recorded",
+      "version_status": "version_unconfirmed",
+      "sha256": "8f39db1eec0f927c30bd944a3a5bf62d6ce74d9d4a655161a91fce3e85d76977",
+      "http_status": 200,
+      "bytes": 206170,
+      "recording_status": {
+        "url": "recorded",
+        "final_url": "recorded",
+        "local_path": "recorded",
+        "collected_at": "recorded",
+        "sha256": "recorded",
+        "http_status": "recorded",
+        "bytes": "recorded"
+      },
+      "version_basis": "source_manifest"
+    },
+    "base": {
+      "url": "https://repoe-fork.github.io/poe2/base_items.min.json",
+      "final_url": null,
+      "local_path": "raw/repoe/base_items.min.json",
+      "collected_at": "2026-09-08T04:55:06.386702+00:00",
+      "collection_time_status": "recorded",
+      "version_status": "version_unconfirmed",
+      "sha256": "c95315f5198e37c162b154c167a4c2c7deed98d751c628e7fd4327286e430a9f",
+      "http_status": null,
+      "bytes": 3097514,
+      "recording_status": {
+        "url": "recorded",
+        "final_url": "not_recorded",
+        "local_path": "recorded",
+        "collected_at": "recorded",
+        "sha256": "recorded",
+        "http_status": "not_recorded",
+        "bytes": "recorded"
+      },
+      "version_basis": "버전 인증 근거 미기록; version_unconfirmed로 분리"
+    },
+    "dac20f083e31bfaa": {
+      "url": "https://poe2db.tw/kr/Helmets_int",
+      "final_url": "https://poe2db.tw/kr/Helmets_int",
+      "local_path": "collections/poe2db_modifier_pages/html/dac20f083e31bfaa.html",
+      "collected_at": "2026-09-14T12:20:39.952988+00:00",
+      "collection_time_status": "recorded",
+      "version_status": "version_unconfirmed",
+      "sha256": "e173540bc20fb36211be86ca7bb1397113dcdca99d91a827fcba1fbb209e8a7e",
+      "http_status": 200,
+      "bytes": 511998,
+      "recording_status": {
+        "url": "recorded",
+        "final_url": "recorded",
+        "local_path": "recorded",
+        "collected_at": "recorded",
+        "sha256": "recorded",
+        "http_status": "recorded",
+        "bytes": "recorded"
+      },
+      "version_basis": "source_manifest"
+    },
+    "f92bc995e8c806cf": {
+      "url": "https://poe2db.tw/kr/Helmets_str_int",
+      "final_url": "https://poe2db.tw/kr/Helmets_str_int",
+      "local_path": "collections/poe2db_modifier_pages/html/f92bc995e8c806cf.html",
+      "collected_at": "2026-09-14T12:20:44.487279+00:00",
+      "collection_time_status": "recorded",
+      "version_status": "version_unconfirmed",
+      "sha256": "cc6d671d9b0f5ad68283da7b7df92ffde9ec5ce3f1e1a9a7f727d1977bb15afb",
+      "http_status": 200,
+      "bytes": 541704,
+      "recording_status": {
+        "url": "recorded",
+        "final_url": "recorded",
+        "local_path": "recorded",
+        "collected_at": "recorded",
+        "sha256": "recorded",
+        "http_status": "recorded",
+        "bytes": "recorded"
+      },
+      "version_basis": "source_manifest"
+    },
+    "pilot:ca6ecbf8def68256": {
+      "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+      "final_url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+      "local_path": "research/modifier_source_probe/sources/ca6ecbf8def68256.bin",
+      "collected_at": "2026-09-12T13:18:15.973922+00:00",
+      "collection_time_status": "recorded",
+      "version_status": "version_unconfirmed",
+      "sha256": "303712b12076d7dd871cfd015b74c2a2ab4299a7910bd105effbfd8ebee7f7bb",
+      "http_status": 200,
+      "bytes": 98777,
+      "recording_status": {
+        "url": "recorded",
+        "final_url": "recorded",
+        "local_path": "recorded",
+        "collected_at": "recorded",
+        "sha256": "recorded",
+        "http_status": "recorded",
+        "bytes": "recorded"
+      },
+      "version_basis": "source_manifest"
+    }
+  },
+  "results": [
+    {
+      "record_id": "8f39db1eec0f927c:/Metadata~1Items~1SoulCores~1SoulCoreSpecial5",
+      "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+      "source": {
+        "source_id": "augment",
+        "json_pointer": "/Metadata~1Items~1SoulCores~1SoulCoreSpecial5"
+      },
+      "raw_value": {
+        "categories": {
+          "Helmet": {
+            "stat_text": [
+              "8% increased Skill Effect Duration",
+              "8% increased [CooldownRecovery|Cooldown Recovery Rate]"
+            ],
+            "stats": [
+              {
+                "id": "skill_effect_duration_+%",
+                "local": false
+              },
+              {
+                "id": "base_cooldown_speed_+%",
+                "local": false
+              }
+            ],
+            "target": [
+              "Helmets"
+            ]
+          }
+        },
+        "limit": "1",
+        "required_level": 50,
+        "type_id": "SoulCore",
+        "type_name": "[SoulCore|Soul Core]"
+      },
+      "categories": [
+        {
+          "category": "Helmet",
+          "pointer": "/Metadata~1Items~1SoulCores~1SoulCoreSpecial5/categories/Helmet",
+          "target": [
+            "Helmets"
+          ],
+          "target_state": "source_present",
+          "channels": [
+            {
+              "channel": "ordinary",
+              "pointer": "/Metadata~1Items~1SoulCores~1SoulCoreSpecial5/categories/Helmet",
+              "stats": [
+                {
+                  "id": "skill_effect_duration_+%",
+                  "local": false
+                },
+                {
+                  "id": "base_cooldown_speed_+%",
+                  "local": false
+                }
+              ],
+              "stats_state": "source_present",
+              "stats_pointer": "/Metadata~1Items~1SoulCores~1SoulCoreSpecial5/categories/Helmet/stats",
+              "stat_text": [
+                "8% increased Skill Effect Duration",
+                "8% increased [CooldownRecovery|Cooldown Recovery Rate]"
+              ],
+              "stat_text_state": "source_present",
+              "stat_text_pointer": "/Metadata~1Items~1SoulCores~1SoulCoreSpecial5/categories/Helmet/stat_text",
+              "sentence_stat_mapping": "unconfirmed",
+              "raw_numeric_values_status": "field_absent",
+              "interpretation": "source_display_uninterpreted"
+            },
+            {
+              "channel": "bonded",
+              "pointer": "/Metadata~1Items~1SoulCores~1SoulCoreSpecial5/categories/Helmet",
+              "stats": null,
+              "stats_state": "field_absent",
+              "stats_pointer": "/Metadata~1Items~1SoulCores~1SoulCoreSpecial5/categories/Helmet/bonded_stats",
+              "stat_text": null,
+              "stat_text_state": "field_absent",
+              "stat_text_pointer": "/Metadata~1Items~1SoulCores~1SoulCoreSpecial5/categories/Helmet/bonded_stat_text",
+              "sentence_stat_mapping": "unconfirmed",
+              "raw_numeric_values_status": "field_absent",
+              "interpretation": "source_display_uninterpreted"
+            }
+          ],
+          "uninterpreted_fields": {},
+          "raw_value": {
+            "stat_text": [
+              "8% increased Skill Effect Duration",
+              "8% increased [CooldownRecovery|Cooldown Recovery Rate]"
+            ],
+            "stats": [
+              {
+                "id": "skill_effect_duration_+%",
+                "local": false
+              },
+              {
+                "id": "base_cooldown_speed_+%",
+                "local": false
+              }
+            ],
+            "target": [
+              "Helmets"
+            ]
+          }
+        }
+      ],
+      "names": [
+        {
+          "value": "Quipolatl's Soul Core of Flow",
+          "language": "en",
+          "source_id": "base",
+          "pointer": "/Metadata~1Items~1SoulCores~1SoulCoreSpecial5/name",
+          "status": "metadata_string_match",
+          "evidence": {
+            "augment_metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+            "base_metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5"
+          },
+          "effect_version_equivalence": "unconfirmed"
+        },
+        {
+          "value": "퀴폴라틀의 흐름의 영혼 핵",
+          "language": "ko",
+          "source_id": "8621ce4dcc8150d9",
+          "source_row_id": "8621ce4dcc8150d9:view:0:/socketable/77",
+          "source": {
+            "source_id": "8621ce4dcc8150d9",
+            "local_path": "collections/poe2db_modifier_pages/html/8621ce4dcc8150d9.html",
+            "view_index": 0,
+            "json_pointer": "/socketable/77",
+            "character_start": 34800,
+            "character_end": 428933
+          },
+          "anchor": {
+            "href": "Quipolatls_Soul_Core_of_Flow",
+            "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+            "text": "퀴폴라틀의 흐름의 영혼 핵",
+            "html": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2ff60328fb9edca94476699f135ec126856e5892983f1346e08cbf87f9988156\" href=\"Quipolatls_Soul_Core_of_Flow\">퀴폴라틀의 흐름의 영혼 핵</a>",
+            "character_start": 0,
+            "character_end": 223
+          },
+          "status": "metadata_and_exact_url_candidate",
+          "evidence": [
+            {
+              "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+              "status": "metadata_string_match",
+              "source_id": "pilot:ca6ecbf8def68256",
+              "page_id": "ca6ecbf8def68256",
+              "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+              "metadata_rows": [
+                {
+                  "cells": [
+                    "Type",
+                    "Metadata/Items/SoulCores/SoulCoreSpecial5"
+                  ],
+                  "html": "<tr><td>Type</td><td>Metadata/Items/SoulCores/SoulCoreSpecial5</td></tr>",
+                  "character_start": 28350,
+                  "character_end": 28422,
+                  "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+                  "table_index": 0
+                }
+              ],
+              "all_metadata_candidates": [
+                "Metadata/Items/SoulCores/SoulCoreSpecial5"
+              ],
+              "effect_version_equivalence": "unconfirmed"
+            }
+          ],
+          "effect_version_equivalence": "unconfirmed"
+        },
+        {
+          "value": "퀴폴라틀의 흐름의 영혼 핵",
+          "language": "ko",
+          "source_id": "90fb3db51786f938",
+          "source_row_id": "90fb3db51786f938:view:0:/socketable/77",
+          "source": {
+            "source_id": "90fb3db51786f938",
+            "local_path": "collections/poe2db_modifier_pages/html/90fb3db51786f938.html",
+            "view_index": 0,
+            "json_pointer": "/socketable/77",
+            "character_start": 34852,
+            "character_end": 438659
+          },
+          "anchor": {
+            "href": "Quipolatls_Soul_Core_of_Flow",
+            "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+            "text": "퀴폴라틀의 흐름의 영혼 핵",
+            "html": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2ff60328fb9edca94476699f135ec126856e5892983f1346e08cbf87f9988156\" href=\"Quipolatls_Soul_Core_of_Flow\">퀴폴라틀의 흐름의 영혼 핵</a>",
+            "character_start": 0,
+            "character_end": 223
+          },
+          "status": "metadata_and_exact_url_candidate",
+          "evidence": [
+            {
+              "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+              "status": "metadata_string_match",
+              "source_id": "pilot:ca6ecbf8def68256",
+              "page_id": "ca6ecbf8def68256",
+              "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+              "metadata_rows": [
+                {
+                  "cells": [
+                    "Type",
+                    "Metadata/Items/SoulCores/SoulCoreSpecial5"
+                  ],
+                  "html": "<tr><td>Type</td><td>Metadata/Items/SoulCores/SoulCoreSpecial5</td></tr>",
+                  "character_start": 28350,
+                  "character_end": 28422,
+                  "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+                  "table_index": 0
+                }
+              ],
+              "all_metadata_candidates": [
+                "Metadata/Items/SoulCores/SoulCoreSpecial5"
+              ],
+              "effect_version_equivalence": "unconfirmed"
+            }
+          ],
+          "effect_version_equivalence": "unconfirmed"
+        },
+        {
+          "value": "퀴폴라틀의 흐름의 영혼 핵",
+          "language": "ko",
+          "source_id": "dac20f083e31bfaa",
+          "source_row_id": "dac20f083e31bfaa:view:0:/socketable/77",
+          "source": {
+            "source_id": "dac20f083e31bfaa",
+            "local_path": "collections/poe2db_modifier_pages/html/dac20f083e31bfaa.html",
+            "view_index": 0,
+            "json_pointer": "/socketable/77",
+            "character_start": 34800,
+            "character_end": 418943
+          },
+          "anchor": {
+            "href": "Quipolatls_Soul_Core_of_Flow",
+            "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+            "text": "퀴폴라틀의 흐름의 영혼 핵",
+            "html": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2ff60328fb9edca94476699f135ec126856e5892983f1346e08cbf87f9988156\" href=\"Quipolatls_Soul_Core_of_Flow\">퀴폴라틀의 흐름의 영혼 핵</a>",
+            "character_start": 0,
+            "character_end": 223
+          },
+          "status": "metadata_and_exact_url_candidate",
+          "evidence": [
+            {
+              "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+              "status": "metadata_string_match",
+              "source_id": "pilot:ca6ecbf8def68256",
+              "page_id": "ca6ecbf8def68256",
+              "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+              "metadata_rows": [
+                {
+                  "cells": [
+                    "Type",
+                    "Metadata/Items/SoulCores/SoulCoreSpecial5"
+                  ],
+                  "html": "<tr><td>Type</td><td>Metadata/Items/SoulCores/SoulCoreSpecial5</td></tr>",
+                  "character_start": 28350,
+                  "character_end": 28422,
+                  "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+                  "table_index": 0
+                }
+              ],
+              "all_metadata_candidates": [
+                "Metadata/Items/SoulCores/SoulCoreSpecial5"
+              ],
+              "effect_version_equivalence": "unconfirmed"
+            }
+          ],
+          "effect_version_equivalence": "unconfirmed"
+        },
+        {
+          "value": "퀴폴라틀의 흐름의 영혼 핵",
+          "language": "ko",
+          "source_id": "377f3c756b65f6f2",
+          "source_row_id": "377f3c756b65f6f2:view:0:/socketable/77",
+          "source": {
+            "source_id": "377f3c756b65f6f2",
+            "local_path": "collections/poe2db_modifier_pages/html/377f3c756b65f6f2.html",
+            "view_index": 0,
+            "json_pointer": "/socketable/77",
+            "character_start": 34800,
+            "character_end": 430559
+          },
+          "anchor": {
+            "href": "Quipolatls_Soul_Core_of_Flow",
+            "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+            "text": "퀴폴라틀의 흐름의 영혼 핵",
+            "html": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2ff60328fb9edca94476699f135ec126856e5892983f1346e08cbf87f9988156\" href=\"Quipolatls_Soul_Core_of_Flow\">퀴폴라틀의 흐름의 영혼 핵</a>",
+            "character_start": 0,
+            "character_end": 223
+          },
+          "status": "metadata_and_exact_url_candidate",
+          "evidence": [
+            {
+              "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+              "status": "metadata_string_match",
+              "source_id": "pilot:ca6ecbf8def68256",
+              "page_id": "ca6ecbf8def68256",
+              "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+              "metadata_rows": [
+                {
+                  "cells": [
+                    "Type",
+                    "Metadata/Items/SoulCores/SoulCoreSpecial5"
+                  ],
+                  "html": "<tr><td>Type</td><td>Metadata/Items/SoulCores/SoulCoreSpecial5</td></tr>",
+                  "character_start": 28350,
+                  "character_end": 28422,
+                  "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+                  "table_index": 0
+                }
+              ],
+              "all_metadata_candidates": [
+                "Metadata/Items/SoulCores/SoulCoreSpecial5"
+              ],
+              "effect_version_equivalence": "unconfirmed"
+            }
+          ],
+          "effect_version_equivalence": "unconfirmed"
+        },
+        {
+          "value": "퀴폴라틀의 흐름의 영혼 핵",
+          "language": "ko",
+          "source_id": "7af62c31ca3fc08a",
+          "source_row_id": "7af62c31ca3fc08a:view:0:/socketable/77",
+          "source": {
+            "source_id": "7af62c31ca3fc08a",
+            "local_path": "collections/poe2db_modifier_pages/html/7af62c31ca3fc08a.html",
+            "view_index": 0,
+            "json_pointer": "/socketable/77",
+            "character_start": 34852,
+            "character_end": 450493
+          },
+          "anchor": {
+            "href": "Quipolatls_Soul_Core_of_Flow",
+            "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+            "text": "퀴폴라틀의 흐름의 영혼 핵",
+            "html": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2ff60328fb9edca94476699f135ec126856e5892983f1346e08cbf87f9988156\" href=\"Quipolatls_Soul_Core_of_Flow\">퀴폴라틀의 흐름의 영혼 핵</a>",
+            "character_start": 0,
+            "character_end": 223
+          },
+          "status": "metadata_and_exact_url_candidate",
+          "evidence": [
+            {
+              "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+              "status": "metadata_string_match",
+              "source_id": "pilot:ca6ecbf8def68256",
+              "page_id": "ca6ecbf8def68256",
+              "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+              "metadata_rows": [
+                {
+                  "cells": [
+                    "Type",
+                    "Metadata/Items/SoulCores/SoulCoreSpecial5"
+                  ],
+                  "html": "<tr><td>Type</td><td>Metadata/Items/SoulCores/SoulCoreSpecial5</td></tr>",
+                  "character_start": 28350,
+                  "character_end": 28422,
+                  "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+                  "table_index": 0
+                }
+              ],
+              "all_metadata_candidates": [
+                "Metadata/Items/SoulCores/SoulCoreSpecial5"
+              ],
+              "effect_version_equivalence": "unconfirmed"
+            }
+          ],
+          "effect_version_equivalence": "unconfirmed"
+        },
+        {
+          "value": "퀴폴라틀의 흐름의 영혼 핵",
+          "language": "ko",
+          "source_id": "f92bc995e8c806cf",
+          "source_row_id": "f92bc995e8c806cf:view:0:/socketable/77",
+          "source": {
+            "source_id": "f92bc995e8c806cf",
+            "local_path": "collections/poe2db_modifier_pages/html/f92bc995e8c806cf.html",
+            "view_index": 0,
+            "json_pointer": "/socketable/77",
+            "character_start": 34852,
+            "character_end": 439829
+          },
+          "anchor": {
+            "href": "Quipolatls_Soul_Core_of_Flow",
+            "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+            "text": "퀴폴라틀의 흐름의 영혼 핵",
+            "html": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2ff60328fb9edca94476699f135ec126856e5892983f1346e08cbf87f9988156\" href=\"Quipolatls_Soul_Core_of_Flow\">퀴폴라틀의 흐름의 영혼 핵</a>",
+            "character_start": 0,
+            "character_end": 223
+          },
+          "status": "metadata_and_exact_url_candidate",
+          "evidence": [
+            {
+              "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+              "status": "metadata_string_match",
+              "source_id": "pilot:ca6ecbf8def68256",
+              "page_id": "ca6ecbf8def68256",
+              "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+              "metadata_rows": [
+                {
+                  "cells": [
+                    "Type",
+                    "Metadata/Items/SoulCores/SoulCoreSpecial5"
+                  ],
+                  "html": "<tr><td>Type</td><td>Metadata/Items/SoulCores/SoulCoreSpecial5</td></tr>",
+                  "character_start": 28350,
+                  "character_end": 28422,
+                  "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+                  "table_index": 0
+                }
+              ],
+              "all_metadata_candidates": [
+                "Metadata/Items/SoulCores/SoulCoreSpecial5"
+              ],
+              "effect_version_equivalence": "unconfirmed"
+            }
+          ],
+          "effect_version_equivalence": "unconfirmed"
+        }
+      ],
+      "name_status": "source_names",
+      "required_level_state": "source_present",
+      "limit_state": "source_present",
+      "uninterpreted_fields": {},
+      "korean": {
+        "status": "source_candidates",
+        "rows": [
+          {
+            "source_row_id": "8621ce4dcc8150d9:view:0:/socketable/77",
+            "source": {
+              "source_id": "8621ce4dcc8150d9",
+              "local_path": "collections/poe2db_modifier_pages/html/8621ce4dcc8150d9.html",
+              "view_index": 0,
+              "json_pointer": "/socketable/77",
+              "character_start": 34800,
+              "character_end": 428933
+            },
+            "page_url": "https://poe2db.tw/kr/Helmets_dex",
+            "page_context": {
+              "baseitem": {
+                "href": "Helmets",
+                "cn": "Helmet",
+                "name": 25,
+                "link_name": "<a class=\"ItemClasses \" href=\"Helmets\">투구</a>",
+                "attr": [
+                  39
+                ],
+                "tags": "Dex",
+                "opts": {
+                  "str": "str",
+                  "dex": "dex",
+                  "int": "int",
+                  "str_dex": "str_dex",
+                  "str_int": "str_int",
+                  "dex_int": "dex_int"
+                }
+              },
+              "config": {
+                "normal": {
+                  "icon": "",
+                  "title": "기본"
+                },
+                "rotmother": {
+                  "icon": "",
+                  "title": "Rotmother's Ducat"
+                },
+                "breach_otherworldly": {
+                  "title": "<span class=\"KeywordPopups\" data-bs-toggle=\"tooltip\" title=\"&lt;a class=&quot;item_currency StackableCurrency&quot; data-hover=&quot;https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ba1cb28e43d067d6c4fa299031b98fd286e8b5c6fb327077d6f060ee8be99b5b&quot; href=&quot;Altered_Collarbone&quot;&gt;&lt;img loading=&quot;lazy&quot; src=&quot;https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachDesecration.webp&quot; alt=&quot;BreachDesecration&quot; height=&quot;16&quot; /&gt;뒤바뀐 빗장뼈&lt;/a&gt; / &lt;span class=&quot;MinimapIcons&quot;&gt;&lt;img loading=&quot;lazy&quot; src=&quot;https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp&quot; alt=&quot;GenesisTree&quot; height=&quot;24&quot; /&gt;기원의 나무&lt;/span&gt;\">Otherworldly</span>"
+                },
+                "breach_minion": {
+                  "title": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp\" alt=\"GenesisTree\" height=\"24\" />기원의 나무</span> 소환수"
+                },
+                "breach_caster": {
+                  "title": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp\" alt=\"GenesisTree\" height=\"24\" />기원의 나무</span> 시전"
+                },
+                "misc": {
+                  "title": "Misc"
+                },
+                "chronomancy": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneTime.webp\" alt=\"GameWarpRuneTime\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/414cebd593e40aeb5ba920c895bafe12584a54781a97b8654aad0efb65d0ff7d\" href=\"Uhtreds_Sidereus\">우트레드의 성좌</a>"
+                },
+                "marksman": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneDex.webp\" alt=\"GameWarpRuneDex\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/11e5a1ad94a11c918e318abcaddda3e90b4410b2fd6b16bd552d0f5edf922ef8\" href=\"Kolrs_Hunt\">콜르의 사냥</a>"
+                },
+                "decay": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneChaos.webp\" alt=\"GameWarpRuneChaos\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/4d44113bdf128b92b6be33fff1680e55ce2f672e9548577a2a5adb09320d5376\" href=\"Katlas_Gloom\">카틀라의 순흑</a>"
+                },
+                "soul": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneCold.webp\" alt=\"GameWarpRuneCold\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2f40390897ab97fad07e6ed313a02bb524f4349512029cb56faa1098c4ff7fd9\" href=\"Medveds_Tending\">메드베드의 보살핌</a>"
+                },
+                "destruction": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneFire.webp\" alt=\"GameWarpRuneFire\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/3dbb1b0eb2a539be4fa82e926a950eae778f9239dcf94a8482fa7629c53287c7\" href=\"Thruds_Might\">스루드의 완력</a>"
+                },
+                "berserking": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRunePhysical.webp\" alt=\"GameWarpRunePhysical\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ae95d9979b889eecefe9a9ec41d6f61cb851be8b4c1aa71053c6d572fd490e59\" href=\"Voranas_Carnage\">보라나의 학살</a>"
+                },
+                "liquid": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DilutedDistilledIre.webp\" alt=\"DilutedDistilledIre\" width=\"32\" />",
+                  "title": "<a class=\"KeywordPopups\" data-keyword=\"DistilledEmotion\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/5a56b352c6b3bc4c0c5d4d282644482c64644e943d3f090fb436e4e8645dd9c8\" href=\"Liquid_Emotions\">액체 감정</a>"
+                },
+                "shaper": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/shaper-symbol.webp\" alt=\"shapersymbol\" width=\"32\" />",
+                  "title": "The Shaper"
+                },
+                "elder": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/elder-symbol.webp\" alt=\"eldersymbol\" width=\"32\" />",
+                  "title": "The Elder"
+                },
+                "crusader": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/crusader-symbol.webp\" alt=\"crusadersymbol\" width=\"32\" />",
+                  "title": "십자군"
+                },
+                "redeemer": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/redeemer-symbol.webp\" alt=\"redeemersymbol\" width=\"32\" />",
+                  "title": "대속자"
+                },
+                "hunter": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/hunter-symbol.webp\" alt=\"huntersymbol\" width=\"32\" />",
+                  "title": "사냥꾼"
+                },
+                "warlord": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/warlord-symbol.webp\" alt=\"warlordsymbol\" width=\"32\" />",
+                  "title": "전쟁군주"
+                },
+                "delve": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/DelveMineralVein.webp\" alt=\"DelveMineralVein\" width=\"32\" /></span>",
+                  "title": "탐광"
+                },
+                "incursion": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/IncursionCraftingBench.webp\" alt=\"IncursionCraftingBench\" width=\"32\" /></span>",
+                  "title": "기습"
+                },
+                "desecrated": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup2/desecrated-symbol.webp\" alt=\"desecratedsymbol\" width=\"32\" />",
+                  "title": "<a class=\"KeywordPopups\" data-keyword=\"Abyssalify\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4e52311cca294f4c44c5cb3cba06cce63cc60b5b33c6e9eec9a9311e6f7a5450\" href=\"Desecrated_Modifiers\">훼손된 속성</a>"
+                },
+                "veiled": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/veiled-symbol.webp\" alt=\"veiledsymbol\" width=\"32\" />",
+                  "title": "장막"
+                },
+                "master": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/CraftingUnlockObject.webp\" alt=\"CraftingUnlockObject\" width=\"32\" /></span>",
+                  "title": "작업대"
+                },
+                "essence": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp\" alt=\"Essence\" width=\"32\" /></span>",
+                  "title": "에센스"
+                },
+                "perfect_essence": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp\" alt=\"Essence\" width=\"32\" /></span>",
+                  "title": "Perfect 에센스 / Alloy"
+                },
+                "bestiary": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/BestiaryRareMonster.webp\" alt=\"BestiaryRareMonster\" width=\"32\" /></span>",
+                  "title": "야수 도감"
+                },
+                "warbands": {
+                  "title": "군벌"
+                },
+                "sentinel": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Sentinel/ArmourRecombinator.webp\" alt=\"ArmourRecombinator\" width=\"32\" />",
+                  "title": "재조합기"
+                },
+                "infamous": {
+                  "title": "Infamous",
+                  "icon": ""
+                },
+                "haunted": {
+                  "icon": "<span >NecropolisCorpse</span>",
+                  "title": "Haunted Modifiers"
+                },
+                "socketable": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/FireRune.webp\" alt=\"FireRune\" width=\"32\" />",
+                  "title": "<a class=\"ItemClasses  KeywordPopups\" href=\"Augment\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/dab7d4e3cb2ec86418a0741aad33dc409847df6e745c990862a9496d7f0ba259\">증강물</a>",
+                  "class": "enchantMod"
+                },
+                "bonded": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Shaman/ShamanRunesTalismans.webp\" alt=\"ShamanRunesTalismans\" width=\"32\" />",
+                  "title": "<a class=\"KeywordPopups\" data-keyword=\"ShamanOnlyMods\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2b7806469e6bb303239d2b3193b2b2d289e8ce7314646cf90a9b7bb36b5c0f5\" href=\"Bonded_Modifiers\">결속된 속성</a>",
+                  "class": "bondedMod"
+                },
+                "enchant": {
+                  "title": "인챈트",
+                  "class": "enchantMod"
+                },
+                "corrupted": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyVaal.webp\" alt=\"CurrencyVaal\" width=\"32\" />",
+                  "title": "<a data-keyword=\"Corrupted\" href=\"Corrupted_Items\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c2f95588828f008ac49afc179f62b1c0b20a845a30dbcaa4e5e598fe0e855f38\">타락</a>",
+                  "class": "enchantMod"
+                },
+                "corruption_upgrade": {
+                  "title": "Orb of Sacrifice",
+                  "class": "enchantMod"
+                },
+                "graft_corrupted": {
+                  "title": "Unstable Implant"
+                },
+                "searing": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/CleansingFireAltar.webp\" alt=\"CleansingFireAltar\" width=\"32\" /></span>",
+                  "title": "The Searing Exarch"
+                },
+                "eater": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/TangleAltar.webp\" alt=\"TangleAltar\" width=\"32\" /></span>",
+                  "title": "The Eater of Worlds"
+                },
+                "synthesis": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/SynthesisFragmentEntrance.webp\" alt=\"SynthesisFragmentEntrance\" width=\"32\" />",
+                  "title": "결합",
+                  "class": "enchantMod"
+                },
+                "synthesis_corrupted": {
+                  "title": "결합 <a data-keyword=\"Corrupted\" href=\"Corrupted_Items\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c2f95588828f008ac49afc179f62b1c0b20a845a30dbcaa4e5e598fe0e855f38\">타락</a>",
+                  "class": "enchantMod"
+                },
+                "scourgeup": {
+                  "title": "스컬지 Beneficial",
+                  "class": "scourged"
+                },
+                "scourgedown": {
+                  "title": "스컬지 Detrimental",
+                  "class": "scourged"
+                }
+              },
+              "gen": {
+                "1": "접두어",
+                "2": "접미어"
+              },
+              "opt": {
+                "ModDomainsID": 1,
+                "ids": [
+                  0,
+                  7,
+                  25,
+                  39
+                ],
+                "attr": [
+                  39
+                ],
+                "ItemClassesCode": "Helmet",
+                "ItemClassesID": 25,
+                "tags": "dex_armour"
+              }
+            },
+            "raw_value": {
+              "type": "socketable",
+              "Level": 1,
+              "DropChance": 0,
+              "ModGenerationTypeID": 0,
+              "mod_no": [],
+              "fossil_no": [],
+              "Name": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2ff60328fb9edca94476699f135ec126856e5892983f1346e08cbf87f9988156\" href=\"Quipolatls_Soul_Core_of_Flow\">퀴폴라틀의 흐름의 영혼 핵</a>",
+              "ModFamilyList": [
+                "QuipolatlsSoulCoreofFlow"
+              ],
+              "str": "스킬 효과 지속시간 <span class='mod-value'>8</span>% 증가<br/><a data-keyword=\"CooldownRecovery\" href=\"Cooldown_Recovery_Rate\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/1ac9ab4bf397148a96c99f442b8ab4be09a387d9a280af8ace45b668aefc4ac3\">재사용 대기시간 회복 속도</a> <span class='mod-value'>8</span>% 증가"
+            },
+            "category": "socketable",
+            "effect_channel": "ordinary",
+            "effect_text": "스킬 효과 지속시간 8% 증가\n재사용 대기시간 회복 속도 8% 증가",
+            "effect_text_state": "source_present",
+            "relationship": {
+              "relation_id": "relation:6712",
+              "type": "item_link_category_expression",
+              "source_row_id": "8621ce4dcc8150d9:view:0:/socketable/77",
+              "source": {
+                "source_id": "8621ce4dcc8150d9",
+                "local_path": "collections/poe2db_modifier_pages/html/8621ce4dcc8150d9.html",
+                "view_index": 0,
+                "json_pointer": "/socketable/77",
+                "character_start": 34800,
+                "character_end": 428933
+              },
+              "page_id": "8621ce4dcc8150d9:view:0",
+              "category": "socketable",
+              "version_status": "version_unconfirmed",
+              "effect_equivalence": "unconfirmed",
+              "in_game_validation": "unverified",
+              "status": "source_listed",
+              "item_urls": [
+                "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow"
+              ],
+              "item_link_evidence": [
+                {
+                  "href": "Quipolatls_Soul_Core_of_Flow",
+                  "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+                  "text": "퀴폴라틀의 흐름의 영혼 핵",
+                  "html": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2ff60328fb9edca94476699f135ec126856e5892983f1346e08cbf87f9988156\" href=\"Quipolatls_Soul_Core_of_Flow\">퀴폴라틀의 흐름의 영혼 핵</a>",
+                  "character_start": 0,
+                  "character_end": 223
+                }
+              ],
+              "mod_id": null,
+              "explicit_evidence": [],
+              "class_context": {
+                "href": "Helmets",
+                "cn": "Helmet",
+                "name": 25,
+                "link_name": "<a class=\"ItemClasses \" href=\"Helmets\">투구</a>",
+                "attr": [
+                  39
+                ],
+                "tags": "Dex",
+                "opts": {
+                  "str": "str",
+                  "dex": "dex",
+                  "int": "int",
+                  "str_dex": "str_dex",
+                  "str_int": "str_int",
+                  "dex_int": "dex_int"
+                }
+              },
+              "basis": "같은 행 Name 링크와 표시 원문. 제작/장착 의미 및 stat 연결 미확정"
+            },
+            "metadata_evidence": [
+              {
+                "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+                "status": "metadata_string_match",
+                "source_id": "pilot:ca6ecbf8def68256",
+                "page_id": "ca6ecbf8def68256",
+                "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+                "metadata_rows": [
+                  {
+                    "cells": [
+                      "Type",
+                      "Metadata/Items/SoulCores/SoulCoreSpecial5"
+                    ],
+                    "html": "<tr><td>Type</td><td>Metadata/Items/SoulCores/SoulCoreSpecial5</td></tr>",
+                    "character_start": 28350,
+                    "character_end": 28422,
+                    "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+                    "table_index": 0
+                  }
+                ],
+                "all_metadata_candidates": [
+                  "Metadata/Items/SoulCores/SoulCoreSpecial5"
+                ],
+                "effect_version_equivalence": "unconfirmed"
+              }
+            ],
+            "status": "metadata_and_exact_url_candidate",
+            "sentence_stat_mapping": "unconfirmed",
+            "effect_version_equivalence": "unconfirmed",
+            "in_game_validation": "unverified"
+          },
+          {
+            "source_row_id": "90fb3db51786f938:view:0:/socketable/77",
+            "source": {
+              "source_id": "90fb3db51786f938",
+              "local_path": "collections/poe2db_modifier_pages/html/90fb3db51786f938.html",
+              "view_index": 0,
+              "json_pointer": "/socketable/77",
+              "character_start": 34852,
+              "character_end": 438659
+            },
+            "page_url": "https://poe2db.tw/kr/Helmets_dex_int",
+            "page_context": {
+              "baseitem": {
+                "href": "Helmets",
+                "cn": "Helmet",
+                "name": 25,
+                "link_name": "<a class=\"ItemClasses \" href=\"Helmets\">투구</a>",
+                "attr": [
+                  43
+                ],
+                "tags": "DexInt",
+                "opts": {
+                  "str": "str",
+                  "dex": "dex",
+                  "int": "int",
+                  "str_dex": "str_dex",
+                  "str_int": "str_int",
+                  "dex_int": "dex_int"
+                }
+              },
+              "config": {
+                "normal": {
+                  "icon": "",
+                  "title": "기본"
+                },
+                "rotmother": {
+                  "icon": "",
+                  "title": "Rotmother's Ducat"
+                },
+                "breach_otherworldly": {
+                  "title": "<span class=\"KeywordPopups\" data-bs-toggle=\"tooltip\" title=\"&lt;a class=&quot;item_currency StackableCurrency&quot; data-hover=&quot;https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ba1cb28e43d067d6c4fa299031b98fd286e8b5c6fb327077d6f060ee8be99b5b&quot; href=&quot;Altered_Collarbone&quot;&gt;&lt;img loading=&quot;lazy&quot; src=&quot;https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachDesecration.webp&quot; alt=&quot;BreachDesecration&quot; height=&quot;16&quot; /&gt;뒤바뀐 빗장뼈&lt;/a&gt; / &lt;span class=&quot;MinimapIcons&quot;&gt;&lt;img loading=&quot;lazy&quot; src=&quot;https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp&quot; alt=&quot;GenesisTree&quot; height=&quot;24&quot; /&gt;기원의 나무&lt;/span&gt;\">Otherworldly</span>"
+                },
+                "breach_minion": {
+                  "title": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp\" alt=\"GenesisTree\" height=\"24\" />기원의 나무</span> 소환수"
+                },
+                "breach_caster": {
+                  "title": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp\" alt=\"GenesisTree\" height=\"24\" />기원의 나무</span> 시전"
+                },
+                "misc": {
+                  "title": "Misc"
+                },
+                "chronomancy": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneTime.webp\" alt=\"GameWarpRuneTime\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/414cebd593e40aeb5ba920c895bafe12584a54781a97b8654aad0efb65d0ff7d\" href=\"Uhtreds_Sidereus\">우트레드의 성좌</a>"
+                },
+                "marksman": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneDex.webp\" alt=\"GameWarpRuneDex\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/11e5a1ad94a11c918e318abcaddda3e90b4410b2fd6b16bd552d0f5edf922ef8\" href=\"Kolrs_Hunt\">콜르의 사냥</a>"
+                },
+                "decay": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneChaos.webp\" alt=\"GameWarpRuneChaos\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/4d44113bdf128b92b6be33fff1680e55ce2f672e9548577a2a5adb09320d5376\" href=\"Katlas_Gloom\">카틀라의 순흑</a>"
+                },
+                "soul": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneCold.webp\" alt=\"GameWarpRuneCold\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2f40390897ab97fad07e6ed313a02bb524f4349512029cb56faa1098c4ff7fd9\" href=\"Medveds_Tending\">메드베드의 보살핌</a>"
+                },
+                "destruction": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneFire.webp\" alt=\"GameWarpRuneFire\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/3dbb1b0eb2a539be4fa82e926a950eae778f9239dcf94a8482fa7629c53287c7\" href=\"Thruds_Might\">스루드의 완력</a>"
+                },
+                "berserking": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRunePhysical.webp\" alt=\"GameWarpRunePhysical\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ae95d9979b889eecefe9a9ec41d6f61cb851be8b4c1aa71053c6d572fd490e59\" href=\"Voranas_Carnage\">보라나의 학살</a>"
+                },
+                "liquid": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DilutedDistilledIre.webp\" alt=\"DilutedDistilledIre\" width=\"32\" />",
+                  "title": "<a class=\"KeywordPopups\" data-keyword=\"DistilledEmotion\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/5a56b352c6b3bc4c0c5d4d282644482c64644e943d3f090fb436e4e8645dd9c8\" href=\"Liquid_Emotions\">액체 감정</a>"
+                },
+                "shaper": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/shaper-symbol.webp\" alt=\"shapersymbol\" width=\"32\" />",
+                  "title": "The Shaper"
+                },
+                "elder": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/elder-symbol.webp\" alt=\"eldersymbol\" width=\"32\" />",
+                  "title": "The Elder"
+                },
+                "crusader": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/crusader-symbol.webp\" alt=\"crusadersymbol\" width=\"32\" />",
+                  "title": "십자군"
+                },
+                "redeemer": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/redeemer-symbol.webp\" alt=\"redeemersymbol\" width=\"32\" />",
+                  "title": "대속자"
+                },
+                "hunter": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/hunter-symbol.webp\" alt=\"huntersymbol\" width=\"32\" />",
+                  "title": "사냥꾼"
+                },
+                "warlord": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/warlord-symbol.webp\" alt=\"warlordsymbol\" width=\"32\" />",
+                  "title": "전쟁군주"
+                },
+                "delve": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/DelveMineralVein.webp\" alt=\"DelveMineralVein\" width=\"32\" /></span>",
+                  "title": "탐광"
+                },
+                "incursion": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/IncursionCraftingBench.webp\" alt=\"IncursionCraftingBench\" width=\"32\" /></span>",
+                  "title": "기습"
+                },
+                "desecrated": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup2/desecrated-symbol.webp\" alt=\"desecratedsymbol\" width=\"32\" />",
+                  "title": "<a class=\"KeywordPopups\" data-keyword=\"Abyssalify\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4e52311cca294f4c44c5cb3cba06cce63cc60b5b33c6e9eec9a9311e6f7a5450\" href=\"Desecrated_Modifiers\">훼손된 속성</a>"
+                },
+                "veiled": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/veiled-symbol.webp\" alt=\"veiledsymbol\" width=\"32\" />",
+                  "title": "장막"
+                },
+                "master": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/CraftingUnlockObject.webp\" alt=\"CraftingUnlockObject\" width=\"32\" /></span>",
+                  "title": "작업대"
+                },
+                "essence": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp\" alt=\"Essence\" width=\"32\" /></span>",
+                  "title": "에센스"
+                },
+                "perfect_essence": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp\" alt=\"Essence\" width=\"32\" /></span>",
+                  "title": "Perfect 에센스 / Alloy"
+                },
+                "bestiary": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/BestiaryRareMonster.webp\" alt=\"BestiaryRareMonster\" width=\"32\" /></span>",
+                  "title": "야수 도감"
+                },
+                "warbands": {
+                  "title": "군벌"
+                },
+                "sentinel": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Sentinel/ArmourRecombinator.webp\" alt=\"ArmourRecombinator\" width=\"32\" />",
+                  "title": "재조합기"
+                },
+                "infamous": {
+                  "title": "Infamous",
+                  "icon": ""
+                },
+                "haunted": {
+                  "icon": "<span >NecropolisCorpse</span>",
+                  "title": "Haunted Modifiers"
+                },
+                "socketable": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/FireRune.webp\" alt=\"FireRune\" width=\"32\" />",
+                  "title": "<a class=\"ItemClasses  KeywordPopups\" href=\"Augment\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/dab7d4e3cb2ec86418a0741aad33dc409847df6e745c990862a9496d7f0ba259\">증강물</a>",
+                  "class": "enchantMod"
+                },
+                "bonded": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Shaman/ShamanRunesTalismans.webp\" alt=\"ShamanRunesTalismans\" width=\"32\" />",
+                  "title": "<a class=\"KeywordPopups\" data-keyword=\"ShamanOnlyMods\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2b7806469e6bb303239d2b3193b2b2d289e8ce7314646cf90a9b7bb36b5c0f5\" href=\"Bonded_Modifiers\">결속된 속성</a>",
+                  "class": "bondedMod"
+                },
+                "enchant": {
+                  "title": "인챈트",
+                  "class": "enchantMod"
+                },
+                "corrupted": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyVaal.webp\" alt=\"CurrencyVaal\" width=\"32\" />",
+                  "title": "<a data-keyword=\"Corrupted\" href=\"Corrupted_Items\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c2f95588828f008ac49afc179f62b1c0b20a845a30dbcaa4e5e598fe0e855f38\">타락</a>",
+                  "class": "enchantMod"
+                },
+                "corruption_upgrade": {
+                  "title": "Orb of Sacrifice",
+                  "class": "enchantMod"
+                },
+                "graft_corrupted": {
+                  "title": "Unstable Implant"
+                },
+                "searing": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/CleansingFireAltar.webp\" alt=\"CleansingFireAltar\" width=\"32\" /></span>",
+                  "title": "The Searing Exarch"
+                },
+                "eater": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/TangleAltar.webp\" alt=\"TangleAltar\" width=\"32\" /></span>",
+                  "title": "The Eater of Worlds"
+                },
+                "synthesis": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/SynthesisFragmentEntrance.webp\" alt=\"SynthesisFragmentEntrance\" width=\"32\" />",
+                  "title": "결합",
+                  "class": "enchantMod"
+                },
+                "synthesis_corrupted": {
+                  "title": "결합 <a data-keyword=\"Corrupted\" href=\"Corrupted_Items\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c2f95588828f008ac49afc179f62b1c0b20a845a30dbcaa4e5e598fe0e855f38\">타락</a>",
+                  "class": "enchantMod"
+                },
+                "scourgeup": {
+                  "title": "스컬지 Beneficial",
+                  "class": "scourged"
+                },
+                "scourgedown": {
+                  "title": "스컬지 Detrimental",
+                  "class": "scourged"
+                }
+              },
+              "gen": {
+                "1": "접두어",
+                "2": "접미어"
+              },
+              "opt": {
+                "ModDomainsID": 1,
+                "ids": [
+                  0,
+                  7,
+                  25,
+                  43
+                ],
+                "attr": [
+                  43
+                ],
+                "ItemClassesCode": "Helmet",
+                "ItemClassesID": 25,
+                "tags": "dex_int_armour"
+              }
+            },
+            "raw_value": {
+              "type": "socketable",
+              "Level": 1,
+              "DropChance": 0,
+              "ModGenerationTypeID": 0,
+              "mod_no": [],
+              "fossil_no": [],
+              "Name": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2ff60328fb9edca94476699f135ec126856e5892983f1346e08cbf87f9988156\" href=\"Quipolatls_Soul_Core_of_Flow\">퀴폴라틀의 흐름의 영혼 핵</a>",
+              "ModFamilyList": [
+                "QuipolatlsSoulCoreofFlow"
+              ],
+              "str": "스킬 효과 지속시간 <span class='mod-value'>8</span>% 증가<br/><a data-keyword=\"CooldownRecovery\" href=\"Cooldown_Recovery_Rate\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/1ac9ab4bf397148a96c99f442b8ab4be09a387d9a280af8ace45b668aefc4ac3\">재사용 대기시간 회복 속도</a> <span class='mod-value'>8</span>% 증가"
+            },
+            "category": "socketable",
+            "effect_channel": "ordinary",
+            "effect_text": "스킬 효과 지속시간 8% 증가\n재사용 대기시간 회복 속도 8% 증가",
+            "effect_text_state": "source_present",
+            "relationship": {
+              "relation_id": "relation:6992",
+              "type": "item_link_category_expression",
+              "source_row_id": "90fb3db51786f938:view:0:/socketable/77",
+              "source": {
+                "source_id": "90fb3db51786f938",
+                "local_path": "collections/poe2db_modifier_pages/html/90fb3db51786f938.html",
+                "view_index": 0,
+                "json_pointer": "/socketable/77",
+                "character_start": 34852,
+                "character_end": 438659
+              },
+              "page_id": "90fb3db51786f938:view:0",
+              "category": "socketable",
+              "version_status": "version_unconfirmed",
+              "effect_equivalence": "unconfirmed",
+              "in_game_validation": "unverified",
+              "status": "source_listed",
+              "item_urls": [
+                "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow"
+              ],
+              "item_link_evidence": [
+                {
+                  "href": "Quipolatls_Soul_Core_of_Flow",
+                  "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+                  "text": "퀴폴라틀의 흐름의 영혼 핵",
+                  "html": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2ff60328fb9edca94476699f135ec126856e5892983f1346e08cbf87f9988156\" href=\"Quipolatls_Soul_Core_of_Flow\">퀴폴라틀의 흐름의 영혼 핵</a>",
+                  "character_start": 0,
+                  "character_end": 223
+                }
+              ],
+              "mod_id": null,
+              "explicit_evidence": [],
+              "class_context": {
+                "href": "Helmets",
+                "cn": "Helmet",
+                "name": 25,
+                "link_name": "<a class=\"ItemClasses \" href=\"Helmets\">투구</a>",
+                "attr": [
+                  43
+                ],
+                "tags": "DexInt",
+                "opts": {
+                  "str": "str",
+                  "dex": "dex",
+                  "int": "int",
+                  "str_dex": "str_dex",
+                  "str_int": "str_int",
+                  "dex_int": "dex_int"
+                }
+              },
+              "basis": "같은 행 Name 링크와 표시 원문. 제작/장착 의미 및 stat 연결 미확정"
+            },
+            "metadata_evidence": [
+              {
+                "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+                "status": "metadata_string_match",
+                "source_id": "pilot:ca6ecbf8def68256",
+                "page_id": "ca6ecbf8def68256",
+                "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+                "metadata_rows": [
+                  {
+                    "cells": [
+                      "Type",
+                      "Metadata/Items/SoulCores/SoulCoreSpecial5"
+                    ],
+                    "html": "<tr><td>Type</td><td>Metadata/Items/SoulCores/SoulCoreSpecial5</td></tr>",
+                    "character_start": 28350,
+                    "character_end": 28422,
+                    "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+                    "table_index": 0
+                  }
+                ],
+                "all_metadata_candidates": [
+                  "Metadata/Items/SoulCores/SoulCoreSpecial5"
+                ],
+                "effect_version_equivalence": "unconfirmed"
+              }
+            ],
+            "status": "metadata_and_exact_url_candidate",
+            "sentence_stat_mapping": "unconfirmed",
+            "effect_version_equivalence": "unconfirmed",
+            "in_game_validation": "unverified"
+          },
+          {
+            "source_row_id": "dac20f083e31bfaa:view:0:/socketable/77",
+            "source": {
+              "source_id": "dac20f083e31bfaa",
+              "local_path": "collections/poe2db_modifier_pages/html/dac20f083e31bfaa.html",
+              "view_index": 0,
+              "json_pointer": "/socketable/77",
+              "character_start": 34800,
+              "character_end": 418943
+            },
+            "page_url": "https://poe2db.tw/kr/Helmets_int",
+            "page_context": {
+              "baseitem": {
+                "href": "Helmets",
+                "cn": "Helmet",
+                "name": 25,
+                "link_name": "<a class=\"ItemClasses \" href=\"Helmets\">투구</a>",
+                "attr": [
+                  40
+                ],
+                "tags": "Int",
+                "opts": {
+                  "str": "str",
+                  "dex": "dex",
+                  "int": "int",
+                  "str_dex": "str_dex",
+                  "str_int": "str_int",
+                  "dex_int": "dex_int"
+                }
+              },
+              "config": {
+                "normal": {
+                  "icon": "",
+                  "title": "기본"
+                },
+                "rotmother": {
+                  "icon": "",
+                  "title": "Rotmother's Ducat"
+                },
+                "breach_otherworldly": {
+                  "title": "<span class=\"KeywordPopups\" data-bs-toggle=\"tooltip\" title=\"&lt;a class=&quot;item_currency StackableCurrency&quot; data-hover=&quot;https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ba1cb28e43d067d6c4fa299031b98fd286e8b5c6fb327077d6f060ee8be99b5b&quot; href=&quot;Altered_Collarbone&quot;&gt;&lt;img loading=&quot;lazy&quot; src=&quot;https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachDesecration.webp&quot; alt=&quot;BreachDesecration&quot; height=&quot;16&quot; /&gt;뒤바뀐 빗장뼈&lt;/a&gt; / &lt;span class=&quot;MinimapIcons&quot;&gt;&lt;img loading=&quot;lazy&quot; src=&quot;https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp&quot; alt=&quot;GenesisTree&quot; height=&quot;24&quot; /&gt;기원의 나무&lt;/span&gt;\">Otherworldly</span>"
+                },
+                "breach_minion": {
+                  "title": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp\" alt=\"GenesisTree\" height=\"24\" />기원의 나무</span> 소환수"
+                },
+                "breach_caster": {
+                  "title": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp\" alt=\"GenesisTree\" height=\"24\" />기원의 나무</span> 시전"
+                },
+                "misc": {
+                  "title": "Misc"
+                },
+                "chronomancy": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneTime.webp\" alt=\"GameWarpRuneTime\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/414cebd593e40aeb5ba920c895bafe12584a54781a97b8654aad0efb65d0ff7d\" href=\"Uhtreds_Sidereus\">우트레드의 성좌</a>"
+                },
+                "marksman": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneDex.webp\" alt=\"GameWarpRuneDex\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/11e5a1ad94a11c918e318abcaddda3e90b4410b2fd6b16bd552d0f5edf922ef8\" href=\"Kolrs_Hunt\">콜르의 사냥</a>"
+                },
+                "decay": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneChaos.webp\" alt=\"GameWarpRuneChaos\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/4d44113bdf128b92b6be33fff1680e55ce2f672e9548577a2a5adb09320d5376\" href=\"Katlas_Gloom\">카틀라의 순흑</a>"
+                },
+                "soul": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneCold.webp\" alt=\"GameWarpRuneCold\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2f40390897ab97fad07e6ed313a02bb524f4349512029cb56faa1098c4ff7fd9\" href=\"Medveds_Tending\">메드베드의 보살핌</a>"
+                },
+                "destruction": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneFire.webp\" alt=\"GameWarpRuneFire\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/3dbb1b0eb2a539be4fa82e926a950eae778f9239dcf94a8482fa7629c53287c7\" href=\"Thruds_Might\">스루드의 완력</a>"
+                },
+                "berserking": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRunePhysical.webp\" alt=\"GameWarpRunePhysical\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ae95d9979b889eecefe9a9ec41d6f61cb851be8b4c1aa71053c6d572fd490e59\" href=\"Voranas_Carnage\">보라나의 학살</a>"
+                },
+                "liquid": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DilutedDistilledIre.webp\" alt=\"DilutedDistilledIre\" width=\"32\" />",
+                  "title": "<a class=\"KeywordPopups\" data-keyword=\"DistilledEmotion\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/5a56b352c6b3bc4c0c5d4d282644482c64644e943d3f090fb436e4e8645dd9c8\" href=\"Liquid_Emotions\">액체 감정</a>"
+                },
+                "shaper": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/shaper-symbol.webp\" alt=\"shapersymbol\" width=\"32\" />",
+                  "title": "The Shaper"
+                },
+                "elder": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/elder-symbol.webp\" alt=\"eldersymbol\" width=\"32\" />",
+                  "title": "The Elder"
+                },
+                "crusader": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/crusader-symbol.webp\" alt=\"crusadersymbol\" width=\"32\" />",
+                  "title": "십자군"
+                },
+                "redeemer": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/redeemer-symbol.webp\" alt=\"redeemersymbol\" width=\"32\" />",
+                  "title": "대속자"
+                },
+                "hunter": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/hunter-symbol.webp\" alt=\"huntersymbol\" width=\"32\" />",
+                  "title": "사냥꾼"
+                },
+                "warlord": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/warlord-symbol.webp\" alt=\"warlordsymbol\" width=\"32\" />",
+                  "title": "전쟁군주"
+                },
+                "delve": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/DelveMineralVein.webp\" alt=\"DelveMineralVein\" width=\"32\" /></span>",
+                  "title": "탐광"
+                },
+                "incursion": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/IncursionCraftingBench.webp\" alt=\"IncursionCraftingBench\" width=\"32\" /></span>",
+                  "title": "기습"
+                },
+                "desecrated": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup2/desecrated-symbol.webp\" alt=\"desecratedsymbol\" width=\"32\" />",
+                  "title": "<a class=\"KeywordPopups\" data-keyword=\"Abyssalify\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4e52311cca294f4c44c5cb3cba06cce63cc60b5b33c6e9eec9a9311e6f7a5450\" href=\"Desecrated_Modifiers\">훼손된 속성</a>"
+                },
+                "veiled": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/veiled-symbol.webp\" alt=\"veiledsymbol\" width=\"32\" />",
+                  "title": "장막"
+                },
+                "master": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/CraftingUnlockObject.webp\" alt=\"CraftingUnlockObject\" width=\"32\" /></span>",
+                  "title": "작업대"
+                },
+                "essence": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp\" alt=\"Essence\" width=\"32\" /></span>",
+                  "title": "에센스"
+                },
+                "perfect_essence": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp\" alt=\"Essence\" width=\"32\" /></span>",
+                  "title": "Perfect 에센스 / Alloy"
+                },
+                "bestiary": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/BestiaryRareMonster.webp\" alt=\"BestiaryRareMonster\" width=\"32\" /></span>",
+                  "title": "야수 도감"
+                },
+                "warbands": {
+                  "title": "군벌"
+                },
+                "sentinel": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Sentinel/ArmourRecombinator.webp\" alt=\"ArmourRecombinator\" width=\"32\" />",
+                  "title": "재조합기"
+                },
+                "infamous": {
+                  "title": "Infamous",
+                  "icon": ""
+                },
+                "haunted": {
+                  "icon": "<span >NecropolisCorpse</span>",
+                  "title": "Haunted Modifiers"
+                },
+                "socketable": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/FireRune.webp\" alt=\"FireRune\" width=\"32\" />",
+                  "title": "<a class=\"ItemClasses  KeywordPopups\" href=\"Augment\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/dab7d4e3cb2ec86418a0741aad33dc409847df6e745c990862a9496d7f0ba259\">증강물</a>",
+                  "class": "enchantMod"
+                },
+                "bonded": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Shaman/ShamanRunesTalismans.webp\" alt=\"ShamanRunesTalismans\" width=\"32\" />",
+                  "title": "<a class=\"KeywordPopups\" data-keyword=\"ShamanOnlyMods\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2b7806469e6bb303239d2b3193b2b2d289e8ce7314646cf90a9b7bb36b5c0f5\" href=\"Bonded_Modifiers\">결속된 속성</a>",
+                  "class": "bondedMod"
+                },
+                "enchant": {
+                  "title": "인챈트",
+                  "class": "enchantMod"
+                },
+                "corrupted": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyVaal.webp\" alt=\"CurrencyVaal\" width=\"32\" />",
+                  "title": "<a data-keyword=\"Corrupted\" href=\"Corrupted_Items\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c2f95588828f008ac49afc179f62b1c0b20a845a30dbcaa4e5e598fe0e855f38\">타락</a>",
+                  "class": "enchantMod"
+                },
+                "corruption_upgrade": {
+                  "title": "Orb of Sacrifice",
+                  "class": "enchantMod"
+                },
+                "graft_corrupted": {
+                  "title": "Unstable Implant"
+                },
+                "searing": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/CleansingFireAltar.webp\" alt=\"CleansingFireAltar\" width=\"32\" /></span>",
+                  "title": "The Searing Exarch"
+                },
+                "eater": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/TangleAltar.webp\" alt=\"TangleAltar\" width=\"32\" /></span>",
+                  "title": "The Eater of Worlds"
+                },
+                "synthesis": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/SynthesisFragmentEntrance.webp\" alt=\"SynthesisFragmentEntrance\" width=\"32\" />",
+                  "title": "결합",
+                  "class": "enchantMod"
+                },
+                "synthesis_corrupted": {
+                  "title": "결합 <a data-keyword=\"Corrupted\" href=\"Corrupted_Items\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c2f95588828f008ac49afc179f62b1c0b20a845a30dbcaa4e5e598fe0e855f38\">타락</a>",
+                  "class": "enchantMod"
+                },
+                "scourgeup": {
+                  "title": "스컬지 Beneficial",
+                  "class": "scourged"
+                },
+                "scourgedown": {
+                  "title": "스컬지 Detrimental",
+                  "class": "scourged"
+                }
+              },
+              "gen": {
+                "1": "접두어",
+                "2": "접미어"
+              },
+              "opt": {
+                "ModDomainsID": 1,
+                "ids": [
+                  0,
+                  7,
+                  25,
+                  40
+                ],
+                "attr": [
+                  40
+                ],
+                "ItemClassesCode": "Helmet",
+                "ItemClassesID": 25,
+                "tags": "int_armour"
+              }
+            },
+            "raw_value": {
+              "type": "socketable",
+              "Level": 1,
+              "DropChance": 0,
+              "ModGenerationTypeID": 0,
+              "mod_no": [],
+              "fossil_no": [],
+              "Name": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2ff60328fb9edca94476699f135ec126856e5892983f1346e08cbf87f9988156\" href=\"Quipolatls_Soul_Core_of_Flow\">퀴폴라틀의 흐름의 영혼 핵</a>",
+              "ModFamilyList": [
+                "QuipolatlsSoulCoreofFlow"
+              ],
+              "str": "스킬 효과 지속시간 <span class='mod-value'>8</span>% 증가<br/><a data-keyword=\"CooldownRecovery\" href=\"Cooldown_Recovery_Rate\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/1ac9ab4bf397148a96c99f442b8ab4be09a387d9a280af8ace45b668aefc4ac3\">재사용 대기시간 회복 속도</a> <span class='mod-value'>8</span>% 증가"
+            },
+            "category": "socketable",
+            "effect_channel": "ordinary",
+            "effect_text": "스킬 효과 지속시간 8% 증가\n재사용 대기시간 회복 속도 8% 증가",
+            "effect_text_state": "source_present",
+            "relationship": {
+              "relation_id": "relation:7272",
+              "type": "item_link_category_expression",
+              "source_row_id": "dac20f083e31bfaa:view:0:/socketable/77",
+              "source": {
+                "source_id": "dac20f083e31bfaa",
+                "local_path": "collections/poe2db_modifier_pages/html/dac20f083e31bfaa.html",
+                "view_index": 0,
+                "json_pointer": "/socketable/77",
+                "character_start": 34800,
+                "character_end": 418943
+              },
+              "page_id": "dac20f083e31bfaa:view:0",
+              "category": "socketable",
+              "version_status": "version_unconfirmed",
+              "effect_equivalence": "unconfirmed",
+              "in_game_validation": "unverified",
+              "status": "source_listed",
+              "item_urls": [
+                "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow"
+              ],
+              "item_link_evidence": [
+                {
+                  "href": "Quipolatls_Soul_Core_of_Flow",
+                  "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+                  "text": "퀴폴라틀의 흐름의 영혼 핵",
+                  "html": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2ff60328fb9edca94476699f135ec126856e5892983f1346e08cbf87f9988156\" href=\"Quipolatls_Soul_Core_of_Flow\">퀴폴라틀의 흐름의 영혼 핵</a>",
+                  "character_start": 0,
+                  "character_end": 223
+                }
+              ],
+              "mod_id": null,
+              "explicit_evidence": [],
+              "class_context": {
+                "href": "Helmets",
+                "cn": "Helmet",
+                "name": 25,
+                "link_name": "<a class=\"ItemClasses \" href=\"Helmets\">투구</a>",
+                "attr": [
+                  40
+                ],
+                "tags": "Int",
+                "opts": {
+                  "str": "str",
+                  "dex": "dex",
+                  "int": "int",
+                  "str_dex": "str_dex",
+                  "str_int": "str_int",
+                  "dex_int": "dex_int"
+                }
+              },
+              "basis": "같은 행 Name 링크와 표시 원문. 제작/장착 의미 및 stat 연결 미확정"
+            },
+            "metadata_evidence": [
+              {
+                "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+                "status": "metadata_string_match",
+                "source_id": "pilot:ca6ecbf8def68256",
+                "page_id": "ca6ecbf8def68256",
+                "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+                "metadata_rows": [
+                  {
+                    "cells": [
+                      "Type",
+                      "Metadata/Items/SoulCores/SoulCoreSpecial5"
+                    ],
+                    "html": "<tr><td>Type</td><td>Metadata/Items/SoulCores/SoulCoreSpecial5</td></tr>",
+                    "character_start": 28350,
+                    "character_end": 28422,
+                    "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+                    "table_index": 0
+                  }
+                ],
+                "all_metadata_candidates": [
+                  "Metadata/Items/SoulCores/SoulCoreSpecial5"
+                ],
+                "effect_version_equivalence": "unconfirmed"
+              }
+            ],
+            "status": "metadata_and_exact_url_candidate",
+            "sentence_stat_mapping": "unconfirmed",
+            "effect_version_equivalence": "unconfirmed",
+            "in_game_validation": "unverified"
+          },
+          {
+            "source_row_id": "377f3c756b65f6f2:view:0:/socketable/77",
+            "source": {
+              "source_id": "377f3c756b65f6f2",
+              "local_path": "collections/poe2db_modifier_pages/html/377f3c756b65f6f2.html",
+              "view_index": 0,
+              "json_pointer": "/socketable/77",
+              "character_start": 34800,
+              "character_end": 430559
+            },
+            "page_url": "https://poe2db.tw/kr/Helmets_str",
+            "page_context": {
+              "baseitem": {
+                "href": "Helmets",
+                "cn": "Helmet",
+                "name": 25,
+                "link_name": "<a class=\"ItemClasses \" href=\"Helmets\">투구</a>",
+                "attr": [
+                  38
+                ],
+                "tags": "Str",
+                "opts": {
+                  "str": "str",
+                  "dex": "dex",
+                  "int": "int",
+                  "str_dex": "str_dex",
+                  "str_int": "str_int",
+                  "dex_int": "dex_int"
+                }
+              },
+              "config": {
+                "normal": {
+                  "icon": "",
+                  "title": "기본"
+                },
+                "rotmother": {
+                  "icon": "",
+                  "title": "Rotmother's Ducat"
+                },
+                "breach_otherworldly": {
+                  "title": "<span class=\"KeywordPopups\" data-bs-toggle=\"tooltip\" title=\"&lt;a class=&quot;item_currency StackableCurrency&quot; data-hover=&quot;https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ba1cb28e43d067d6c4fa299031b98fd286e8b5c6fb327077d6f060ee8be99b5b&quot; href=&quot;Altered_Collarbone&quot;&gt;&lt;img loading=&quot;lazy&quot; src=&quot;https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachDesecration.webp&quot; alt=&quot;BreachDesecration&quot; height=&quot;16&quot; /&gt;뒤바뀐 빗장뼈&lt;/a&gt; / &lt;span class=&quot;MinimapIcons&quot;&gt;&lt;img loading=&quot;lazy&quot; src=&quot;https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp&quot; alt=&quot;GenesisTree&quot; height=&quot;24&quot; /&gt;기원의 나무&lt;/span&gt;\">Otherworldly</span>"
+                },
+                "breach_minion": {
+                  "title": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp\" alt=\"GenesisTree\" height=\"24\" />기원의 나무</span> 소환수"
+                },
+                "breach_caster": {
+                  "title": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp\" alt=\"GenesisTree\" height=\"24\" />기원의 나무</span> 시전"
+                },
+                "misc": {
+                  "title": "Misc"
+                },
+                "chronomancy": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneTime.webp\" alt=\"GameWarpRuneTime\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/414cebd593e40aeb5ba920c895bafe12584a54781a97b8654aad0efb65d0ff7d\" href=\"Uhtreds_Sidereus\">우트레드의 성좌</a>"
+                },
+                "marksman": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneDex.webp\" alt=\"GameWarpRuneDex\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/11e5a1ad94a11c918e318abcaddda3e90b4410b2fd6b16bd552d0f5edf922ef8\" href=\"Kolrs_Hunt\">콜르의 사냥</a>"
+                },
+                "decay": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneChaos.webp\" alt=\"GameWarpRuneChaos\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/4d44113bdf128b92b6be33fff1680e55ce2f672e9548577a2a5adb09320d5376\" href=\"Katlas_Gloom\">카틀라의 순흑</a>"
+                },
+                "soul": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneCold.webp\" alt=\"GameWarpRuneCold\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2f40390897ab97fad07e6ed313a02bb524f4349512029cb56faa1098c4ff7fd9\" href=\"Medveds_Tending\">메드베드의 보살핌</a>"
+                },
+                "destruction": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneFire.webp\" alt=\"GameWarpRuneFire\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/3dbb1b0eb2a539be4fa82e926a950eae778f9239dcf94a8482fa7629c53287c7\" href=\"Thruds_Might\">스루드의 완력</a>"
+                },
+                "berserking": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRunePhysical.webp\" alt=\"GameWarpRunePhysical\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ae95d9979b889eecefe9a9ec41d6f61cb851be8b4c1aa71053c6d572fd490e59\" href=\"Voranas_Carnage\">보라나의 학살</a>"
+                },
+                "liquid": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DilutedDistilledIre.webp\" alt=\"DilutedDistilledIre\" width=\"32\" />",
+                  "title": "<a class=\"KeywordPopups\" data-keyword=\"DistilledEmotion\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/5a56b352c6b3bc4c0c5d4d282644482c64644e943d3f090fb436e4e8645dd9c8\" href=\"Liquid_Emotions\">액체 감정</a>"
+                },
+                "shaper": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/shaper-symbol.webp\" alt=\"shapersymbol\" width=\"32\" />",
+                  "title": "The Shaper"
+                },
+                "elder": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/elder-symbol.webp\" alt=\"eldersymbol\" width=\"32\" />",
+                  "title": "The Elder"
+                },
+                "crusader": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/crusader-symbol.webp\" alt=\"crusadersymbol\" width=\"32\" />",
+                  "title": "십자군"
+                },
+                "redeemer": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/redeemer-symbol.webp\" alt=\"redeemersymbol\" width=\"32\" />",
+                  "title": "대속자"
+                },
+                "hunter": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/hunter-symbol.webp\" alt=\"huntersymbol\" width=\"32\" />",
+                  "title": "사냥꾼"
+                },
+                "warlord": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/warlord-symbol.webp\" alt=\"warlordsymbol\" width=\"32\" />",
+                  "title": "전쟁군주"
+                },
+                "delve": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/DelveMineralVein.webp\" alt=\"DelveMineralVein\" width=\"32\" /></span>",
+                  "title": "탐광"
+                },
+                "incursion": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/IncursionCraftingBench.webp\" alt=\"IncursionCraftingBench\" width=\"32\" /></span>",
+                  "title": "기습"
+                },
+                "desecrated": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup2/desecrated-symbol.webp\" alt=\"desecratedsymbol\" width=\"32\" />",
+                  "title": "<a class=\"KeywordPopups\" data-keyword=\"Abyssalify\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4e52311cca294f4c44c5cb3cba06cce63cc60b5b33c6e9eec9a9311e6f7a5450\" href=\"Desecrated_Modifiers\">훼손된 속성</a>"
+                },
+                "veiled": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/veiled-symbol.webp\" alt=\"veiledsymbol\" width=\"32\" />",
+                  "title": "장막"
+                },
+                "master": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/CraftingUnlockObject.webp\" alt=\"CraftingUnlockObject\" width=\"32\" /></span>",
+                  "title": "작업대"
+                },
+                "essence": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp\" alt=\"Essence\" width=\"32\" /></span>",
+                  "title": "에센스"
+                },
+                "perfect_essence": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp\" alt=\"Essence\" width=\"32\" /></span>",
+                  "title": "Perfect 에센스 / Alloy"
+                },
+                "bestiary": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/BestiaryRareMonster.webp\" alt=\"BestiaryRareMonster\" width=\"32\" /></span>",
+                  "title": "야수 도감"
+                },
+                "warbands": {
+                  "title": "군벌"
+                },
+                "sentinel": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Sentinel/ArmourRecombinator.webp\" alt=\"ArmourRecombinator\" width=\"32\" />",
+                  "title": "재조합기"
+                },
+                "infamous": {
+                  "title": "Infamous",
+                  "icon": ""
+                },
+                "haunted": {
+                  "icon": "<span >NecropolisCorpse</span>",
+                  "title": "Haunted Modifiers"
+                },
+                "socketable": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/FireRune.webp\" alt=\"FireRune\" width=\"32\" />",
+                  "title": "<a class=\"ItemClasses  KeywordPopups\" href=\"Augment\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/dab7d4e3cb2ec86418a0741aad33dc409847df6e745c990862a9496d7f0ba259\">증강물</a>",
+                  "class": "enchantMod"
+                },
+                "bonded": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Shaman/ShamanRunesTalismans.webp\" alt=\"ShamanRunesTalismans\" width=\"32\" />",
+                  "title": "<a class=\"KeywordPopups\" data-keyword=\"ShamanOnlyMods\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2b7806469e6bb303239d2b3193b2b2d289e8ce7314646cf90a9b7bb36b5c0f5\" href=\"Bonded_Modifiers\">결속된 속성</a>",
+                  "class": "bondedMod"
+                },
+                "enchant": {
+                  "title": "인챈트",
+                  "class": "enchantMod"
+                },
+                "corrupted": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyVaal.webp\" alt=\"CurrencyVaal\" width=\"32\" />",
+                  "title": "<a data-keyword=\"Corrupted\" href=\"Corrupted_Items\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c2f95588828f008ac49afc179f62b1c0b20a845a30dbcaa4e5e598fe0e855f38\">타락</a>",
+                  "class": "enchantMod"
+                },
+                "corruption_upgrade": {
+                  "title": "Orb of Sacrifice",
+                  "class": "enchantMod"
+                },
+                "graft_corrupted": {
+                  "title": "Unstable Implant"
+                },
+                "searing": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/CleansingFireAltar.webp\" alt=\"CleansingFireAltar\" width=\"32\" /></span>",
+                  "title": "The Searing Exarch"
+                },
+                "eater": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/TangleAltar.webp\" alt=\"TangleAltar\" width=\"32\" /></span>",
+                  "title": "The Eater of Worlds"
+                },
+                "synthesis": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/SynthesisFragmentEntrance.webp\" alt=\"SynthesisFragmentEntrance\" width=\"32\" />",
+                  "title": "결합",
+                  "class": "enchantMod"
+                },
+                "synthesis_corrupted": {
+                  "title": "결합 <a data-keyword=\"Corrupted\" href=\"Corrupted_Items\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c2f95588828f008ac49afc179f62b1c0b20a845a30dbcaa4e5e598fe0e855f38\">타락</a>",
+                  "class": "enchantMod"
+                },
+                "scourgeup": {
+                  "title": "스컬지 Beneficial",
+                  "class": "scourged"
+                },
+                "scourgedown": {
+                  "title": "스컬지 Detrimental",
+                  "class": "scourged"
+                }
+              },
+              "gen": {
+                "1": "접두어",
+                "2": "접미어"
+              },
+              "opt": {
+                "ModDomainsID": 1,
+                "ids": [
+                  0,
+                  7,
+                  25,
+                  38
+                ],
+                "attr": [
+                  38
+                ],
+                "ItemClassesCode": "Helmet",
+                "ItemClassesID": 25,
+                "tags": "str_armour"
+              }
+            },
+            "raw_value": {
+              "type": "socketable",
+              "Level": 1,
+              "DropChance": 0,
+              "ModGenerationTypeID": 0,
+              "mod_no": [],
+              "fossil_no": [],
+              "Name": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2ff60328fb9edca94476699f135ec126856e5892983f1346e08cbf87f9988156\" href=\"Quipolatls_Soul_Core_of_Flow\">퀴폴라틀의 흐름의 영혼 핵</a>",
+              "ModFamilyList": [
+                "QuipolatlsSoulCoreofFlow"
+              ],
+              "str": "스킬 효과 지속시간 <span class='mod-value'>8</span>% 증가<br/><a data-keyword=\"CooldownRecovery\" href=\"Cooldown_Recovery_Rate\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/1ac9ab4bf397148a96c99f442b8ab4be09a387d9a280af8ace45b668aefc4ac3\">재사용 대기시간 회복 속도</a> <span class='mod-value'>8</span>% 증가"
+            },
+            "category": "socketable",
+            "effect_channel": "ordinary",
+            "effect_text": "스킬 효과 지속시간 8% 증가\n재사용 대기시간 회복 속도 8% 증가",
+            "effect_text_state": "source_present",
+            "relationship": {
+              "relation_id": "relation:7552",
+              "type": "item_link_category_expression",
+              "source_row_id": "377f3c756b65f6f2:view:0:/socketable/77",
+              "source": {
+                "source_id": "377f3c756b65f6f2",
+                "local_path": "collections/poe2db_modifier_pages/html/377f3c756b65f6f2.html",
+                "view_index": 0,
+                "json_pointer": "/socketable/77",
+                "character_start": 34800,
+                "character_end": 430559
+              },
+              "page_id": "377f3c756b65f6f2:view:0",
+              "category": "socketable",
+              "version_status": "version_unconfirmed",
+              "effect_equivalence": "unconfirmed",
+              "in_game_validation": "unverified",
+              "status": "source_listed",
+              "item_urls": [
+                "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow"
+              ],
+              "item_link_evidence": [
+                {
+                  "href": "Quipolatls_Soul_Core_of_Flow",
+                  "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+                  "text": "퀴폴라틀의 흐름의 영혼 핵",
+                  "html": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2ff60328fb9edca94476699f135ec126856e5892983f1346e08cbf87f9988156\" href=\"Quipolatls_Soul_Core_of_Flow\">퀴폴라틀의 흐름의 영혼 핵</a>",
+                  "character_start": 0,
+                  "character_end": 223
+                }
+              ],
+              "mod_id": null,
+              "explicit_evidence": [],
+              "class_context": {
+                "href": "Helmets",
+                "cn": "Helmet",
+                "name": 25,
+                "link_name": "<a class=\"ItemClasses \" href=\"Helmets\">투구</a>",
+                "attr": [
+                  38
+                ],
+                "tags": "Str",
+                "opts": {
+                  "str": "str",
+                  "dex": "dex",
+                  "int": "int",
+                  "str_dex": "str_dex",
+                  "str_int": "str_int",
+                  "dex_int": "dex_int"
+                }
+              },
+              "basis": "같은 행 Name 링크와 표시 원문. 제작/장착 의미 및 stat 연결 미확정"
+            },
+            "metadata_evidence": [
+              {
+                "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+                "status": "metadata_string_match",
+                "source_id": "pilot:ca6ecbf8def68256",
+                "page_id": "ca6ecbf8def68256",
+                "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+                "metadata_rows": [
+                  {
+                    "cells": [
+                      "Type",
+                      "Metadata/Items/SoulCores/SoulCoreSpecial5"
+                    ],
+                    "html": "<tr><td>Type</td><td>Metadata/Items/SoulCores/SoulCoreSpecial5</td></tr>",
+                    "character_start": 28350,
+                    "character_end": 28422,
+                    "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+                    "table_index": 0
+                  }
+                ],
+                "all_metadata_candidates": [
+                  "Metadata/Items/SoulCores/SoulCoreSpecial5"
+                ],
+                "effect_version_equivalence": "unconfirmed"
+              }
+            ],
+            "status": "metadata_and_exact_url_candidate",
+            "sentence_stat_mapping": "unconfirmed",
+            "effect_version_equivalence": "unconfirmed",
+            "in_game_validation": "unverified"
+          },
+          {
+            "source_row_id": "7af62c31ca3fc08a:view:0:/socketable/77",
+            "source": {
+              "source_id": "7af62c31ca3fc08a",
+              "local_path": "collections/poe2db_modifier_pages/html/7af62c31ca3fc08a.html",
+              "view_index": 0,
+              "json_pointer": "/socketable/77",
+              "character_start": 34852,
+              "character_end": 450493
+            },
+            "page_url": "https://poe2db.tw/kr/Helmets_str_dex",
+            "page_context": {
+              "baseitem": {
+                "href": "Helmets",
+                "cn": "Helmet",
+                "name": 25,
+                "link_name": "<a class=\"ItemClasses \" href=\"Helmets\">투구</a>",
+                "attr": [
+                  41
+                ],
+                "tags": "StrDex",
+                "opts": {
+                  "str": "str",
+                  "dex": "dex",
+                  "int": "int",
+                  "str_dex": "str_dex",
+                  "str_int": "str_int",
+                  "dex_int": "dex_int"
+                }
+              },
+              "config": {
+                "normal": {
+                  "icon": "",
+                  "title": "기본"
+                },
+                "rotmother": {
+                  "icon": "",
+                  "title": "Rotmother's Ducat"
+                },
+                "breach_otherworldly": {
+                  "title": "<span class=\"KeywordPopups\" data-bs-toggle=\"tooltip\" title=\"&lt;a class=&quot;item_currency StackableCurrency&quot; data-hover=&quot;https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ba1cb28e43d067d6c4fa299031b98fd286e8b5c6fb327077d6f060ee8be99b5b&quot; href=&quot;Altered_Collarbone&quot;&gt;&lt;img loading=&quot;lazy&quot; src=&quot;https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachDesecration.webp&quot; alt=&quot;BreachDesecration&quot; height=&quot;16&quot; /&gt;뒤바뀐 빗장뼈&lt;/a&gt; / &lt;span class=&quot;MinimapIcons&quot;&gt;&lt;img loading=&quot;lazy&quot; src=&quot;https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp&quot; alt=&quot;GenesisTree&quot; height=&quot;24&quot; /&gt;기원의 나무&lt;/span&gt;\">Otherworldly</span>"
+                },
+                "breach_minion": {
+                  "title": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp\" alt=\"GenesisTree\" height=\"24\" />기원의 나무</span> 소환수"
+                },
+                "breach_caster": {
+                  "title": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp\" alt=\"GenesisTree\" height=\"24\" />기원의 나무</span> 시전"
+                },
+                "misc": {
+                  "title": "Misc"
+                },
+                "chronomancy": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneTime.webp\" alt=\"GameWarpRuneTime\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/414cebd593e40aeb5ba920c895bafe12584a54781a97b8654aad0efb65d0ff7d\" href=\"Uhtreds_Sidereus\">우트레드의 성좌</a>"
+                },
+                "marksman": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneDex.webp\" alt=\"GameWarpRuneDex\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/11e5a1ad94a11c918e318abcaddda3e90b4410b2fd6b16bd552d0f5edf922ef8\" href=\"Kolrs_Hunt\">콜르의 사냥</a>"
+                },
+                "decay": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneChaos.webp\" alt=\"GameWarpRuneChaos\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/4d44113bdf128b92b6be33fff1680e55ce2f672e9548577a2a5adb09320d5376\" href=\"Katlas_Gloom\">카틀라의 순흑</a>"
+                },
+                "soul": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneCold.webp\" alt=\"GameWarpRuneCold\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2f40390897ab97fad07e6ed313a02bb524f4349512029cb56faa1098c4ff7fd9\" href=\"Medveds_Tending\">메드베드의 보살핌</a>"
+                },
+                "destruction": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneFire.webp\" alt=\"GameWarpRuneFire\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/3dbb1b0eb2a539be4fa82e926a950eae778f9239dcf94a8482fa7629c53287c7\" href=\"Thruds_Might\">스루드의 완력</a>"
+                },
+                "berserking": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRunePhysical.webp\" alt=\"GameWarpRunePhysical\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ae95d9979b889eecefe9a9ec41d6f61cb851be8b4c1aa71053c6d572fd490e59\" href=\"Voranas_Carnage\">보라나의 학살</a>"
+                },
+                "liquid": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DilutedDistilledIre.webp\" alt=\"DilutedDistilledIre\" width=\"32\" />",
+                  "title": "<a class=\"KeywordPopups\" data-keyword=\"DistilledEmotion\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/5a56b352c6b3bc4c0c5d4d282644482c64644e943d3f090fb436e4e8645dd9c8\" href=\"Liquid_Emotions\">액체 감정</a>"
+                },
+                "shaper": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/shaper-symbol.webp\" alt=\"shapersymbol\" width=\"32\" />",
+                  "title": "The Shaper"
+                },
+                "elder": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/elder-symbol.webp\" alt=\"eldersymbol\" width=\"32\" />",
+                  "title": "The Elder"
+                },
+                "crusader": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/crusader-symbol.webp\" alt=\"crusadersymbol\" width=\"32\" />",
+                  "title": "십자군"
+                },
+                "redeemer": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/redeemer-symbol.webp\" alt=\"redeemersymbol\" width=\"32\" />",
+                  "title": "대속자"
+                },
+                "hunter": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/hunter-symbol.webp\" alt=\"huntersymbol\" width=\"32\" />",
+                  "title": "사냥꾼"
+                },
+                "warlord": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/warlord-symbol.webp\" alt=\"warlordsymbol\" width=\"32\" />",
+                  "title": "전쟁군주"
+                },
+                "delve": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/DelveMineralVein.webp\" alt=\"DelveMineralVein\" width=\"32\" /></span>",
+                  "title": "탐광"
+                },
+                "incursion": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/IncursionCraftingBench.webp\" alt=\"IncursionCraftingBench\" width=\"32\" /></span>",
+                  "title": "기습"
+                },
+                "desecrated": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup2/desecrated-symbol.webp\" alt=\"desecratedsymbol\" width=\"32\" />",
+                  "title": "<a class=\"KeywordPopups\" data-keyword=\"Abyssalify\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4e52311cca294f4c44c5cb3cba06cce63cc60b5b33c6e9eec9a9311e6f7a5450\" href=\"Desecrated_Modifiers\">훼손된 속성</a>"
+                },
+                "veiled": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/veiled-symbol.webp\" alt=\"veiledsymbol\" width=\"32\" />",
+                  "title": "장막"
+                },
+                "master": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/CraftingUnlockObject.webp\" alt=\"CraftingUnlockObject\" width=\"32\" /></span>",
+                  "title": "작업대"
+                },
+                "essence": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp\" alt=\"Essence\" width=\"32\" /></span>",
+                  "title": "에센스"
+                },
+                "perfect_essence": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp\" alt=\"Essence\" width=\"32\" /></span>",
+                  "title": "Perfect 에센스 / Alloy"
+                },
+                "bestiary": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/BestiaryRareMonster.webp\" alt=\"BestiaryRareMonster\" width=\"32\" /></span>",
+                  "title": "야수 도감"
+                },
+                "warbands": {
+                  "title": "군벌"
+                },
+                "sentinel": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Sentinel/ArmourRecombinator.webp\" alt=\"ArmourRecombinator\" width=\"32\" />",
+                  "title": "재조합기"
+                },
+                "infamous": {
+                  "title": "Infamous",
+                  "icon": ""
+                },
+                "haunted": {
+                  "icon": "<span >NecropolisCorpse</span>",
+                  "title": "Haunted Modifiers"
+                },
+                "socketable": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/FireRune.webp\" alt=\"FireRune\" width=\"32\" />",
+                  "title": "<a class=\"ItemClasses  KeywordPopups\" href=\"Augment\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/dab7d4e3cb2ec86418a0741aad33dc409847df6e745c990862a9496d7f0ba259\">증강물</a>",
+                  "class": "enchantMod"
+                },
+                "bonded": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Shaman/ShamanRunesTalismans.webp\" alt=\"ShamanRunesTalismans\" width=\"32\" />",
+                  "title": "<a class=\"KeywordPopups\" data-keyword=\"ShamanOnlyMods\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2b7806469e6bb303239d2b3193b2b2d289e8ce7314646cf90a9b7bb36b5c0f5\" href=\"Bonded_Modifiers\">결속된 속성</a>",
+                  "class": "bondedMod"
+                },
+                "enchant": {
+                  "title": "인챈트",
+                  "class": "enchantMod"
+                },
+                "corrupted": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyVaal.webp\" alt=\"CurrencyVaal\" width=\"32\" />",
+                  "title": "<a data-keyword=\"Corrupted\" href=\"Corrupted_Items\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c2f95588828f008ac49afc179f62b1c0b20a845a30dbcaa4e5e598fe0e855f38\">타락</a>",
+                  "class": "enchantMod"
+                },
+                "corruption_upgrade": {
+                  "title": "Orb of Sacrifice",
+                  "class": "enchantMod"
+                },
+                "graft_corrupted": {
+                  "title": "Unstable Implant"
+                },
+                "searing": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/CleansingFireAltar.webp\" alt=\"CleansingFireAltar\" width=\"32\" /></span>",
+                  "title": "The Searing Exarch"
+                },
+                "eater": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/TangleAltar.webp\" alt=\"TangleAltar\" width=\"32\" /></span>",
+                  "title": "The Eater of Worlds"
+                },
+                "synthesis": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/SynthesisFragmentEntrance.webp\" alt=\"SynthesisFragmentEntrance\" width=\"32\" />",
+                  "title": "결합",
+                  "class": "enchantMod"
+                },
+                "synthesis_corrupted": {
+                  "title": "결합 <a data-keyword=\"Corrupted\" href=\"Corrupted_Items\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c2f95588828f008ac49afc179f62b1c0b20a845a30dbcaa4e5e598fe0e855f38\">타락</a>",
+                  "class": "enchantMod"
+                },
+                "scourgeup": {
+                  "title": "스컬지 Beneficial",
+                  "class": "scourged"
+                },
+                "scourgedown": {
+                  "title": "스컬지 Detrimental",
+                  "class": "scourged"
+                }
+              },
+              "gen": {
+                "1": "접두어",
+                "2": "접미어"
+              },
+              "opt": {
+                "ModDomainsID": 1,
+                "ids": [
+                  0,
+                  7,
+                  25,
+                  41
+                ],
+                "attr": [
+                  41
+                ],
+                "ItemClassesCode": "Helmet",
+                "ItemClassesID": 25,
+                "tags": "str_dex_armour"
+              }
+            },
+            "raw_value": {
+              "type": "socketable",
+              "Level": 1,
+              "DropChance": 0,
+              "ModGenerationTypeID": 0,
+              "mod_no": [],
+              "fossil_no": [],
+              "Name": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2ff60328fb9edca94476699f135ec126856e5892983f1346e08cbf87f9988156\" href=\"Quipolatls_Soul_Core_of_Flow\">퀴폴라틀의 흐름의 영혼 핵</a>",
+              "ModFamilyList": [
+                "QuipolatlsSoulCoreofFlow"
+              ],
+              "str": "스킬 효과 지속시간 <span class='mod-value'>8</span>% 증가<br/><a data-keyword=\"CooldownRecovery\" href=\"Cooldown_Recovery_Rate\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/1ac9ab4bf397148a96c99f442b8ab4be09a387d9a280af8ace45b668aefc4ac3\">재사용 대기시간 회복 속도</a> <span class='mod-value'>8</span>% 증가"
+            },
+            "category": "socketable",
+            "effect_channel": "ordinary",
+            "effect_text": "스킬 효과 지속시간 8% 증가\n재사용 대기시간 회복 속도 8% 증가",
+            "effect_text_state": "source_present",
+            "relationship": {
+              "relation_id": "relation:7832",
+              "type": "item_link_category_expression",
+              "source_row_id": "7af62c31ca3fc08a:view:0:/socketable/77",
+              "source": {
+                "source_id": "7af62c31ca3fc08a",
+                "local_path": "collections/poe2db_modifier_pages/html/7af62c31ca3fc08a.html",
+                "view_index": 0,
+                "json_pointer": "/socketable/77",
+                "character_start": 34852,
+                "character_end": 450493
+              },
+              "page_id": "7af62c31ca3fc08a:view:0",
+              "category": "socketable",
+              "version_status": "version_unconfirmed",
+              "effect_equivalence": "unconfirmed",
+              "in_game_validation": "unverified",
+              "status": "source_listed",
+              "item_urls": [
+                "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow"
+              ],
+              "item_link_evidence": [
+                {
+                  "href": "Quipolatls_Soul_Core_of_Flow",
+                  "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+                  "text": "퀴폴라틀의 흐름의 영혼 핵",
+                  "html": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2ff60328fb9edca94476699f135ec126856e5892983f1346e08cbf87f9988156\" href=\"Quipolatls_Soul_Core_of_Flow\">퀴폴라틀의 흐름의 영혼 핵</a>",
+                  "character_start": 0,
+                  "character_end": 223
+                }
+              ],
+              "mod_id": null,
+              "explicit_evidence": [],
+              "class_context": {
+                "href": "Helmets",
+                "cn": "Helmet",
+                "name": 25,
+                "link_name": "<a class=\"ItemClasses \" href=\"Helmets\">투구</a>",
+                "attr": [
+                  41
+                ],
+                "tags": "StrDex",
+                "opts": {
+                  "str": "str",
+                  "dex": "dex",
+                  "int": "int",
+                  "str_dex": "str_dex",
+                  "str_int": "str_int",
+                  "dex_int": "dex_int"
+                }
+              },
+              "basis": "같은 행 Name 링크와 표시 원문. 제작/장착 의미 및 stat 연결 미확정"
+            },
+            "metadata_evidence": [
+              {
+                "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+                "status": "metadata_string_match",
+                "source_id": "pilot:ca6ecbf8def68256",
+                "page_id": "ca6ecbf8def68256",
+                "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+                "metadata_rows": [
+                  {
+                    "cells": [
+                      "Type",
+                      "Metadata/Items/SoulCores/SoulCoreSpecial5"
+                    ],
+                    "html": "<tr><td>Type</td><td>Metadata/Items/SoulCores/SoulCoreSpecial5</td></tr>",
+                    "character_start": 28350,
+                    "character_end": 28422,
+                    "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+                    "table_index": 0
+                  }
+                ],
+                "all_metadata_candidates": [
+                  "Metadata/Items/SoulCores/SoulCoreSpecial5"
+                ],
+                "effect_version_equivalence": "unconfirmed"
+              }
+            ],
+            "status": "metadata_and_exact_url_candidate",
+            "sentence_stat_mapping": "unconfirmed",
+            "effect_version_equivalence": "unconfirmed",
+            "in_game_validation": "unverified"
+          },
+          {
+            "source_row_id": "f92bc995e8c806cf:view:0:/socketable/77",
+            "source": {
+              "source_id": "f92bc995e8c806cf",
+              "local_path": "collections/poe2db_modifier_pages/html/f92bc995e8c806cf.html",
+              "view_index": 0,
+              "json_pointer": "/socketable/77",
+              "character_start": 34852,
+              "character_end": 439829
+            },
+            "page_url": "https://poe2db.tw/kr/Helmets_str_int",
+            "page_context": {
+              "baseitem": {
+                "href": "Helmets",
+                "cn": "Helmet",
+                "name": 25,
+                "link_name": "<a class=\"ItemClasses \" href=\"Helmets\">투구</a>",
+                "attr": [
+                  42
+                ],
+                "tags": "StrInt",
+                "opts": {
+                  "str": "str",
+                  "dex": "dex",
+                  "int": "int",
+                  "str_dex": "str_dex",
+                  "str_int": "str_int",
+                  "dex_int": "dex_int"
+                }
+              },
+              "config": {
+                "normal": {
+                  "icon": "",
+                  "title": "기본"
+                },
+                "rotmother": {
+                  "icon": "",
+                  "title": "Rotmother's Ducat"
+                },
+                "breach_otherworldly": {
+                  "title": "<span class=\"KeywordPopups\" data-bs-toggle=\"tooltip\" title=\"&lt;a class=&quot;item_currency StackableCurrency&quot; data-hover=&quot;https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ba1cb28e43d067d6c4fa299031b98fd286e8b5c6fb327077d6f060ee8be99b5b&quot; href=&quot;Altered_Collarbone&quot;&gt;&lt;img loading=&quot;lazy&quot; src=&quot;https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachDesecration.webp&quot; alt=&quot;BreachDesecration&quot; height=&quot;16&quot; /&gt;뒤바뀐 빗장뼈&lt;/a&gt; / &lt;span class=&quot;MinimapIcons&quot;&gt;&lt;img loading=&quot;lazy&quot; src=&quot;https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp&quot; alt=&quot;GenesisTree&quot; height=&quot;24&quot; /&gt;기원의 나무&lt;/span&gt;\">Otherworldly</span>"
+                },
+                "breach_minion": {
+                  "title": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp\" alt=\"GenesisTree\" height=\"24\" />기원의 나무</span> 소환수"
+                },
+                "breach_caster": {
+                  "title": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/GenesisTree.webp\" alt=\"GenesisTree\" height=\"24\" />기원의 나무</span> 시전"
+                },
+                "misc": {
+                  "title": "Misc"
+                },
+                "chronomancy": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneTime.webp\" alt=\"GameWarpRuneTime\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/414cebd593e40aeb5ba920c895bafe12584a54781a97b8654aad0efb65d0ff7d\" href=\"Uhtreds_Sidereus\">우트레드의 성좌</a>"
+                },
+                "marksman": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneDex.webp\" alt=\"GameWarpRuneDex\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/11e5a1ad94a11c918e318abcaddda3e90b4410b2fd6b16bd552d0f5edf922ef8\" href=\"Kolrs_Hunt\">콜르의 사냥</a>"
+                },
+                "decay": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneChaos.webp\" alt=\"GameWarpRuneChaos\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/4d44113bdf128b92b6be33fff1680e55ce2f672e9548577a2a5adb09320d5376\" href=\"Katlas_Gloom\">카틀라의 순흑</a>"
+                },
+                "soul": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneCold.webp\" alt=\"GameWarpRuneCold\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2f40390897ab97fad07e6ed313a02bb524f4349512029cb56faa1098c4ff7fd9\" href=\"Medveds_Tending\">메드베드의 보살핌</a>"
+                },
+                "destruction": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneFire.webp\" alt=\"GameWarpRuneFire\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/3dbb1b0eb2a539be4fa82e926a950eae778f9239dcf94a8482fa7629c53287c7\" href=\"Thruds_Might\">스루드의 완력</a>"
+                },
+                "berserking": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRunePhysical.webp\" alt=\"GameWarpRunePhysical\" width=\"32\" />",
+                  "title": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ae95d9979b889eecefe9a9ec41d6f61cb851be8b4c1aa71053c6d572fd490e59\" href=\"Voranas_Carnage\">보라나의 학살</a>"
+                },
+                "liquid": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DilutedDistilledIre.webp\" alt=\"DilutedDistilledIre\" width=\"32\" />",
+                  "title": "<a class=\"KeywordPopups\" data-keyword=\"DistilledEmotion\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/5a56b352c6b3bc4c0c5d4d282644482c64644e943d3f090fb436e4e8645dd9c8\" href=\"Liquid_Emotions\">액체 감정</a>"
+                },
+                "shaper": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/shaper-symbol.webp\" alt=\"shapersymbol\" width=\"32\" />",
+                  "title": "The Shaper"
+                },
+                "elder": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/elder-symbol.webp\" alt=\"eldersymbol\" width=\"32\" />",
+                  "title": "The Elder"
+                },
+                "crusader": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/crusader-symbol.webp\" alt=\"crusadersymbol\" width=\"32\" />",
+                  "title": "십자군"
+                },
+                "redeemer": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/redeemer-symbol.webp\" alt=\"redeemersymbol\" width=\"32\" />",
+                  "title": "대속자"
+                },
+                "hunter": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/hunter-symbol.webp\" alt=\"huntersymbol\" width=\"32\" />",
+                  "title": "사냥꾼"
+                },
+                "warlord": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/warlord-symbol.webp\" alt=\"warlordsymbol\" width=\"32\" />",
+                  "title": "전쟁군주"
+                },
+                "delve": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/DelveMineralVein.webp\" alt=\"DelveMineralVein\" width=\"32\" /></span>",
+                  "title": "탐광"
+                },
+                "incursion": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/IncursionCraftingBench.webp\" alt=\"IncursionCraftingBench\" width=\"32\" /></span>",
+                  "title": "기습"
+                },
+                "desecrated": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup2/desecrated-symbol.webp\" alt=\"desecratedsymbol\" width=\"32\" />",
+                  "title": "<a class=\"KeywordPopups\" data-keyword=\"Abyssalify\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4e52311cca294f4c44c5cb3cba06cce63cc60b5b33c6e9eec9a9311e6f7a5450\" href=\"Desecrated_Modifiers\">훼손된 속성</a>"
+                },
+                "veiled": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/item/popup/veiled-symbol.webp\" alt=\"veiledsymbol\" width=\"32\" />",
+                  "title": "장막"
+                },
+                "master": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/CraftingUnlockObject.webp\" alt=\"CraftingUnlockObject\" width=\"32\" /></span>",
+                  "title": "작업대"
+                },
+                "essence": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp\" alt=\"Essence\" width=\"32\" /></span>",
+                  "title": "에센스"
+                },
+                "perfect_essence": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp\" alt=\"Essence\" width=\"32\" /></span>",
+                  "title": "Perfect 에센스 / Alloy"
+                },
+                "bestiary": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/BestiaryRareMonster.webp\" alt=\"BestiaryRareMonster\" width=\"32\" /></span>",
+                  "title": "야수 도감"
+                },
+                "warbands": {
+                  "title": "군벌"
+                },
+                "sentinel": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Sentinel/ArmourRecombinator.webp\" alt=\"ArmourRecombinator\" width=\"32\" />",
+                  "title": "재조합기"
+                },
+                "infamous": {
+                  "title": "Infamous",
+                  "icon": ""
+                },
+                "haunted": {
+                  "icon": "<span >NecropolisCorpse</span>",
+                  "title": "Haunted Modifiers"
+                },
+                "socketable": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/FireRune.webp\" alt=\"FireRune\" width=\"32\" />",
+                  "title": "<a class=\"ItemClasses  KeywordPopups\" href=\"Augment\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/dab7d4e3cb2ec86418a0741aad33dc409847df6e745c990862a9496d7f0ba259\">증강물</a>",
+                  "class": "enchantMod"
+                },
+                "bonded": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Shaman/ShamanRunesTalismans.webp\" alt=\"ShamanRunesTalismans\" width=\"32\" />",
+                  "title": "<a class=\"KeywordPopups\" data-keyword=\"ShamanOnlyMods\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a2b7806469e6bb303239d2b3193b2b2d289e8ce7314646cf90a9b7bb36b5c0f5\" href=\"Bonded_Modifiers\">결속된 속성</a>",
+                  "class": "bondedMod"
+                },
+                "enchant": {
+                  "title": "인챈트",
+                  "class": "enchantMod"
+                },
+                "corrupted": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyVaal.webp\" alt=\"CurrencyVaal\" width=\"32\" />",
+                  "title": "<a data-keyword=\"Corrupted\" href=\"Corrupted_Items\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c2f95588828f008ac49afc179f62b1c0b20a845a30dbcaa4e5e598fe0e855f38\">타락</a>",
+                  "class": "enchantMod"
+                },
+                "corruption_upgrade": {
+                  "title": "Orb of Sacrifice",
+                  "class": "enchantMod"
+                },
+                "graft_corrupted": {
+                  "title": "Unstable Implant"
+                },
+                "searing": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/CleansingFireAltar.webp\" alt=\"CleansingFireAltar\" width=\"32\" /></span>",
+                  "title": "The Searing Exarch"
+                },
+                "eater": {
+                  "icon": "<span class=\"MinimapIcons\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/TangleAltar.webp\" alt=\"TangleAltar\" width=\"32\" /></span>",
+                  "title": "The Eater of Worlds"
+                },
+                "synthesis": {
+                  "icon": "<img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/SynthesisFragmentEntrance.webp\" alt=\"SynthesisFragmentEntrance\" width=\"32\" />",
+                  "title": "결합",
+                  "class": "enchantMod"
+                },
+                "synthesis_corrupted": {
+                  "title": "결합 <a data-keyword=\"Corrupted\" href=\"Corrupted_Items\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c2f95588828f008ac49afc179f62b1c0b20a845a30dbcaa4e5e598fe0e855f38\">타락</a>",
+                  "class": "enchantMod"
+                },
+                "scourgeup": {
+                  "title": "스컬지 Beneficial",
+                  "class": "scourged"
+                },
+                "scourgedown": {
+                  "title": "스컬지 Detrimental",
+                  "class": "scourged"
+                }
+              },
+              "gen": {
+                "1": "접두어",
+                "2": "접미어"
+              },
+              "opt": {
+                "ModDomainsID": 1,
+                "ids": [
+                  0,
+                  7,
+                  25,
+                  42
+                ],
+                "attr": [
+                  42
+                ],
+                "ItemClassesCode": "Helmet",
+                "ItemClassesID": 25,
+                "tags": "str_int_armour"
+              }
+            },
+            "raw_value": {
+              "type": "socketable",
+              "Level": 1,
+              "DropChance": 0,
+              "ModGenerationTypeID": 0,
+              "mod_no": [],
+              "fossil_no": [],
+              "Name": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2ff60328fb9edca94476699f135ec126856e5892983f1346e08cbf87f9988156\" href=\"Quipolatls_Soul_Core_of_Flow\">퀴폴라틀의 흐름의 영혼 핵</a>",
+              "ModFamilyList": [
+                "QuipolatlsSoulCoreofFlow"
+              ],
+              "str": "스킬 효과 지속시간 <span class='mod-value'>8</span>% 증가<br/><a data-keyword=\"CooldownRecovery\" href=\"Cooldown_Recovery_Rate\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/1ac9ab4bf397148a96c99f442b8ab4be09a387d9a280af8ace45b668aefc4ac3\">재사용 대기시간 회복 속도</a> <span class='mod-value'>8</span>% 증가"
+            },
+            "category": "socketable",
+            "effect_channel": "ordinary",
+            "effect_text": "스킬 효과 지속시간 8% 증가\n재사용 대기시간 회복 속도 8% 증가",
+            "effect_text_state": "source_present",
+            "relationship": {
+              "relation_id": "relation:8112",
+              "type": "item_link_category_expression",
+              "source_row_id": "f92bc995e8c806cf:view:0:/socketable/77",
+              "source": {
+                "source_id": "f92bc995e8c806cf",
+                "local_path": "collections/poe2db_modifier_pages/html/f92bc995e8c806cf.html",
+                "view_index": 0,
+                "json_pointer": "/socketable/77",
+                "character_start": 34852,
+                "character_end": 439829
+              },
+              "page_id": "f92bc995e8c806cf:view:0",
+              "category": "socketable",
+              "version_status": "version_unconfirmed",
+              "effect_equivalence": "unconfirmed",
+              "in_game_validation": "unverified",
+              "status": "source_listed",
+              "item_urls": [
+                "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow"
+              ],
+              "item_link_evidence": [
+                {
+                  "href": "Quipolatls_Soul_Core_of_Flow",
+                  "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+                  "text": "퀴폴라틀의 흐름의 영혼 핵",
+                  "html": "<a class=\"whiteitem SoulCore\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2ff60328fb9edca94476699f135ec126856e5892983f1346e08cbf87f9988156\" href=\"Quipolatls_Soul_Core_of_Flow\">퀴폴라틀의 흐름의 영혼 핵</a>",
+                  "character_start": 0,
+                  "character_end": 223
+                }
+              ],
+              "mod_id": null,
+              "explicit_evidence": [],
+              "class_context": {
+                "href": "Helmets",
+                "cn": "Helmet",
+                "name": 25,
+                "link_name": "<a class=\"ItemClasses \" href=\"Helmets\">투구</a>",
+                "attr": [
+                  42
+                ],
+                "tags": "StrInt",
+                "opts": {
+                  "str": "str",
+                  "dex": "dex",
+                  "int": "int",
+                  "str_dex": "str_dex",
+                  "str_int": "str_int",
+                  "dex_int": "dex_int"
+                }
+              },
+              "basis": "같은 행 Name 링크와 표시 원문. 제작/장착 의미 및 stat 연결 미확정"
+            },
+            "metadata_evidence": [
+              {
+                "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+                "status": "metadata_string_match",
+                "source_id": "pilot:ca6ecbf8def68256",
+                "page_id": "ca6ecbf8def68256",
+                "url": "https://poe2db.tw/kr/Quipolatls_Soul_Core_of_Flow",
+                "metadata_rows": [
+                  {
+                    "cells": [
+                      "Type",
+                      "Metadata/Items/SoulCores/SoulCoreSpecial5"
+                    ],
+                    "html": "<tr><td>Type</td><td>Metadata/Items/SoulCores/SoulCoreSpecial5</td></tr>",
+                    "character_start": 28350,
+                    "character_end": 28422,
+                    "metadata": "Metadata/Items/SoulCores/SoulCoreSpecial5",
+                    "table_index": 0
+                  }
+                ],
+                "all_metadata_candidates": [
+                  "Metadata/Items/SoulCores/SoulCoreSpecial5"
+                ],
+                "effect_version_equivalence": "unconfirmed"
+              }
+            ],
+            "status": "metadata_and_exact_url_candidate",
+            "sentence_stat_mapping": "unconfirmed",
+            "effect_version_equivalence": "unconfirmed",
+            "in_game_validation": "unverified"
+          }
+        ]
+      },
+      "diagnostics": [],
+      "raw_numeric_values_status": "field_absent",
+      "in_game_validation": "unverified"
+    }
+  ]
+}

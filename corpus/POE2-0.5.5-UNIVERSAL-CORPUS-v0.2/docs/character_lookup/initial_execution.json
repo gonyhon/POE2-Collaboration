@@ -1,0 +1,88 @@
+[
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/test_character_lookup.py"
+    ],
+    "exit_code": 0,
+    "stderr": "test_broken_link_filter_and_limit (__main__.LookupTests.test_broken_link_filter_and_limit) ... ok\ntest_duplicate_spaces_and_multiple_candidates (__main__.LookupTests.test_duplicate_spaces_and_multiple_candidates) ... ok\ntest_filters_and_no_result (__main__.LookupTests.test_filters_and_no_result) ... ok\ntest_main_additional_not_mixed (__main__.LookupTests.test_main_additional_not_mixed) ... ok\ntest_representatives (__main__.LookupTests.test_representatives) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 9.257s\n\nOK\n",
+    "stdout": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Warrior",
+      "--character",
+      "--character-extra-limit",
+      "1",
+      "--character-kind",
+      "classes"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "class.md",
+    "stdout_sha256": "9da29e4cc852ec088039605d62118ae224b6b4af7bdc075cc242131cb9f43db6"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Warrior",
+      "--character",
+      "--character-extra-limit",
+      "1",
+      "--character-kind",
+      "classes",
+      "--json"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "class.json",
+    "stdout_sha256": "5f9bf90b5eb6924ca0c9a88add4e3abc091fe488e7910bf2fff7af6ad089978d"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Titan",
+      "--character",
+      "--character-extra-limit",
+      "1"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "titan.md",
+    "stdout_sha256": "aa967f1cc3d1601ec92f6eaba67ca52b0c065a697d6a782a710e40c52300ec34"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Titan",
+      "--character",
+      "--character-extra-limit",
+      "1",
+      "--json"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "titan.json",
+    "stdout_sha256": "14137ba5da79a3b859315097f9797017a50518c47ab4d4a25288db84d6a056ca"
+  }
+]

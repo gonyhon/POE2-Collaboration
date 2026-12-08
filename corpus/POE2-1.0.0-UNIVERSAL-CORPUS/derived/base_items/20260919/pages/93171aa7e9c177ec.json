@@ -1,0 +1,932 @@
+{
+  "record_id": "93171aa7e9c177ec:page",
+  "url": "https://poe2db.tw/kr/Clay_Trap",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Clay_Trap",
+    "origin": "new",
+    "collected_at": "2026-09-19T03:11:55.805291+00:00",
+    "version_status": "version_unconfirmed",
+    "final_url": "https://poe2db.tw/kr/Clay_Trap",
+    "http_status": 200,
+    "bytes": 30414,
+    "sha256": "16b11723ac4e0a4eafc32d8b51c9d2a751ec4413386c2d1193cbfa87969fce3d",
+    "local_path": "collections/poe2db_base_items/20260919/html/93171aa7e9c177ec.html",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:1b91a980f30b8a61:card:0",
+      "ordinal": 0,
+      "category": "Traps",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Traps",
+        "final_url": "https://poe2db.tw/kr/Traps",
+        "http_status": 200,
+        "collected_at": "2026-09-14T12:21:26.515450+00:00",
+        "bytes": 209803,
+        "sha256": "62ff97ab61f54066e38899495076472660eb04c5db0bae77fd6e2b27c2c8a655",
+        "local_path": "collections/poe2db_modifier_pages/html/1b91a980f30b8a61.html",
+        "origin": "reused",
+        "original_manifest": "collections/poe2db_modifier_pages/manifest.json",
+        "version_status": "version_unconfirmed",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 25936,
+        "character_end": 38747
+      },
+      "links": [
+        {
+          "name": "점토 덫",
+          "href": "Clay_Trap",
+          "url": "https://poe2db.tw/kr/Clay_Trap",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ca3d54c4555df80f8a5ba00e9ccb2b4cfe66d1ae3648c1972963ee22686f3bfe",
+          "location": {
+            "character_start": 26432,
+            "character_end": 26626
+          },
+          "classes": [
+            "whiteitem",
+            "TrapTool"
+          ]
+        }
+      ],
+      "text": "점토 덫\n\nThrow Time: 0.75 Sec\n\nDetonation Type: Proximity\n\n\n\n요구 사항:  레벨 2",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem TrapTool\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ca3d54c4555df80f8a5ba00e9ccb2b4cfe66d1ae3648c1972963ee22686f3bfe\" href=\"Clay_Trap\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Traps/Trap01.webp\" alt=\"Trap01\" class=\"w2\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem TrapTool\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ca3d54c4555df80f8a5ba00e9ccb2b4cfe66d1ae3648c1972963ee22686f3bfe\" href=\"Clay_Trap\">점토 덫</a><div><div class=\"property\">Throw Time: <span class='colourDefault'>0.75 Sec</span></div><div class=\"property\">Detonation Type: <span class='colourDefault'>Proximity</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 2</span></div></div></div></div></div>",
+      "location": {
+        "character_start": 25990,
+        "character_end": 26935
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "Throw Time: 0.75 Sec",
+            "raw_html": "<div class=\"property\">Throw Time: <span class='colourDefault'>0.75 Sec</span></div>",
+            "location": {
+              "character_start": 26631,
+              "character_end": 26714
+            },
+            "attributes": {
+              "class": "property"
+            }
+          },
+          {
+            "text": "Detonation Type: Proximity",
+            "raw_html": "<div class=\"property\">Detonation Type: <span class='colourDefault'>Proximity</span></div>",
+            "location": {
+              "character_start": 26714,
+              "character_end": 26803
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 2",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 2</span></div>",
+            "location": {
+              "character_start": 26832,
+              "character_end": 26911
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "덫아이템",
+        "location": {
+          "character_start": 24365,
+          "character_end": 38761
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "93171aa7e9c177ec:popup:0",
+      "role": "base_expression",
+      "names": [
+        "점토 덫"
+      ],
+      "tab_context": null,
+      "text": "점토 덫\n        \n\n    \n\n    \n\n        \n\n            \n덫\n\nThrow Time: 0.75 Sec\n\nDetonation Type: Proximity\n\n\n\n요구 사항:  레벨 2\n\n        \n\n\n\n\n        \n\n            Clay Trap",
+      "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">점토 덫</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">덫</div><div class=\"property\">Throw Time: <span class='colourDefault'>0.75 Sec</span></div><div class=\"property\">Detonation Type: <span class='colourDefault'>Proximity</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 2</span></div>\n        </div>\n\n\n\n        <div>\n            Clay Trap\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 23958,
+        "character_end": 24626
+      },
+      "attributes": {
+        "class": "newItemPopup NormalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "덫",
+            "raw_html": "<div class=\"property\">덫</div>",
+            "location": {
+              "character_start": 24230,
+              "character_end": 24259
+            },
+            "attributes": {
+              "class": "property"
+            }
+          },
+          {
+            "text": "Throw Time: 0.75 Sec",
+            "raw_html": "<div class=\"property\">Throw Time: <span class='colourDefault'>0.75 Sec</span></div>",
+            "location": {
+              "character_start": 24259,
+              "character_end": 24342
+            },
+            "attributes": {
+              "class": "property"
+            }
+          },
+          {
+            "text": "Detonation Type: Proximity",
+            "raw_html": "<div class=\"property\">Detonation Type: <span class='colourDefault'>Proximity</span></div>",
+            "location": {
+              "character_start": 24342,
+              "character_end": 24431
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 2",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 2</span></div>",
+            "location": {
+              "character_start": 24460,
+              "character_end": 24539
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "93171aa7e9c177ec:table:0",
+      "role": "identity_table",
+      "tab_context": null,
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 25021,
+                "character_end": 25032
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 25032,
+                "character_end": 25049
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 25017,
+            "character_end": 25054
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25074,
+                "character_end": 25178
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 25178,
+                "character_end": 25188
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 2",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>2</td></tr>",
+          "location": {
+            "character_start": 25070,
+            "character_end": 25193
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Clay Trap"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25198,
+                "character_end": 25301
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Clay Trap",
+              "raw_html": "<td>Clay Trap</td>",
+              "location": {
+                "character_start": 25301,
+                "character_end": 25319
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Clay Trap",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Clay Trap</td></tr>",
+          "location": {
+            "character_start": 25194,
+            "character_end": 25324
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "점토 덫"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25329,
+                "character_end": 25432
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "점토 덫",
+              "raw_html": "<td>점토 덫</td>",
+              "location": {
+                "character_start": 25432,
+                "character_end": 25445
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 점토 덫",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>점토 덫</td></tr>",
+          "location": {
+            "character_start": 25325,
+            "character_end": 25450
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "덫"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25455,
+                "character_end": 25555
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "덫",
+              "raw_html": "<td><a class=\"ItemClasses disabled KeywordPopups\" href=\"Traps\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/20a9ef238790395a0197e872a74b468aaea0209559f790fe53f490f2bce20694\">덫</a></td>",
+              "location": {
+                "character_start": 25555,
+                "character_end": 25767
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 덫",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses disabled KeywordPopups\" href=\"Traps\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/20a9ef238790395a0197e872a74b468aaea0209559f790fe53f490f2bce20694\">덫</a></td></tr>",
+          "location": {
+            "character_start": 25451,
+            "character_end": 25772
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanScourge"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 25777,
+                "character_end": 25791
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanScourge",
+              "raw_html": "<td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanScourge</span></td>",
+              "location": {
+                "character_start": 25791,
+                "character_end": 25979
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanScourge",
+          "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanScourge</span></td></tr>",
+          "location": {
+            "character_start": 25773,
+            "character_end": 25984
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 25989,
+                "character_end": 26002
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1",
+              "raw_html": "<td>Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1</td>",
+              "location": {
+                "character_start": 26002,
+                "character_end": 26064
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1</td></tr>",
+          "location": {
+            "character_start": 25985,
+            "character_end": 26069
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "trap, twohand"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 26074,
+                "character_end": 26087
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "trap, twohand",
+              "raw_html": "<td>trap, twohand</td>",
+              "location": {
+                "character_start": 26087,
+                "character_end": 26109
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagstrap, twohand",
+          "raw_html": "<tr><td>Tags</td><td>trap, twohand</td></tr>",
+          "location": {
+            "character_start": 26070,
+            "character_end": 26114
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Weapons/OneHandWeapons/Traps/Trap01"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 26119,
+                "character_end": 26132
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Weapons/OneHandWeapons/Traps/Trap01",
+              "raw_html": "<td>Art/2DItems/Weapons/OneHandWeapons/Traps/Trap01</td>",
+              "location": {
+                "character_start": 26132,
+                "character_end": 26188
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Weapons/OneHandWeapons/Traps/Trap01",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Weapons/OneHandWeapons/Traps/Trap01</td></tr>",
+          "location": {
+            "character_start": 26115,
+            "character_end": 26193
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 2\n\n\nBaseType Clay Trap\n\n\nBaseType 점토 덫\n\n\nClass 덫\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanScourge\n\n\nTypeMetadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1\n\n\nTagstrap, twohand\n\n\nIconArt/2DItems/Weapons/OneHandWeapons/Traps/Trap01",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>2</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Clay Trap</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>점토 덫</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses disabled KeywordPopups\" href=\"Traps\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/20a9ef238790395a0197e872a74b468aaea0209559f790fe53f490f2bce20694\">덫</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1</td></tr>\n<tr><td>Tags</td><td>trap, twohand</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Weapons/OneHandWeapons/Traps/Trap01</td></tr></tbody></table>",
+      "location": {
+        "character_start": 24941,
+        "character_end": 26209
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "93171aa7e9c177ec:table:1",
+      "role": "inheritance_parameters",
+      "tab_context": null,
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 26398,
+                "character_end": 26410
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 26410,
+                "character_end": 26422
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 26394,
+            "character_end": 26427
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 26462,
+                "character_end": 26486
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 26486,
+                "character_end": 26496
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 26458,
+            "character_end": 26501
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default, trap, twohand"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 26505,
+                "character_end": 26522
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default, trap, twohand",
+              "raw_html": "<td>default, trap, twohand</td>",
+              "location": {
+                "character_start": 26522,
+                "character_end": 26553
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault, trap, twohand",
+          "raw_html": "<tr><td>Base.tag</td><td>default, trap, twohand</td></tr>",
+          "location": {
+            "character_start": 26501,
+            "character_end": 26558
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 26562,
+                "character_end": 26597
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 26597,
+                "character_end": 26649
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 26558,
+            "character_end": 26654
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Mods.mod_stat_description_list",
+            "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.mod_stat_description_list",
+              "raw_html": "<td>Mods.mod_stat_description_list</td>",
+              "location": {
+                "character_start": 26658,
+                "character_end": 26697
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 26697,
+                "character_end": 26762
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 26654,
+            "character_end": 26767
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Mods.enable_rarity",
+            "normal, magic, rare, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 26771,
+                "character_end": 26798
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "normal, magic, rare, unique",
+              "raw_html": "<td>normal, magic, rare, unique</td>",
+              "location": {
+                "character_start": 26798,
+                "character_end": 26834
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritynormal, magic, rare, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+          "location": {
+            "character_start": 26767,
+            "character_end": 26839
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Mods.inventory_type",
+            "Weapon"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.inventory_type",
+              "raw_html": "<td>Mods.inventory_type</td>",
+              "location": {
+                "character_start": 26843,
+                "character_end": 26871
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Weapon",
+              "raw_html": "<td>Weapon</td>",
+              "location": {
+                "character_start": 26871,
+                "character_end": 26886
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.inventory_typeWeapon",
+          "raw_html": "<tr><td>Mods.inventory_type</td><td>Weapon</td></tr>",
+          "location": {
+            "character_start": 26839,
+            "character_end": 26891
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Quality.max_quality",
+            "20"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Quality.max_quality",
+              "raw_html": "<td>Quality.max_quality</td>",
+              "location": {
+                "character_start": 26895,
+                "character_end": 26923
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "20",
+              "raw_html": "<td>20</td>",
+              "location": {
+                "character_start": 26923,
+                "character_end": 26934
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Quality.max_quality20",
+          "raw_html": "<tr><td>Quality.max_quality</td><td>20</td></tr>",
+          "location": {
+            "character_start": 26891,
+            "character_end": 26939
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Sockets.socket_info",
+            "0:1:1 1:9999:100 2:9999:90 3:9999:80"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Sockets.socket_info",
+              "raw_html": "<td>Sockets.socket_info</td>",
+              "location": {
+                "character_start": 26943,
+                "character_end": 26971
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "0:1:1 1:9999:100 2:9999:90 3:9999:80",
+              "raw_html": "<td>0:1:1 1:9999:100 2:9999:90 3:9999:80</td>",
+              "location": {
+                "character_start": 26971,
+                "character_end": 27016
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Sockets.socket_info0:1:1 1:9999:100 2:9999:90 3:9999:80",
+          "raw_html": "<tr><td>Sockets.socket_info</td><td>0:1:1 1:9999:100 2:9999:90 3:9999:80</td></tr>",
+          "location": {
+            "character_start": 26939,
+            "character_end": 27021
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, trap, twohand\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeWeapon\n\nQuality.max_quality20\n\nSockets.socket_info0:1:1 1:9999:100 2:9999:90 3:9999:80",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"pKzcovjqXA\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, trap, twohand</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Weapon</td></tr><tr><td>Quality.max_quality</td><td>20</td></tr><tr><td>Sockets.socket_info</td><td>0:1:1 1:9999:100 2:9999:90 3:9999:80</td></tr></tbody></table>",
+      "location": {
+        "character_start": 26318,
+        "character_end": 27037
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1",
+      "table_id": "93171aa7e9c177ec:table:0",
+      "row_index": 6,
+      "location": {
+        "character_start": 25985,
+        "character_end": 26069
+      },
+      "tab_context": null,
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1Weapons~1TwoHandWeapons~1Traps~1FourTrap1",
+      "raw_value": {
+        "domain": "item",
+        "drop_level": 2,
+        "implicits": [],
+        "inventory_height": 2,
+        "inventory_width": 2,
+        "inherits_from": "Metadata/Items/TrapTools/AbstractTrapTool",
+        "item_class": "TrapTool",
+        "name": "Clay Trap",
+        "properties": {},
+        "release_state": "released",
+        "tags": [
+          "trap",
+          "twohand",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Weapons/OneHandWeapons/Traps/Trap01.dds",
+          "id": "FourTrap1"
+        }
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "점토 덫 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

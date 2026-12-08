@@ -1,0 +1,104 @@
+{
+  "47753": {
+    "targets": [
+      "51868",
+      "64819"
+    ],
+    "occurrences": 4,
+    "self_loops": 0,
+    "diagnostics": []
+  },
+  "35653": {
+    "targets": [
+      "35653",
+      "65468",
+      "3717"
+    ],
+    "occurrences": 8,
+    "self_loops": 4,
+    "diagnostics": []
+  },
+  "root": {
+    "targets": [
+      "50459",
+      "47175",
+      "50986",
+      "61525",
+      "54447",
+      "44683"
+    ],
+    "occurrences": 12,
+    "self_loops": 0,
+    "diagnostics": [
+      [
+        "asymmetric_out_in",
+        "/nodes/root/out/0"
+      ],
+      [
+        "asymmetric_out_in",
+        "/nodes/root/out/1"
+      ],
+      [
+        "asymmetric_out_in",
+        "/nodes/root/out/2"
+      ],
+      [
+        "asymmetric_out_in",
+        "/nodes/root/out/3"
+      ],
+      [
+        "asymmetric_out_in",
+        "/nodes/root/out/4"
+      ],
+      [
+        "asymmetric_out_in",
+        "/nodes/root/out/5"
+      ],
+      [
+        "edge_out_in_representation_gap",
+        "/nodes/root/edges/0"
+      ],
+      [
+        "edge_out_in_representation_gap",
+        "/nodes/root/edges/1"
+      ],
+      [
+        "edge_out_in_representation_gap",
+        "/nodes/root/edges/2"
+      ],
+      [
+        "edge_out_in_representation_gap",
+        "/nodes/root/edges/3"
+      ],
+      [
+        "edge_out_in_representation_gap",
+        "/nodes/root/edges/4"
+      ],
+      [
+        "edge_out_in_representation_gap",
+        "/nodes/root/edges/5"
+      ]
+    ]
+  },
+  "50459": {
+    "targets": [
+      "46990",
+      "1583",
+      "24665",
+      "41736",
+      "63493",
+      "36365",
+      "13828",
+      "56651",
+      "root"
+    ],
+    "occurrences": 17,
+    "self_loops": 0,
+    "diagnostics": [
+      [
+        "edge_out_in_representation_gap",
+        "/nodes/50459/edges/0"
+      ]
+    ]
+  }
+}

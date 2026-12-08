@@ -1,0 +1,42 @@
+# expedition_logbook
+
+저장 자료 기반 조회 · AUDITED_PARTIAL. required_level 의미·수치 단위 해석 미확정. spawn weight는 제작 확률이 아님. 관계 미관측은 적용 불가가 아님. 한국어 대응 미확보: 원문 영어/내부 ID 유지.
+
+- `ExpeditionLogbookMapExpeditionRelics`
+- `ExpeditionLogbookMapExpeditionExplosionRadius`
+- `ExpeditionLogbookMapExpeditionExplosives`
+- `ExpeditionLogbookMapExpeditionSagaContainsBoss_`
+- `ExpeditionLogbookMapExpeditionSagaContainsBoss2_`
+- `ExpeditionLogbookMapExpeditionSagaContainsBoss3`
+- `ExpeditionLogbookMapExpeditionSagaContainsBoss4`
+- `ExpeditionLogbookMapExpeditionChestDoubleDropsChance_`
+- `ExpeditionLogbookMapExpeditionExtraRelicSuffixChance__`
+- `ExpeditionLogbookMapExpeditionMaximumPlacementDistance`
+- `ExpeditionLogbookMapExpeditionNumberOfMonsterMarkers_`
+- `ExpeditionLogbookMapExpeditionSagaAdditionalTerrainFeatures__`
+- `ExpeditionLogbookMapExpeditionRemnantsHaveAtLeast5SlotsAldursSaga`
+- `ExpeditionLogbookMapExpeditionRemnantsHaveAtLeast6SlotsAldursSaga`
+- `ExpeditionLogbookMapExpeditionRemnantsHaveAtLeast7SlotsAldursSaga`
+- `ExpeditionLogbookMapExpeditionAtLeast1RemnantWithAtLeast7SlotsAldursSaga`
+- `ExpeditionLogbookMapExpeditionAtLeast1RemnantWithAtLeast8SlotsAldursSaga`
+- `ExpeditionLogbookMapExpeditionAtLeast1RemnantWithAtLeast9SlotsAldursSaga`
+- `ExpeditionLogbookMapExpeditionHasAtLeast1RemnantWithAPowerRune`
+- `ExpeditionLogbookMapExpeditionIncreasedVerisium`
+- `ExpeditionLogbookMapExpeditionRemnantGenerationIsLuckyAldursSaga`
+- `ExpeditionLogbookMapExpeditionRunicMonstersDuplicated`
+- `ExpeditionLogbookMapExpeditionRunicMonsterMarkers`
+- `ExpeditionLogbookMapExpeditionNumberOfRemnants`
+- `ExpeditionLogbookMapExpeditionRemnantsHaveAtLeast5Slots`
+- `ExpeditionLogbookMapExpeditionRemnantsHaveAtLeast6Slots`
+- `ExpeditionLogbookMapExpeditionRemnantsHaveAtLeast7Slots`
+- `ExpeditionLogbookMapExpeditionAtLeast1RemnantWithAtLeast7Slots`
+- `ExpeditionLogbookMapExpeditionAtLeast1RemnantWithAtLeast8Slots`
+- `ExpeditionLogbookMapExpeditionAtLeast1RemnantWithAtLeast9Slots`
+- `ExpeditionLogbookMapExpeditionRemnantGenerationIsLucky`
+- `MapExpeditionEliteMonsterQuantity`
+- `MapExpeditionChestCount____`
+- `MapExpeditionEpicChestCount`
+- `MapExpeditionUncommonChestCount_`
+- `MapExpeditionCommonChestCount`
+- `MapExpeditionArtifactQuantity`
+- `MapExpeditionVendorRerollCurrencyQuantity_`

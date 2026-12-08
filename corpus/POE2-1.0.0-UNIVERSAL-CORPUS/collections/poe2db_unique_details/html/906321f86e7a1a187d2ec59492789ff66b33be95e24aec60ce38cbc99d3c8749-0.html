@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="kr" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <title>영웅적인 비극 무궁한 주얼 - PoE2DB, Path of Exile Wiki kr</title>
+    <meta name="description" content="path of exile is simply a tool to test your path of building creation">
+    <link rel="alternate" hreflang="en" href="https://poe2db.tw/us/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2db.tw/tw/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://poe2db.tw/cn/" />
+        <link href="/favicon2.png" rel="shortcut icon" >
+    
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css" integrity="sha512-aOG0c6nPNzGk+5zjwyJaoRUgCdOrfSDhmMID2u4+OIslr0GjpLKo7Xm0Ao3xmpM4T8AmIouRkqwj1nrdVsLKEQ==" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/datatables/1.10.21/css/jquery.dataTables.min.css" integrity="sha512-1k7mWiTNoyx2XtmI96o+hdjP8nn0f3Z2N4oF/9ZZRgijyV4omsKOXEnqL1gKQNPy2MTSP9rIEWGcH/CInulptA==" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/css/select2.min.css" integrity="sha512-nMNlpuaDPrqlEls3IX/Q56H36qvBASwb3ipuo3MxeWbsQB1881ox0cRv7UPTgBlriqoynt35KjEwgGUeUXIPnw==" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/select2-bootstrap-5-theme/1.3.0/select2-bootstrap-5-theme.min.css" integrity="sha512-z/90a5SWiu4MWVelb5+ny7sAayYUfMmdXKEAbpj27PfdkamNdyI3hcjxPxkOPbrXoKIm7r9V2mElt5f1OtVhqA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tippy.js/6.3.7/tippy.min.css" integrity="sha512-HbPh+j4V7pXprvQMt2dtmK/zCEsUeZWYXRln4sOwmoyHPQAPqy/k9lIquKUyKNpNbDGAY06UdiDHcEkBc72yCQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/11.2.1/sweetalert2.min.css" integrity="sha512-OkYLbkJ4DB7ewvcpNLF9DSFmhdmxFXQ1Cs+XyjMsMMC94LynFJaA9cPXOokugkmZo6O6lwZg+V5dwQMH4S5/3g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/modal-video@2.4.6/css/modal-video.min.css" integrity="sha256-nd8IBqNn9uqwZKfZcLIXQcNxk5TjqrxiLx7PzN5PFW0=" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.10.0/css/lightbox.min.css" integrity="sha256-auPoJwk/+RK6KSkib92Dkq1Y5hEkZvKtvSwucs15Skg=" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/video.js/8.19.1/video-js.min.css" integrity="sha512-J3tx4ssoARFr4U9VmZmQe2q672q0jUeYizJW3vglkOBTlQ/N6kF3eVqZZzaey/TdIXH69s3HYe2nQwyxK/Emzw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+        <link rel="stylesheet" href="https://cdn.poe2db.tw/css/stdtheme.b9911322bcc6417a.css" />
+    
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.3/jquery.min.js" integrity="sha512-STof4xm1wgkfm7heWqFJVn58Hm3EtS31XFaagaa8VMReCXAkQnJZ+jEy8PCC/iT18dFy95WcExNHFTqLyp72eQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js" integrity="sha512-uto9mlQzrs59VwILcLiRYeLKPPbS/bT71da/OEBYEwcdNUk8jYIy+D176RYoop1Da+f9mvkYrmj5MCLZWEtQuA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js" integrity="sha512-HvOjJrdwNpDbkGJIG2ZNqDlVqMo77qbs4Me4cah0HoDrfhrbA+8SBlZn1KrvAQw7cILLPFJvdwIgphzQmMm+Pw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.tablesorter/2.31.3/js/jquery.tablesorter.min.js" integrity="sha512-qzgd5cYSZcosqpzpn7zF2ZId8f/8CHmFKZ8j7mU4OUXTNRd5g+ZHBPsgKEwoqxCtdQvExE5LprwwPAgoicguNg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.countdown/2.2.0/jquery.countdown.min.js" integrity="sha256-Ikk5myJowmDQaYVCUD0Wr+vIDkN8hGI58SGWdE671A8=" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/datatables/1.10.21/js/jquery.dataTables.min.js" integrity="sha512-BkpSL20WETFylMrcirBahHfSnY++H2O1W+UnEEO4yNIl+jI2+zowyoGJpbtk6bx97fBXf++WJHSSK2MV4ghPcg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/js/select2.full.min.js" integrity="sha512-RtZU3AyMVArmHLiW0suEZ9McadTdegwbgtiQl5Qqo9kunkVg1ofwueXD8/8wv3Af8jkME3DDe3yLfR8HSJfT2g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.6.0/umd/popper.min.js" integrity="sha512-BmM0/BQlqh02wuK5Gz9yrbe7VyIVwOzD1o40yi1IsTjriX/NGF37NyXHfmFzIlMmoSIBXgqDiG1VNU6kB5dBbA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/tippy.js/6.3.7/tippy-bundle.umd.min.js" integrity="sha512-gbruucq/Opx9jlHfqqZeAg2LNK3Y4BbpXHKDhRC88/tARL/izPOE4Zt2w6X9Sn1UeWaGbL38zW7nkL2jdn5JIw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/3.0.1/marked.min.js" integrity="sha512-VUuO/d6MS7hXmiFGEj7HtUa2FCI6Ll+xPvX9yX3bxn7ZqDWwleqXa8dtW13brbZ1ld2jiTrv8hWbpfp4B5mi4Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/11.2.1/sweetalert2.all.js" integrity="sha512-A7LzqKE/pm9ofgS0Lxu7qroQS5SkKJQaYJkJ/66nQiWZfEdeGlBq5zEXQ63VRmXZK8zPpCgFf2WQJIAljI0Vdw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdn.jsdelivr.net/npm/modal-video@2.4.6/js/modal-video.min.js" integrity="sha256-VqINwNxkS4VEDMq5O52YTckX+Mx84X6bafO8NxF21Xw=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.10.0/js/lightbox.min.js" integrity="sha256-DiHJ7hbvMejsMyP76bpVWacb5HSHQ2sQlrJV8n7KEvA=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/6.0.0/echarts.min.js" integrity="sha512-4/g9GAdOdTpUP2mKClpKsEzaK7FQNgMjq+No0rX8XZlfrCGtbi4r+T/p5fnacsEC3zIAmHKLJUL7sh3/yVA4OQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/6.0.0/theme/dark.min.js" integrity="sha512-3Zm64ayK7DflnnyO2pKkLJX3v9Sb90mvahbwPUuMzEf42HI6k8tquIx5VsNBjEWAcYJWzvimbqnTkLl2QdCUmw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/video.js/8.19.1/video.min.js" integrity="sha512-48NkCweTzA9u2sP4GgKcEDm6IScPIMga142ipKFNcHfz7feUJXDJxO1jwc2l+5MvWfwMj4BDfQv8WIMhrPxZLQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mustache.js/3.2.1/mustache.min.js" integrity="sha512-Qjrukx28QnvFWISw9y4wCB0kTB/ISnWXPz5/RME5o8OlZqllWygc1AB64dOBlngeTeStmYmNTNcM6kfEjUdnnQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.11/clipboard.min.js" integrity="sha512-7O5pXpc0oCRrxk8RUfDYFgn0nO1t+jLuIOQdOMRp4APB7uZ4vSjspzp5y6YDtDs4VzUSTbWzBFZ/LKJhnyFOKw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/masonry/4.2.2/masonry.pkgd.min.js" integrity="sha512-JRlcvSZAXT8+5SQQAvklXGJuxXTouyq8oIMaYERZQasB8SBDHZaUbeASsJWpk0UUrf89DP3/aefPPrlMR1h1yQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/pako/2.1.0/pako.min.js" integrity="sha512-g2TeAWw5GPnX7z0Kn8nFbYfeHcvAu/tx6d6mrLe/90mkCxO+RcptyYpksUz35EO337F83bZwcmUyHiHamspkfg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+        <script src="https://cdn.poe2db.tw/js/ModsView.f39fca410dd746d3.js"></script>
+        <script src="https://cdn.poe2db.tw/js/poedb_header.75a2113f9593718c.js"></script>
+    
+    <script data-cfasync="false">window.nitroAds=window.nitroAds||{createAd:function(){return new Promise(e=>{window.nitroAds.queue.push(["createAd",arguments,e])})},addUserToken:function(){window.nitroAds.queue.push(["addUserToken",arguments])},queue:[]};</script>
+    <script data-cfasync="false" async src="https://s.nitropay.com/ads-2013.js"></script>
+
+    <meta property="og:site_name" content="poe2db.tw">
+<meta property="og:title" content="영웅적인 비극 무궁한 주얼" />
+<meta property="og:description" content="보라나의 핏줄이 행한 노래로 남을 공적 (100—8000)개 추모반경 내 패시브 스킬이 칼구르의 지배를 받음
+역사적인 순간
+local unique jewel break timeless jewel calculators [0]" />
+<meta property="og:image" content="https://cdn.poe2db.tw/image/Art/2DItems/Jewels/ExpeditionJewel.webp" />
+
+  </head>
+
+  <body>
+
+    <div id="consent-box" style="display:none">
+      <button onclick="window.__cmp('showModal');">
+        Update cookie preferences
+      </button>
+    </div>
+    
+    <script>
+      if (window["nitroAds"] && window["nitroAds"].loaded) {
+        document.getElementById("consent-box").style.display = window["__tcfapi"]
+          ? ""
+          : "none";
+      } else {
+        document.addEventListener(
+          "nitroAds.loaded",
+          () =>
+            (document.getElementById("consent-box").style.display = window["__tcfapi"]
+              ? ""
+              : "none")
+        );
+      }
+    </script>
+
+
+    <div class="background-image item-popup--poe2"></div>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6598Z863E2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-6598Z863E2');
+</script>
+
+
+    <header>
+        <!-- Fixed navbar -->
+        <nav class="navbar navbar-expand-lg navbar-dark">
+          <div class="container">
+            <a class="navbar-brand fw-bold" href="/kr/">PoE2<span class='brand-suffix'>DB</span><sub></sub></a>
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target=".navbar-collapse"  aria-controls="navbarsExample07" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse">
+              <ul class="navbar-nav me-auto">
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span data-i18n="ClientStrings|UIOptionsSectionTitleItems|Name">아이템</span> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu" aria-labelledby="themes">
+                    <li><a class="dropdown-item" href="/kr/Items" data-i18n="ClientStrings|UIOptionsSectionTitleItems|Name">아이템</a></li>
+                    <li><a class="dropdown-item" href="/kr/Unique_item" data-i18n="ClientStrings|ItemDisplayStringUnique|Name"></a></li>
+                    <li><a class="dropdown-item" href="/kr/Reforging_Bench" data-i18n="ClientStrings|RecipeBenchTitle|Name"></a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="/kr/Gem" data-i18n="ClientStrings|ItemDisplayStringGem|Name">젬</a></li>
+                    <li><a class="dropdown-item" href="/kr/Skill_Gems" data-i18n="ItemClasses|Active Skill Gem|Name">스킬 젬</a></li>
+                    <li><a class="dropdown-item" href="/kr/Support_Gems" data-i18n="ItemClasses|Support Skill Gem|Name">보조 젬</a></li>
+                    <li><a class="dropdown-item" href="/kr/Spirit_Gems" data-i18n-tw="精神寶石">Spirit Gems</a></li>
+                    <li><a class="dropdown-item" href="/kr/Lineage_Supports" data-i18n="KeywordPopups|LineageSupports|Name">Lineage Supports</a></li>
+                  </ul>
+                </li>
+    
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span data-i18n="ClientStrings|ExpeditionModsTitle|Name">속성 부여</span> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu" aria-labelledby="themes">
+                    <li><a class="dropdown-item" href="/kr/Modifiers" data-i18n="ClientStrings|ExpeditionModsTitle|Name">속성 부여</a></li>
+                    <li><a class="dropdown-item" href="/kr/Keywords" data-i18n-tw="提示字">Keywords</a></li>
+                    <li><a class="dropdown-item" href="/kr/Desecrated_Modifiers" data-i18n="KeywordPopups|Abyssalify|Name">훼손된 속성</a></li>
+                    <li><a class="dropdown-item" href="/kr/Crafting" data-i18n="ClientStrings|CraftingWindowTitle|Name">제작</a></li>
+                    <li><a class="dropdown-item" href="/kr/Liquid_Emotions" data-i18n="KeywordPopups|DistilledEmotion|Name"></a></li>
+                  </ul>
+                </li>
+    
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span data-i18n="ClientStrings|ItemDisplayStringQuest|Name">퀘스트</span> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu">
+                    <li><a class="dropdown-item" href="/kr/Quest" data-i18n="ClientStrings|ItemDisplayStringQuest|Name">퀘스트</a></li>
+                    <li><a class="dropdown-item" href="/kr/Ascendancy_class" data-i18n="ClientStrings|TutorialPanelAscendancies|Name">전직 클래스</a></li>
+                    <li><a class="dropdown-item" href="/kr/passive-skill-tree/" data-i18n="ClientStrings|ActionOpenPassivePanel|Name">패시브 스킬 트리</a></li>
+                    <li><a class="dropdown-item" href="/kr/Act" data-i18n-tw="章節">Act</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="/kr/Waystones" data-i18n="ItemClasses|Map|Name">경로석</a></li>
+                    <li><a class="dropdown-item" href="/kr/EndGame" data-i18n="Acts|Endgame|Name"></a></li>
+                    <li><a class="dropdown-item" href="/kr/atlas-skill-tree/" data-i18n="ClientStrings|ActionOpenAtlasPassivesScreen|Name"></a></li>
+                  </ul>
+                </li>
+    
+                <li class="nav-item"><a class="nav-link" href="Economy" data-i18n-tw="經濟" data-i18n-cn="经济">Economy</a></li>
+    
+                <li class="nav-item"><a class="ms-4 nav-link  bg-warning rounded-circle" style="color: white" href="/kr/patreon">Patreon</a></li>
+              </ul>
+    
+    
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link fw-bold" aria-current="page" href="https://poedb.tw/kr/Heroic_Tragedy">PoE<span class="brand-suffix">DB</span></a>
+                </li>
+    
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> <i class="fas fa-language fa-lg"></i> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu">
+                    <li><a class="dropdown-item" href="/tw/Heroic_Tragedy">TW 繁體中文</a></li>
+                    <li><a class="dropdown-item" href="/cn/Heroic_Tragedy">CN 简体中文</a></li>
+                    <li><a class="dropdown-item" href="/us/Heroic_Tragedy">US English</a></li>
+                    <li><a class="dropdown-item" href="/kr/Heroic_Tragedy">KR 한국어</a></li>
+                    <li><a class="dropdown-item" href="/ru/Heroic_Tragedy">RU Русский</a></li>
+                    <li><a class="dropdown-item" href="/jp/Heroic_Tragedy">JP Japanese</a></li>
+                    <li><a class="dropdown-item" href="/fr/Heroic_Tragedy">FR Français</a></li>
+                    <li><a class="dropdown-item" href="/de/Heroic_Tragedy">DE Deutsch</a></li>
+                    <li><a class="dropdown-item" href="/th/Heroic_Tragedy">TH ภาษาไทย</a></li>
+                    <li><a class="dropdown-item" href="/pt/Heroic_Tragedy">PO Português</a></li>
+                    <li><a class="dropdown-item" href="/sp/Heroic_Tragedy">ES Spanish</a></li>
+                  </ul>
+                </li>
+              </ul>
+    
+            <form class="form-inline my-2 my-lg-0" role="search" action="search">
+              <input type="hidden" name="token" value="337c089f33b5b72434561d358680604e3a367cde5862745590365e47e672937d415e2a">
+              <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search" name="q" id="navautosearch">
+            </form>
+    
+            </div><!--/.nav-collapse -->
+          </div><!--/.container-fluid -->
+        </nav>
+    </header>
+
+<script>sidebar160("leftside_banner", "left");</script>
+<script>sidebar160("rightside_banner", "right");</script>
+
+
+
+    <div class="page poe2">
+    <div class="page-content theme-showcase container" role="main">
+
+
+<div class="card mb-2" id="head_toolbar">
+  <div class="card-body p-1">
+    <div class="league_bar text-center">
+      <a href="Runes_of_Aldur_league" data-bs-toggle="tooltip" title="Runes of Aldur v0.5" ><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Expedition2RemnantActive.webp" alt="Expedition2RemnantActive" class="league_minimap" /></span></a><a href="Atziris_Temple" data-bs-toggle="tooltip" title="앗지리 v0.4" ><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/IncursionAtziriActive.webp" alt="IncursionAtziriActive" class="league_minimap" /></span></a><a href="Waystones" data-bs-toggle="tooltip" title="경로석" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c3d402b1eb6b0e25a05d03747bc154609ebc8c12a729deb245dad3cb127cb7b3"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2ditems/maps/endgamemaps/endgamemap1.webp" class="league_minimap"/></a><a href="Shrine" data-bs-toggle="tooltip" title="성소" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/404eefa3d14c0ee93bb17d0145ac496da504cc88fbaba669c3be2d0700379f84"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/ShrineActive.webp" alt="ShrineActive" class="league_minimap" /></span></a><a href="Strongbox" data-bs-toggle="tooltip" title="금고" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/9037539b2259a47ae93bec940c5fb9daf12228f50dde9e391ba3f98712fa068c"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Strongbox.webp" alt="Strongbox" class="league_minimap" /></span></a><a href="Essence" data-bs-toggle="tooltip" title="에센스" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/52fb2e24341a11dd096464b875bb903c72fb294528e9e3e5ae7b0c30c5f493c5"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp" alt="Essence" class="league_minimap" /></span></a><a href="Archnemesis" data-bs-toggle="tooltip" title="강적" ><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/RareMonsterAlive.webp" alt="RareMonsterAlive" class="league_minimap" /></span></a><a href="Azmeri_Spirit" data-bs-toggle="tooltip" title="아즈메리 혼백 v0.2" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/7dda450f3f9a919a04ed37767e5dcf1dd57757741ebc86f59d565ee098e0b30a"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/SpiritActivated.webp" alt="SpiritActivated" class="league_minimap" /></span></a><a href="Rogue_Exile" data-bs-toggle="tooltip" title="탈주 유배자" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/01651ae49daa99eb9a56e07017497cee76958e1159f5e138d40b8cd0dc57aab5"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/RogueExile.webp" alt="RogueExile" class="league_minimap" /></span></a><a href="Abyss" data-bs-toggle="tooltip" title="심연 v0.3" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/17a7a115bdbb83d37679761048b6e0dd51397e210afd87fe8c29205a219e7f69"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/textures/interface/2d/2dart/uiimages/ingame/worldmap/mapbuttonabysshub.webp" class="league_minimap"/></a><a href="Breach" data-bs-toggle="tooltip" title="균열" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/77b477e94889e02bdd2964f9412290d09cdadd424a4e99183f552ca13f2b2298"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentbreach.webp" class="league_minimap"/></a><a href="Ritual" data-bs-toggle="tooltip" title="의식" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/12c60c0c91fcaee44b185bf57a5ce2b9fe98bedfa600c5ca75566f5606d014d3"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentritual.webp" class="league_minimap"/></a><a href="Delirium" data-bs-toggle="tooltip" title="환영" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4ccbc34b5173089a3d246250e4d7d6cccbf20912404c0b8954065cad10528ae5"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentdelirium.webp" class="league_minimap"/></a><a href="Expedition" data-bs-toggle="tooltip" title="탐험" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/28dd20c201447a027221962af8f8394ab079753438b06e0aa544ce3a35374a12"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentexpedition.webp" class="league_minimap"/></a><a href="The_Burning_Monolith" data-bs-toggle="tooltip" title="불타는 거석" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/74846547ac28970ad2b8e9cc8e6d7fb68cdb9a309976306703b4f5a81134260e"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/maplegend/monolith.webp" class="league_minimap"/></a><a href="Trial_of_the_Sekhemas" data-bs-toggle="tooltip" title="세케마의 시련" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/170c67b6c7149dce21fc87bcf561191729e2fc47cd5ec081468b0f61e39940e3"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/WorldMap/MapButtonSanctum.webp" class="league_minimap"/></a><a href="The_Trial_of_Chaos" data-bs-toggle="tooltip" title="혼돈의 시련" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/170c67b6c7149dce21fc87bcf561191729e2fc47cd5ec081468b0f61e39940e3"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/WorldMap/MapButtonUltimatum.webp" class="league_minimap"/></a>
+    </div>
+  </div>
+</div>
+
+
+
+<div id="topbanner970"></div><script>topbanner970("topbanner970");</script>
+
+<ul class="nav nav-tabs d-flex flex-wrap" role="tablist"><li class="nav-item"><a class="nav-link active" data-bs-toggle="tab" role="tab" aria-selected="true" href="#영웅적인비극고유">영웅적인 비극 고유</a></li><li class="nav-item"><a class="nav-link" data-bs-toggle="tab" role="tab" aria-selected="false" href="#AlternatePassive">Alternate Passive /2 </a></li><li class="nav-item"><a class="nav-link" data-bs-toggle="tab" role="tab" aria-selected="false" href="#무궁한주얼Passive">무궁한 주얼 Passive /40 </a></li></ul><div class="tab-content"><div id="영웅적인비극고유" class="tab-pane fade show active"><span data-tabname="영웅적인 비극 <small>고유</small>"></span><h3 style='display: none'>영웅적인 비극</h3><div class="my-2"><div class="d-flex flex-wrap">
+
+<div class="newItemPopup UniquePopup item-popup--poe2 "
+>
+    <div class="itemHeader doubleLine">
+
+        <div class="itemName">
+            <span class="lc">영웅적인 비극</span>
+        </div>
+        <div class="itemName typeLine">
+            <span class="lc">무궁한 주얼</span>
+        </div>
+    </div>
+    <div class="content">
+        <div class="Stats">
+            <div class="property">칼구르 주얼</div><div class="property">중복 사용 제한: <span class='colourDefault'>1 역사적인 순간</span></div><div class="property">반경: <span class='colourDefault'>매우 넓은 반경 (1500)</span></div><div class="separator"></div><div class="requirements">요구 사항:  <span class="colourDefault">레벨 20</span></div><div class="separator"></div><div class="explicitMod">보라나의 핏줄이 행한 노래로 남을 공적 <span class='mod-value'>(100<span class="ndash">—</span>8000)</span>개 추모<br/>반경 내 패시브 스킬이 칼구르의 지배를 받음</div><div class="explicitMod"><a data-keyword="Historic" href="Historic_Jewels" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/80f21c806fdbbb9b492ae4f822f9bd464a050990d669647335da7e588a4bbeb2">역사적인 순간</a></div><div class="explicitMod"><span class="secondary">local unique jewel break timeless jewel calculators [0]</span></div>
+        </div>
+
+        <div class="separator"></div>
+        <div class="FlavourText">
+            그들은 스스로를 용감하고 이타적이라 여겼으나<br/>그들의 용기는 파멸을 불러왔다.
+        </div>
+
+        <div class="separator"></div>
+        <div class="default fst-italic">
+            패시브 스킬 트리에서 포인트를 할당한 주얼 슬롯에 장착하십시오. 우클릭하면 슬롯에서 제거됩니다.
+        </div>
+
+        <div>
+            Heroic Tragedy
+        </div>
+    </div>
+</div>
+
+
+        <div class="itemboximage">
+
+                <img loading="lazy" class="" src="https://cdn.poe2db.tw/image/Art/2DItems/Jewels/ExpeditionJewel.webp"/>
+
+        </div>
+
+
+
+</div>
+</div><div   class="card mb-2 ">
+   <h5 class="card-header">영웅적인 비극 Attr /5 </h5>   <div class='table-responsive'><table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>
+<tr><td>Limit</td><td>「<a  data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_MonsterVarieties_hover/488b43077ea4738a62d993406566a6b067c99db18233073c47c43e3528a3c1aa" href="/kr/Olroth%2C_Origin_of_the_Fall">몰락의 기원 올로스</a>」Dropped by</td></tr>
+<tr><td>시장</td><td><a target="_blank" href="https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur?q=%7B%22query%22%3A%7B%22name%22%3A%22Heroic+Tragedy%22%7D%7D">시장</a></td></tr>
+<tr><td>Icon</td><td>Art/2DItems/Jewels/ExpeditionJewel</td></tr>
+<tr><td>Release Version</td><td><a href='Version_0.1.0_league'>Version 0.1.0</a></td></tr>
+<tr><td>BaseType</td><td><a class="whiteitem Jewel" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/df3b43895210e6192e645262ab66988e59ebecfc22ea112279bdd559317d70e6" href="Timeless_Jewel">무궁한 주얼</a></td></tr></tbody></table></div>  </div><div class="clearfix row"><div class='col-lg-6'><div   class="card mb-2 ">
+   <h5 class="card-header"><span class='item_magic'>보라나의 핏줄이 행한 노래로 남을 공적 <span class='mod-value'>(100<span class="ndash">—</span>8000)</span>개 추모<br/>반경 내 패시브 스킬이 칼구르의 지배를 받음<br><a data-keyword="Historic" href="Historic_Jewels" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/80f21c806fdbbb9b492ae4f822f9bd464a050990d669647335da7e588a4bbeb2">역사적인 순간</a><br><span class="secondary">local jewel effect base radius [1500]</span><br><span class="secondary">local unique jewel break timeless jewel calculators [0]</span></span></h5>   <table class='table table-hover table-striped mb-0'>
+<tr><th>Family<td>PassiveJewelGrantsRadius
+<tr><th>Domains<td>Jewel (11)
+<tr><th>GenerationType<td>고유 (3)
+<tr><th>Req. level<td>1
+<tr><th>Stats<td><li>local is alternate tree jewel <span class="badge bg-primary">1 <span class="ndash">—</span> 1</span> <span class="badge bg-secondary">지역</span> <span class="badge bg-warning"><span class="italic"><span style="color:rgb(170,170,170)"> — 변경이 불가능한 값</span></span></span></li><li>local jewel effect base radius <span class="badge bg-primary">1500 <span class="ndash">—</span> 1500</span> <span class="badge bg-secondary">지역</span> <span class="badge bg-warning"><span class="italic"><span style="color:rgb(170,170,170)"> — 변경이 불가능한 값</span></span></span></li><li>local unique jewel alternate tree seed <span class="badge bg-primary">100 <span class="ndash">—</span> 8000</span> <span class="badge bg-secondary">지역</span> <span class="badge bg-warning"><span class="italic"><span style="color:rgb(170,170,170)"> — 변경이 불가능한 값</span></span></span></li><li>local unique jewel alternate tree version <span class="badge bg-primary">6 <span class="ndash">—</span> 6</span> <span class="badge bg-secondary">지역</span> <span class="badge bg-warning"><span class="italic"><span style="color:rgb(170,170,170)"> — 변경이 불가능한 값</span></span></span></li><li>local unique jewel alternate tree keystone <span class="badge bg-primary">1 <span class="ndash">—</span> 3</span> <span class="badge bg-secondary">지역</span> <span class="badge bg-warning"><span class="italic"><span style="color:rgb(170,170,170)"> — 변경이 불가능한 값</span></span></span></li><li>local unique jewel alternate tree internal revision <span class="badge bg-primary">1 <span class="ndash">—</span> 1</span> <span class="badge bg-secondary">지역</span> <span class="badge bg-warning"><span class="italic"><span style="color:rgb(170,170,170)"> — 변경이 불가능한 값</span></span></span></li><li>local unique jewel break timeless jewel calculators <span class="badge bg-primary">0 <span class="ndash">—</span> 0</span> <span class="badge bg-secondary">지역</span> <span class="badge bg-warning"><span class="italic"><span style="color:rgb(170,170,170)"> — 변경이 불가능한 값</span></span></span></li>
+<tr><th>Craft Tags<td><span class='badge bg-primary'><i>red_herring</i></span> </table>  </div></div></div><div   class="card mb-2 ">
+     <div class="card-body"><div style="white-space-collapse: preserve; text-wrap: nowrap; font-family: monospace; overflow-x: auto;">{
+    "realm": "poe2",
+    "w": 1,
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0V4cGVkaXRpb25KZXdlbCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/8356e82d27/ExpeditionJewel.png",
+    "league": "Runes of Aldur",
+    "name": "Heroic Tragedy",
+    "typeLine": "Timeless Jewel",
+    "baseType": "Timeless Jewel",
+    "rarity": "Unique",
+    "ilvl": 82,
+    "properties": [
+        {
+            "name": "Kalguuran [Jewel]",
+            "values": [],
+            "displayMode": 0,
+            "type": 109
+        },
+        {
+            "name": "Limited to",
+            "values": [
+                [
+                    "1 Historic",
+                    0
+                ]
+            ],
+            "displayMode": 0
+        },
+        {
+            "name": "Radius",
+            "values": [
+                [
+                    "Very Large",
+                    0
+                ]
+            ],
+            "displayMode": 0,
+            "type": 24
+        }
+    ],
+    "explicitMods": [
+        "Remembrancing 1308 songworthy deeds by the line of Medved\nPassives in radius are Conquered by the Kalguur",
+        "[Historic]"
+    ],
+    "descrText": "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+    "flavourText": [
+        "They believed themselves courageous and selfless,\r",
+        "but that bravery became the doom at their door."
+    ],
+    "frameType": 3,
+    "frameTypeId": "Unique"
+}</div></div>   </div></div><div id="AlternatePassive" class="tab-pane fade"><div   class="card mb-2 ">
+   <h5 class="card-header">Alternate Passive /2 </h5>   <div class="table-responsive"><table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>Faction</th><th>핵심노드</th></tr></thead><tbody id="IRFCR2FRvC"><tr><td><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/6093f67249b802288f0b6e0ef66e2ca0298d8a9e826b3af8b3c6798661a978fe" href="Heroic_Tragedy"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Jewels/ExpeditionJewel.webp" alt="ExpeditionJewel" class="w1" /></a><div>Kalguuran</div></td><td><div class=""><span>Vorana: <a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/e34fbf70fdca47fb645bace271dd6a404242b25d82a5444ca962445a4c68e7af" href="/kr/Black_Scythe_Training">검은 낫의 교육</a></span> <a type="button" class="btn btn-primary" href="https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur?q=%7B%22query%22%3A%7B%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3418580811%7C21%22%7D%5D%7D%5D%7D%7D" target="_blank">市集/Trade</a></div><div class=""><span>Medved: <a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/7ac10b983c6e0f730938ad187472818d384d11c7e9bd8cc9b4c66da32c59faff" href="/kr/Circular_Teachings">원의 가르침</a></span> <a type="button" class="btn btn-primary" href="https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur?q=%7B%22query%22%3A%7B%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3418580811%7C22%22%7D%5D%7D%5D%7D%7D" target="_blank">市集/Trade</a></div><div class=""><span>Olroth: <a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/1b05ff9d0b2c5d3cffc2530d406f9f34c1a8a42b7ae42a40702f7602f4d71931" href="/kr/Knightly_Tenets">기사의 신조</a></span> <a type="button" class="btn btn-primary" href="https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur?q=%7B%22query%22%3A%7B%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3418580811%7C23%22%7D%5D%7D%5D%7D%7D" target="_blank">市集/Trade</a></div></td></tr><tr><td><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/a339923e66ee987f0ed2f990ee55984a661d89ee855d040c2279ee2e0e4447d9" href="Undying_Hate"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Jewels/Uniques/UndyingHatred.webp" alt="UndyingHatred" class="w1" /></a><div>심연</div></td><td><div class=""><span>Amanamu: <a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/0a115da6d42b82d5a9ef44905463520a016e6e0a436578a13e796d309d019b50" href="/kr/Sacrifice_of_Flesh">육체의 희생</a></span> <a type="button" class="btn btn-primary" href="https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur?q=%7B%22query%22%3A%7B%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3418580811%7C24%22%7D%5D%7D%5D%7D%7D" target="_blank">市集/Trade</a></div><div class=""><span>Kulemak: <a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/974e98278fe242865cc6cc8eef180c650226d343fc775dfcb6ec3904cb0f28ed" href="/kr/Sacrifice_of_Loyalty">충성의 희생</a></span> <a type="button" class="btn btn-primary" href="https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur?q=%7B%22query%22%3A%7B%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3418580811%7C25%22%7D%5D%7D%5D%7D%7D" target="_blank">市集/Trade</a></div><div class=""><span>Kurgal: <a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/0115634faccf7357d80a08831d958fa6912c3b7de130a6719b3b8d4b7b2a441c" href="/kr/Sacrifice_of_Mind">정신의 희생</a></span> <a type="button" class="btn btn-primary" href="https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur?q=%7B%22query%22%3A%7B%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3418580811%7C26%22%7D%5D%7D%5D%7D%7D" target="_blank">市集/Trade</a></div><div class=""><span>Tecrod: <a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/e301c6d5600a62bfb648dc9c44eae442e4e3dc364765cf393c47d1f8bcb5937d" href="/kr/Sacrifice_of_Blood">피의 희생</a></span> <a type="button" class="btn btn-primary" href="https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur?q=%7B%22query%22%3A%7B%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3418580811%7C27%22%7D%5D%7D%5D%7D%7D" target="_blank">市集/Trade</a></div><div class=""><span>Ulaman: <a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/aac5b734a83452b320a30f575fdc140c20b409135c90216fbc9c8702490145fa" href="/kr/Sacrifice_of_Sight">시야의 희생</a></span> <a type="button" class="btn btn-primary" href="https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur?q=%7B%22query%22%3A%7B%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3418580811%7C28%22%7D%5D%7D%5D%7D%7D" target="_blank">市集/Trade</a></div></td></tr></tbody></table></div>  </div></div><div id="무궁한주얼Passive" class="tab-pane fade"><div   class="card mb-2 ">
+   <h5 class="card-header">무궁한 주얼 Passive /40 </h5>   <script>
+$(document).ready(function () {
+    filterClick($('input[name=filtersRuMjEsOlR]'));
+});
+</script>
+
+<form>
+    <div class="input-group my-2">
+        <button name="card-reset" type="reset" class="btn btn-outline-secondary">Reset</button>
+        <input name="filtersRuMjEsOlR" class="form-control" placeholder="Search">
+    </div>
+</form><div class="row row-cols-1 row-cols-lg-2 g-2 bg-dark"><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__keystone ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranStrKeystone.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/e34fbf70fdca47fb645bace271dd6a404242b25d82a5444ca962445a4c68e7af" href="/kr/Black_Scythe_Training">검은 낫의 교육</a></div><div class="property"><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/6093f67249b802288f0b6e0ef66e2ca0298d8a9e826b3af8b3c6798661a978fe" href="Heroic_Tragedy">영웅적인 비극</a>: <span class='colourDefault'>Vorana</span></div><div class="separator"></div><div class="implicitMod"><a data-keyword="Strength" href="Strength" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d574fadc69f0a59c8560d422700546779e363144018cf499851a79ce0599e93e">힘</a>으로 인한 기본 보너스 받지 않음<br/>힘 2당 <a data-keyword="EnergyShield" href="Energy_Shield" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a6b4c686be616b0b5270ada7967515057066f6ceb2cf78532c88c7c564ff2d40">에너지 보호막</a> 1% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__keystone ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranDexKeystone.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/7ac10b983c6e0f730938ad187472818d384d11c7e9bd8cc9b4c66da32c59faff" href="/kr/Circular_Teachings">원의 가르침</a></div><div class="property"><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/6093f67249b802288f0b6e0ef66e2ca0298d8a9e826b3af8b3c6798661a978fe" href="Heroic_Tragedy">영웅적인 비극</a>: <span class='colourDefault'>Medved</span></div><div class="separator"></div><div class="implicitMod"><a data-keyword="Dexterity" href="Dexterity" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f5656fbf935f739ecb11a07744fa09d7bf0e954e2d6809c4a24476f0c00ea270">민첩</a>으로 인한 기본 보너스 받지 않음<br/>민첩 2당 <a data-keyword="Armour" href="Armour" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d819a650ab65114850089c55d36532e3cafb0903e79146fd086d6b92e66d21ad">방어도</a> 1% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__keystone ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranIntKeystone.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/1b05ff9d0b2c5d3cffc2530d406f9f34c1a8a42b7ae42a40702f7602f4d71931" href="/kr/Knightly_Tenets">기사의 신조</a></div><div class="property"><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/6093f67249b802288f0b6e0ef66e2ca0298d8a9e826b3af8b3c6798661a978fe" href="Heroic_Tragedy">영웅적인 비극</a>: <span class='colourDefault'>Olroth</span></div><div class="separator"></div><div class="implicitMod"><a data-keyword="Intelligence" href="Intelligence" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/8edc007123e3d8558df4d8b41bd853e3ca794ca60ae886f800626e057599a4a2">지능</a>으로 인한 기본 보너스 받지 않음<br/>지능 2당 <a data-keyword="Evasion" href="Evasion" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/85b48b6cf92de45d083fd0742b7175764936328e18e23728fc75b967f813e55f">회피</a> 1% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranStrNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/2a6eb60fbd77d4412a5c79430f3be47cc8cb165afbaa33cbce4bb3fe1dbbf717" href="/kr/Scorched_Earth">그을린 대지</a></div><div class="implicitMod"><a data-keyword="Fire" href="Fire_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/41a69671bf524a83ac09dddc3ff7df2fa17d0157f6c37d26ae2e22218525371f">화염</a> 피해 <span class='mod-value'>40</span>% 증가</div><div class="implicitMod"><a data-keyword="Intelligence" href="Intelligence" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/8edc007123e3d8558df4d8b41bd853e3ca794ca60ae886f800626e057599a4a2">지능</a> <span class='mod-value'>+15</span></div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranStrNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/2cbc0631bd0bfbbcab4a19755f07555b09a308c7b51e39d4cec48b1ae3f65754" href="/kr/War_Tactics">병법</a></div><div class="implicitMod">마나 재생 속도 <span class='mod-value'>20</span>% 증가</div><div class="implicitMod"><a data-keyword="Physical" href="Physical_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d25f7df2ee8b7becfbff177402e14a4121b97bba3bb7215099c04f58588080bf">물리</a> 피해 <span class='mod-value'>40</span>% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranStrNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/bf8dbed172acc41f02c16d5d269adcd3ab770b7dc5eec9584927f1e88988054c" href="/kr/Kalguuran_Forged">칼구르의 작품</a></div><div class="implicitMod"><a data-keyword="MaximumResistances" href="Maximum_Resistances" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/18237c9882ebde062c52ba47e48fc7b377329871a04607e84646fccb948100a0">화염 저항 최대치</a> <span class='mod-value'>+2</span>%</div><div class="implicitMod">플레이어에게 적용되는 <a data-keyword="Freeze" href="Freeze" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/206770bb722fdedb9dab7b59f5759a86ea0d829c982e5f8e745cdf7fa039a249">동결</a> 지속시간 <span class='mod-value'>10</span>% 감소</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranStrNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/e4869d0095324f7a88375cd24dbd6cb7ddd782900770f6c3b386af020867e698" href="/kr/Born_of_Middengard">미덴가르드 태생</a></div><div class="implicitMod"><a data-keyword="Armour" href="Armour" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d819a650ab65114850089c55d36532e3cafb0903e79146fd086d6b92e66d21ad">방어도</a> <span class='mod-value'>40</span>% 증가</div><div class="implicitMod"><a data-keyword="Resistances" href="Resistances" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62afbf295e5c688776e7f75994b4366d90867195644ccfb049bb6ca38aaaf8ae">냉기</a> 저항 <span class='mod-value'>+10</span>%</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranStrNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/44d673de5d7181519f307f1a2b50d5829c59b851a8b08a167c41fddd6c1f9fce" href="/kr/Force_of_Will">의지의 힘</a></div><div class="implicitMod">최대 마나 <span class='mod-value'>2</span>% 증가</div><div class="implicitMod"><a data-keyword="Stun" href="Stun" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/8b99193246e0c320e366e692b91e711c0aa449eb2c4b5e66a9260677cec5f8d7">기절</a> 축적 <span class='mod-value'>30</span>% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranStrNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/e7ffc8837731552a992cf78f36c41ad175d8c9c625e034cb7f1c51ed7fb77943" href="/kr/Runic_Flows">룬의 흐름</a></div><div class="implicitMod"><a data-keyword="Curse" href="Curses" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f576801e278f8edbba4bce4b20b4227017682cd96305f3c7f9c1e33c4f19436f">저주</a> 지속시간 <span class='mod-value'>10</span>% 증가</div><div class="implicitMod">1초마다 생명력의 <span class='mod-value'>1.5</span>% 재생</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranStrNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/c185941c63c8b60c857863efd645cf60ee0f17e6713021f09b9b6a4398c14e0f" href="/kr/Siege_Mentality">포위 심리</a></div><div class="implicitMod"><a data-keyword="FasterESRechargeStart" href="Faster_Start_of_Energy_Shield_Recharge" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/97e14b47c22b4604e3a1a89e5c1740c0a2cd2064953e42e68d560afc1dd38bf8">에너지 보호막 재충전 시작 속도</a> <span class='mod-value'>10</span>% 가속</div><div class="implicitMod"><a data-keyword="ArmourBreak" href="Armour_Break" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/2a78582e8b8409df42d84b035fbbc32a733cf3ac09d8be9363661467da894253">파괴</a>되는 <a data-keyword="Armour" href="Armour" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d819a650ab65114850089c55d36532e3cafb0903e79146fd086d6b92e66d21ad">방어구</a> <span class='mod-value'>40</span>% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranStrNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/6db0bd09e03b99cb343c8ec06ab1b8e769ed5406f6e28a81c712cf358ced2330" href="/kr/Rune_Knight">룬 기사</a></div><div class="implicitMod"><a data-keyword="CriticalDamageBonus" href="Critical_Damage_Bonus" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/cde17c32e06462fc6d6a50e75b85f403b09cf4c60d73d963ff51b66c0e62b155">주문 치명타 피해 보너스</a> <span class='mod-value'>15</span>% 증가</div><div class="implicitMod"><a data-keyword="Melee" href="Melee" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/343e0d92bfff2f9bd2116541252cbbc2845885aec73d377b067f8c1b5bc52be9">근접</a> 피해 <span class='mod-value'>40</span>% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranStrNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/0ab17f1a14410e2b0de93bf4317a9356a6c6e9a283a7dd9e2a8db7a1ccc0f9c6" href="/kr/Fiery_Leadership">타오르는 통솔력</a></div><div class="implicitMod"><a data-keyword="Flammability" href="Flammability" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/261bd0afd35c654c03bf9d80a89d0f9c4943be37c2254fb258b6990305034fca">인화성</a> <a data-keyword="BuffMagnitude" href="Buff_Debuff_Magnitude" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/54dc21576fa3a2a03bcff7204d487e9503dd6be354b16e4cecadb3e9a58ff3fe">강도</a> <span class='mod-value'>40</span>% 증가</div><div class="implicitMod"><a data-keyword="Minion" href="Minions" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e255013fbc4eb0daebfe0a85851b5613f45b4496b2348c2117a5552148c489da">소환수</a> 모든 원소 <a data-keyword="Resistances" href="Resistances" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62afbf295e5c688776e7f75994b4366d90867195644ccfb049bb6ca38aaaf8ae">저항</a> <span class='mod-value'>+15</span>%</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranStrNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/af8d0090ca195bd03b6eaffbfac558a8a5ce6131649a1f84e441d00ff2c7a42b" href="/kr/Druidic_Alliance">드루이드의 동맹</a></div><div class="implicitMod"><a data-keyword="Resistances" href="Resistances" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62afbf295e5c688776e7f75994b4366d90867195644ccfb049bb6ca38aaaf8ae">카오스</a> 저항 <span class='mod-value'>+7</span>%</div><div class="implicitMod"><a data-keyword="Totem" href="Totems" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/5b90c08c70a06e013162f2afa1ff08622c38d56579b7854ca8f18e777f8f1281">토템</a> 피해 <span class='mod-value'>40</span>% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranStrNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/fea5d4e85bbcb147a3aa76b1674a4e7c5b7aee031c4d442f5dc1e2b9132b4c25" href="/kr/Steel_and_Sorcery">강철과 마법</a></div><div class="implicitMod">플레이어에게 적용되는 <a data-keyword="ArcaneSurge" href="Arcane_Surge" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/12abf453ed980f5a241fbf08d94e526a0b4547f0399afbd5a557d3c8ede2b325">비전 쇄도</a> <a data-keyword="BuffEffect" href="Buff_Debuff_Effect" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/30b4dd0498970c0b244d49ffa048e9056c7cdbb76db50601ae486ca23a2057f7">효과</a> <span class='mod-value'>10</span>% 증가</div><div class="implicitMod">플레이어가 유발하는 <a data-keyword="Bleeding" href="Bleeding" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a4706470a5383744a618d1f5db27c0ee2cee39197b14e4621553b80410f3e3d9">출혈</a>의 <a data-keyword="BuffMagnitude" href="Buff_Debuff_Magnitude" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/54dc21576fa3a2a03bcff7204d487e9503dd6be354b16e4cecadb3e9a58ff3fe">강도</a> <span class='mod-value'>20</span>% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranStrNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/704d23692c6ef75598a3b9cfdb42e8c6f08b5f465a798052cb1417eceb26740b" href="/kr/Triskelions_Light">트리스켈리온의 빛</a></div><div class="implicitMod"><a data-keyword="Exposure" href="Exposure" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/2fde01b82cda581273aba66db58b005a3408fafcdffa130d977a8ee4771048cc">냉기 노출</a> 효과 <span class='mod-value'>10</span>% 증가</div><div class="implicitMod"><a data-keyword="Empowered" href="Empowered_Skills" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/87b04dd796f17dd1cf58d47b10f0fb9b6caa736f1847779cea09dc0955811d49">강화된 공격</a>이 주는 피해 <span class='mod-value'>50</span>% 증가</div><div class="implicitMod"><a data-keyword="Exposure" href="Exposure" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/2fde01b82cda581273aba66db58b005a3408fafcdffa130d977a8ee4771048cc">화염 노출</a> 효과 <span class='mod-value'>10</span>% 증가</div><div class="implicitMod"><a data-keyword="Exposure" href="Exposure" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/2fde01b82cda581273aba66db58b005a3408fafcdffa130d977a8ee4771048cc">번개 노출</a> 효과 <span class='mod-value'>10</span>% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranDexNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/47d60b636421d257033ae4409874bea4fdba8bf9c4fa44c1a19018518cf4f226" href="/kr/Stormtossed_Voyager">폭풍에 시달리는 여행자</a></div><div class="implicitMod"><a data-keyword="MaximumResistances" href="Maximum_Resistances" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/18237c9882ebde062c52ba47e48fc7b377329871a04607e84646fccb948100a0">번개 저항 최대치</a> <span class='mod-value'>+2</span>%</div><div class="implicitMod">플레이어에게 적용되는 <a data-keyword="Ignite" href="Ignite" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/6e9769c0f80a94b6b72dcd55698b6af598d1651ff6b393d10961e3759f6121f0">점화</a> 지속시간 <span class='mod-value'>10</span>% 감소</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranDexNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/196504e7425a8f873cced51d9a9186155b1e9f0ca065fb794900f4141f6b4814" href="/kr/Wrest_Control">통제력 강탈</a></div><div class="implicitMod"><a data-keyword="Lightning" href="Lightning_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/0c5f28a74613d003aeea1f3d83a55f493d163356f0763bdd6bdd63fc5a2c7e11">번개</a> 피해 <span class='mod-value'>40</span>% 증가</div><div class="implicitMod"><a data-keyword="Strength" href="Strength" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d574fadc69f0a59c8560d422700546779e363144018cf499851a79ce0599e93e">힘</a> <span class='mod-value'>+15</span></div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranDexNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/6e78132953be764b1f907d35b35979f8054876b935f73db497afd4776a771e1d" href="/kr/Firedancer">불춤꾼</a></div><div class="implicitMod"><a data-keyword="Evasion" href="Evasion" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/85b48b6cf92de45d083fd0742b7175764936328e18e23728fc75b967f813e55f">회피</a> <span class='mod-value'>40</span>% 증가</div><div class="implicitMod"><a data-keyword="Resistances" href="Resistances" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62afbf295e5c688776e7f75994b4366d90867195644ccfb049bb6ca38aaaf8ae">화염</a> 저항 <span class='mod-value'>+10</span>%</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranDexNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/2272b74e2657ee7a3054092ea7410de482b4ec95b05a128deb8363da702385f2" href="/kr/Mercenarys_Lot">용병의 운명</a></div><div class="implicitMod"><a data-keyword="Attack" href="Attacks" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f0417cc1244986b8ff045d649792b8afbc512893e892d0c0baad82ceb3d54f31">공격</a> 속도 <span class='mod-value'>10</span>% 증가</div><div class="implicitMod"><a data-keyword="StunThreshold" href="Player_Stun_Threshold" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/2addc49d0ec8196cb1ddf65384438b1a9aeda51cda4b2af0750ba3899baa0e95">기절 한계치</a> <span class='mod-value'>15</span>% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranDexNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/f61737b3614d47a925c97fa60055fd6ca2cc0328d11b637e4ab748e6e29e4cef" href="/kr/Voranas_Fury">보라나의 광분</a></div><div class="implicitMod"><a data-keyword="Projectile" href="Projectile" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/8280fcee0d5b68b7560a516444070a0c91614e2767bdc28a31b8502a2bede08e">투사체</a> 피해 <span class='mod-value'>40</span>% 증가</div><div class="implicitMod">근접 <a data-keyword="Hit" href="Hit_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/23236a085c25e9ecfb543145d6072df4a2195628dbe443ebadd8bcc47044c0d5">명중</a> 시 <a data-keyword="Rage" href="Rage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/64744d579429b2f06267dffde4c2c3798f131be27c63909b9d8881d5e970e0cd">격노</a> <span class='mod-value'>1</span> 획득</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranDexNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/837d105532206f085280ccc3be5994d397ea7f8fbce4114bad14c60b57b00a46" href="/kr/Sensible_Precautions">분별 있는 조심성</a></div><div class="implicitMod"><a data-keyword="Block" href="Block" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f51a7363cc61186a17fc0b041876e852096afa5a0f32df72dda15aadb08a016e">막기</a> 확률 <span class='mod-value'>6</span>% 증가</div><div class="implicitMod"><a data-keyword="Flask" href="Flasks" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/17de10e1f8ddfff1fe20b2a6f9c0179249217ac9a04fea42f97771cc4233747f">플라스크</a>로 회복하는 생명력 <span class='mod-value'>40</span>% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranDexNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/8a4083de6e46a482411df3299c0b12cb93920508f18b661f16b1e14afbf7ae1a" href="/kr/Aim_for_the_Jugular">경정맥 노리기</a></div><div class="implicitMod">일반 <a data-keyword="Accuracy" href="Accuracy" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/1a04897738e95362e605512c43c70946c0c7c7cd2de37e3fe65735ef10fcf0dd">정확도</a> <span class='mod-value'>30</span>% 증가</div><div class="implicitMod">플레이어가 유발하는 <a data-keyword="Bleeding" href="Bleeding" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a4706470a5383744a618d1f5db27c0ee2cee39197b14e4621553b80410f3e3d9">출혈</a>의 <a data-keyword="BuffMagnitude" href="Buff_Debuff_Magnitude" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/54dc21576fa3a2a03bcff7204d487e9503dd6be354b16e4cecadb3e9a58ff3fe">강도</a> <span class='mod-value'>10</span>% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranDexNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/65f1ed0a3a3b97888199d864420460f93322bcf67486ca55a6ca463ae01f6cae" href="/kr/Survival_Plan">생존 계획</a></div><div class="implicitMod">최대 생명력 <span class='mod-value'>2</span>% 증가</div><div class="implicitMod"><a data-keyword="Flask" href="Flasks" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/17de10e1f8ddfff1fe20b2a6f9c0179249217ac9a04fea42f97771cc4233747f">플라스크</a>로 얻는 마나 회복 <span class='mod-value'>40</span>% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranDexNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/7439c26db6eb7607cbac42ed0a3949ef573ee010f67b113ca0e3d58810ec536d" href="/kr/War_of_Attrition">소모전</a></div><div class="implicitMod">생명력 <a data-keyword="LifeLeech" href="Life_Leech" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a9d801681d15b2f29cfc3f35dee2c6673597c5726d4c957eab69764cd1dee7a5">흡수량</a> <span class='mod-value'>10</span>% 증가</div><div class="implicitMod">플레이어가 유발하는 <a data-keyword="Poison" href="Poison" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/7716c1f230fa46076d0fc37edcc20d7065848c4cfeb87b268a7e5bc4153ced88">중독</a>의 <a data-keyword="BuffMagnitude" href="Buff_Debuff_Magnitude" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/54dc21576fa3a2a03bcff7204d487e9503dd6be354b16e4cecadb3e9a58ff3fe">강도</a> <span class='mod-value'>20</span>% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranDexNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/5c6e327a00694bbe664d914cbb839fca4ca573caf0936b6bd25b430e48b8aee4" href="/kr/Guerilla_Warfare">유격전</a></div><div class="implicitMod"><a data-keyword="Shock" href="Shock" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/0cedc2f384ba8c0beef6264f0d2ff0dd6382338816ac1785d545189cfc67f998">감전</a> 확률 <span class='mod-value'>40</span>% 증가</div><div class="implicitMod"><a data-keyword="Totem" href="Totems" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/5b90c08c70a06e013162f2afa1ff08622c38d56579b7854ca8f18e777f8f1281">토템</a> 생명력 <span class='mod-value'>15</span>% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranDexNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/dc271284fe48ee097fff80f4a6f29c5eb6501f8f701e3b71736a99cd67ce6d72" href="/kr/One_for_the_Road">마지막 한 잔</a></div><div class="implicitMod"><a data-keyword="Flask" href="Flasks" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/17de10e1f8ddfff1fe20b2a6f9c0179249217ac9a04fea42f97771cc4233747f">플라스크</a> 효과 지속시간 <span class='mod-value'>30</span>% 증가</div><div class="implicitMod"><a data-keyword="Warcry" href="Warcries" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e5edfa94e9fadea60c8a8417c10554d0db4e759078b8a931a843d7e242a6575d">함성</a> 재사용 대기시간 회복 속도 <span class='mod-value'>15</span>% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranDexNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/60340dd413ec27673920e50e380ca0429292ad2878ecd3c940b62c15374d1649" href="/kr/Targeted_Strike">표적 타격</a></div><div class="implicitMod">스킬 효과 지속시간 <span class='mod-value'>8</span>% 증가</div><div class="implicitMod">플레이어의 <a data-keyword="Mark" href="Mark" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/51e12941328538d70b86ec2fb460a310dcce4ca4fecad7a150b550fd4e66a70c">징표</a> 스킬의 효과 <span class='mod-value'>20</span>% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranDexNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/eec2c4ddc573e94ab435e7b1fb01689eb1e2caf857a1fde11902854217afc5dc" href="/kr/Steel_Bastion">강철 보루</a></div><div class="implicitMod"><a data-keyword="ElementalDamage" href="Elemental_Damage_Types" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e6c6b465f6d74bfc4fe80f38d2dc8b7c33b2ed00db33cfb9dde7d4e9612b664a">원소 피해</a> <span class='mod-value'>40</span>% 증가</div><div class="implicitMod">장착한 <a data-keyword="Shield" href="Shields" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/31af4e81536aeb14854a2a0ea1c50e075a4443a7ecf00fed273349e72e635d7c">방패</a>로 얻는 <a data-keyword="Armour" href="Armour" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d819a650ab65114850089c55d36532e3cafb0903e79146fd086d6b92e66d21ad">방어도</a>, <a data-keyword="Evasion" href="Evasion" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/85b48b6cf92de45d083fd0742b7175764936328e18e23728fc75b967f813e55f">회피</a>, <a data-keyword="EnergyShield" href="Energy_Shield" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a6b4c686be616b0b5270ada7967515057066f6ceb2cf78532c88c7c564ff2d40">에너지 보호막</a> <span class='mod-value'>20</span>% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranIntNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/24b2fc0dd32853bebe9fcd6bf3a03387fb04f2745d2d54f6b0ebf74b676276a3" href="/kr/Forceful_Energies">강한 에너지</a></div><div class="implicitMod">시전 속도 <span class='mod-value'>10</span>% 증가</div><div class="implicitMod"><span class='mod-value'>10</span>%의 확률로 적 <a data-keyword="Pierce" href="Pierce" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f98e910141e8691f47ec0e6d118a5dd77781325d50b98c81484f630768b4bdb7">관통</a></div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranIntNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/78e5dfd91e7e22646eb2b6f7956d70ec57ed3a6dbc0c1906dc8ef26327de433b" href="/kr/Winter_Forest">겨울 숲</a></div><div class="implicitMod"><a data-keyword="Cold" href="Cold_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/dcfdc43c44a9780863159db034853e1843fad3edc114ce79e5fc90b6f2ddb0a3">냉기</a> 피해 <span class='mod-value'>40</span>% 증가</div><div class="implicitMod"><a data-keyword="Dexterity" href="Dexterity" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f5656fbf935f739ecb11a07744fa09d7bf0e954e2d6809c4a24476f0c00ea270">민첩</a> <span class='mod-value'>+15</span></div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranIntNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/c9c419ffc55b7b2459112bad3dd1990a39710157e5ab7e805f76a2d564071391" href="/kr/Fight_as_One">하나 되어 싸운다</a></div><div class="implicitMod">일반 <a data-keyword="Accuracy" href="Accuracy" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/1a04897738e95362e605512c43c70946c0c7c7cd2de37e3fe65735ef10fcf0dd">정확도</a> <span class='mod-value'>8</span>% 증가</div><div class="implicitMod"><a data-keyword="Minion" href="Minions" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e255013fbc4eb0daebfe0a85851b5613f45b4496b2348c2117a5552148c489da">소환수</a>가 주는 피해 <span class='mod-value'>40</span>% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranIntNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/2cf1014c8eb13995cc226122358743ad35446fd7dee492c7c2f197a8499d193a" href="/kr/Summer_Meadows">여름 풀밭</a></div><div class="implicitMod"><a data-keyword="Evasion" href="Evasion" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/85b48b6cf92de45d083fd0742b7175764936328e18e23728fc75b967f813e55f">회피</a> <span class='mod-value'>15</span>% 증가</div><div class="implicitMod"><a data-keyword="Minion" href="Minions" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e255013fbc4eb0daebfe0a85851b5613f45b4496b2348c2117a5552148c489da">소환수</a> 최대 생명력 <span class='mod-value'>30</span>% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranIntNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/9940a80ef7889cd0c56ab57502b9c9985cfe40dd52838fb088fb8a4a683eedfb" href="/kr/Druidic_Training">드루이드의 훈련</a></div><div class="implicitMod"><a data-keyword="Spell" href="Spells" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e5e960e0b83ed63105c506ab0b7f01a31b0779629d9b94ad2b3c57bc14a126dd">주문</a> 피해 <span class='mod-value'>40</span>% 증가</div><div class="implicitMod"><a data-keyword="Flask" href="Flasks" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/17de10e1f8ddfff1fe20b2a6f9c0179249217ac9a04fea42f97771cc4233747f">플라스크</a> 및 <a data-keyword="Charm" href="Charms" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/5d6f78ff9e1bc590fe78d9a2922b78f0899b18bb36c41299b527aaacfc582cfb">호신부</a> 충전량 <span class='mod-value'>10</span>% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranIntNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/5d0accf2b225d4efa5c95b5bfc9b0b7102cbb4ab80d2eca7f68ee0ee6b75d6bc" href="/kr/Corrupted_Vision">타락한 시야</a></div><div class="implicitMod"><a data-keyword="Spell" href="Spells" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e5e960e0b83ed63105c506ab0b7f01a31b0779629d9b94ad2b3c57bc14a126dd">주문</a> <a data-keyword="Critical" href="Critical_Hits" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/fa3dda354722b6fb82a7722cd4867105689835cc9b41fab746f7f1fdfe930465">치명타 명중 확률</a> <span class='mod-value'>30</span>% 증가</div><div class="implicitMod">명중 시 <span class='mod-value'>5</span>%의 확률로 적 <a data-keyword="Blind" href="Blind" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4fd5a76f020f33b80ca336754903640beeabbd3fc136b7ee1ee02265f1be441a">실명</a> 유발</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranIntNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/25aaa9e805886ac71e5de8634b6af63c3df344bdcb8bc3a1666df38593c48099" href="/kr/Runic_Tattoos">룬 문신</a></div><div class="implicitMod">마나 재생 속도 <span class='mod-value'>30</span>% 증가</div><div class="implicitMod"><a data-keyword="AilmentThreshold" href="Elemental_Ailment_Threshold" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d57d85f1eb9eb0f2a44a1d5b17ab8e881775ddae04ed76d4555471ceff9dd550">원소 상태 이상 한계치</a> <span class='mod-value'>15</span>% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranIntNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/ce249fe919bee10b055092a2f2189cee1352404272b2e8947c9dfe5bcb5b6bdc" href="/kr/Furs_and_Leather">모피와 가죽</a></div><div class="implicitMod"><a data-keyword="MaximumResistances" href="Maximum_Resistances" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/18237c9882ebde062c52ba47e48fc7b377329871a04607e84646fccb948100a0">냉기 저항 최대치</a> <span class='mod-value'>+2</span>%</div><div class="implicitMod">플레이어에게 적용되는 <a data-keyword="Shock" href="Shock" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/0cedc2f384ba8c0beef6264f0d2ff0dd6382338816ac1785d545189cfc67f998">감전</a> 지속시간 <span class='mod-value'>10</span>% 감소</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranIntNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/4f2bd1510d351f41aa57de14f91a6b9bac3202a1ce4281c2e852becaf9f46296" href="/kr/Sudden_Hail">갑작스러운 우박</a></div><div class="implicitMod"><a data-keyword="Projectile" href="Projectile" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/8280fcee0d5b68b7560a516444070a0c91614e2767bdc28a31b8502a2bede08e">투사체</a> 속도 <span class='mod-value'>8</span>% 증가</div><div class="implicitMod"><a data-keyword="Freeze" href="Freeze" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/206770bb722fdedb9dab7b59f5759a86ea0d829c982e5f8e745cdf7fa039a249">동결</a> 축적 <span class='mod-value'>30</span>% 증가</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranIntNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/947a8462a6e8aaf8903df6c4b82ebd957fe1b222e12f96ba9557edc1acd91e25" href="/kr/Natural_Energies">자연의 에너지</a></div><div class="implicitMod"><a data-keyword="EnergyShield" href="Energy_Shield" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a6b4c686be616b0b5270ada7967515057066f6ceb2cf78532c88c7c564ff2d40">에너지 보호막</a> 최대치 <span class='mod-value'>40</span>% 증가</div><div class="implicitMod"><a data-keyword="Resistances" href="Resistances" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62afbf295e5c688776e7f75994b4366d90867195644ccfb049bb6ca38aaaf8ae">번개</a> 저항 <span class='mod-value'>+10</span>%</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranIntNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/9938bd4d0728641404732e984c6e3fc908468686b639d6ea695e7e26f7072015" href="/kr/Oaken_Form">참나무 형상</a></div><div class="implicitMod"><a data-keyword="Charm" href="Charms" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/5d6f78ff9e1bc590fe78d9a2922b78f0899b18bb36c41299b527aaacfc582cfb">호신부</a> 효과 지속시간 <span class='mod-value'>10</span>% 증가</div><div class="implicitMod">받은 피해의 <span class='mod-value'>10</span>%를 생명력으로 <a data-keyword="Recoup" href="Recoup" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/40096cd596a5a8d7fed8c6229d313f931b69c6fa8bc1e3efd3512a45e9a67465">회생</a></div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">          <div class="passive-icon-container passive-icon-type__notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/KalguuranIntNotable.webp">
+            </a>
+          </div>
+</div><div class="flex-grow-1 ms-2"><div><a data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_AlternatePassiveSkills_hover/25f4c65ec01d709b59db16ab12ce137d541d71b392d8b44d6ab55c2a76271cd8" href="/kr/Spiders_Lesson">거미의 교훈</a></div><div class="implicitMod"><a data-keyword="Chaos" href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d260e5b8648f9aa0e336ba85ac09d3aedff4f7550231add87a843b1192fa3386">카오스</a> 피해 <span class='mod-value'>37</span>% 증가</div><div class="implicitMod"><a data-keyword="Projectile" href="Projectile" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/8280fcee0d5b68b7560a516444070a0c91614e2767bdc28a31b8502a2bede08e">투사체</a>가 <span class='mod-value'>6</span>%의 확률로 지형으로 인해 1회 추가 <a data-keyword="Chain" href="Chain" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4b7b482216bf0bfc8d609fd0f893da75ff885cf3651570c1a985a1f3aa591249">연쇄</a></div></div></div></div></div>  </div></div></div><div class="card mb-1">
+    <div class="card-body markdown-body">
+        <a class="btn btn-primary float-end" href='/kr/marked?id=Heroic_Tragedy' data-i18n="ClientStrings|HideoutEditControlEdit|Name">Edit</a>
+        
+        <div><hr style='border-top: 1px solid white'>Wikis Content is available under <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/" target="_blank">CC BY-NC-SA 3.0</a> unless otherwise noted.</div>
+    </div>
+</div>
+
+
+<footer class="ccontainer text-center text-lg-left">
+  <div class="card p-4">
+    <div class="row">
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">Sites</h5>
+        <ul class="list-unstyled mb-0">
+          <li> <a target="_blank" href="https://poedb.tw/">poedb.tw</a> </li>
+          <li> <a target="_blank" href="https://tlidb.com/">tlidb.com</a> </li>
+          <!--<li> <a target="_blank" href="https://diablo4.cc/">diablo4.cc</a> </li>-->
+          <li> <a target="_blank" href="https://poe2db.tw/">poe2db.tw</a> </li>
+              <li> <a target="_blank" href="https://paldb.cc/">paldb.cc</a> </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">News</h5>
+        <ul class="list-unstyled mb-0">
+          <li> <a href="news">GGG Tracker</a> </li>
+          <li> <a href="League#ConcurrentPlayers">Concurrent Players</a> </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">About Site</h5>
+        <ul class="list-unstyled mb-0">
+          <li> <a href="privacy">Privacy</a> </li>
+          <li> <a href="patreon">Patreon</a> </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">Community</h5>
+        <ul class="list-unstyled mb-0">
+
+
+
+          <li><a target="_blank" href="https://www.reddit.com/user/chuanhsing">/u/chuanhsing</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+    Copyright &copy; 2014-2026 PoE2DB.
+  </div>
+</footer>
+
+<div style=""></div>
+<div class="clearfix"></div><div id="bottom_banner"></div><script>topbanner970("bottom_banner");</script>
+    </div>
+    </div>
+
+    <a href="#top" id="toTop"><span class="fas fa-arrow-circle-up fa-3x"></span></a>
+<script>
+ $(document).ready(function()
+ {
+    if (window.location.hostname != "poedb.tw" && window.location.hostname != "poe2db.tw") {
+        window.location.href="https://poedb.tw/";
+    }
+ });
+</script>
+    <script src="https://cdn.poe2db.tw/js/poedb_footer.4e9aa29eb48d77c7.js"></script>
+
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495" integrity="sha512-iIg7k2xntmwu6/uSb5tpc/hySgZc4eoL31yB29W6tJFo2akwjPWcEqnCEdJvGexCL0KEQwVYv5BlowfhVz26hg==" data-cf-beacon='{"version":"2024.11.0","token":"369404df4026486bb42f428b903a2162","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

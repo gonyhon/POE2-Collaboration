@@ -1,0 +1,61 @@
+{
+  "python": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+  "runs": [
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/test_compare_gems.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_isolated_missing_counterpart_and_lines (__main__.ComparisonTests.test_isolated_missing_counterpart_and_lines) ... ok\r\ntest_isolated_normal_language_variant_quality_and_ambiguity (__main__.ComparisonTests.test_isolated_normal_language_variant_quality_and_ambiguity) ... ok\r\ntest_missing_and_unparsed_text (__main__.ComparisonTests.test_missing_and_unparsed_text) ... ok\r\ntest_numeric_context (__main__.ComparisonTests.test_numeric_context) ... ok\r\ntest_real_coverage_provenance_and_determinism (__main__.ComparisonTests.test_real_coverage_provenance_and_determinism) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 5 tests in 2.436s\r\n\r\nOK\r\n"
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/compare_gems.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\r\n  \"state\": \"AUDITED_PARTIAL\",\r\n  \"completion\": \"comparison_and_unresolved_inventory_generated\",\r\n  \"baseline_primary_rows\": {\r\n    \"skill_gems\": 399,\r\n    \"spirit_gems\": 118,\r\n    \"meta_gems\": 29,\r\n    \"support_gems\": 571\r\n  },\r\n  \"baseline_primary_total\": 1117,\r\n  \"baseline_unique_internal_ids\": 970,\r\n  \"baseline_lineage_subset_rows\": 23,\r\n  \"live_source_rows\": {\r\n    \"skill_gems\": 427,\r\n    \"spirit_gems\": 53,\r\n    \"support_gems\": 557,\r\n    \"lineage_supports\": 77\r\n  },\r\n  \"live_counts\": {\r\n    \"rows\": 1114,\r\n    \"variants\": 994,\r\n    \"lines\": 16446,\r\n    \"refs\": 1187\r\n  },\r\n  \"live_slug_buckets_not_entity_count\": 964,\r\n  \"live_mapping_buckets\": {\r\n    \"uncertain\": 903,\r\n    \"unmatched\": 28,\r\n    \"confirmed\": 33\r\n  },\r\n  \"baseline_identity_status\": {\r\n    \"confirmed\": 33,\r\n    \"uncertain\": 908,\r\n    \"unmatched\": 29\r\n  },\r\n  \"field_verdicts\": {\r\n    \"not_comparable\": 17600,\r\n    \"equal_in_compared_field\": 8,\r\n    \"presentation_difference\": 4\r\n  },\r\n  \"field_matrix\": {\r\n    \"description\": {\r\n      \"not_comparable\": 1028,\r\n      \"equal_in_compared_field\": 7,\r\n      \"presentation_difference\": 1\r\n    },\r\n    \"tags\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"skill_types\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"damage\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"cost\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"reservation\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"required_level\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"attribute_requirements\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"cast_speed\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"attack_speed\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"cooldown\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"duration\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"quality_general\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"quality_gemling\": {\r\n      \"not_comparable\": 1035,\r\n      \"equal_in_compared_field\": 1\r\n    },\r\n    \"internal_stats\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"compatibility\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"explicit_effects\": {\r\n      \"not_comparable\": 1033,\r\n      \"presentation_difference\": 3\r\n    }\r\n  },\r\n  \"confirmed_field_verdicts\": {\r\n    \"not_comparable\": 606,\r\n    \"presentation_difference\": 4,\r\n    \"equal_in_compared_field\": 2\r\n  },\r\n  \"auxiliary_rows\": {\r\n    \"skill_dps\": 395,\r\n    \"support_dps\": 538,\r\n    \"gemling_quality\": 260,\r\n    \"poe2db_supportedby\": 395,\r\n    \"support_compatibility\": 966,\r\n    \"support_compatibility_pob\": 933,\r\n    \"weapon_skills\": 394\r\n  },\r\n  \"compatibility_pairs\": {\r\n    \"support_compatibility\": 60393,\r\n    \"support_compatibility_pob\": 62517\r\n  },\r\n  \"supportedby_pairs\": 59656,\r\n  \"different_popup_variants_pending\": 16,\r\n  \"numeric_semantic_comparisons\": 0,\r\n  \"limits\": [\r\n    \"No live shared internal IDs; names and slugs only generate candidates.\",\r\n    \"No damage/cost/unit/level semantic equality or patch-change claim.\",\r\n    \"English popups are evidence variants, never additional gem entities.\",\r\n    \"Meta/Trigger checked through baseline meta list and live tags, no separate live meta index.\",\r\n    \"Only text description, explicit wording and separately scoped quality text equality are attempted.\"\r\n  ]\r\n}\r\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/compare_gems.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\r\n  \"state\": \"AUDITED_PARTIAL\",\r\n  \"completion\": \"comparison_and_unresolved_inventory_generated\",\r\n  \"baseline_primary_rows\": {\r\n    \"skill_gems\": 399,\r\n    \"spirit_gems\": 118,\r\n    \"meta_gems\": 29,\r\n    \"support_gems\": 571\r\n  },\r\n  \"baseline_primary_total\": 1117,\r\n  \"baseline_unique_internal_ids\": 970,\r\n  \"baseline_lineage_subset_rows\": 23,\r\n  \"live_source_rows\": {\r\n    \"skill_gems\": 427,\r\n    \"spirit_gems\": 53,\r\n    \"support_gems\": 557,\r\n    \"lineage_supports\": 77\r\n  },\r\n  \"live_counts\": {\r\n    \"rows\": 1114,\r\n    \"variants\": 994,\r\n    \"lines\": 16446,\r\n    \"refs\": 1187\r\n  },\r\n  \"live_slug_buckets_not_entity_count\": 964,\r\n  \"live_mapping_buckets\": {\r\n    \"uncertain\": 903,\r\n    \"unmatched\": 28,\r\n    \"confirmed\": 33\r\n  },\r\n  \"baseline_identity_status\": {\r\n    \"confirmed\": 33,\r\n    \"uncertain\": 908,\r\n    \"unmatched\": 29\r\n  },\r\n  \"field_verdicts\": {\r\n    \"not_comparable\": 17600,\r\n    \"equal_in_compared_field\": 8,\r\n    \"presentation_difference\": 4\r\n  },\r\n  \"field_matrix\": {\r\n    \"description\": {\r\n      \"not_comparable\": 1028,\r\n      \"equal_in_compared_field\": 7,\r\n      \"presentation_difference\": 1\r\n    },\r\n    \"tags\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"skill_types\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"damage\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"cost\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"reservation\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"required_level\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"attribute_requirements\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"cast_speed\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"attack_speed\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"cooldown\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"duration\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"quality_general\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"quality_gemling\": {\r\n      \"not_comparable\": 1035,\r\n      \"equal_in_compared_field\": 1\r\n    },\r\n    \"internal_stats\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"compatibility\": {\r\n      \"not_comparable\": 1036\r\n    },\r\n    \"explicit_effects\": {\r\n      \"not_comparable\": 1033,\r\n      \"presentation_difference\": 3\r\n    }\r\n  },\r\n  \"confirmed_field_verdicts\": {\r\n    \"not_comparable\": 606,\r\n    \"presentation_difference\": 4,\r\n    \"equal_in_compared_field\": 2\r\n  },\r\n  \"auxiliary_rows\": {\r\n    \"skill_dps\": 395,\r\n    \"support_dps\": 538,\r\n    \"gemling_quality\": 260,\r\n    \"poe2db_supportedby\": 395,\r\n    \"support_compatibility\": 966,\r\n    \"support_compatibility_pob\": 933,\r\n    \"weapon_skills\": 394\r\n  },\r\n  \"compatibility_pairs\": {\r\n    \"support_compatibility\": 60393,\r\n    \"support_compatibility_pob\": 62517\r\n  },\r\n  \"supportedby_pairs\": 59656,\r\n  \"different_popup_variants_pending\": 16,\r\n  \"numeric_semantic_comparisons\": 0,\r\n  \"limits\": [\r\n    \"No live shared internal IDs; names and slugs only generate candidates.\",\r\n    \"No damage/cost/unit/level semantic equality or patch-change claim.\",\r\n    \"English popups are evidence variants, never additional gem entities.\",\r\n    \"Meta/Trigger checked through baseline meta list and live tags, no separate live meta index.\",\r\n    \"Only text description, explicit wording and separately scoped quality text equality are attempted.\"\r\n  ]\r\n}\r\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/audit_gem_comparison.py",
+        "after"
+      ],
+      "exit_code": 0,
+      "stdout": "scripts/validate_snapshot.py exit 0\r\nscripts/validate_v0_2.py exit 0\r\nscripts/validate_gems.py exit 0\r\nprotected files: 1038 unchanged: True\r\n",
+      "stderr": ""
+    }
+  ],
+  "first_sha256": {
+    "results.json": "d74b2e70a5cbb640dfcbcfc2374817bded415739a4af03e11b936da46864b053",
+    "followups.json": "888fc0cfd47119257c471eafcf95e1bda93d8d5b17646339d30cb3c1d3432b45",
+    "SUMMARY.md": "4e76b617d02a1808bd4ffcc075049720435e8d2d0780b669a3fce77062f9e2f3"
+  },
+  "second_sha256": {
+    "results.json": "d74b2e70a5cbb640dfcbcfc2374817bded415739a4af03e11b936da46864b053",
+    "followups.json": "888fc0cfd47119257c471eafcf95e1bda93d8d5b17646339d30cb3c1d3432b45",
+    "SUMMARY.md": "4e76b617d02a1808bd4ffcc075049720435e8d2d0780b669a3fce77062f9e2f3"
+  },
+  "byte_identical_rerun": true
+}

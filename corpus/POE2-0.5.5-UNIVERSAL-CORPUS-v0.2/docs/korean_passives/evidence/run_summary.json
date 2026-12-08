@@ -1,0 +1,17 @@
+{
+  "python": "C:/Users/gonyh/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "working_directory": "C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\POE2-0.5.5-UNIVERSAL-CORPUS-v0.2",
+  "executions": [
+    {
+      "command": "python.exe -X utf8 -B scripts/korean_passive_reference.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python.exe -X utf8 -B scripts/verify_korean_passive_materials.py",
+      "exit_code": 0,
+      "stdout": "PASS true; checks 8; commands 18; protected_files 5207"
+    }
+  ],
+  "independent_review": "not_performed",
+  "note": "verification.json의 각 CLI 명령에는 실제 절대 Python 경로와 종료 코드가 기록됨"
+}

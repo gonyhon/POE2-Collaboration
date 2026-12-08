@@ -1,0 +1,199 @@
+{
+  "mods": 16784,
+  "bases": 5496,
+  "relation_raw_expanded": 345389,
+  "relation_db": 345389,
+  "raw_item_classes": 82,
+  "tag_groups": 689,
+  "empty_mod_groups": 148,
+  "mod_leaf_entries_before_base_expansion": 86761,
+  "baseline_db_counts": {
+    "bases": 1715,
+    "corruptions": 6,
+    "runes": 283
+  },
+  "relation_class_label_mismatches": 0,
+  "relation_distinct_mod_ids": 3520,
+  "relation_distinct_base_ids": 2068,
+  "base_occurrences_in_groups": 5496,
+  "distinct_group_bases": 5496,
+  "duplicate_full_relations": 0,
+  "duplicate_base_mod_pairs": 0,
+  "missing_mod_ids": [],
+  "missing_base_ids": [],
+  "level_mismatches_to_mod_record": 0,
+  "domains": {
+    "item": 8151,
+    "flask": 181,
+    "misc": 889,
+    "monster": 2382,
+    "area": 2145,
+    "desecrated": 415,
+    "tablet": 135,
+    "strongbox": 198,
+    "expedition_relic": 62,
+    "chest": 363,
+    "map_device": 102,
+    "crafted": 45,
+    "atlas": 151,
+    "leaguestone": 4,
+    "dummy": 1,
+    "delve_area": 155,
+    "veiled": 14,
+    "synthesis_a": 108,
+    "synthesis_globals": 63,
+    "synthesis_bonus": 38,
+    "affliction_jewel": 1,
+    "heist_area": 298,
+    "heist_npc": 460,
+    "heist_trinket": 123,
+    "sentinel": 39,
+    "memory_line": 36,
+    "sanctum_relic": 167,
+    "ultimatum_key": 31,
+    "vault_key": 14,
+    "incursion_limb": 13
+  },
+  "generation_types": {
+    "suffix": 2458,
+    "prefix": 2767,
+    "unique": 10447,
+    "corrupted": 126,
+    "essence": 117,
+    "instilled": 10,
+    "nemesis": 36,
+    "bloodlines": 46,
+    "torment": 165,
+    "tempest": 82,
+    "talisman": 22,
+    "bestiary": 24,
+    "delve_area": 155,
+    "synthesis_a": 107,
+    "synthesis_globals": 63,
+    "synthesis_bonus": 38,
+    "blight": 5,
+    "monster_affliction": 69,
+    "expedition_logbook": 38,
+    "scourge_gimmick": 5,
+    "azmeri_empowered_monster": 4
+  },
+  "field_present": {
+    "adds_tags": 16784,
+    "domain": 16784,
+    "generation_type": 16784,
+    "generation_weights": 16784,
+    "grants_effects": 16784,
+    "groups": 16784,
+    "implicit_tags": 16784,
+    "is_essence_only": 16784,
+    "name": 16784,
+    "required_level": 16784,
+    "spawn_weights": 16784,
+    "stats": 16784,
+    "text": 13364,
+    "type": 16784
+  },
+  "field_nonempty": {
+    "name": 6470,
+    "text": 13364,
+    "stats": 16337,
+    "groups": 16728,
+    "spawn_weights": 7395,
+    "generation_weights": 0,
+    "grants_effects": 28
+  },
+  "duplicate_nonempty_names": 3907,
+  "duplicate_nonempty_texts": 2307,
+  "stat_entries": 26082,
+  "distinct_stat_ids": 5371,
+  "stats_with_min_max": 26082,
+  "spawn_weight_rows": 17058,
+  "zero_spawn_weight_rows": 9125,
+  "essence_only_true": 44,
+  "rune_id_substring_candidates": 117,
+  "base_item_classes": 91,
+  "item_class_dictionary": 118,
+  "unknown_base_item_class_keys": [],
+  "runes_baseline_rows": 283,
+  "runes_types": {
+    "Rune": 213,
+    "AbyssalEye": 4,
+    "SoulCore": 34,
+    "Idol": 31,
+    "CongealedMist": 1
+  },
+  "corruptions_class_rows": 200,
+  "corruptions_distinct_mod_ids": 127,
+  "corruptions_ids_present_in_repoe": 127,
+  "corruption_classes": 34,
+  "html_table_rows": 38,
+  "html_headings": [
+    {
+      "line": 210,
+      "text": "속성 부여"
+    },
+    {
+      "line": 212,
+      "text": "스킬 젬 /44"
+    },
+    {
+      "line": 224,
+      "text": "스킬 젬 화질 /1"
+    },
+    {
+      "line": 225,
+      "text": "보조 젬 /13"
+    },
+    {
+      "line": 226,
+      "text": "몬스터 속성 부여 /5"
+    },
+    {
+      "line": 227,
+      "text": "지도 속성 부여 /18"
+    },
+    {
+      "line": 228,
+      "text": "기타 속성 부여 /12"
+    },
+    {
+      "line": 229,
+      "text": "아이템 /113"
+    },
+    {
+      "line": 420,
+      "text": "고유 /16"
+    },
+    {
+      "line": 421,
+      "text": "Passive /51"
+    },
+    {
+      "line": 688,
+      "text": "전직 Passive /4"
+    },
+    {
+      "line": 722,
+      "text": "Sites"
+    },
+    {
+      "line": 733,
+      "text": "News"
+    },
+    {
+      "line": 741,
+      "text": "About Site"
+    },
+    {
+      "line": 749,
+      "text": "Community"
+    }
+  ],
+  "checks": {
+    "mods_db_raw_equal": true,
+    "bases_db_raw_equal": true,
+    "relation_multiset_equal": true,
+    "manifest_hashes_equal": true,
+    "mod_projection_and_list_order_equal": true
+  }
+}

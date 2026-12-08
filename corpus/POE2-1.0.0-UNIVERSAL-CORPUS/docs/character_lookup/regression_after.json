@@ -1,0 +1,99 @@
+[
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Spark",
+      "--gems",
+      "--json",
+      "--limit",
+      "1"
+    ],
+    "exit_code": 0,
+    "stdout_sha256": "3e066e000ffde447e7077739f8ba2b4c0a9bcde9eaa49c979cbcad2f7dc140c9"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Spark",
+      "--gems",
+      "--supported-by",
+      "--json",
+      "--limit",
+      "1",
+      "--relation-limit",
+      "2"
+    ],
+    "exit_code": 0,
+    "stdout_sha256": "99e844cd0aa635e1b4cf4994174e23917dc4148d103e629b63e95321338c70b7"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Brynhand",
+      "--uniques",
+      "--json"
+    ],
+    "exit_code": 0,
+    "stdout_sha256": "0998da1f6571cccfdc37702527191f257dfd803168a06b88781dd07ec325f854"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Brynhand",
+      "--uniques",
+      "--details",
+      "--json"
+    ],
+    "exit_code": 0,
+    "stdout_sha256": "65d8901b5d7ad2904dcdee526f4afa1989c5d2f4ee676911263a86275952bfa4"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Strength1",
+      "--modifiers",
+      "--json",
+      "--limit",
+      "1"
+    ],
+    "exit_code": 0,
+    "stdout_sha256": "2b9a45285e6d28590001d5dcffcb1b4cee2ff836b2d0ba16fba52cb0cb1c68ad"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "IncreasedEvasionRating2",
+      "--modifiers",
+      "--korean-pages",
+      "--json",
+      "--limit",
+      "1"
+    ],
+    "exit_code": 0,
+    "stdout_sha256": "6b661ec7d59c74f4bf39f9bc1224a484a2ab43ef8188cfa93c41e100662572b0"
+  }
+]

@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="us" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <title>Archon of Chayula - PoE2DB, Path of Exile Wiki us</title>
+    <meta name="description" content="path of exile is simply a tool to test your path of building creation">
+    <link rel="alternate" hreflang="en" href="https://poe2db.tw/us/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2db.tw/tw/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://poe2db.tw/cn/" />
+        <link href="/favicon2.png" rel="shortcut icon" >
+    
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css" integrity="sha512-aOG0c6nPNzGk+5zjwyJaoRUgCdOrfSDhmMID2u4+OIslr0GjpLKo7Xm0Ao3xmpM4T8AmIouRkqwj1nrdVsLKEQ==" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/datatables/1.10.21/css/jquery.dataTables.min.css" integrity="sha512-1k7mWiTNoyx2XtmI96o+hdjP8nn0f3Z2N4oF/9ZZRgijyV4omsKOXEnqL1gKQNPy2MTSP9rIEWGcH/CInulptA==" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/css/select2.min.css" integrity="sha512-nMNlpuaDPrqlEls3IX/Q56H36qvBASwb3ipuo3MxeWbsQB1881ox0cRv7UPTgBlriqoynt35KjEwgGUeUXIPnw==" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/select2-bootstrap-5-theme/1.3.0/select2-bootstrap-5-theme.min.css" integrity="sha512-z/90a5SWiu4MWVelb5+ny7sAayYUfMmdXKEAbpj27PfdkamNdyI3hcjxPxkOPbrXoKIm7r9V2mElt5f1OtVhqA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tippy.js/6.3.7/tippy.min.css" integrity="sha512-HbPh+j4V7pXprvQMt2dtmK/zCEsUeZWYXRln4sOwmoyHPQAPqy/k9lIquKUyKNpNbDGAY06UdiDHcEkBc72yCQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/11.2.1/sweetalert2.min.css" integrity="sha512-OkYLbkJ4DB7ewvcpNLF9DSFmhdmxFXQ1Cs+XyjMsMMC94LynFJaA9cPXOokugkmZo6O6lwZg+V5dwQMH4S5/3g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/modal-video@2.4.6/css/modal-video.min.css" integrity="sha256-nd8IBqNn9uqwZKfZcLIXQcNxk5TjqrxiLx7PzN5PFW0=" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.10.0/css/lightbox.min.css" integrity="sha256-auPoJwk/+RK6KSkib92Dkq1Y5hEkZvKtvSwucs15Skg=" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/video.js/8.19.1/video-js.min.css" integrity="sha512-J3tx4ssoARFr4U9VmZmQe2q672q0jUeYizJW3vglkOBTlQ/N6kF3eVqZZzaey/TdIXH69s3HYe2nQwyxK/Emzw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+        <link rel="stylesheet" href="https://cdn.poe2db.tw/css/stdtheme.b9911322bcc6417a.css" />
+    
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.3/jquery.min.js" integrity="sha512-STof4xm1wgkfm7heWqFJVn58Hm3EtS31XFaagaa8VMReCXAkQnJZ+jEy8PCC/iT18dFy95WcExNHFTqLyp72eQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js" integrity="sha512-uto9mlQzrs59VwILcLiRYeLKPPbS/bT71da/OEBYEwcdNUk8jYIy+D176RYoop1Da+f9mvkYrmj5MCLZWEtQuA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js" integrity="sha512-HvOjJrdwNpDbkGJIG2ZNqDlVqMo77qbs4Me4cah0HoDrfhrbA+8SBlZn1KrvAQw7cILLPFJvdwIgphzQmMm+Pw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.tablesorter/2.31.3/js/jquery.tablesorter.min.js" integrity="sha512-qzgd5cYSZcosqpzpn7zF2ZId8f/8CHmFKZ8j7mU4OUXTNRd5g+ZHBPsgKEwoqxCtdQvExE5LprwwPAgoicguNg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.countdown/2.2.0/jquery.countdown.min.js" integrity="sha256-Ikk5myJowmDQaYVCUD0Wr+vIDkN8hGI58SGWdE671A8=" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/datatables/1.10.21/js/jquery.dataTables.min.js" integrity="sha512-BkpSL20WETFylMrcirBahHfSnY++H2O1W+UnEEO4yNIl+jI2+zowyoGJpbtk6bx97fBXf++WJHSSK2MV4ghPcg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/js/select2.full.min.js" integrity="sha512-RtZU3AyMVArmHLiW0suEZ9McadTdegwbgtiQl5Qqo9kunkVg1ofwueXD8/8wv3Af8jkME3DDe3yLfR8HSJfT2g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.6.0/umd/popper.min.js" integrity="sha512-BmM0/BQlqh02wuK5Gz9yrbe7VyIVwOzD1o40yi1IsTjriX/NGF37NyXHfmFzIlMmoSIBXgqDiG1VNU6kB5dBbA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/tippy.js/6.3.7/tippy-bundle.umd.min.js" integrity="sha512-gbruucq/Opx9jlHfqqZeAg2LNK3Y4BbpXHKDhRC88/tARL/izPOE4Zt2w6X9Sn1UeWaGbL38zW7nkL2jdn5JIw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/3.0.1/marked.min.js" integrity="sha512-VUuO/d6MS7hXmiFGEj7HtUa2FCI6Ll+xPvX9yX3bxn7ZqDWwleqXa8dtW13brbZ1ld2jiTrv8hWbpfp4B5mi4Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/11.2.1/sweetalert2.all.js" integrity="sha512-A7LzqKE/pm9ofgS0Lxu7qroQS5SkKJQaYJkJ/66nQiWZfEdeGlBq5zEXQ63VRmXZK8zPpCgFf2WQJIAljI0Vdw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdn.jsdelivr.net/npm/modal-video@2.4.6/js/modal-video.min.js" integrity="sha256-VqINwNxkS4VEDMq5O52YTckX+Mx84X6bafO8NxF21Xw=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.10.0/js/lightbox.min.js" integrity="sha256-DiHJ7hbvMejsMyP76bpVWacb5HSHQ2sQlrJV8n7KEvA=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/6.0.0/echarts.min.js" integrity="sha512-4/g9GAdOdTpUP2mKClpKsEzaK7FQNgMjq+No0rX8XZlfrCGtbi4r+T/p5fnacsEC3zIAmHKLJUL7sh3/yVA4OQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/6.0.0/theme/dark.min.js" integrity="sha512-3Zm64ayK7DflnnyO2pKkLJX3v9Sb90mvahbwPUuMzEf42HI6k8tquIx5VsNBjEWAcYJWzvimbqnTkLl2QdCUmw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/video.js/8.19.1/video.min.js" integrity="sha512-48NkCweTzA9u2sP4GgKcEDm6IScPIMga142ipKFNcHfz7feUJXDJxO1jwc2l+5MvWfwMj4BDfQv8WIMhrPxZLQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mustache.js/3.2.1/mustache.min.js" integrity="sha512-Qjrukx28QnvFWISw9y4wCB0kTB/ISnWXPz5/RME5o8OlZqllWygc1AB64dOBlngeTeStmYmNTNcM6kfEjUdnnQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.11/clipboard.min.js" integrity="sha512-7O5pXpc0oCRrxk8RUfDYFgn0nO1t+jLuIOQdOMRp4APB7uZ4vSjspzp5y6YDtDs4VzUSTbWzBFZ/LKJhnyFOKw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/masonry/4.2.2/masonry.pkgd.min.js" integrity="sha512-JRlcvSZAXT8+5SQQAvklXGJuxXTouyq8oIMaYERZQasB8SBDHZaUbeASsJWpk0UUrf89DP3/aefPPrlMR1h1yQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/pako/2.1.0/pako.min.js" integrity="sha512-g2TeAWw5GPnX7z0Kn8nFbYfeHcvAu/tx6d6mrLe/90mkCxO+RcptyYpksUz35EO337F83bZwcmUyHiHamspkfg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+        <script src="https://cdn.poe2db.tw/js/ModsView.f39fca410dd746d3.js"></script>
+        <script src="https://cdn.poe2db.tw/js/poedb_header.c7216dbf7983604c.js"></script>
+    
+    <script data-cfasync="false">window.nitroAds=window.nitroAds||{createAd:function(){return new Promise(e=>{window.nitroAds.queue.push(["createAd",arguments,e])})},addUserToken:function(){window.nitroAds.queue.push(["addUserToken",arguments])},queue:[]};</script>
+    <script data-cfasync="false" async src="https://s.nitropay.com/ads-2013.js"></script>
+
+    <meta property="og:site_name" content="poe2db.tw">
+<meta property="og:title" content="Archon of Chayula" />
+<meta property="og:description" content="Build Glory by dealing Chaos damage to enemies. When you have maximum Glory, you can entreat the Dreamer to inhabit you, briefly becoming his Archon." />
+
+  </head>
+
+  <body>
+
+    <div id="consent-box" style="display:none">
+      <button onclick="window.__cmp('showModal');">
+        Update cookie preferences
+      </button>
+    </div>
+    
+    <script>
+      if (window["nitroAds"] && window["nitroAds"].loaded) {
+        document.getElementById("consent-box").style.display = window["__tcfapi"]
+          ? ""
+          : "none";
+      } else {
+        document.addEventListener(
+          "nitroAds.loaded",
+          () =>
+            (document.getElementById("consent-box").style.display = window["__tcfapi"]
+              ? ""
+              : "none")
+        );
+      }
+    </script>
+
+
+    <div class="background-image item-popup--poe2"></div>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6598Z863E2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-6598Z863E2');
+</script>
+
+
+    <header>
+        <!-- Fixed navbar -->
+        <nav class="navbar navbar-expand-lg navbar-dark">
+          <div class="container">
+            <a class="navbar-brand fw-bold" href="/us/">PoE2<span class='brand-suffix'>DB</span><sub></sub></a>
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target=".navbar-collapse"  aria-controls="navbarsExample07" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse">
+              <ul class="navbar-nav me-auto">
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span data-i18n="ClientStrings|UIOptionsSectionTitleItems|Name">Item</span> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu" aria-labelledby="themes">
+                    <li><a class="dropdown-item" href="/us/Items" data-i18n="ClientStrings|UIOptionsSectionTitleItems|Name">Item</a></li>
+                    <li><a class="dropdown-item" href="/us/Unique_item" data-i18n="ClientStrings|ItemDisplayStringUnique|Name"></a></li>
+                    <li><a class="dropdown-item" href="/us/Reforging_Bench" data-i18n="ClientStrings|RecipeBenchTitle|Name"></a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="/us/Gem" data-i18n="ClientStrings|ItemDisplayStringGem|Name">Gem</a></li>
+                    <li><a class="dropdown-item" href="/us/Skill_Gems" data-i18n="ItemClasses|Active Skill Gem|Name">Skill Gems</a></li>
+                    <li><a class="dropdown-item" href="/us/Support_Gems" data-i18n="ItemClasses|Support Skill Gem|Name">Support Gems</a></li>
+                    <li><a class="dropdown-item" href="/us/Spirit_Gems" data-i18n-tw="精神寶石">Spirit Gems</a></li>
+                    <li><a class="dropdown-item" href="/us/Lineage_Supports" data-i18n="KeywordPopups|LineageSupports|Name">Lineage Supports</a></li>
+                  </ul>
+                </li>
+    
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span data-i18n="ClientStrings|ExpeditionModsTitle|Name">Modifiers</span> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu" aria-labelledby="themes">
+                    <li><a class="dropdown-item" href="/us/Modifiers" data-i18n="ClientStrings|ExpeditionModsTitle|Name">Modifiers</a></li>
+                    <li><a class="dropdown-item" href="/us/Keywords" data-i18n-tw="提示字">Keywords</a></li>
+                    <li><a class="dropdown-item" href="/us/Desecrated_Modifiers" data-i18n="KeywordPopups|Abyssalify|Name">Desecrated Modifiers</a></li>
+                    <li><a class="dropdown-item" href="/us/Crafting" data-i18n="ClientStrings|CraftingWindowTitle|Name">Crafting</a></li>
+                    <li><a class="dropdown-item" href="/us/Liquid_Emotions" data-i18n="KeywordPopups|DistilledEmotion|Name"></a></li>
+                  </ul>
+                </li>
+    
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span data-i18n="ClientStrings|ItemDisplayStringQuest|Name">Quest</span> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu">
+                    <li><a class="dropdown-item" href="/us/Quest" data-i18n="ClientStrings|ItemDisplayStringQuest|Name">Quest</a></li>
+                    <li><a class="dropdown-item" href="/us/Ascendancy_class" data-i18n="ClientStrings|TutorialPanelAscendancies|Name">Ascendancy Classes</a></li>
+                    <li><a class="dropdown-item" href="/us/passive-skill-tree/" data-i18n="ClientStrings|ActionOpenPassivePanel|Name">Passive Skill Tree</a></li>
+                    <li><a class="dropdown-item" href="/us/Act" data-i18n-tw="章節">Act</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="/us/Waystones" data-i18n="ItemClasses|Map|Name">Waystones</a></li>
+                    <li><a class="dropdown-item" href="/us/EndGame" data-i18n="Acts|Endgame|Name"></a></li>
+                    <li><a class="dropdown-item" href="/us/atlas-skill-tree/" data-i18n="ClientStrings|ActionOpenAtlasPassivesScreen|Name"></a></li>
+                  </ul>
+                </li>
+    
+                <li class="nav-item"><a class="nav-link" href="Economy" data-i18n-tw="經濟" data-i18n-cn="经济">Economy</a></li>
+    
+                <li class="nav-item"><a class="ms-4 nav-link  bg-warning rounded-circle" style="color: white" href="/us/patreon">Patreon</a></li>
+              </ul>
+    
+    
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link fw-bold" aria-current="page" href="https://poedb.tw/us/">PoE<span class="brand-suffix">DB</span></a>
+                </li>
+    
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> <i class="fas fa-language fa-lg"></i> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu">
+                    <li><a class="dropdown-item" href="/tw/Archon_of_Chayula">TW 繁體中文</a></li>
+                    <li><a class="dropdown-item" href="/cn/Archon_of_Chayula">CN 简体中文</a></li>
+                    <li><a class="dropdown-item" href="/us/Archon_of_Chayula">US English</a></li>
+                    <li><a class="dropdown-item" href="/kr/Archon_of_Chayula">KR 한국어</a></li>
+                    <li><a class="dropdown-item" href="/ru/Archon_of_Chayula">RU Русский</a></li>
+                    <li><a class="dropdown-item" href="/jp/Archon_of_Chayula">JP Japanese</a></li>
+                    <li><a class="dropdown-item" href="/fr/Archon_of_Chayula">FR Français</a></li>
+                    <li><a class="dropdown-item" href="/de/Archon_of_Chayula">DE Deutsch</a></li>
+                    <li><a class="dropdown-item" href="/th/Archon_of_Chayula">TH ภาษาไทย</a></li>
+                    <li><a class="dropdown-item" href="/pt/Archon_of_Chayula">PO Português</a></li>
+                    <li><a class="dropdown-item" href="/sp/Archon_of_Chayula">ES Spanish</a></li>
+                  </ul>
+                </li>
+              </ul>
+    
+            <form class="form-inline my-2 my-lg-0" role="search" action="search">
+              <input type="hidden" name="token" value="9082e1781318e2bd5979fc929ba1218b74a0924cc024e046c298957ba3f504ff05bda7">
+              <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search" name="q" id="navautosearch">
+            </form>
+    
+            </div><!--/.nav-collapse -->
+          </div><!--/.container-fluid -->
+        </nav>
+    </header>
+
+<script>sidebar160("leftside_banner", "left");</script>
+<script>sidebar160("rightside_banner", "right");</script>
+
+
+
+    <div class="page poe2">
+    <div class="page-content theme-showcase container" role="main">
+
+
+<div class="card mb-2" id="head_toolbar">
+  <div class="card-body p-1">
+    <div class="league_bar text-center">
+      <a href="Runes_of_Aldur_league" data-bs-toggle="tooltip" title="Runes of Aldur v0.5" ><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Expedition2RemnantActive.webp" alt="Expedition2RemnantActive" class="league_minimap" /></span></a><a href="Atziris_Temple" data-bs-toggle="tooltip" title="Atziri v0.4" ><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/IncursionAtziriActive.webp" alt="IncursionAtziriActive" class="league_minimap" /></span></a><a href="Waystones" data-bs-toggle="tooltip" title="Waystones" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/6967bef8f8e36673401bdc8734ca568f3658e345535c2de9861db9d98a3c6efa"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2ditems/maps/endgamemaps/endgamemap1.webp" class="league_minimap"/></a><a href="Shrine" data-bs-toggle="tooltip" title="Shrine" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/f3b7bd4d1b71efea5337f642ee2290b988c01bd82715f47a5fabd7b8806ffeed"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/ShrineActive.webp" alt="ShrineActive" class="league_minimap" /></span></a><a href="Strongbox" data-bs-toggle="tooltip" title="Strongbox" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/dd8569610376eaeaf3c76bac2aca75f93dfeeb0b08b8677b44aecf4aa7bd597a"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Strongbox.webp" alt="Strongbox" class="league_minimap" /></span></a><a href="Essence" data-bs-toggle="tooltip" title="Essence" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/c300ee10453c0d3d4676fe3426f3cfa05d5758ec6d2c191dbc688110ed74c5ac"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp" alt="Essence" class="league_minimap" /></span></a><a href="Archnemesis" data-bs-toggle="tooltip" title="Archnemesis" ><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/RareMonsterAlive.webp" alt="RareMonsterAlive" class="league_minimap" /></span></a><a href="Azmeri_Spirit" data-bs-toggle="tooltip" title="Azmeri Spirit v0.2" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/c10c2802f88f4e4bc5c5d836b14b9783ba4e9401fc73703f23a6ba31fa09dd29"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/SpiritActivated.webp" alt="SpiritActivated" class="league_minimap" /></span></a><a href="Rogue_Exile" data-bs-toggle="tooltip" title="Rogue Exile" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/e2f177b41880870c4a928311cf516fed73a7566e723389f13d8fcbc86608a561"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/RogueExile.webp" alt="RogueExile" class="league_minimap" /></span></a><a href="Abyss" data-bs-toggle="tooltip" title="Abyss v0.3" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/6003fdff81f9d17ef8f0e7a87283185b667c6616526433d662e01bf5db25c440"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/textures/interface/2d/2dart/uiimages/ingame/worldmap/mapbuttonabysshub.webp" class="league_minimap"/></a><a href="Breach" data-bs-toggle="tooltip" title="Breach" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/0eac14cede43f4ac369319d118f9e058fad773b652259373cea970a34422c789"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentbreach.webp" class="league_minimap"/></a><a href="Ritual" data-bs-toggle="tooltip" title="Ritual" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/422d58c1d59cfa4eaa519e1b080f6805f7a953495d5e87b32161edf941ba6a55"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentritual.webp" class="league_minimap"/></a><a href="Delirium" data-bs-toggle="tooltip" title="Delirium" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/ee3f90b5c813b08eb8f10086acd631a6c320b3a2c44cb0683d6755557213ff29"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentdelirium.webp" class="league_minimap"/></a><a href="Expedition" data-bs-toggle="tooltip" title="Expedition" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/82090e1f6b3f4f6bbe404b10bc48aed4a89fdf72cb8f07822951dbbda7b001f1"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentexpedition.webp" class="league_minimap"/></a><a href="The_Burning_Monolith" data-bs-toggle="tooltip" title="The Burning Monolith" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/4e64bc88d5ecc1043e97cef77776c3a7578900ce6c2b439d9c611ee1d162a88d"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/maplegend/monolith.webp" class="league_minimap"/></a><a href="Trial_of_the_Sekhemas" data-bs-toggle="tooltip" title="Trial of the Sekhemas" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/105f81cab9c06cbc40ac8051a29ccc806981200b1acaf3680d95a4c508eec89a"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/WorldMap/MapButtonSanctum.webp" class="league_minimap"/></a><a href="The_Trial_of_Chaos" data-bs-toggle="tooltip" title="The Trial of Chaos" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/105f81cab9c06cbc40ac8051a29ccc806981200b1acaf3680d95a4c508eec89a"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/WorldMap/MapButtonUltimatum.webp" class="league_minimap"/></a>
+    </div>
+  </div>
+</div>
+
+
+
+<div id="topbanner970"></div><script>topbanner970("topbanner970");</script>
+
+<ul class="nav nav-tabs d-flex flex-wrap" role="tablist"><li class="nav-item"><a class="nav-link active" data-bs-toggle="tab" role="tab" aria-selected="true" href="#ArchonofChayulaSkillGemArchonOfChayula">Archon of Chayula SkillGemArchonOfChayula</a></li><li class="nav-item"><a class="nav-link" data-bs-toggle="tab" role="tab" aria-selected="false" href="#SupportedBy">Supported By /16 </a></li><li class="nav-item"><a class="nav-link" data-bs-toggle="tab" role="tab" aria-selected="false" href="#AscendancyMonk3Notable10">Archon of Chayula Attr /5 </a></li><li class="nav-item"><a class="nav-link" data-bs-toggle="tab" role="tab" aria-selected="false" href="#archon_of_chayulabuff">archon_of_chayula buff</a></li></ul><div class="tab-content"><div id="ArchonofChayulaSkillGemArchonOfChayula" class="tab-pane fade show active"><span data-tabname="Archon of Chayula <small>SkillGemArchonOfChayula</small>"></span><div class="py-2"><div class="d-flex flex-wrap">
+
+<div class="newItemPopup GemPopup item-popup--poe2 "
+>
+    <div class="itemHeader doubleLine">
+
+        <div class="itemName">
+            <span class="lc">Archon of Chayula</span>
+        </div>
+        <div class="itemName typeLine">
+            <span class="lc"><a class="GemTags KeywordPopups" href="Buff" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/f3b7e5368280dcfe4f24661dba243d3f15219862d1b0ffea3ee43c4b18fe9033">Buff</a></span>
+        </div>
+    </div>
+    <div class="content">
+        <div class="Stats">
+            <div class="property"><a class="GemTags KeywordPopups" href="Attack" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/6af773409af39620d7d1e5dc47456966a0432fa5b2c42a1f08d0ad604b7293ed">Attack</a>, <a class="GemTags KeywordPopups" href="AoE" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/b4d7c1d3c0556c107b453a5c46953b777140f113ffe36a57eb7794dbcc82c582">AoE</a>, <a class="GemTags KeywordPopups" href="Trigger" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d992f1fb94363ec4b3b1bc0a3a52350dc564b934399a343e9e0bc8f6fb347fa5">Trigger</a>, <a class="GemTags KeywordPopups" href="Physical" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/0ce20e43c14ce48075a67b3eb16ce291a6a127c8a12631607ac17ac7e9834bdb">Physical</a>, <a class="GemTags KeywordPopups" href="Chaos" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/45b479a0ed4b7a075b892b73e158e56885c180642b19ca79bf84f9a7699b4af8">Chaos</a>, <a class="GemTags KeywordPopups" href="Duration" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/b35166f796be119e87c9cea9560f29e3c50ae16be60140947f4d10e0c1a0e13d">Duration</a>, <a class="GemTags KeywordPopups" href="Conditional" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/55d1df517bfc27d63004b563daa994d5a5298fa68d9753df74a920cb90dc3cdc">Conditional</a>, <a class="GemTags KeywordPopups" href="Storm" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/9ec24ab47bac4aacac62ac29c200060b43a31f39759eed7a12e42def54564b44">Storm</a></div><div class="property">Level: <span class='colourDefault'>(1<span class="ndash">—</span>20)</span></div><div class="requirements">Requires:  <span class="colourDefault">Level (1<span class="ndash">—</span>90)</span></div><div class="requirements">Requires:  <span class="colourDefault"> Any <a href="Martial_Weapons" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/412a28f5dd2813bb9b87e5b804f2449331c655d6a7c07a433438ba7ee69b6bcb">Martial Weapon</a></span></div><div class="separator"></div><div class="secDescrText">Build <a href="Glory" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/9e8d5231bbcccf26fd7e750d96ad19a40e46b6ab7acaa0639d2a7e8e39293f15">Glory</a> by dealing <a href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> damage to enemies. When you have maximum <a href="Glory" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/9e8d5231bbcccf26fd7e750d96ad19a40e46b6ab7acaa0639d2a7e8e39293f15">Glory</a>, you can entreat the Dreamer to inhabit you, briefly becoming his <a href="Archon_Buff" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/48f54df1a53cde8631643d7a286335c6791cbfccb85d5cd10019f643c11e165a">Archon</a>.</div>
+        </div>
+        <div class="hybridHeader gemTabs">
+            <div class="TextGem TitleBar">
+                <span class="ItemType align-middle">Archon of Chayula</span>
+            </div>
+        </div>
+        <div class="Stats">
+            <div class="explicitMod">Requires <span class='mod-value'>100</span> <a href="Glory" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/9e8d5231bbcccf26fd7e750d96ad19a40e46b6ab7acaa0639d2a7e8e39293f15">Glory</a> to use</div><div class="explicitMod">Generates <span class='mod-value'>100</span>% of <a href="Monster_Power" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/65d3a8adeea272b3ce8bff0f737dc677b0ff86dbe1601b9d078f47171978bd29">Monster Power</a> as <a href="Glory" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/9e8d5231bbcccf26fd7e750d96ad19a40e46b6ab7acaa0639d2a7e8e39293f15">Glory</a> for this Skill on dealing <a href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> <a href="Hit_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/9fb0bf92aa33225486352994a9cc3684f07d3bd018928e8bf977821f346ee0b8">Hit</a> damage to an enemy or inflicting a <a href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> damage over time <a href="Debuffs" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/ca9a93058e0715631a4ba0105eadf5e237b590f0c14080cf7fac0724ee35e3cb">Debuff</a> on an enemy</div><div class="explicitMod">Grants <span class='mod-value'>20</span>% more <a href="Physical_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/2a4a05bef20150254be47d9bbdb10386255ebd697bc52e4bd6f14e88741dde97">Physical</a> and <a href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> damage</div><div class="explicitMod"><a href="Triggered_Skills" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d992f1fb94363ec4b3b1bc0a3a52350dc564b934399a343e9e0bc8f6fb347fa5">Trigger</a> Chayula's Will every <span class='mod-value'>3</span> seconds</div><div class="explicitMod">Grants <span class='mod-value'>25</span>% chance to <a href="Withered" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/7f8893df8df532bdab1f6acd5c1adb9b09f5ff3bf062504dab185609de850c78">Wither</a> enemies for 4 seconds on <a href="Hit_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/9fb0bf92aa33225486352994a9cc3684f07d3bd018928e8bf977821f346ee0b8">Hit</a></div><div class="quality-text"><br />
+<span class="white">Additional Effects From Quality:</span></div><div class="qualityMod">Grants <span class='mod-value'>(0<span class="ndash">—</span>5)</span>% more <a href="Physical_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/2a4a05bef20150254be47d9bbdb10386255ebd697bc52e4bd6f14e88741dde97">Physical</a> and <a href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> damage</div>
+        </div>
+        <div class="hybridHeader gemTabs">
+            <div class="TextGem TitleBar">
+                <span class="ItemType align-middle">Chayula's Will</span>
+            </div>
+        </div>
+        <div class="Stats">
+            <div class="hybridProperty">Cost: <span class="colourDefault">0 Mana</span></div><div class="hybridProperty">Attack Damage: <span class="colourDefault">(45<span class="ndash">—</span>163)% of base</span></div><div class="separator"></div><div class="secDescrText">Conjure a <a href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> tornado that chases down and <a href="Slow" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d70f64f6e96036d6e5aa0a4697db0398438626c10c97a74e2251372a538b389a">Slows</a> enemies.</div><div class="separator"></div><div class="explicitMod"><a href="Damage_Conversion" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/b124bd951b18a2c8900541c7ec38dba1a7dbba125df2686fb6c1de0d3875ff00">Converts</a> <span class='mod-value'>70</span>% of <a href="Physical_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/2a4a05bef20150254be47d9bbdb10386255ebd697bc52e4bd6f14e88741dde97">Physical</a> damage to <a href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> damage</div><div class="explicitMod">Tornado radius is <span class='mod-value'>2.8</span> metres</div><div class="explicitMod">Tornado duration is <span class='mod-value'>8</span> seconds</div>
+        </div>
+
+
+        <div class="separator"></div>
+        <div class="default fst-italic">
+            Skills can be managed in the Skills Panel.
+        </div>
+
+        <div>
+            
+        </div>
+    </div>
+</div>
+
+
+        <div class="itemboximage">
+
+
+            <img loading="lazy" class="gemSkill" src="https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/acolyteofchayulaspecialnodeskill.webp"/>
+        </div>
+
+
+
+</div>
+</div><div class="row row-cols-1 row-cols-lg-2"><div class="col"><div   class="card mb-2 ">
+   <h5 class="card-header">Recommended Support Gems /5 </h5>   <div class="table-responsive"><table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>Tier</th><th>Gems</th></tr></thead><tbody id="p1oIjTJ2TL"><tr><td>1</td><td><div class="row"><div class="col"><a class="gem_blue" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/7986924acd318256430fb3ee405c92d1027f02c3e5943de78824b96d261fae84" href="/us/Concentrated_Area">Concentrated Area</a></div><div class="col"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/b6b80f2a813b4747dacacbb2d841f5560169ba02f6355401cb6089fee610ee19" href="/us/Prolonged_Duration_I">Prolonged Duration I</a></div><div class="col"><a class="gem_green" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/5cfc36b3759ec2ebbc8ed0c178ed0b8b450a0e4c7c3986776e63e254bcd43eef" href="/us/Corrosion">Corrosion</a></div></div></td></tr><tr><td>2</td><td><div class="row"><div class="col"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/c6488f766ea95a30f4a68b958751411789a1bb84ec537ffcf931b8159f8fa67c" href="/us/Life_Leech_I">Life Leech I</a></div><div class="col"><a class="gem_green" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/daff4a5f730629cae28fc1eaacfe54a186276c1d454d69447eae6b27a28da2a3" href="/us/Overreach">Overreach</a></div><div class="col"><a class="gem_green" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/0ee599751018f5b725f4171768e30eef0e126445dd5a89062acc029ef5554f69" href="/us/Admixture">Admixture</a></div></div></td></tr><tr><td>3</td><td><div class="row"><div class="col"><a class="gem_blue" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/7cac287428e75650bb0a4b80bd9f234382d7a08e4ee0da44d40070724ee2c778" href="/us/Supercritical">Supercritical</a></div><div class="col"><a class="gem_green" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/a7a6cfa95b932247b444cb2bf3ba4bf27e5744e52f3fe9f04502643fc2f885c6" href="/us/Poison_II">Poison II</a></div><div class="col"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/8fc7121bf105b1046abefaaacd2004c44681f8229b107b7c5a385f69316f01a9" href="/us/Prolonged_Duration_II">Prolonged Duration II</a></div></div></td></tr><tr><td>4</td><td><div class="row"><div class="col"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/76682c21a373417d5c291479e0e1f3f44cf726d1a570e3b72744821bf3474ddc" href="/us/Execute_II">Execute II</a></div><div class="col"><a class="gem_green" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/94c9389af5d981bd00733fdc7c86f5356ca60b5ff62eff8f8b19508f22d67d94" href="/us/Culling_Strike_I">Culling Strike I</a></div><div class="col"><a class="gem_blue" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/86cc83d64798dcbadb926f284096c22ec87fc86ca0ab50010cee4805cd8e4c7f" href="/us/Advancing_Storm">Advancing Storm</a></div></div></td></tr><tr><td>5</td><td><div class="row"><div class="col"><a class="gem_green" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/2df23ee0656146fc912c5453e82dcf048c1881f9c42584e576008ff14e79d862" href="/us/Poison_III">Poison III</a></div><div class="col"><a class="gem_green" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/82067255e5938b34da238a8ef699fb457206d6a3f3f379a0efbaccc1f6e281b8" href="/us/Close_Combat_II">Close Combat II</a></div><div class="col"><a class="gem_blue" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/f4c1d7b0ba345bdbae1b3f7d4151aeced8c8ffaa24c17b0341902fc48e7c4547" href="/us/Chaos_Mastery">Chaos Mastery</a></div></div></td></tr></tbody></table></div>  </div></div><div class="col"><div   class="card mb-2 ">
+   <h5 class="card-header">From /1</h5>  <div class="card-body"><a class="PassiveSkills" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/7544b121188eefb40d0125c763ef77bdd5ba79346e6ba05b39cd3c623a2eeb39" href="Archon_of_Chayula">Archon of Chayula</a></div>   </div></div></div><div   class="card mb-2 ">
+   <h5 class="card-header">Level Effect /40 </h5> <div   class="card mb-2 ">
+      <div class="table-responsive"><table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>Implicit</th></tr></thead><tbody id="GPRU92L29A"><tr><td>Requires <span class='mod-value'>100</span> <a data-keyword="Glory" href="Glory" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/9e8d5231bbcccf26fd7e750d96ad19a40e46b6ab7acaa0639d2a7e8e39293f15">Glory</a> to use</td></tr><tr><td>Generates <span class='mod-value'>100</span>% of <a data-keyword="Power" href="Monster_Power" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/65d3a8adeea272b3ce8bff0f737dc677b0ff86dbe1601b9d078f47171978bd29">Monster Power</a> as <a data-keyword="Glory" href="Glory" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/9e8d5231bbcccf26fd7e750d96ad19a40e46b6ab7acaa0639d2a7e8e39293f15">Glory</a> for this Skill on dealing <a data-keyword="Chaos" href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> <a data-keyword="Hit" href="Hit_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/9fb0bf92aa33225486352994a9cc3684f07d3bd018928e8bf977821f346ee0b8">Hit</a> damage to an enemy or inflicting a <a data-keyword="Chaos" href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> damage over time <a data-keyword="Debuff" href="Debuffs" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/ca9a93058e0715631a4ba0105eadf5e237b590f0c14080cf7fac0724ee35e3cb">Debuff</a> on an enemy</td></tr><tr><td><a data-keyword="Trigger" href="Triggered_Skills" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d992f1fb94363ec4b3b1bc0a3a52350dc564b934399a343e9e0bc8f6fb347fa5">Trigger</a> Chayula's Will every <span class='mod-value'>3</span> seconds</td></tr><tr><td>Grants <span class='mod-value'>20</span>% more <a data-keyword="Physical" href="Physical_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/2a4a05bef20150254be47d9bbdb10386255ebd697bc52e4bd6f14e88741dde97">Physical</a> and <a data-keyword="Chaos" href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> damage</td></tr><tr><td>Grants <span class='mod-value'>25</span>% chance to <a data-keyword="Withered" href="Withered" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/7f8893df8df532bdab1f6acd5c1adb9b09f5ff3bf062504dab185609de850c78">Wither</a> enemies for 4 seconds on <a data-keyword="Hit" href="Hit_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/9fb0bf92aa33225486352994a9cc3684f07d3bd018928e8bf977821f346ee0b8">Hit</a></td></tr><tr><td>Tornado duration is <span class='mod-value'>8</span> seconds</td></tr><tr><td>Tornado radius is <span class='mod-value'>2.8</span> metres</td></tr><tr><td><a data-keyword="Conversion" href="Damage_Conversion" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/b124bd951b18a2c8900541c7ec38dba1a7dbba125df2686fb6c1de0d3875ff00">Converts</a> <span class='mod-value'>70</span>% of <a data-keyword="Physical" href="Physical_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/2a4a05bef20150254be47d9bbdb10386255ebd697bc52e4bd6f14e88741dde97">Physical</a> damage to <a data-keyword="Chaos" href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> damage</td></tr></tbody></table></div>  </div>  <form><div class="input-group"><input name="card-reset" type="reset" class="btn btn-outline-secondary" value="Reset"><input name="card-query" placeholder="Search" class="form-control" data-target="#tl7AVzBPYI tr"></div></form><div class="table-responsive"><table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>Level</th><th>Requires Level</th><th>Base Damage</th></tr></thead><tbody id="tl7AVzBPYI"><tr><td>1</td><td>0</td><td>100%, 100%, 100%, 45%</td></tr><tr><td>2</td><td>3</td><td>100%, 100%, 100%, 49%</td></tr><tr><td>3</td><td>6</td><td>100%, 100%, 100%, 54%</td></tr><tr><td>4</td><td>10</td><td>100%, 100%, 100%, 60%</td></tr><tr><td>5</td><td>14</td><td>100%, 100%, 100%, 64%</td></tr><tr><td>6</td><td>18</td><td>100%, 100%, 100%, 70%</td></tr><tr><td>7</td><td>22</td><td>100%, 100%, 100%, 75%</td></tr><tr><td>8</td><td>26</td><td>100%, 100%, 100%, 80%</td></tr><tr><td>9</td><td>31</td><td>100%, 100%, 100%, 84%</td></tr><tr><td>10</td><td>36</td><td>100%, 100%, 100%, 89%</td></tr><tr><td>11</td><td>41</td><td>100%, 100%, 100%, 94%</td></tr><tr><td>12</td><td>46</td><td>100%, 100%, 100%, 100%</td></tr><tr><td>13</td><td>52</td><td>100%, 100%, 100%, 106%</td></tr><tr><td>14</td><td>58</td><td>100%, 100%, 100%, 112%</td></tr><tr><td>15</td><td>64</td><td>100%, 100%, 100%, 119%</td></tr><tr><td>16</td><td>66</td><td>100%, 100%, 100%, 127%</td></tr><tr><td>17</td><td>72</td><td>100%, 100%, 100%, 135%</td></tr><tr><td>18</td><td>78</td><td>100%, 100%, 100%, 143%</td></tr><tr><td>19</td><td>84</td><td>100%, 100%, 100%, 153%</td></tr><tr><td>20</td><td>90</td><td>100%, 100%, 100%, 163%</td></tr><tr><td>21</td><td></td><td>100%, 100%, 100%, 174%</td></tr><tr><td>22</td><td></td><td>100%, 100%, 100%, 185%</td></tr><tr><td>23</td><td></td><td>100%, 100%, 100%, 198%</td></tr><tr><td>24</td><td></td><td>100%, 100%, 100%, 211%</td></tr><tr><td>25</td><td></td><td>100%, 100%, 100%, 225%</td></tr><tr><td>26</td><td></td><td>100%, 100%, 100%, 240%</td></tr><tr><td>27</td><td></td><td>100%, 100%, 100%, 256%</td></tr><tr><td>28</td><td></td><td>100%, 100%, 100%, 273%</td></tr><tr><td>29</td><td></td><td>100%, 100%, 100%, 291%</td></tr><tr><td>30</td><td></td><td>100%, 100%, 100%, 311%</td></tr><tr><td>31</td><td></td><td>100%, 100%, 100%, 331%</td></tr><tr><td>32</td><td></td><td>100%, 100%, 100%, 353%</td></tr><tr><td>33</td><td></td><td>100%, 100%, 100%, 377%</td></tr><tr><td>34</td><td></td><td>100%, 100%, 100%, 402%</td></tr><tr><td>35</td><td></td><td>100%, 100%, 100%, 429%</td></tr><tr><td>36</td><td></td><td>100%, 100%, 100%, 457%</td></tr><tr><td>37</td><td></td><td>100%, 100%, 100%, 488%</td></tr><tr><td>38</td><td></td><td>100%, 100%, 100%, 520%</td></tr><tr><td>39</td><td></td><td>100%, 100%, 100%, 555%</td></tr><tr><td>40</td><td></td><td>100%, 100%, 100%, 592%</td></tr></tbody></table></div>  </div><div class="row"></div><div   class="card mb-2 ">
+   <h5 class="card-header">Attribute /9 </h5> <h3 style='display: none'>Archon of Chayula</h3>  <div class='table-responsive'><table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>Name</th><th>Show Full Descriptions</th></tr></thead><tbody>
+<tr><td>Acronym</td><td><a href='/us/Hit'>Hit</a>, <a href='/us/Trigger'>Trigger</a>, <a href='/us/Glory'>Glory</a>, <a href='/us/Withered'>Withered</a></td></tr>
+<tr><td>Id</td><td>ArchonOfChayula</td></tr>
+<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Archon of Chayula</td></tr>
+<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class="ItemClasses " href="Skill_Gems">Skill Gems</a></td></tr>
+<tr><td>TargetTypes</td><td>Ground</td></tr>
+<tr><td>Type</td><td>Buff, Duration, HasUsageCondition, UsableWhileMoving</td></tr>
+<tr><td>BuffIcon</td><td><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AcolyteOfChayulaSpecialNodeSkill.webp" alt="AcolyteOfChayulaSpecialNodeSkill" /></td></tr>
+<tr><td>ItemType</td><td>Metadata/Items/Gems/SkillGemArchonOfChayula</td></tr>
+<tr><td>ActiveSkillsCode</td><td>archon_of_chayula</td></tr></tbody></table></div>  </div><div   class="card mb-2 ">
+   <h5 class="card-header">Version history /1 </h5>   <div class="table-responsive"><table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>Version</th><th>Changes</th></tr></thead><tbody id="nzFmBFKU7N"><tr><td><a href="Version_0.5.1">0.5.1</a></td><td><div>* The Acolyte of Chayula's Archon of Chayula skill no longer disables you from dealing elemental damage while active.</div></td></tr></tbody></table></div>  </div><div class="d-flex flex-wrap">
+
+<div class="newItemPopup GemPopup item-popup--poe2 "
+>
+    <div class="itemHeader doubleLine">
+
+        <div class="itemName">
+            <span class="lc">Archon of Chayula</span>
+        </div>
+        <div class="itemName typeLine">
+            <span class="lc"><a class="GemTags KeywordPopups" href="Buff" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/f3b7e5368280dcfe4f24661dba243d3f15219862d1b0ffea3ee43c4b18fe9033">Buff</a></span>
+        </div>
+    </div>
+    <div class="content">
+        <div class="Stats">
+            <div class="property"><a class="GemTags KeywordPopups" href="Attack" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/6af773409af39620d7d1e5dc47456966a0432fa5b2c42a1f08d0ad604b7293ed">Attack</a>, <a class="GemTags KeywordPopups" href="AoE" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/b4d7c1d3c0556c107b453a5c46953b777140f113ffe36a57eb7794dbcc82c582">AoE</a>, <a class="GemTags KeywordPopups" href="Trigger" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d992f1fb94363ec4b3b1bc0a3a52350dc564b934399a343e9e0bc8f6fb347fa5">Trigger</a>, <a class="GemTags KeywordPopups" href="Physical" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/0ce20e43c14ce48075a67b3eb16ce291a6a127c8a12631607ac17ac7e9834bdb">Physical</a>, <a class="GemTags KeywordPopups" href="Chaos" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/45b479a0ed4b7a075b892b73e158e56885c180642b19ca79bf84f9a7699b4af8">Chaos</a>, <a class="GemTags KeywordPopups" href="Duration" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/b35166f796be119e87c9cea9560f29e3c50ae16be60140947f4d10e0c1a0e13d">Duration</a>, <a class="GemTags KeywordPopups" href="Conditional" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/55d1df517bfc27d63004b563daa994d5a5298fa68d9753df74a920cb90dc3cdc">Conditional</a>, <a class="GemTags KeywordPopups" href="Storm" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/9ec24ab47bac4aacac62ac29c200060b43a31f39759eed7a12e42def54564b44">Storm</a></div><div class="property">Level: <span class='colourDefault'>(1<span class="ndash">—</span>20)</span></div><div class="requirements">Requires:  <span class="colourDefault">Level (1<span class="ndash">—</span>90)</span></div><div class="requirements">Requires:  <span class="colourDefault"> Any <a href="Martial_Weapons" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/412a28f5dd2813bb9b87e5b804f2449331c655d6a7c07a433438ba7ee69b6bcb">Martial Weapon</a></span></div><div class="separator"></div><div class="secDescrText">Build <a href="Glory" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/9e8d5231bbcccf26fd7e750d96ad19a40e46b6ab7acaa0639d2a7e8e39293f15">Glory</a> by dealing <a href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> damage to enemies. When you have maximum <a href="Glory" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/9e8d5231bbcccf26fd7e750d96ad19a40e46b6ab7acaa0639d2a7e8e39293f15">Glory</a>, you can entreat the Dreamer to inhabit you, briefly becoming his <a href="Archon_Buff" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/48f54df1a53cde8631643d7a286335c6791cbfccb85d5cd10019f643c11e165a">Archon</a>.</div>
+        </div>
+        <div class="hybridHeader gemTabs">
+            <div class="TextGem TitleBar">
+                <span class="ItemType align-middle">Archon of Chayula</span>
+            </div>
+        </div>
+        <div class="Stats">
+            <div class="explicitMod">Requires <span class='mod-value'>100</span> <a href="Glory" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/9e8d5231bbcccf26fd7e750d96ad19a40e46b6ab7acaa0639d2a7e8e39293f15">Glory</a> to use</div><div class="explicitMod">Generates <span class='mod-value'>100</span>% of <a href="Monster_Power" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/65d3a8adeea272b3ce8bff0f737dc677b0ff86dbe1601b9d078f47171978bd29">Monster Power</a> as <a href="Glory" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/9e8d5231bbcccf26fd7e750d96ad19a40e46b6ab7acaa0639d2a7e8e39293f15">Glory</a> for this Skill on dealing <a href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> <a href="Hit_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/9fb0bf92aa33225486352994a9cc3684f07d3bd018928e8bf977821f346ee0b8">Hit</a> damage to an enemy or inflicting a <a href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> damage over time <a href="Debuffs" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/ca9a93058e0715631a4ba0105eadf5e237b590f0c14080cf7fac0724ee35e3cb">Debuff</a> on an enemy</div><div class="explicitMod">Grants <span class='mod-value'>20</span>% more <a href="Physical_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/2a4a05bef20150254be47d9bbdb10386255ebd697bc52e4bd6f14e88741dde97">Physical</a> and <a href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> damage</div><div class="explicitMod"><a href="Triggered_Skills" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d992f1fb94363ec4b3b1bc0a3a52350dc564b934399a343e9e0bc8f6fb347fa5">Trigger</a> Chayula's Will every <span class='mod-value'>3</span> seconds</div><div class="explicitMod">Grants <span class='mod-value'>25</span>% chance to <a href="Withered" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/7f8893df8df532bdab1f6acd5c1adb9b09f5ff3bf062504dab185609de850c78">Wither</a> enemies for 4 seconds on <a href="Hit_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/9fb0bf92aa33225486352994a9cc3684f07d3bd018928e8bf977821f346ee0b8">Hit</a></div><div class="explicitMod"><span class="secondary">base deal no damage [1]</span></div><div class="explicitMod"><span class="secondary">can perform skill while moving [1]</span></div><div class="explicitMod"><span class="secondary">movement speed +% final while performing action [-70]</span></div><div class="explicitMod"><span class="secondary">movement speed acceleration +% per second while performing action [160]</span></div><div class="explicitMod"><span class="secondary">movement speed while performing action locked duration % [50]</span></div><div class="quality-text"><br />
+<span class="white">Additional Effects From Quality:</span></div><div class="qualityMod">Grants <span class='mod-value'>(0<span class="ndash">—</span>5)</span>% more <a href="Physical_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/2a4a05bef20150254be47d9bbdb10386255ebd697bc52e4bd6f14e88741dde97">Physical</a> and <a href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> damage</div>
+        </div>
+        <div class="hybridHeader gemTabs">
+            <div class="TextGem TitleBar">
+                <span class="ItemType align-middle">Chayula's Will</span>
+            </div>
+        </div>
+        <div class="Stats">
+            <div class="hybridProperty">Cost: <span class="colourDefault">0 Mana</span></div><div class="hybridProperty">Attack Damage: <span class="colourDefault">(45<span class="ndash">—</span>163)% of base</span></div><div class="separator"></div><div class="secDescrText">Conjure a <a href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> tornado that chases down and <a href="Slow" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d70f64f6e96036d6e5aa0a4697db0398438626c10c97a74e2251372a538b389a">Slows</a> enemies.</div><div class="separator"></div><div class="explicitMod"><a href="Damage_Conversion" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/b124bd951b18a2c8900541c7ec38dba1a7dbba125df2686fb6c1de0d3875ff00">Converts</a> <span class='mod-value'>70</span>% of <a href="Physical_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/2a4a05bef20150254be47d9bbdb10386255ebd697bc52e4bd6f14e88741dde97">Physical</a> damage to <a href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> damage</div><div class="explicitMod">Tornado radius is <span class='mod-value'>2.8</span> metres</div><div class="explicitMod">Tornado duration is <span class='mod-value'>8</span> seconds</div><div class="explicitMod"><span class="secondary">active skill base secondary area of effect radius [80]</span></div><div class="explicitMod"><span class="secondary">archon chayula storm movement speed [20]</span></div><div class="explicitMod"><span class="secondary">archon of chayula tornado attack interval ms [200]</span></div><div class="explicitMod"><span class="secondary">base skill show average damage instead of dps [1]</span></div><div class="explicitMod"><span class="secondary">display statset hide usage stats [1]</span></div><div class="explicitMod"><span class="secondary">is area damage [1]</span></div><div class="explicitMod"><span class="secondary">secondary skill triggered by primary skill of gem [1]</span></div><div class="explicitMod"><span class="secondary">storm begin slowing down when at X units from target [25]</span></div><div class="explicitMod"><span class="secondary">storm end slowing down when at X units from target [10]</span></div><div class="explicitMod"><span class="secondary">storm min slow down % when close to target [20]</span></div><div class="explicitMod"><span class="secondary">tornado movement speed +% final [-50]</span></div><div class="explicitMod"><span class="secondary">tornado slow % at max range [30]</span></div>
+        </div>
+
+
+        <div class="separator"></div>
+        <div class="default fst-italic">
+            Skills can be managed in the Skills Panel.
+        </div>
+
+        <div>
+            
+        </div>
+    </div>
+</div>
+
+
+        <div class="itemboximage">
+
+
+            <img loading="lazy" class="gemSkill" src="https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/acolyteofchayulaspecialnodeskill.webp"/>
+        </div>
+
+
+
+</div>
+</div><div id="SupportedBy" class="tab-pane fade"><div   class="card mb-2 ">
+   <h5 class="card-header">Supported By /16 </h5> <div class='card-body'><li>Active Type: Buff, Duration, HasUsageCondition, UsableWhileMoving</li></div>  <div class="row row-cols-1 row-cols-lg-2 g-2 bg-dark"><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/711354edc049ff61bbba21b7205593815760939ec46606e51b9c0d254ffb4ae3" href="/us/Efficiency_I"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/Inspiration.webp" alt="Inspiration" class="w1" /></a></div><div class="flex-grow-1 ms-2"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/711354edc049ff61bbba21b7205593815760939ec46606e51b9c0d254ffb4ae3" href="/us/Efficiency_I">Efficiency I</a><div>Supports any skill, making it cost less to use. Cannot support skills which reserve <a data-keyword="Spirit" href="Spirit" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/0ba37aeec43462498eae858db9ba1aa919fe6a53037cbccf734926e8ff09492c">Spirit</a>.</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/0a0d49d3dc95d080b4ac3d9ee238ea77e0565b41dc5425aba04733f90eaa6cc7" href="/us/Efficiency_II"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/Inspiration.webp" alt="Inspiration" class="w1" /></a></div><div class="flex-grow-1 ms-2"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/0a0d49d3dc95d080b4ac3d9ee238ea77e0565b41dc5425aba04733f90eaa6cc7" href="/us/Efficiency_II">Efficiency II</a><div>Supports any skill, making it cost less to use. Cannot support skills which reserve <a data-keyword="Spirit" href="Spirit" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/0ba37aeec43462498eae858db9ba1aa919fe6a53037cbccf734926e8ff09492c">Spirit</a>.</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/027ff094d4a0d328eb7075663f413c314e3f40cedf1c5010a5142c9f0d957792" href="/us/Lifetap"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BloodMagicSupport.webp" alt="BloodMagicSupport" class="w1" /></a></div><div class="flex-grow-1 ms-2"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/027ff094d4a0d328eb7075663f413c314e3f40cedf1c5010a5142c9f0d957792" href="/us/Lifetap">Lifetap</a><div>Supports any Skill, turning its Mana cost into a Life cost. Does not support Skills which reserve <a data-keyword="Spirit" href="Spirit" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/0ba37aeec43462498eae858db9ba1aa919fe6a53037cbccf734926e8ff09492c">Spirit</a>.</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/417a53ebeb9c08cee3b57ddabd4cfa8b58c739e48202b1b0e637711bae18bfef" href="/us/Ataluis_Bloodletting"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageLifetap.webp" alt="LineageLifetap" class="w1" /></a></div><div class="flex-grow-1 ms-2"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/417a53ebeb9c08cee3b57ddabd4cfa8b58c739e48202b1b0e637711bae18bfef" href="/us/Ataluis_Bloodletting">Atalui's Bloodletting</a><div>Supports any Skill, turning a portion of its Mana cost into a Life cost. Does not support Skills which reserve <a data-keyword="Spirit" href="Spirit" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/0ba37aeec43462498eae858db9ba1aa919fe6a53037cbccf734926e8ff09492c">Spirit</a>. Supported Skills <a data-keyword="Gain" href="Damage_Gained_as_extra_X" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/3f20b148973906396f16a44625c72369b409f41f42f8032a1f80d9b3b6efc307">Gain</a> a portion of their Life cost as extra <a data-keyword="Physical" href="Physical_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/2a4a05bef20150254be47d9bbdb10386255ebd697bc52e4bd6f14e88741dde97">Physical</a> Damage.</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/463b0d6922c115c153ba9c3bf4c88e870a094b75fd7bb32d99e579c8943a8410" href="/us/Compressed_Duration_I"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/LessDurationSupport.webp" alt="LessDurationSupport" class="w1" /></a></div><div class="flex-grow-1 ms-2"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/463b0d6922c115c153ba9c3bf4c88e870a094b75fd7bb32d99e579c8943a8410" href="/us/Compressed_Duration_I">Compressed Duration I</a><div>Supports any skill that has a duration making that duration shorter.</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/34bbdad895dce8930ffcfd27387ee2c50a3ebdb49f31853a302fd541093a575e" href="/us/Compressed_Duration_II"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/LessDurationSupport.webp" alt="LessDurationSupport" class="w1" /></a></div><div class="flex-grow-1 ms-2"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/34bbdad895dce8930ffcfd27387ee2c50a3ebdb49f31853a302fd541093a575e" href="/us/Compressed_Duration_II">Compressed Duration II</a><div>Supports any skill that has a duration making that duration shorter.</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/b6b80f2a813b4747dacacbb2d841f5560169ba02f6355401cb6089fee610ee19" href="/us/Prolonged_Duration_I"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/MoreDurationSupport.webp" alt="MoreDurationSupport" class="w1" /></a></div><div class="flex-grow-1 ms-2"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/b6b80f2a813b4747dacacbb2d841f5560169ba02f6355401cb6089fee610ee19" href="/us/Prolonged_Duration_I">Prolonged Duration I</a><div>Supports any skill that has a duration, making that duration longer.</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/8fc7121bf105b1046abefaaacd2004c44681f8229b107b7c5a385f69316f01a9" href="/us/Prolonged_Duration_II"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/MoreDurationSupport.webp" alt="MoreDurationSupport" class="w1" /></a></div><div class="flex-grow-1 ms-2"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/8fc7121bf105b1046abefaaacd2004c44681f8229b107b7c5a385f69316f01a9" href="/us/Prolonged_Duration_II">Prolonged Duration II</a><div>Supports any skill that has a duration, making that duration longer.</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/1190aa92b72a430b9f93364b726003623a6879d7de2da86bb8df5ec28f7c5f9d" href="/us/Uhtreds_Exodus"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageUhtredLesser.webp" alt="LineageUhtredLesser" class="w1" /></a></div><div class="flex-grow-1 ms-2"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/1190aa92b72a430b9f93364b726003623a6879d7de2da86bb8df5ec28f7c5f9d" href="/us/Uhtreds_Exodus">Uhtred's Exodus</a><div>Supports Skills which can gain levels, granting them many additional levels provided no other supports are used with the supported Skill. Does not support skills which do not have levels.</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/435a6d18152656ffc0367429c78b539c5871c55ca7e214db195b95dd81f46d05" href="/us/Uhtreds_Omen"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageUhtredStandard.webp" alt="LineageUhtredStandard" class="w1" /></a></div><div class="flex-grow-1 ms-2"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/435a6d18152656ffc0367429c78b539c5871c55ca7e214db195b95dd81f46d05" href="/us/Uhtreds_Omen">Uhtred's Omen</a><div>Supports Skills which can gain levels, granting them additional levels provided exactly one other support is used with the supported Skill. Does not support skills which do not have levels.</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/c119b3bf00a74747204501f1a6fe0646b5523d598b768d6983f7b715f9cf835b" href="/us/Uhtreds_Augury"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageUhtredGreater.webp" alt="LineageUhtredGreater" class="w1" /></a></div><div class="flex-grow-1 ms-2"><a class="gem_red" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/c119b3bf00a74747204501f1a6fe0646b5523d598b768d6983f7b715f9cf835b" href="/us/Uhtreds_Augury">Uhtred's Augury</a><div>Supports Skills which can gain levels, granting them additional levels provided exactly two other supports are used with the supported Skill. Does not support skills which do not have levels.</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"><a class="gem_green" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/0b6d1937edc5bf7d0b79fcf4b372e899b4b25d689f837ca2999acd3af49e6b6f" href="/us/Mobility"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/MobilitySupport.webp" alt="MobilitySupport" class="w1" /></a></div><div class="flex-grow-1 ms-2"><a class="gem_green" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/0b6d1937edc5bf7d0b79fcf4b372e899b4b25d689f837ca2999acd3af49e6b6f" href="/us/Mobility">Mobility</a><div>Supports skills that can be used while moving, allowing you to move faster while using them.</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"><a class="gem_green" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/d1525c32180ce53c4b107c999d7c4cf48d922850c52b3ad62bec623b9a56ab69" href="/us/Delayed_Gratification"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/AdversitySupport.webp" alt="AdversitySupport" class="w1" /></a></div><div class="flex-grow-1 ms-2"><a class="gem_green" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/d1525c32180ce53c4b107c999d7c4cf48d922850c52b3ad62bec623b9a56ab69" href="/us/Delayed_Gratification">Delayed Gratification</a><div>Supports Skills which require some <a data-keyword="Conditional" href="Conditional_Usage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/e9a2db55da5a0c9cf9d529267826e3af73d184e9266d058710c339c2709a258a">Condition</a> to be met for use. Supported Skills can be used an additional time after their <a data-keyword="Conditional" href="Conditional_Usage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/e9a2db55da5a0c9cf9d529267826e3af73d184e9266d058710c339c2709a258a">Condition</a> has been met, but meeting that <a data-keyword="Conditional" href="Conditional_Usage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/e9a2db55da5a0c9cf9d529267826e3af73d184e9266d058710c339c2709a258a">Condition</a> is harder.</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"><a class="gem_green" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/7e567d78ad3ad5a27f940f395c907fb73a9ca97e54f427cb4fd2034aeef941e5" href="/us/Deliberation"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/CessationSupport.webp" alt="CessationSupport" class="w1" /></a></div><div class="flex-grow-1 ms-2"><a class="gem_green" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/7e567d78ad3ad5a27f940f395c907fb73a9ca97e54f427cb4fd2034aeef941e5" href="/us/Deliberation">Deliberation</a><div>Supports skills that can be used while moving, causing you to move slower while using them, but granting more damage in exchange.</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"><a class="gem_blue" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/7ceccbb2131050fca07ec2c70ffbcece924e6fcb94895e45fe32569318632e4f" href="/us/Profanity_I"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ProfanitySupport.webp" alt="ProfanitySupport" class="w1" /></a></div><div class="flex-grow-1 ms-2"><a class="gem_blue" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/7ceccbb2131050fca07ec2c70ffbcece924e6fcb94895e45fe32569318632e4f" href="/us/Profanity_I">Profanity I</a><div>Supports Skills you use yourself. Supported Skills consume a <a data-keyword="Corpse" href="Corpses" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/22ae48ad5d7d2ceb0f98386e25c174e7b0d153cc3f9dc4a04a0e1fbb9294589a">Corpse</a> on use, dealing more <a data-keyword="Chaos" href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> Damage if they do.</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"><a class="gem_blue" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/828b330250d95146433b4a53e0d86face2ac4057abeed419b9f7cdf5b99f2f0c" href="/us/Profanity_II"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ProfanitySupport.webp" alt="ProfanitySupport" class="w1" /></a></div><div class="flex-grow-1 ms-2"><a class="gem_blue" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/828b330250d95146433b4a53e0d86face2ac4057abeed419b9f7cdf5b99f2f0c" href="/us/Profanity_II">Profanity II</a><div>Supports Skills you use yourself. Supported Skills consume many <a data-keyword="Corpse" href="Corpses" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/22ae48ad5d7d2ceb0f98386e25c174e7b0d153cc3f9dc4a04a0e1fbb9294589a">Corpses</a> on use, dealing more <a data-keyword="Chaos" href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> Damage per <a data-keyword="Corpse" href="Corpses" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/22ae48ad5d7d2ceb0f98386e25c174e7b0d153cc3f9dc4a04a0e1fbb9294589a">Corpse</a> consumed.</div></div></div></div></div>  </div></div><div id="AscendancyMonk3Notable10" class="tab-pane fade"><div class="my-2"><div class="d-flex flex-wrap">
+
+<div class="newItemPopup ascendancyPassivePopup item-popup--poe2 "
+>
+    <div class="itemHeader singleLine">
+
+        <div class="itemName typeLine">
+            <span class="lc">Archon of Chayula</span>
+        </div>
+    </div>
+    <div class="content">
+        <div class="Stats">
+            <div class="property">Ascendancy: <span class='colourDefault'><a class="Monk" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Ascendancy_hover/ef9962ac9fdccd0ad3c3b24ee35a2913fe41c42823fdb5a9a2a94a3bd0a07051" href="/us/Acolyte_of_Chayula">Acolyte of Chayula</a></span></div><div class="property">Character: <span class='colourDefault'><a class="Monk" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Characters_hover/62b583f8e92f885c185894d19927f0ce3390e97cd8c72ff11edc040d22c6b621" href="/us/Monk">Monk</a></span></div><div class="separator"></div><div class="implicitMod"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AcolyteOfChayulaSpecialNodeSkill.webp" class="grantsSkill"/> Grants Skill: <a class="gemitem" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/57744e568679a16a6d8ee671eb8f0503bece739308fd97201ad9f50b4088097c" href="/us/Archon_of_Chayula">Archon of Chayula</a></div>
+        </div>
+
+
+
+        <div>
+            
+        </div>
+    </div>
+</div>
+
+
+        <div class="itemboximage">
+
+          <div class="passive-icon-container passive-icon-type__ascendancy_notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaSpecialNode.webp">
+            </a>
+          </div>
+
+        </div>
+
+
+
+</div>
+</div><div  data-tabid="AscendancyMonk3Notable10" class="card mb-2 ">
+   <h5 class="card-header">Archon of Chayula Attr /5 </h5>   <div class='table-responsive'><table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>Name</th><th>Show Full Descriptions</th></tr></thead><tbody>
+<tr><td>ID</td><td>AscendancyMonk3Notable10</td></tr>
+<tr><td>Icon</td><td><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaSpecialNode.webp" alt="AcolyteOfChayulaSpecialNode" /></td></tr>
+<tr><td>AscendancyID</td><td><a class="Monk" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Ascendancy_hover/ef9962ac9fdccd0ad3c3b24ee35a2913fe41c42823fdb5a9a2a94a3bd0a07051" href="/us/Acolyte_of_Chayula">Acolyte of Chayula</a></td></tr>
+<tr><td>PassiveSkillsHash</td><td>34567</td></tr>
+<tr><td>Tags</td><td><span class="badge bg-info">isNotable: true</span> <span class="badge bg-info">isUsed: true</span></td></tr></tbody></table></div>  </div><style>#n34567 {color:yellow}
+</style><svg id="passive_skill_tree" viewBox='15583.54 -6142.15 3000 3000' class='ascendancySVG'
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:xlink="http://www.w3.org/1999/xlink">
+<style>
+svg {
+    background-color: #222;
+}
+.nodes, .connections {
+    color: gray;
+}
+.connections .black {
+    color: black;
+    stroke-width: 3;
+}
+circle.notable.Druid1 {
+    stroke: lightblue;
+}
+circle.normal.Druid1 {
+    fill: lightblue;
+}
+image.circle-image {
+    clip-path: circle(50%);
+}
+
+</style>
+<defs>
+  <image id="basic" width="96" height="96" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameSmallCanAllocate.webp"/>
+  <image id="notable" width="160" height="160" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameLargeCanAllocate.webp"/>
+  <image id="keystone" width="160" height="160" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameLargeCanAllocate.webp"/>
+  <image id="basic2" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameSmallCanAllocate.webp"/>
+  <image id="notable2" width="240" height="240" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameLargeCanAllocate.webp"/>
+  <image id="keystone2" width="240" height="240" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameLargeCanAllocate.webp"/>
+</defs>
+<g class="connections" fill="none" stroke-width="12" stroke="currentColor">
+<image x="15583" y="-6142" width="3000" height="3000" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/BaseClassIllustrations/AcolyteofChayulaAscendancy.webp"/><path d='M 17542.74 -5891.15 A 1326 1326 0 0 0 17089.24 -5971.15' id='c18826-47344'/>
+<path class='black' d='M 17542.74 -5891.15 A 1326 1326 0 0 0 17089.24 -5971.15' id='c18826-47344'/>
+<path d='M 17460.64 -5665.65 A 493 493 0 0 0 16994.54 -5727.05' id='c59759-60251'/>
+<path class='black' d='M 17460.64 -5665.65 A 493 493 0 0 0 16994.54 -5727.05' id='c59759-60251'/>
+<path d='M 17741.14 -4760.15 A 662 662 0 0 1 17711.34 -4418.75' id='c50098-11771'/>
+<path class='black' d='M 17741.14 -4760.15 A 662 662 0 0 1 17711.34 -4418.75' id='c50098-11771'/>
+<line x1='17557' y1='-4177' x2='17657' y2='-4117' id='c52395-56331'/>
+<line class='black' x1='17557' y1='-4177' x2='17657' y2='-4117' id='c52395-56331'/>
+<line x1='17557' y1='-4177' x2='17553' y2='-4300' id='c52395-26283'/>
+<line class='black' x1='17557' y1='-4177' x2='17553' y2='-4300' id='c52395-26283'/>
+<line x1='17557' y1='-4177' x2='17447' y2='-4119' id='c52395-664'/>
+<line class='black' x1='17557' y1='-4177' x2='17447' y2='-4119' id='c52395-664'/>
+<path d='M 18314.34 -4137.75 A 1326 1326 0 0 1 17985.04 -3667.55' id='c41076-32771'/>
+<path class='black' d='M 18314.34 -4137.75 A 1326 1326 0 0 1 17985.04 -3667.55' id='c41076-32771'/>
+<path d='M 17941.54 -5660.95 A 1326 1326 0 0 0 17542.74 -5891.15' id='c17923-18826'/>
+<path class='black' d='M 17941.54 -5660.95 A 1326 1326 0 0 0 17542.74 -5891.15' id='c17923-18826'/>
+<path d='M 16994.54 -5727.05 A 846 846 0 0 0 16666.24 -5377.85' id='c60251-34567'/>
+<path d='M 17089.24 -5971.15 A 1326 1326 0 0 0 16635.74 -5891.15' id='c47344-3781'/>
+<path class='black' d='M 17089.24 -5971.15 A 1326 1326 0 0 0 16635.74 -5891.15' id='c47344-3781'/>
+<line x1='17633' y1='-5293' x2='17204' y2='-5297' id='c36788-25781'/>
+<line class='black' x1='17633' y1='-5293' x2='17204' y2='-5297' id='c36788-25781'/>
+<path d='M 17787.34 -5477.05 A 1326 1326 0 0 1 17460.64 -5665.65' id='c24475-59759'/>
+<path class='black' d='M 17787.34 -5477.05 A 1326 1326 0 0 1 17460.64 -5665.65' id='c24475-59759'/>
+<path d='M 17821.94 -5068.15 A 248 248 0 0 0 17741.14 -4760.15' id='c1347-50098'/>
+<path d='M 17711.34 -4418.75 A 662 662 0 0 1 17557.34 -4177.05' id='c11771-52395'/>
+<path class='black' d='M 17711.34 -4418.75 A 662 662 0 0 1 17557.34 -4177.05' id='c11771-52395'/>
+<path d='M 18410.24 -4760.75 A 1326 1326 0 0 1 18314.34 -4137.75' id='c25779-41076'/>
+<path class='black' d='M 18410.24 -4760.75 A 1326 1326 0 0 1 18314.34 -4137.75' id='c25779-41076'/>
+<path d='M 18175.24 -4645.15 A 1086 1086 0 0 1 18029.74 -4102.15' id='c25885-31116'/>
+<path class='black' d='M 18175.24 -4645.15 A 1086 1086 0 0 1 18029.74 -4102.15' id='c25885-31116'/>
+<path d='M 17985.04 -3667.55 A 1326 1326 0 0 1 17542.74 -3399.15' id='c32771-34817'/>
+<path class='black' d='M 17985.04 -3667.55 A 1326 1326 0 0 1 17542.74 -3399.15' id='c32771-34817'/>
+<path d='M 18237.54 -5308.15 A 1326 1326 0 0 0 17941.54 -5660.95' id='c74-17923'/>
+<path class='black' d='M 18237.54 -5308.15 A 1326 1326 0 0 0 17941.54 -5660.95' id='c74-17923'/>
+<path d='M 18237.54 -5308.15 A 1326 1326 0 0 1 17787.34 -5477.05' id='c74-24475'/>
+<line x1='18237' y1='-5308' x2='17633' y2='-5293' id='c74-36788'/>
+<line class='black' x1='18237' y1='-5308' x2='17633' y2='-5293' id='c74-36788'/>
+<path d='M 18237.54 -5308.15 A 1326 1326 0 0 1 18410.24 -4760.75' id='c74-25779'/>
+<path class='black' d='M 18237.54 -5308.15 A 1326 1326 0 0 1 18410.24 -4760.75' id='c74-25779'/>
+<path d='M 18237.54 -5308.15 A 1086 1086 0 0 1 17821.94 -5068.15' id='c74-1347'/>
+<line x1='18237' y1='-5308' x2='18175' y2='-4645' id='c74-25885'/>
+<line class='black' x1='18237' y1='-5308' x2='18175' y2='-4645' id='c74-25885'/>
+
+</g>
+<g class="nodes" stroke="currentColor" fill="currentColor">
+<image class="circle-image" x="17467" y="-5966" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaManaLeechInstant.webp" />
+<a xlink:href="Inner_Turmoil#"><use x="17422" y="-6011" id="n18826" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/094d269f3ab8256d726cc29a53f15c62e20c97425a4d8a7abdae9fdd7ed06aba" xlink:href="#notable2"/></a><image class="circle-image" x="16591" y="-5452" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaSpecialNode.webp" />
+<a xlink:href="Archon_of_Chayula#"><use x="16546" y="-5497" id="n34567" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/7544b121188eefb40d0125c763ef77bdd5ba79346e6ba05b39cd3c623a2eeb39" xlink:href="#notable2"/></a><image class="circle-image" x="16560" y="-5966" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaUnravelling.webp" />
+<a xlink:href="Unravelling#"><use x="16515" y="-6011" id="n3781" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/78cbdb1db0af70f63036615daa872f4b882c42abb08f522611adff87c52e04bc" xlink:href="#notable2"/></a><image class="circle-image" x="17129" y="-5372" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaExtraChaosDamage.webp" />
+<a xlink:href="Sap_of_Nightmares#"><use x="17084" y="-5417" id="n25781" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/c0c71cf9fdaff448dbba3b6b6d281eddb1fe89b542ad96ab9a3ab735bf3706d1" xlink:href="#notable2"/></a><image class="circle-image" x="17385" y="-5740" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaExtraChaosResistance.webp" />
+<a xlink:href="Chayulas_Gift#"><use x="17340" y="-5785" id="n59759" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/f105a3e47bc9689d764b89799a1312521bd95813b58c459fe30bb5c4710e9cff" xlink:href="#notable2"/></a><image class="circle-image" x="17666" y="-4835" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaBreachWalk.webp" />
+<a xlink:href="Waking_Dream#"><use x="17621" y="-4880" id="n50098" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/2cbab9c5989ad109005e948888e5fbc0c726e00ce366e285e29afd300d781350" xlink:href="#notable2"/></a><image class="circle-image" x="17482" y="-4252" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaFlameSelector.webp" />
+<a xlink:href="Lucid_Dreaming#"><use x="17437" y="-4297" id="n52395" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/c86543a022f6fe9b579822d1d52d472a395fb277387fb7bbdbe2c6102e1bc37b" xlink:href="#notable2"/></a><image class="circle-image" x="18239" y="-4212" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaReplaceSpiritWithDarkness.webp" />
+<a xlink:href="Embrace_the_Darkness#"><use x="18194" y="-4257" id="n41076" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/d73e2c59c81ad0bec1e34d75e39c0a3c05667f192983eb64b35e904b149af9c5" xlink:href="#notable2"/></a><image class="circle-image" x="17954" y="-4177" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaExtraChaosDamagePerDarkness.webp" />
+<a xlink:href="Grasp_of_the_Void#"><use x="17909" y="-4222" id="n31116" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/8b0de243d9930a28addea589b0b3c06ffe6402a76ef688992f7b6918adfaf9b8" xlink:href="#notable2"/></a><image class="circle-image" x="17467" y="-3474" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaDarknessProtectsLonger.webp" />
+<a xlink:href="Deepening_Shadows#"><use x="17422" y="-3519" id="n34817" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/bcd81597dc960c506c22ac226e21bbaa33217fc6d4b92f6d69cc8595e3262eea" xlink:href="#notable2"/></a><image class="circle-image" x="17896" y="-5705" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaNode.webp" />
+<a xlink:href="Volatility#"><use x="17869" y="-5732" id="n17923" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/0b73440d06ee66ff52e1450c7cb2da212f2023bd37adf497e179a2e6b9624587" xlink:href="#basic2"/></a><image class="circle-image" x="16949" y="-5772" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaNode.webp" />
+<a xlink:href="Chaos_Damage#"><use x="16922" y="-5799" id="n60251" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/57cc9e4d1fb238ed6dac4b3de6c036f5d9c544088be863f6a4a4d5524c4232f0" xlink:href="#basic2"/></a><image class="circle-image" x="17044" y="-6016" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaNode.webp" />
+<a xlink:href="Chaos_Damage#"><use x="17017" y="-6043" id="n47344" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/57cc9e4d1fb238ed6dac4b3de6c036f5d9c544088be863f6a4a4d5524c4232f0" xlink:href="#basic2"/></a><image class="circle-image" x="17588" y="-5338" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaNode.webp" />
+<a xlink:href="Leech#"><use x="17561" y="-5365" id="n36788" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/3907858b1b944d2b693dcd3a72beb4db89a9a3667c263ddd720af561c2ee1d2f" xlink:href="#basic2"/></a><image class="circle-image" x="17742" y="-5522" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaNode.webp" />
+<a xlink:href="Chaos_Resistance#"><use x="17715" y="-5549" id="n24475" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/702d71138885adc3231247ae0358264c171dab5ef6ef6d32847fbbf516670c6b" xlink:href="#basic2"/></a><image class="circle-image" x="17776" y="-5113" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaNode.webp" />
+<a xlink:href="Skill_Speed#"><use x="17749" y="-5140" id="n1347" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/a28f9c35cf3a5ac003064de8d6d51f7a794d7c00d14a5842483a508a27dc0dc6" xlink:href="#basic2"/></a><image class="circle-image" x="17666" y="-4463" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaNode.webp" />
+<a xlink:href="Skill_Speed#"><use x="17639" y="-4490" id="n11771" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/a28f9c35cf3a5ac003064de8d6d51f7a794d7c00d14a5842483a508a27dc0dc6" xlink:href="#basic2"/></a><image class="circle-image" x="18365" y="-4805" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaNode.webp" />
+<a xlink:href="Darkness#"><use x="18338" y="-4832" id="n25779" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/bbe20cb997e22f431642cd9478bde0115763a5470c1e29271396fa1602ab6650" xlink:href="#basic2"/></a><image class="circle-image" x="18130" y="-4690" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaNode.webp" />
+<a xlink:href="Damage_as_Chaos#"><use x="18103" y="-4717" id="n25885" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/500df3ca725e6ae5308fbaade0e32de4e59d0cc49909b4c9a58d41a46d346994" xlink:href="#basic2"/></a><image class="circle-image" x="17940" y="-3712" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaNode.webp" />
+<a xlink:href="Darkness#"><use x="17913" y="-3739" id="n32771" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/bbe20cb997e22f431642cd9478bde0115763a5470c1e29271396fa1602ab6650" xlink:href="#basic2"/></a><image class="circle-image" x="18192" y="-5353" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyMiddle.webp" />
+<image class="circle-image" x="17402" y="-4164" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaBreachFlameDoubles.webp" />
+<a xlink:href="Choice_of_Power#"><use x="17375" y="-4191" id="n664" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/785c5ef1183b21f6d5e860d465af8cbd79ed86303ee3f19a563d9a7ce02c9bbe" xlink:href="#basic2"/></a><image class="circle-image" x="17508" y="-4345" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaExtraChaosDamageBlue.webp" />
+<a xlink:href="Choice_of_Mana#"><use x="17481" y="-4372" id="n26283" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/bd205f55ef82a690192bc0912d17d8e9571e4faa89220c2d682418854cf356a2" xlink:href="#basic2"/></a><image class="circle-image" x="17612" y="-4162" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaExtraChaosDamageRed.webp" />
+<a xlink:href="Choice_of_Life#"><use x="17585" y="-4189" id="n56331" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/a5b5f168859769d488231e012c46be81ee020e7158fdba213d8e82858185eb0f" xlink:href="#basic2"/></a>
+</g>
+</svg></div><div id="archon_of_chayulabuff" class="tab-pane fade"><span data-tabname="archon_of_chayula buff"></span><div class="d-flex flex-wrap">
+
+<div class="newItemPopup GemPopup item-popup--poe2 "
+>
+    <div class="itemHeader singleLine">
+
+        <div class="itemName typeLine">
+            <span class="lc">Archon of Chayula</span>
+        </div>
+    </div>
+    <div class="content">
+        <div class="Stats">
+            <div class="property">Duration: <span class='colourDefault'>10</span></div><div class="separator"></div><div class="secDescrText">You deal more <a data-keyword="Physical" href="Physical_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/2a4a05bef20150254be47d9bbdb10386255ebd697bc52e4bd6f14e88741dde97">Physical</a> and <a data-keyword="Chaos" href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> Damage, <a data-keyword="Withered" href="Withered" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/7f8893df8df532bdab1f6acd5c1adb9b09f5ff3bf062504dab185609de850c78">Wither</a> enemies on <a data-keyword="Hit" href="Hit_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/9fb0bf92aa33225486352994a9cc3684f07d3bd018928e8bf977821f346ee0b8">Hit</a> and periodically create <a data-keyword="Chaos" href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943">Chaos</a> Tornados.</div><div class="separator"></div><div class="explicitMod">base_critical_strike_multiplier_+</div><div class="explicitMod">base_resist_all_elements_%</div><div class="explicitMod">base_movement_velocity_+%</div><div class="explicitMod">critical_strike_chance_+%</div><div class="explicitMod">withered_on_hit_for_4_seconds_%_chance</div><div class="explicitMod">archon_of_chayula_tornado_interval_ms</div><div class="explicitMod">physical_damage_+%_final_from_archon_buff</div><div class="explicitMod">chaos_damage_+%_final_from_archon_buff</div>
+        </div>
+
+
+
+        <div>
+            
+        </div>
+    </div>
+</div>
+
+
+        <div class="itemboximage">
+          <div class="buff-icon-container buff-icon-type__Buff">
+            <div class="buff-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AcolyteOfChayulaSpecialNodeSkill.webp">
+            </a>
+          </div>
+
+
+        </div>
+
+
+
+</div>
+<div   class="card mb-2 ">
+   <h5 class="card-header">Attribute /3 </h5> <h3 style='display: none'>archon_of_chayula</h3>  <div class='table-responsive'><table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>Name</th><th>Show Full Descriptions</th></tr></thead><tbody>
+<tr><td>BuffGroupsID</td><td>31</td></tr>
+<tr><td>IsBuffDefinition</td><td>1</td></tr>
+<tr><td>BuffMergeModesID</td><td>3</td></tr></tbody></table></div>  </div><div   class="card mb-2 ">
+   <h5 class="card-header">Buff Related /1 </h5>   <div class="table-responsive"><table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>tbl</th><th>code</th><th>mod</th></tr></thead><tbody id="OuIb5ah6xf"><tr><td>BuffTemplates</td><td>ArchonOfChayula</td><td><span class="secondary">archon of chayula tornado interval ms [0]</span><br><span class="secondary">chaos damage +% final from archon buff [0]</span><br><span class="secondary">physical damage +% final from archon buff [0]</span><br><span class="secondary">have archon of chayula [0]</span></td></tr></tbody></table></div>  </div><div class='row'><div class='col-lg-6'><div   class="card mb-2 ">
+   <h5 class="card-header"><span class='item_magic'><span class='item_magic' data-id='26517'></span></span></h5>   <table class='table table-hover table-striped mb-0'><tr><th>Code<td>physical damage +% final from archon buff<tr><th>IsPublic<td>0<tr><th>IsLocal<td>0<tr><th>IsWeaponLocal<td>0<tr><th>IsProxied<td><tr><th>IsParty<td>0<tr><th>IsVirtual<td>0<tr><th>IsScalable<td>1<tr><th>StatSemantics<td>1</table>  </div></div><div class='col-lg-6'><div   class="card mb-2 ">
+   <h5 class="card-header"><span class='item_magic'><span class='item_magic' data-id='26518'></span></span></h5>   <table class='table table-hover table-striped mb-0'><tr><th>Code<td>chaos damage +% final from archon buff<tr><th>IsPublic<td>0<tr><th>IsLocal<td>0<tr><th>IsWeaponLocal<td>0<tr><th>IsProxied<td><tr><th>IsParty<td>0<tr><th>IsVirtual<td>0<tr><th>IsScalable<td>1<tr><th>StatSemantics<td>1</table>  </div></div><div class='col-lg-6'><div   class="card mb-2 ">
+   <h5 class="card-header"><span class='item_magic'><span class='item_magic' data-id='25131'></span></span></h5>   <table class='table table-hover table-striped mb-0'><tr><th>Code<td>archon of chayula tornado interval ms<tr><th>IsPublic<td>0<tr><th>IsLocal<td>0<tr><th>IsWeaponLocal<td>0<tr><th>IsProxied<td><tr><th>IsParty<td>1<tr><th>IsVirtual<td>0<tr><th>IsScalable<td>1<tr><th>StatSemantics<td>3</table>  </div></div><div class='col-lg-6'><div   class="card mb-2 ">
+   <h5 class="card-header"><span class='item_magic'><span class='item_magic' data-id='21501'></span></span></h5>   <table class='table table-hover table-striped mb-0'><tr><th>Code<td>withered on hit for 4 seconds % chance<tr><th>IsPublic<td>0<tr><th>IsLocal<td>0<tr><th>IsWeaponLocal<td>0<tr><th>IsProxied<td><tr><th>IsParty<td>0<tr><th>IsVirtual<td>0<tr><th>IsScalable<td>1<tr><th>StatSemantics<td>1</table>  </div></div><div class='col-lg-6'><div   class="card mb-2 ">
+   <h5 class="card-header"><span class='item_magic'><span class='item_magic' data-id='172'></span></span></h5>   <table class='table table-hover table-striped mb-0'><tr><th>Code<td>base movement velocity +%<tr><th>IsPublic<td>1<tr><th>IsLocal<td>0<tr><th>IsWeaponLocal<td>0<tr><th>IsProxied<td><tr><th>IsParty<td>0<tr><th>IsVirtual<td>0<tr><th>IsScalable<td>1<tr><th>StatSemantics<td>1</table>  </div></div><div class='col-lg-6'><div   class="card mb-2 ">
+   <h5 class="card-header"><span class='item_magic'><span class='item_magic' data-id='136'></span></span></h5>   <table class='table table-hover table-striped mb-0'><tr><th>Code<td>base resist all elements %<tr><th>IsPublic<td>1<tr><th>IsLocal<td>0<tr><th>IsWeaponLocal<td>0<tr><th>IsProxied<td><tr><th>IsParty<td>0<tr><th>IsVirtual<td>0<tr><th>IsScalable<td>1<tr><th>StatSemantics<td>1</table>  </div></div><div class='col-lg-6'><div   class="card mb-2 ">
+   <h5 class="card-header"><span class='item_magic'><span class='item_magic' data-id='95'></span></span></h5>   <table class='table table-hover table-striped mb-0'><tr><th>Code<td>base critical strike multiplier +<tr><th>IsPublic<td>1<tr><th>IsLocal<td>0<tr><th>IsWeaponLocal<td>0<tr><th>IsProxied<td><tr><th>IsParty<td>0<tr><th>IsVirtual<td>0<tr><th>IsScalable<td>1<tr><th>StatSemantics<td>3</table>  </div></div><div class='col-lg-6'><div   class="card mb-2 ">
+   <h5 class="card-header"><span class='item_magic'><span class='item_magic' data-id='544'></span></span></h5>   <table class='table table-hover table-striped mb-0'><tr><th>Code<td>critical strike chance +%<tr><th>IsPublic<td>1<tr><th>IsLocal<td>0<tr><th>IsWeaponLocal<td>0<tr><th>IsProxied<td><tr><th>IsParty<td>0<tr><th>IsVirtual<td>0<tr><th>IsScalable<td>1<tr><th>StatSemantics<td>1</table>  </div></div></div></div></div><div class="card mb-1">
+    <div class="card-body markdown-body">
+        <a class="btn btn-primary float-end" href='/us/marked?id=Archon_of_Chayula' data-i18n="ClientStrings|HideoutEditControlEdit|Name">Edit</a>
+        
+        <div><hr style='border-top: 1px solid white'>Wikis Content is available under <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/" target="_blank">CC BY-NC-SA 3.0</a> unless otherwise noted.</div>
+    </div>
+</div>
+
+
+<footer class="ccontainer text-center text-lg-left">
+  <div class="card p-4">
+    <div class="row">
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">Sites</h5>
+        <ul class="list-unstyled mb-0">
+          <li> <a target="_blank" href="https://poedb.tw/">poedb.tw</a> </li>
+          <li> <a target="_blank" href="https://tlidb.com/">tlidb.com</a> </li>
+          <!--<li> <a target="_blank" href="https://diablo4.cc/">diablo4.cc</a> </li>-->
+          <li> <a target="_blank" href="https://poe2db.tw/">poe2db.tw</a> </li>
+              <li> <a target="_blank" href="https://paldb.cc/">paldb.cc</a> </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">News</h5>
+        <ul class="list-unstyled mb-0">
+          <li> <a href="news">GGG Tracker</a> </li>
+          <li> <a href="League#ConcurrentPlayers">Concurrent Players</a> </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">About Site</h5>
+        <ul class="list-unstyled mb-0">
+          <li> <a href="privacy">Privacy</a> </li>
+          <li> <a href="General_disclaimer">Disclaimers</a> </li>
+          <li> <a href="patreon">Patreon</a> </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">Community</h5>
+        <ul class="list-unstyled mb-0">
+
+
+
+          <li><a target="_blank" href="https://www.reddit.com/user/chuanhsing">/u/chuanhsing</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+    Copyright &copy; 2014-2026 PoE2DB.
+  </div>
+</footer>
+
+<div style=""></div>
+<div class="clearfix"></div><div id="bottom_banner"></div><script>topbanner970("bottom_banner");</script>
+    </div>
+    </div>
+
+    <a href="#top" id="toTop"><span class="fas fa-arrow-circle-up fa-3x"></span></a>
+<script>
+ $(document).ready(function()
+ {
+    if (window.location.hostname != "poedb.tw" && window.location.hostname != "poe2db.tw") {
+        window.location.href="https://poedb.tw/";
+    }
+ });
+</script>
+    <script src="https://cdn.poe2db.tw/js/poedb_footer.4e9aa29eb48d77c7.js"></script>
+
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495" integrity="sha512-iIg7k2xntmwu6/uSb5tpc/hySgZc4eoL31yB29W6tJFo2akwjPWcEqnCEdJvGexCL0KEQwVYv5BlowfhVz26hg==" data-cf-beacon='{"version":"2024.11.0","token":"369404df4026486bb42f428b903a2162","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

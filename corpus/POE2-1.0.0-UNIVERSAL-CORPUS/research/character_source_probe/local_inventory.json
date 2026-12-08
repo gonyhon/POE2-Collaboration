@@ -1,0 +1,195 @@
+{
+  "tree_notables": {
+    "path": "raw/gemling_table/tree_notables.json",
+    "metadata": {
+      "version": "0.5",
+      "source": "grindinggear/poe2-skilltree-export",
+      "note": "Non-ascendancy notables (stat-bearing, non-skill-granting). Anoint candidates + tree-routing pool.",
+      "count": 982
+    },
+    "array_pointer": "/notables",
+    "counts": {
+      "rows": 982,
+      "non_null_id_rows": 0,
+      "distinct_non_null_ids": 0,
+      "distinct_names": 982,
+      "name_repeated_rows": 0,
+      "blank_name_rows": 0,
+      "distinct_nonempty_names": 982,
+      "identical_record_repetitions": 0
+    },
+    "source": {
+      "ok": true,
+      "url": "https://raw.githubusercontent.com/spik3erickson/Gemling_Table/main/data/tree_notables.json",
+      "path": "raw\\gemling_table\\tree_notables.json",
+      "bytes": 170059,
+      "sha256": "c857f08fe9ff6604b44bc543b643e6ddc2497688e8ba7b6f91ff4f93f2f63cf2",
+      "fetched_at": "2026-09-08T04:55:04.028054+00:00"
+    },
+    "db_table": "passive_notables",
+    "db_rows": 982,
+    "db_matches_raw": true,
+    "wrapper_entities": [
+      {
+        "entity_id": "version",
+        "name": "version"
+      },
+      {
+        "entity_id": "source",
+        "name": "source"
+      },
+      {
+        "entity_id": "note",
+        "name": "note"
+      },
+      {
+        "entity_id": "count",
+        "name": "count"
+      },
+      {
+        "entity_id": "notables",
+        "name": "notables"
+      }
+    ],
+    "schema": [
+      [
+        0,
+        "name",
+        "TEXT",
+        0,
+        null,
+        1
+      ],
+      [
+        1,
+        "stats_json",
+        "TEXT",
+        0,
+        null,
+        0
+      ],
+      [
+        2,
+        "raw_json",
+        "TEXT",
+        0,
+        null,
+        0
+      ]
+    ]
+  },
+  "tree_keystones": {
+    "path": "raw/gemling_table/tree_keystones.json",
+    "metadata": {
+      "version": "0.5",
+      "source": "grindinggear/poe2-skilltree-export",
+      "count": 33
+    },
+    "array_pointer": "/keystones",
+    "counts": {
+      "rows": 33,
+      "non_null_id_rows": 0,
+      "distinct_non_null_ids": 0,
+      "distinct_names": 33,
+      "name_repeated_rows": 0,
+      "blank_name_rows": 0,
+      "distinct_nonempty_names": 33,
+      "identical_record_repetitions": 0
+    },
+    "source": {
+      "ok": true,
+      "url": "https://raw.githubusercontent.com/spik3erickson/Gemling_Table/main/data/tree_keystones.json",
+      "path": "raw\\gemling_table\\tree_keystones.json",
+      "bytes": 6603,
+      "sha256": "7a1670f718de382d32537e37f9972d876431a6ac959139282316d674945d9ee1",
+      "fetched_at": "2026-09-08T04:55:04.300214+00:00"
+    },
+    "db_table": "passive_keystones",
+    "db_rows": 33,
+    "db_matches_raw": true,
+    "wrapper_entities": [
+      {
+        "entity_id": "version",
+        "name": "version"
+      },
+      {
+        "entity_id": "source",
+        "name": "source"
+      },
+      {
+        "entity_id": "count",
+        "name": "count"
+      },
+      {
+        "entity_id": "keystones",
+        "name": "keystones"
+      }
+    ],
+    "schema": [
+      [
+        0,
+        "name",
+        "TEXT",
+        0,
+        null,
+        1
+      ],
+      [
+        1,
+        "stats_json",
+        "TEXT",
+        0,
+        null,
+        0
+      ],
+      [
+        2,
+        "raw_json",
+        "TEXT",
+        0,
+        null,
+        0
+      ]
+    ]
+  },
+  "db_tables": [
+    "source_files",
+    "entities",
+    "aliases",
+    "support_compatibility",
+    "modifiers",
+    "repoe_base_items",
+    "patch_delta",
+    "meta",
+    "cross_source_diff",
+    "gemling_quality_effects",
+    "passive_notables",
+    "passive_keystones",
+    "mods_by_base",
+    "live_index_entities",
+    "poe2db_hover_details",
+    "gem_rows",
+    "gem_variants",
+    "gem_lines",
+    "gem_refs"
+  ],
+  "incidental_aliases": [
+    [
+      "Ascendancy_class",
+      "ko",
+      "전직 클래스",
+      "https://poe2db.tw/kr/Skill_Gems"
+    ],
+    [
+      "Warrior",
+      "ko",
+      "워리어",
+      "https://poe2db.tw/kr/Modifiers"
+    ]
+  ],
+  "scope_gaps": [
+    "기본 클래스·클래스→전직·전직 노드의 전용 기존 raw/DB 자료 미확보",
+    "기존 일반 패시브 baseline은 이름·stats 배열만 있으며 노드 ID/그룹/좌표/간선 없음",
+    "과거 209개의 로컬 원본은 발견하지 못함. 신규 PoE2DB 인덱스를 별도 수집 시점으로 조사"
+  ]
+}

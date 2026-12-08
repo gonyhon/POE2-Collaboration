@@ -1,0 +1,1151 @@
+{
+  "record_id": "007614149d12133c:page",
+  "url": "https://poe2db.tw/kr/Giant_Life_Flask",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Giant_Life_Flask",
+    "origin": "new",
+    "collected_at": "2026-09-19T03:32:14.806866+00:00",
+    "version_status": "version_unconfirmed",
+    "final_url": "https://poe2db.tw/kr/Giant_Life_Flask",
+    "http_status": 200,
+    "bytes": 31427,
+    "sha256": "f234d154d672cf6cccc14ecae7fed761a3af73384cc846248469b9b2bb0904fa",
+    "local_path": "collections/poe2db_base_items/20260919/html/007614149d12133c.html",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:bfab32a08a701d87:card:4",
+      "ordinal": 4,
+      "category": "Life_Flasks",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Life_Flasks",
+        "final_url": "https://poe2db.tw/kr/Life_Flasks",
+        "http_status": 200,
+        "collected_at": "2026-09-14T12:20:48.995023+00:00",
+        "bytes": 1241276,
+        "sha256": "c5ca4f63d9edc4be2c04549e1c0c771b38240ac85206d52be6138fed0442f1f1",
+        "local_path": "collections/poe2db_modifier_pages/html/bfab32a08a701d87.html",
+        "origin": "reused",
+        "original_manifest": "collections/poe2db_modifier_pages/manifest.json",
+        "version_status": "version_unconfirmed",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 30801,
+        "character_end": 40683
+      },
+      "links": [
+        {
+          "name": "초거대 생명력 플라스크",
+          "href": "Giant_Life_Flask",
+          "url": "https://poe2db.tw/kr/Giant_Life_Flask",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/d0357539ead4078ccc8a7ca61ca8d617d52a8aee9a7c994ba05f67b45ac4f866",
+          "location": {
+            "character_start": 35592,
+            "character_end": 35802
+          },
+          "classes": [
+            "whiteitem",
+            "LifeFlask"
+          ]
+        }
+      ],
+      "text": "초거대 생명력 플라스크\n\n4초 동안 340 생명력 회복\n\n사용 시 충전 75 중 10 소모\n\n현재 충전량: 75\n\n\n\n요구 사항:  레벨 23",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem LifeFlask\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/d0357539ead4078ccc8a7ca61ca8d617d52a8aee9a7c994ba05f67b45ac4f866\" href=\"Giant_Life_Flask\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Flasks/Basetypes/FlaskLife05.webp\" alt=\"FlaskLife05\" class=\"w1\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem LifeFlask\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/d0357539ead4078ccc8a7ca61ca8d617d52a8aee9a7c994ba05f67b45ac4f866\" href=\"Giant_Life_Flask\">초거대 생명력 플라스크</a><div><div class=\"property\"><span class=\"colourDefault\">4</span>초 동안 <span class=\"colourDefault\">340</span> 생명력 회복</div><div class=\"property\">사용 시 충전 <span class=\"colourDefault\">75</span> 중 <span class=\"colourDefault\">10</span> 소모</div><div class=\"property\">현재 충전량: <span class=\"colourDefault\">75</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 23</span></div></div></div></div></div>",
+      "location": {
+        "character_start": 35144,
+        "character_end": 36243
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "4초 동안 340 생명력 회복",
+            "raw_html": "<div class=\"property\"><span class=\"colourDefault\">4</span>초 동안 <span class=\"colourDefault\">340</span> 생명력 회복</div>",
+            "location": {
+              "character_start": 35807,
+              "character_end": 35921
+            },
+            "attributes": {
+              "class": "property"
+            }
+          },
+          {
+            "text": "사용 시 충전 75 중 10 소모",
+            "raw_html": "<div class=\"property\">사용 시 충전 <span class=\"colourDefault\">75</span> 중 <span class=\"colourDefault\">10</span> 소모</div>",
+            "location": {
+              "character_start": 35921,
+              "character_end": 36037
+            },
+            "attributes": {
+              "class": "property"
+            }
+          },
+          {
+            "text": "현재 충전량: 75",
+            "raw_html": "<div class=\"property\">현재 충전량: <span class=\"colourDefault\">75</span></div>",
+            "location": {
+              "character_start": 36037,
+              "character_end": 36110
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 23",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 23</span></div>",
+            "location": {
+              "character_start": 36139,
+              "character_end": 36219
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "생명력플라스크아이템",
+        "location": {
+          "character_start": 30680,
+          "character_end": 40697
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "007614149d12133c:popup:0",
+      "role": "base_expression",
+      "names": [
+        "초거대 생명력 플라스크"
+      ],
+      "tab_context": null,
+      "text": "초거대 생명력 플라스크\n        \n\n    \n\n    \n\n        \n\n            \n생명력 플라스크\n\n4초 동안 340 생명력 회복\n\n사용 시 충전 75 중 10 소모\n\n현재 충전량: 75\n\n\n\n요구 사항:  레벨 23\n\n        \n\n\n\n        \n\n\n        \n\n            마시려면 우클릭하십시오. 허리띠에 장착 중일 때만 충전이 유지됩니다. 우물에서 충전하거나 몬스터를 처치해서 충전할 수 있습니다.\n        \n\n\n        \n\n            Giant Life Flask",
+      "raw_html": "<div class=\"newItemPopup NecropolisPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">초거대 생명력 플라스크</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">생명력 플라스크</div><div class=\"property\"><span class=\"colourDefault\">4</span>초 동안 <span class=\"colourDefault\">340</span> 생명력 회복</div><div class=\"property\">사용 시 충전 <span class=\"colourDefault\">75</span> 중 <span class=\"colourDefault\">10</span> 소모</div><div class=\"property\">현재 충전량: <span class=\"colourDefault\">75</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 23</span></div>\n        </div>\n\n\n        <div class=\"separator\"></div>\n        <div class=\"default fst-italic\">\n            마시려면 우클릭하십시오. 허리띠에 장착 중일 때만 충전이 유지됩니다. <a data-keyword=\"Wells\" href=\"Wells\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a02568733485ca62db07ea347f59ad56930078a28fe19b005072708a99ee5010\">우물</a>에서 충전하거나 몬스터를 처치해서 충전할 수 있습니다.\n        </div>\n\n        <div>\n            Giant Life Flask\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 24073,
+        "character_end": 25279
+      },
+      "attributes": {
+        "class": "newItemPopup NecropolisPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "생명력 플라스크",
+            "raw_html": "<div class=\"property\">생명력 플라스크</div>",
+            "location": {
+              "character_start": 24357,
+              "character_end": 24393
+            },
+            "attributes": {
+              "class": "property"
+            }
+          },
+          {
+            "text": "4초 동안 340 생명력 회복",
+            "raw_html": "<div class=\"property\"><span class=\"colourDefault\">4</span>초 동안 <span class=\"colourDefault\">340</span> 생명력 회복</div>",
+            "location": {
+              "character_start": 24393,
+              "character_end": 24507
+            },
+            "attributes": {
+              "class": "property"
+            }
+          },
+          {
+            "text": "사용 시 충전 75 중 10 소모",
+            "raw_html": "<div class=\"property\">사용 시 충전 <span class=\"colourDefault\">75</span> 중 <span class=\"colourDefault\">10</span> 소모</div>",
+            "location": {
+              "character_start": 24507,
+              "character_end": 24623
+            },
+            "attributes": {
+              "class": "property"
+            }
+          },
+          {
+            "text": "현재 충전량: 75",
+            "raw_html": "<div class=\"property\">현재 충전량: <span class=\"colourDefault\">75</span></div>",
+            "location": {
+              "character_start": 24623,
+              "character_end": 24696
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 23",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 23</span></div>",
+            "location": {
+              "character_start": 24725,
+              "character_end": 24805
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": [
+          {
+            "text": "마시려면 우클릭하십시오. 허리띠에 장착 중일 때만 충전이 유지됩니다. 우물에서 충전하거나 몬스터를 처치해서 충전할 수 있습니다.",
+            "raw_html": "<div class=\"default fst-italic\">\n            마시려면 우클릭하십시오. 허리띠에 장착 중일 때만 충전이 유지됩니다. <a data-keyword=\"Wells\" href=\"Wells\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a02568733485ca62db07ea347f59ad56930078a28fe19b005072708a99ee5010\">우물</a>에서 충전하거나 몬스터를 처치해서 충전할 수 있습니다.\n        </div>",
+            "location": {
+              "character_start": 24869,
+              "character_end": 25202
+            },
+            "attributes": {
+              "class": "default fst-italic"
+            }
+          }
+        ]
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "007614149d12133c:table:0",
+      "role": "identity_table",
+      "tab_context": null,
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 25680,
+                "character_end": 25691
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 25691,
+                "character_end": 25708
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 25676,
+            "character_end": 25713
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "23"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25733,
+                "character_end": 25837
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "23",
+              "raw_html": "<td>23</td>",
+              "location": {
+                "character_start": 25837,
+                "character_end": 25848
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 23",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>23</td></tr>",
+          "location": {
+            "character_start": 25729,
+            "character_end": 25853
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Giant Life Flask"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25858,
+                "character_end": 25961
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Giant Life Flask",
+              "raw_html": "<td>Giant Life Flask</td>",
+              "location": {
+                "character_start": 25961,
+                "character_end": 25986
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Giant Life Flask",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Giant Life Flask</td></tr>",
+          "location": {
+            "character_start": 25854,
+            "character_end": 25991
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "초거대 생명력 플라스크"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25996,
+                "character_end": 26099
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "초거대 생명력 플라스크",
+              "raw_html": "<td>초거대 생명력 플라스크</td>",
+              "location": {
+                "character_start": 26099,
+                "character_end": 26120
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 초거대 생명력 플라스크",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>초거대 생명력 플라스크</td></tr>",
+          "location": {
+            "character_start": 25992,
+            "character_end": 26125
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "생명력 플라스크"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 26130,
+                "character_end": 26230
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "생명력 플라스크",
+              "raw_html": "<td><a class=\"ItemClasses \" href=\"Life_Flasks\">생명력 플라스크</a></td>",
+              "location": {
+                "character_start": 26230,
+                "character_end": 26294
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 생명력 플라스크",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Life_Flasks\">생명력 플라스크</a></td></tr>",
+          "location": {
+            "character_start": 26126,
+            "character_end": 26299
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "CanBeCorrupted, CanHaveAspects"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 26304,
+                "character_end": 26318
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "CanBeCorrupted, CanHaveAspects",
+              "raw_html": "<td><span>CanBeCorrupted</span>, <span>CanHaveAspects</span></td>",
+              "location": {
+                "character_start": 26318,
+                "character_end": 26383
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsCanBeCorrupted, CanHaveAspects",
+          "raw_html": "<tr><td>Flags</td><td><span>CanBeCorrupted</span>, <span>CanHaveAspects</span></td></tr>",
+          "location": {
+            "character_start": 26300,
+            "character_end": 26388
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/Flasks/FourFlaskLife5"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 26393,
+                "character_end": 26406
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/Flasks/FourFlaskLife5",
+              "raw_html": "<td>Metadata/Items/Flasks/FourFlaskLife5</td>",
+              "location": {
+                "character_start": 26406,
+                "character_end": 26451
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/Flasks/FourFlaskLife5",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/Flasks/FourFlaskLife5</td></tr>",
+          "location": {
+            "character_start": 26389,
+            "character_end": 26456
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "life_flask, flask"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 26461,
+                "character_end": 26474
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "life_flask, flask",
+              "raw_html": "<td>life_flask, flask</td>",
+              "location": {
+                "character_start": 26474,
+                "character_end": 26500
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagslife_flask, flask",
+          "raw_html": "<tr><td>Tags</td><td>life_flask, flask</td></tr>",
+          "location": {
+            "character_start": 26457,
+            "character_end": 26505
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Flasks/Basetypes/FlaskLife05"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 26510,
+                "character_end": 26523
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Flasks/Basetypes/FlaskLife05",
+              "raw_html": "<td>Art/2DItems/Flasks/Basetypes/FlaskLife05</td>",
+              "location": {
+                "character_start": 26523,
+                "character_end": 26572
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Flasks/Basetypes/FlaskLife05",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Flasks/Basetypes/FlaskLife05</td></tr>",
+          "location": {
+            "character_start": 26506,
+            "character_end": 26577
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 23\n\n\nBaseType Giant Life Flask\n\n\nBaseType 초거대 생명력 플라스크\n\n\nClass 생명력 플라스크\n\n\nFlagsCanBeCorrupted, CanHaveAspects\n\n\nTypeMetadata/Items/Flasks/FourFlaskLife5\n\n\nTagslife_flask, flask\n\n\nIconArt/2DItems/Flasks/Basetypes/FlaskLife05",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>23</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Giant Life Flask</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>초거대 생명력 플라스크</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Life_Flasks\">생명력 플라스크</a></td></tr>\n<tr><td>Flags</td><td><span>CanBeCorrupted</span>, <span>CanHaveAspects</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Flasks/FourFlaskLife5</td></tr>\n<tr><td>Tags</td><td>life_flask, flask</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Flasks/Basetypes/FlaskLife05</td></tr></tbody></table>",
+      "location": {
+        "character_start": 25600,
+        "character_end": 26593
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "007614149d12133c:table:1",
+      "role": "inheritance_parameters",
+      "tab_context": null,
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 27008,
+                "character_end": 27020
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 27020,
+                "character_end": 27032
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 27004,
+            "character_end": 27037
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 27072,
+                "character_end": 27096
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 27096,
+                "character_end": 27106
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 27068,
+            "character_end": 27111
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default, flask, life_flask"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 27115,
+                "character_end": 27132
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default, flask, life_flask",
+              "raw_html": "<td>default, flask, life_flask</td>",
+              "location": {
+                "character_start": 27132,
+                "character_end": 27167
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault, flask, life_flask",
+          "raw_html": "<tr><td>Base.tag</td><td>default, flask, life_flask</td></tr>",
+          "location": {
+            "character_start": 27111,
+            "character_end": 27172
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Base.x_size",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.x_size",
+              "raw_html": "<td>Base.x_size</td>",
+              "location": {
+                "character_start": 27176,
+                "character_end": 27196
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 27196,
+                "character_end": 27206
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.x_size1",
+          "raw_html": "<tr><td>Base.x_size</td><td>1</td></tr>",
+          "location": {
+            "character_start": 27172,
+            "character_end": 27211
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Base.y_size",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.y_size",
+              "raw_html": "<td>Base.y_size</td>",
+              "location": {
+                "character_start": 27215,
+                "character_end": 27235
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 27235,
+                "character_end": 27245
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.y_size2",
+          "raw_html": "<tr><td>Base.y_size</td><td>2</td></tr>",
+          "location": {
+            "character_start": 27211,
+            "character_end": 27250
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Base.description_text",
+            "ItemDescriptionFlask"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.description_text",
+              "raw_html": "<td>Base.description_text</td>",
+              "location": {
+                "character_start": 27254,
+                "character_end": 27284
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "ItemDescriptionFlask",
+              "raw_html": "<td>ItemDescriptionFlask</td>",
+              "location": {
+                "character_start": 27284,
+                "character_end": 27313
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.description_textItemDescriptionFlask",
+          "raw_html": "<tr><td>Base.description_text</td><td>ItemDescriptionFlask</td></tr>",
+          "location": {
+            "character_start": 27250,
+            "character_end": 27318
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Quality.max_quality",
+            "20"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Quality.max_quality",
+              "raw_html": "<td>Quality.max_quality</td>",
+              "location": {
+                "character_start": 27322,
+                "character_end": 27350
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "20",
+              "raw_html": "<td>20</td>",
+              "location": {
+                "character_start": 27350,
+                "character_end": 27361
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Quality.max_quality20",
+          "raw_html": "<tr><td>Quality.max_quality</td><td>20</td></tr>",
+          "location": {
+            "character_start": 27318,
+            "character_end": 27366
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Charges.max_charges",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Charges.max_charges",
+              "raw_html": "<td>Charges.max_charges</td>",
+              "location": {
+                "character_start": 27370,
+                "character_end": 27398
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 27398,
+                "character_end": 27408
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Charges.max_charges2",
+          "raw_html": "<tr><td>Charges.max_charges</td><td>2</td></tr>",
+          "location": {
+            "character_start": 27366,
+            "character_end": 27413
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 27417,
+                "character_end": 27452
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 27452,
+                "character_end": 27504
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 27413,
+            "character_end": 27509
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 9,
+          "cells": [
+            "Mods.enable_rarity",
+            "normal, magic, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 27513,
+                "character_end": 27540
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "normal, magic, unique",
+              "raw_html": "<td>normal, magic, unique</td>",
+              "location": {
+                "character_start": 27540,
+                "character_end": 27570
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritynormal, magic, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, unique</td></tr>",
+          "location": {
+            "character_start": 27509,
+            "character_end": 27575
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 10,
+          "cells": [
+            "Mods.disable_rarity",
+            "rare"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.disable_rarity",
+              "raw_html": "<td>Mods.disable_rarity</td>",
+              "location": {
+                "character_start": 27579,
+                "character_end": 27607
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "rare",
+              "raw_html": "<td>rare</td>",
+              "location": {
+                "character_start": 27607,
+                "character_end": 27620
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.disable_rarityrare",
+          "raw_html": "<tr><td>Mods.disable_rarity</td><td>rare</td></tr>",
+          "location": {
+            "character_start": 27575,
+            "character_end": 27625
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 11,
+          "cells": [
+            "Mods.inventory_type",
+            "Flask"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.inventory_type",
+              "raw_html": "<td>Mods.inventory_type</td>",
+              "location": {
+                "character_start": 27629,
+                "character_end": 27657
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Flask",
+              "raw_html": "<td>Flask</td>",
+              "location": {
+                "character_start": 27657,
+                "character_end": 27671
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.inventory_typeFlask",
+          "raw_html": "<tr><td>Mods.inventory_type</td><td>Flask</td></tr>",
+          "location": {
+            "character_start": 27625,
+            "character_end": 27676
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 12,
+          "cells": [
+            "Usable.use_type",
+            "Usable"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Usable.use_type",
+              "raw_html": "<td>Usable.use_type</td>",
+              "location": {
+                "character_start": 27680,
+                "character_end": 27704
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Usable",
+              "raw_html": "<td>Usable</td>",
+              "location": {
+                "character_start": 27704,
+                "character_end": 27719
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Usable.use_typeUsable",
+          "raw_html": "<tr><td>Usable.use_type</td><td>Usable</td></tr>",
+          "location": {
+            "character_start": 27676,
+            "character_end": 27724
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 13,
+          "cells": [
+            "Usable.action",
+            "flask"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Usable.action",
+              "raw_html": "<td>Usable.action</td>",
+              "location": {
+                "character_start": 27728,
+                "character_end": 27750
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "flask",
+              "raw_html": "<td>flask</td>",
+              "location": {
+                "character_start": 27750,
+                "character_end": 27764
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Usable.actionflask",
+          "raw_html": "<tr><td>Usable.action</td><td>flask</td></tr>",
+          "location": {
+            "character_start": 27724,
+            "character_end": 27769
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, flask, life_flask\n\nBase.x_size1\n\nBase.y_size2\n\nBase.description_textItemDescriptionFlask\n\nQuality.max_quality20\n\nCharges.max_charges2\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.enable_raritynormal, magic, unique\n\nMods.disable_rarityrare\n\nMods.inventory_typeFlask\n\nUsable.use_typeUsable\n\nUsable.actionflask",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"tFWKsispt2\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, flask, life_flask</td></tr><tr><td>Base.x_size</td><td>1</td></tr><tr><td>Base.y_size</td><td>2</td></tr><tr><td>Base.description_text</td><td>ItemDescriptionFlask</td></tr><tr><td>Quality.max_quality</td><td>20</td></tr><tr><td>Charges.max_charges</td><td>2</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, unique</td></tr><tr><td>Mods.disable_rarity</td><td>rare</td></tr><tr><td>Mods.inventory_type</td><td>Flask</td></tr><tr><td>Usable.use_type</td><td>Usable</td></tr><tr><td>Usable.action</td><td>flask</td></tr></tbody></table>",
+      "location": {
+        "character_start": 26928,
+        "character_end": 27785
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/Flasks/FourFlaskLife5",
+      "table_id": "007614149d12133c:table:0",
+      "row_index": 6,
+      "location": {
+        "character_start": 26389,
+        "character_end": 26456
+      },
+      "tab_context": null,
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/Flasks/FourFlaskLife5",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1Flasks~1FourFlaskLife5",
+      "raw_value": {
+        "domain": "flask",
+        "drop_level": 23,
+        "implicits": [],
+        "inventory_height": 2,
+        "inventory_width": 1,
+        "inherits_from": "Metadata/Items/Flasks/AbstractLifeFlask",
+        "item_class": "LifeFlask",
+        "name": "Giant Life Flask",
+        "properties": {
+          "charges_max": 75,
+          "charges_per_use": 10,
+          "duration": 40,
+          "life_per_use": 340
+        },
+        "release_state": "released",
+        "tags": [
+          "life_flask",
+          "flask",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Flasks/Basetypes/FlaskLife05.dds",
+          "id": "FourFlaskLife5"
+        }
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "초거대 생명력 플라스크 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

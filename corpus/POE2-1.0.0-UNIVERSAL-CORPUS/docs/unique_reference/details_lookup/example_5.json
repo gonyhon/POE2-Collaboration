@@ -1,0 +1,2307 @@
+{
+  "query": "Melting Maelstrom",
+  "status": "AUDITED_PARTIAL",
+  "version": "version_unconfirmed",
+  "total_matches": 1,
+  "returned": 1,
+  "count_notice_ko": "조회 그룹·표현 변형·문서 수는 고유 게임 아이템 수가 아닙니다.",
+  "results": [
+    {
+      "current_snapshot": {
+        "group_id": "a364c26d899ef03d620f",
+        "page_url": "https://poe2db.tw/kr/Melting_Maelstrom",
+        "slug": "Melting_Maelstrom",
+        "names_ko": [
+          "녹아내리는 소용돌이"
+        ],
+        "english_name_candidates": [
+          {
+            "name": "Melting Maelstrom",
+            "source_path": "raw/gemling_table/uniques.json",
+            "pointer": "/items/205",
+            "version": "0.5",
+            "status": "link_unconfirmed",
+            "basis_ko": "영문명과 페이지 slug 정규화 일치; 검색 후보이며 효과/변형 동일성 미확정"
+          }
+        ],
+        "categories": [
+          "other"
+        ],
+        "variant_ids": [
+          "other:112"
+        ],
+        "source_row_ids": [
+          "other:112"
+        ],
+        "identity_scope": "source_page",
+        "game_item_link": "link_unconfirmed"
+      },
+      "variants": [
+        {
+          "variant_id": "other:112",
+          "representation": "standard_listing",
+          "game_variant_status": "link_unconfirmed",
+          "source_row_id": "other:112",
+          "source": {
+            "path": "raw/poe2db_kr/unique_items.html",
+            "url": "https://poe2db.tw/kr/Unique_item",
+            "collected_at": "2026-09-08T04:55:28.942837+00:00",
+            "sha256": "ce1a85fe1d2097dac7549958cf4c9c090eab722fd73a391b7823d59c5263e35f",
+            "version": "version_unconfirmed",
+            "snapshot_target": "0.5.5"
+          },
+          "line": 244,
+          "page_url": "https://poe2db.tw/kr/Melting_Maelstrom",
+          "hover_url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/a8d3aef2e2aa4c431e5f166f9a6207cdf6afb58c7f3e76d03ddb64971beca74a",
+          "fields": {
+            "name": [
+              {
+                "order": 0,
+                "field": "name",
+                "text": "녹아내리는 소용돌이",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[0]",
+                "classes": "uniqueName",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "base": [
+              {
+                "order": 1,
+                "field": "base",
+                "text": "극한의 마나 플라스크",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[2]",
+                "classes": "uniqueTypeLine",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "requirements": [
+              {
+                "order": 2,
+                "field": "requirements",
+                "text": "요구 사항: 레벨 60",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[1]",
+                "classes": "requirements",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "implicit": [],
+            "explicit": [
+              {
+                "order": 3,
+                "field": "explicit",
+                "text": "점유되지 않은 마나가 찼을 때 효과가 제거되지 않음",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[2]",
+                "classes": "explicitMod",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              },
+              {
+                "order": 4,
+                "field": "explicit",
+                "text": "지속시간 (200 — 250) % 증가",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[3]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "(200 — 250)"
+                ],
+                "range_tokens": [
+                  "(200 — 250)"
+                ],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              },
+              {
+                "order": 5,
+                "field": "explicit",
+                "text": "효과 만료 시 현재 마나의 25 %를 카오스 피해 로 줌",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[4]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "25"
+                ],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "카오스 피해",
+                    "href": "Chaos_Damage",
+                    "keyword": "Chaos"
+                  }
+                ]
+              },
+              {
+                "order": 6,
+                "field": "explicit",
+                "text": "효과를 받는 동안 3초마다 해당 시간 내에 소모한 마나의 100 %에 해당하는 카오스 피해 를 3미터 내의 적들에게 줌",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[5]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "100"
+                ],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "카오스 피해",
+                    "href": "Chaos_Damage",
+                    "keyword": "Chaos"
+                  }
+                ]
+              }
+            ],
+            "cultivated_options": [],
+            "base_stats": [],
+            "corruption": [],
+            "unclassified": []
+          },
+          "field_status": {
+            "name": "available",
+            "base": "available",
+            "requirements": "available",
+            "implicit": "not_stated",
+            "explicit": "available",
+            "cultivated_options": "not_stated",
+            "base_stats": "not_stated",
+            "corruption": "not_stated",
+            "unclassified": "not_stated"
+          },
+          "ordered_blocks": [
+            {
+              "order": 0,
+              "field": "name",
+              "text": "녹아내리는 소용돌이",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[0]",
+              "classes": "uniqueName",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 1,
+              "field": "base",
+              "text": "극한의 마나 플라스크",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[2]",
+              "classes": "uniqueTypeLine",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 2,
+              "field": "requirements",
+              "text": "요구 사항: 레벨 60",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[1]",
+              "classes": "requirements",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 3,
+              "field": "explicit",
+              "text": "점유되지 않은 마나가 찼을 때 효과가 제거되지 않음",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[2]",
+              "classes": "explicitMod",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 4,
+              "field": "explicit",
+              "text": "지속시간 (200 — 250) % 증가",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[3]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "(200 — 250)"
+              ],
+              "range_tokens": [
+                "(200 — 250)"
+              ],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 5,
+              "field": "explicit",
+              "text": "효과 만료 시 현재 마나의 25 %를 카오스 피해 로 줌",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[4]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "25"
+              ],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "카오스 피해",
+                  "href": "Chaos_Damage",
+                  "keyword": "Chaos"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "field": "explicit",
+              "text": "효과를 받는 동안 3초마다 해당 시간 내에 소모한 마나의 100 %에 해당하는 카오스 피해 를 3미터 내의 적들에게 줌",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[5]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "100"
+              ],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "카오스 피해",
+                  "href": "Chaos_Damage",
+                  "keyword": "Chaos"
+                }
+              ]
+            }
+          ],
+          "requirements": {
+            "raw": "요구 사항: 레벨 60",
+            "level": 60,
+            "attributes": {},
+            "status": "available",
+            "level_status": "available",
+            "attribute_status": "not_stated",
+            "notice_ko": "원문 숫자만 보존합니다. 표기 없음은 요구치 0이 아니며 소수값의 인게임 반올림 규칙은 미검증입니다.",
+            "unparsed": ""
+          },
+          "internal_id": {
+            "status": "not_stated",
+            "value": null
+          },
+          "baseline_link_status": "link_unconfirmed"
+        }
+      ],
+      "additional_live_details": {
+        "version": "version_unconfirmed",
+        "status": "AUDITED_PARTIAL",
+        "notice_ko": "저장된 PoE2DB 추가 live 상세 자료. 출처 행과 URL의 페이지 수준 연결이며 표현 동일성·고유 내부 ID·계산 조건·공식 영문명 대조는 미확정입니다. 표기 없음은 게임상 0이 아닙니다.",
+        "page_link_status": "page_source_only",
+        "page_link_evidence": {
+          "candidate": {
+            "page_url": "https://poe2db.tw/kr/Melting_Maelstrom",
+            "slug": "Melting_Maelstrom",
+            "group_id": "a364c26d899ef03d620f",
+            "source_rows": [
+              "other:112"
+            ],
+            "hover_urls": [
+              "https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/a8d3aef2e2aa4c431e5f166f9a6207cdf6afb58c7f3e76d03ddb64971beca74a"
+            ],
+            "representations": [
+              {
+                "row_id": "other:112",
+                "representation": "standard_listing"
+              }
+            ],
+            "status": "candidate_not_collected_by_this_probe"
+          },
+          "collection_status": "success",
+          "response": {
+            "requested_url": "https://poe2db.tw/kr/Melting_Maelstrom",
+            "final_url": "https://poe2db.tw/kr/Melting_Maelstrom",
+            "response_status": 200,
+            "collected_at": "2026-09-10T11:45:24.976405+00:00",
+            "version": "version_unconfirmed",
+            "role": "candidate",
+            "content_type": "text/html; charset=utf-8",
+            "path": "collections/poe2db_unique_details/html/a364c26d899ef03d620f4af458b145496262c20746c3efd69d77d9dd9b69c065-0.html",
+            "bytes": 37858,
+            "sha256": "6275270901ddd9d7c1c6d39cadbc1ce418efe3f6c2391bc08a0864282b7d0d53",
+            "attempts": [
+              {
+                "requested_url": "https://poe2db.tw/kr/Melting_Maelstrom",
+                "final_url": "https://poe2db.tw/kr/Melting_Maelstrom",
+                "response_status": 200,
+                "collected_at": "2026-09-10T11:45:24.976405+00:00",
+                "version": "version_unconfirmed",
+                "role": "candidate",
+                "content_type": "text/html; charset=utf-8",
+                "path": "collections/poe2db_unique_details/html/a364c26d899ef03d620f4af458b145496262c20746c3efd69d77d9dd9b69c065-0.html",
+                "bytes": 37858,
+                "sha256": "6275270901ddd9d7c1c6d39cadbc1ce418efe3f6c2391bc08a0864282b7d0d53"
+              }
+            ]
+          },
+          "representation_linkage": "연결 미확정",
+          "normalized_page_url": "https://poe2db.tw/kr/Melting_Maelstrom",
+          "source_row_links": [
+            {
+              "source_row": {
+                "row_id": "other:112",
+                "representation": "standard_listing"
+              },
+              "linkage": "page_source_only",
+              "candidate_popup_ids": [
+                "a364c26d899ef03d:popup:0"
+              ],
+              "observed_cultivated_row_lines": [],
+              "limit": "이전 snapshot 행에서 상세 URL로의 연결만 확정. 현재 팝업/일반/Cultivated의 게임 동일성 미확정."
+            }
+          ]
+        },
+        "link_error": null,
+        "representation_link_status": "link_unconfirmed",
+        "unique_internal_id_status": "link_unconfirmed",
+        "calculation_status": "interpretation_unconfirmed",
+        "official_english_status": "link_unconfirmed",
+        "primary_page": {
+          "status": "success",
+          "cultivated_rows": [],
+          "embedded_item_examples": [
+            {
+              "line": 287,
+              "value": {
+                "realm": "poe2",
+                "w": 1,
+                "h": 2,
+                "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvVW5pcXVlcy9NZWx0aW5nTWFlbHN0cm9tIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiIsImxldmVsIjoxfV0/3ffec91606/MeltingMaelstrom.png",
+                "league": "Runes of Aldur",
+                "name": "Melting Maelstrom",
+                "typeLine": "Ultimate Mana Flask",
+                "baseType": "Ultimate Mana Flask",
+                "rarity": "Unique",
+                "ilvl": 79,
+                "properties": [
+                  {
+                    "name": "[Flask]",
+                    "values": [],
+                    "displayMode": 0,
+                    "type": 109
+                  },
+                  {
+                    "name": "[Quality]",
+                    "values": [
+                      [
+                        "+6%",
+                        1
+                      ]
+                    ],
+                    "displayMode": 0,
+                    "type": 6
+                  },
+                  {
+                    "name": "Recovers {0} Mana over {1} Seconds",
+                    "values": [
+                      [
+                        "329",
+                        1
+                      ],
+                      [
+                        "9.80",
+                        1
+                      ]
+                    ],
+                    "displayMode": 3
+                  },
+                  {
+                    "name": "Consumes {0} of {1} Charges on use",
+                    "values": [
+                      [
+                        "10",
+                        0
+                      ],
+                      [
+                        "75",
+                        0
+                      ]
+                    ],
+                    "displayMode": 3
+                  },
+                  {
+                    "name": "Currently has {0} Charges",
+                    "values": [
+                      [
+                        "0",
+                        0
+                      ]
+                    ],
+                    "displayMode": 3
+                  }
+                ],
+                "requirements": [
+                  {
+                    "name": "Level",
+                    "values": [
+                      [
+                        "60",
+                        0
+                      ]
+                    ],
+                    "displayMode": 0,
+                    "type": 62
+                  }
+                ],
+                "explicitMods": [
+                  "Effect is not removed when Unreserved Mana is Filled",
+                  "225% increased Duration",
+                  "Every 3 seconds during Effect, deal 100% of Mana spent in those seconds as [Chaos|Chaos Damage] to Enemies within 3 metres",
+                  "Deals 25% of current Mana as [Chaos|Chaos Damage] to you when Effect ends"
+                ],
+                "descrText": "Right click to drink. Can only hold charges while in belt. Refill at [Wells|Wells] or by killing monsters.",
+                "flavourText": [
+                  "What is life, but a dreamlike spiral of panic?"
+                ],
+                "frameType": 3,
+                "frameTypeId": "Unique"
+              },
+              "role": "embedded_item_example",
+              "limit": "개별 품질/ilvl/roll 예시. 일반 고유 또는 베이스 수치에 합치지 않음."
+            }
+          ],
+          "table_rows": [
+            {
+              "line": 259,
+              "class": "",
+              "text": "이름 상세 설명 표시",
+              "links": [],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "이름",
+              "value": "상세 설명 표시"
+            },
+            {
+              "line": 260,
+              "class": "",
+              "text": "Limit 「 계시자 코시스 」Dropped by",
+              "links": [
+                {
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_MonsterVarieties_hover/2db79dfb7222685e4a5ad5585b8448b7f30cd8b5f215786e34bbb1266414e7e6",
+                  "href": "/kr/Kosis%2C_The_Revelation"
+                }
+              ],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "Limit",
+              "value": "「 계시자 코시스 」Dropped by"
+            },
+            {
+              "line": 261,
+              "class": "",
+              "text": "시장 시장",
+              "links": [
+                {
+                  "target": "_blank",
+                  "href": "https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur?q=%7B%22query%22%3A%7B%22name%22%3A%22Melting+Maelstrom%22%7D%7D"
+                }
+              ],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "시장",
+              "value": "시장"
+            },
+            {
+              "line": 262,
+              "class": "",
+              "text": "Acronym 지속시간 , 마나",
+              "links": [
+                {
+                  "href": "/kr/Duration"
+                },
+                {
+                  "href": "/kr/Mana"
+                }
+              ],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "Acronym",
+              "value": "지속시간 , 마나"
+            },
+            {
+              "line": 263,
+              "class": "",
+              "text": "Icon Art/2DItems/Flasks/Uniques/MeltingMaelstrom",
+              "links": [],
+              "numeric_tokens": [
+                "2"
+              ],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "Icon",
+              "value": "Art/2DItems/Flasks/Uniques/MeltingMaelstrom"
+            },
+            {
+              "line": 264,
+              "class": "",
+              "text": "Release Version Version 0.1.0",
+              "links": [
+                {
+                  "href": "Version_0.1.0_league"
+                }
+              ],
+              "numeric_tokens": [
+                "0.1",
+                "0"
+              ],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "Release Version",
+              "value": "Version 0.1.0"
+            },
+            {
+              "line": 265,
+              "class": "",
+              "text": "BaseType 극한의 마나 플라스크",
+              "links": [
+                {
+                  "class": "whiteitem ManaFlask",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/63470b5bc5499151a7cde4eab961bae2c5979dbf2c47f4a02e6f4326831b4d89",
+                  "href": "Ultimate_Mana_Flask"
+                }
+              ],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "BaseType",
+              "value": "극한의 마나 플라스크"
+            }
+          ],
+          "mutation_comparison_rows": [],
+          "base_metadata": [],
+          "identity_rows_unscoped": [],
+          "unique_internal_id": {
+            "status": "정상 페이지에 명시 ID 행 없음",
+            "value": null
+          },
+          "base_links": [
+            {
+              "line": 265,
+              "class": "",
+              "text": "BaseType 극한의 마나 플라스크",
+              "links": [
+                {
+                  "class": "whiteitem ManaFlask",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/63470b5bc5499151a7cde4eab961bae2c5979dbf2c47f4a02e6f4326831b4d89",
+                  "href": "Ultimate_Mana_Flask"
+                }
+              ],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "BaseType",
+              "value": "극한의 마나 플라스크"
+            }
+          ],
+          "version_mentions": [
+            {
+              "line": 264,
+              "class": "",
+              "text": "Release Version Version 0.1.0",
+              "links": [
+                {
+                  "href": "Version_0.1.0_league"
+                }
+              ],
+              "numeric_tokens": [
+                "0.1",
+                "0"
+              ],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "Release Version",
+              "value": "Version 0.1.0"
+            }
+          ],
+          "english_name": {
+            "status": "PoE2DB 팝업 하단 영문 후보: 무표제 원문, 공식 대조 별도",
+            "values": [
+              {
+                "representation_id": "a364c26d899ef03d:popup:0",
+                "evidence": [
+                  {
+                    "line": 242,
+                    "class": "",
+                    "text": "Melting Maelstrom",
+                    "links": [],
+                    "numeric_tokens": [],
+                    "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함."
+                  }
+                ]
+              }
+            ],
+            "official_status": "공식 출처 대조 미완료"
+          },
+          "errors": [],
+          "version": "version_unconfirmed",
+          "unclassified_mutated_blocks": [],
+          "source": {
+            "requested_url": "https://poe2db.tw/kr/Melting_Maelstrom",
+            "final_url": "https://poe2db.tw/kr/Melting_Maelstrom",
+            "response_status": 200,
+            "collected_at": "2026-09-10T11:45:24.976405+00:00",
+            "version": "version_unconfirmed",
+            "role": "candidate",
+            "content_type": "text/html; charset=utf-8",
+            "path": "collections/poe2db_unique_details/html/a364c26d899ef03d620f4af458b145496262c20746c3efd69d77d9dd9b69c065-0.html",
+            "bytes": 37858,
+            "sha256": "6275270901ddd9d7c1c6d39cadbc1ce418efe3f6c2391bc08a0864282b7d0d53",
+            "attempts": [
+              {
+                "requested_url": "https://poe2db.tw/kr/Melting_Maelstrom",
+                "final_url": "https://poe2db.tw/kr/Melting_Maelstrom",
+                "response_status": 200,
+                "collected_at": "2026-09-10T11:45:24.976405+00:00",
+                "version": "version_unconfirmed",
+                "role": "candidate",
+                "content_type": "text/html; charset=utf-8",
+                "path": "collections/poe2db_unique_details/html/a364c26d899ef03d620f4af458b145496262c20746c3efd69d77d9dd9b69c065-0.html",
+                "bytes": 37858,
+                "sha256": "6275270901ddd9d7c1c6d39cadbc1ce418efe3f6c2391bc08a0864282b7d0d53"
+              }
+            ]
+          },
+          "source_row_linkage": "페이지 수준 출처 연결. 팝업별 게임 표현 확정 연결 아님.",
+          "all_popup_source_text_preserved": true,
+          "field_status": {
+            "itemName": "원문 확보",
+            "typeLine": "원문 확보",
+            "property": "원문 확보",
+            "requirements": "원문 확보",
+            "implicitMod": "정상 페이지에 해당 블록 표기 없음",
+            "explicitMod": "원문 확보",
+            "base_metadata": "베이스 상세 추가 확인 필요",
+            "unique_internal_id": "정상 페이지에 명시 ID 행 없음",
+            "calculation_context": "추출/해석 미확정",
+            "game_representation": "연결 미확정",
+            "official_english": "공식 대조 미완료",
+            "embedded_example": "원문 확보"
+          },
+          "unique_displays": [
+            {
+              "line": 216,
+              "class": "newItemPopup UniquePopup item-popup--poe2 ",
+              "text": "녹아내리는 소용돌이 극한의 마나 플라스크 마나 플라스크 3 초 동안 310 마나 회복 사용 시 충전 75 중 10 소모 현재 충전량: 75 요구 사항: 레벨 60 점유되지 않은 마나가 찼을 때 효과가 제거되지 않음 지속시간 (200 — 250) % 증가 효과 만료 시 현재 마나의 25 %를 카오스 피해 로 줌 효과를 받는 동안 3초마다 해당 시간 내에 소모한 마나의 100 %에 해당하는 카오스 피해 를 3미터 내의 적들에게 줌 삶이 꿈만 같은 두려움의 소용돌이가 아니라면, 대체 무엇이란 말인가? 마시려면 우클릭하십시오. 허리띠에 장착 중일 때만 충전이 유지됩니다. 우물 에서 충전하거나 몬스터를 처치해서 충전할 수 있습니다. Melting Maelstrom",
+              "links": [
+                {
+                  "data-keyword": "Chaos",
+                  "href": "Chaos_Damage",
+                  "class": "KeywordPopups",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/bc0eb55caeda86a3633cfa7a28432aaed35649f18fe054a05f3d34b9c0dd281e"
+                },
+                {
+                  "data-keyword": "Chaos",
+                  "href": "Chaos_Damage",
+                  "class": "KeywordPopups",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/bc0eb55caeda86a3633cfa7a28432aaed35649f18fe054a05f3d34b9c0dd281e"
+                },
+                {
+                  "data-keyword": "Wells",
+                  "href": "Wells",
+                  "class": "KeywordPopups",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/dc789566b6f975407cd0f2c0ff96bdaad7df66c4ba1bfacef12c7fbbb61b5536"
+                }
+              ],
+              "numeric_tokens": [
+                "3",
+                "310",
+                "75",
+                "10",
+                "75",
+                "60",
+                "200",
+                "250",
+                "25",
+                "3",
+                "100",
+                "3"
+              ],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "source_representation_id": "a364c26d899ef03d:popup:0",
+              "role": "unique_display",
+              "unlabelled_footer_text": [
+                {
+                  "line": 242,
+                  "class": "",
+                  "text": "Melting Maelstrom",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함."
+                }
+              ],
+              "fields": [
+                {
+                  "line": 220,
+                  "class": "itemName",
+                  "text": "녹아내리는 소용돌이",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "itemName",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 223,
+                  "class": "itemName typeLine",
+                  "text": "극한의 마나 플라스크",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "typeLine",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 229,
+                  "class": "property",
+                  "text": "마나 플라스크",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "property",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                  "display_kind": "context_unconfirmed"
+                },
+                {
+                  "line": 229,
+                  "class": "property",
+                  "text": "3 초 동안 310 마나 회복",
+                  "links": [],
+                  "numeric_tokens": [
+                    "3",
+                    "310"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "property",
+                  "colour_markers": [
+                    "colourDefault"
+                  ],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                  "display_kind": "context_unconfirmed"
+                },
+                {
+                  "line": 229,
+                  "class": "property",
+                  "text": "사용 시 충전 75 중 10 소모",
+                  "links": [],
+                  "numeric_tokens": [
+                    "75",
+                    "10"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "property",
+                  "colour_markers": [
+                    "colourDefault"
+                  ],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                  "display_kind": "context_unconfirmed"
+                },
+                {
+                  "line": 229,
+                  "class": "property",
+                  "text": "현재 충전량: 75",
+                  "links": [],
+                  "numeric_tokens": [
+                    "75"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "property",
+                  "colour_markers": [
+                    "colourDefault"
+                  ],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                  "display_kind": "context_unconfirmed"
+                },
+                {
+                  "line": 229,
+                  "class": "requirements",
+                  "text": "요구 사항: 레벨 60",
+                  "links": [],
+                  "numeric_tokens": [
+                    "60"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "requirements",
+                  "colour_markers": [
+                    "colourDefault"
+                  ],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 229,
+                  "class": "explicitMod",
+                  "text": "점유되지 않은 마나가 찼을 때 효과가 제거되지 않음",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "explicitMod",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 229,
+                  "class": "explicitMod",
+                  "text": "지속시간 (200 — 250) % 증가",
+                  "links": [],
+                  "numeric_tokens": [
+                    "200",
+                    "250"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "explicitMod",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 229,
+                  "class": "explicitMod",
+                  "text": "효과 만료 시 현재 마나의 25 %를 카오스 피해 로 줌",
+                  "links": [
+                    {
+                      "data-keyword": "Chaos",
+                      "href": "Chaos_Damage",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/bc0eb55caeda86a3633cfa7a28432aaed35649f18fe054a05f3d34b9c0dd281e"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "25"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "explicitMod",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 229,
+                  "class": "explicitMod",
+                  "text": "효과를 받는 동안 3초마다 해당 시간 내에 소모한 마나의 100 %에 해당하는 카오스 피해 를 3미터 내의 적들에게 줌",
+                  "links": [
+                    {
+                      "data-keyword": "Chaos",
+                      "href": "Chaos_Damage",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/bc0eb55caeda86a3633cfa7a28432aaed35649f18fe054a05f3d34b9c0dd281e"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "3",
+                    "100",
+                    "3"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "explicitMod",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                }
+              ],
+              "container_path": [
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "d-flex flex-wrap"
+                },
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "my-2"
+                },
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "page-content theme-showcase container"
+                },
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "page poe2"
+                },
+                {
+                  "tag": "body",
+                  "id": null,
+                  "class": null
+                }
+              ],
+              "game_identity_status": "연결 미확정",
+              "calculation_status": "기본값/옵션 반영 범위 미확정. colourAugmented는 사이트 표시 근거이며 전체 계산 검증이 아님.",
+              "quality_context": "표기된 원문/개별 예시 외 미확정",
+              "unclassified_blocks": [
+                {
+                  "line": 229,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 229,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 232,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 233,
+                  "class": "FlavourText",
+                  "text": "삶이 꿈만 같은 두려움의 소용돌이가 아니라면, 대체 무엇이란 말인가?"
+                },
+                {
+                  "line": 237,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 238,
+                  "class": "default fst-italic",
+                  "text": "마시려면 우클릭하십시오. 허리띠에 장착 중일 때만 충전이 유지됩니다. 우물 에서 충전하거나 몬스터를 처치해서 충전할 수 있습니다."
+                }
+              ]
+            }
+          ],
+          "base_displays": [],
+          "related_source_popups": [],
+          "shown_popup_count": 1,
+          "total_popup_count": 1,
+          "notice_ko": "저장된 PoE2DB 추가 live 상세 자료. 출처 행과 URL의 페이지 수준 연결이며 표현 동일성·고유 내부 ID·계산 조건·공식 영문명 대조는 미확정입니다. 표기 없음은 게임상 0이 아닙니다."
+        },
+        "historical_official_english_evidence": {
+          "path": "research/unique_detail_probe/official_english_note.md",
+          "names": [
+            "Brynhand's Mark",
+            "Bramblejack"
+          ],
+          "scope": "과거 공식 패치노트 영문 사용 확인. 현행 레코드/표현 확정 연결 아님."
+        },
+        "related_language_pages": [
+          {
+            "link_evidence": {
+              "href": "/us/Melting_Maelstrom",
+              "line": 170,
+              "from_source": {
+                "requested_url": "https://poe2db.tw/kr/Melting_Maelstrom",
+                "final_url": "https://poe2db.tw/kr/Melting_Maelstrom",
+                "response_status": 200,
+                "collected_at": "2026-09-10T11:45:24.976405+00:00",
+                "version": "version_unconfirmed",
+                "role": "candidate",
+                "content_type": "text/html; charset=utf-8",
+                "path": "collections/poe2db_unique_details/html/a364c26d899ef03d620f4af458b145496262c20746c3efd69d77d9dd9b69c065-0.html",
+                "bytes": 37858,
+                "sha256": "6275270901ddd9d7c1c6d39cadbc1ce418efe3f6c2391bc08a0864282b7d0d53",
+                "attempts": [
+                  {
+                    "requested_url": "https://poe2db.tw/kr/Melting_Maelstrom",
+                    "final_url": "https://poe2db.tw/kr/Melting_Maelstrom",
+                    "response_status": 200,
+                    "collected_at": "2026-09-10T11:45:24.976405+00:00",
+                    "version": "version_unconfirmed",
+                    "role": "candidate",
+                    "content_type": "text/html; charset=utf-8",
+                    "path": "collections/poe2db_unique_details/html/a364c26d899ef03d620f4af458b145496262c20746c3efd69d77d9dd9b69c065-0.html",
+                    "bytes": 37858,
+                    "sha256": "6275270901ddd9d7c1c6d39cadbc1ce418efe3f6c2391bc08a0864282b7d0d53"
+                  }
+                ]
+              },
+              "scope": "실제 저장 페이지 탐색 링크. 언어/표현 동일성 미확정"
+            },
+            "page": {
+              "status": "success",
+              "cultivated_rows": [],
+              "embedded_item_examples": [
+                {
+                  "line": 288,
+                  "value": {
+                    "realm": "poe2",
+                    "w": 1,
+                    "h": 2,
+                    "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvVW5pcXVlcy9NZWx0aW5nTWFlbHN0cm9tIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiIsImxldmVsIjoxfV0/3ffec91606/MeltingMaelstrom.png",
+                    "league": "Runes of Aldur",
+                    "name": "Melting Maelstrom",
+                    "typeLine": "Ultimate Mana Flask",
+                    "baseType": "Ultimate Mana Flask",
+                    "rarity": "Unique",
+                    "ilvl": 79,
+                    "properties": [
+                      {
+                        "name": "[Flask]",
+                        "values": [],
+                        "displayMode": 0,
+                        "type": 109
+                      },
+                      {
+                        "name": "[Quality]",
+                        "values": [
+                          [
+                            "+6%",
+                            1
+                          ]
+                        ],
+                        "displayMode": 0,
+                        "type": 6
+                      },
+                      {
+                        "name": "Recovers {0} Mana over {1} Seconds",
+                        "values": [
+                          [
+                            "329",
+                            1
+                          ],
+                          [
+                            "9.80",
+                            1
+                          ]
+                        ],
+                        "displayMode": 3
+                      },
+                      {
+                        "name": "Consumes {0} of {1} Charges on use",
+                        "values": [
+                          [
+                            "10",
+                            0
+                          ],
+                          [
+                            "75",
+                            0
+                          ]
+                        ],
+                        "displayMode": 3
+                      },
+                      {
+                        "name": "Currently has {0} Charges",
+                        "values": [
+                          [
+                            "0",
+                            0
+                          ]
+                        ],
+                        "displayMode": 3
+                      }
+                    ],
+                    "requirements": [
+                      {
+                        "name": "Level",
+                        "values": [
+                          [
+                            "60",
+                            0
+                          ]
+                        ],
+                        "displayMode": 0,
+                        "type": 62
+                      }
+                    ],
+                    "explicitMods": [
+                      "Effect is not removed when Unreserved Mana is Filled",
+                      "225% increased Duration",
+                      "Every 3 seconds during Effect, deal 100% of Mana spent in those seconds as [Chaos|Chaos Damage] to Enemies within 3 metres",
+                      "Deals 25% of current Mana as [Chaos|Chaos Damage] to you when Effect ends"
+                    ],
+                    "descrText": "Right click to drink. Can only hold charges while in belt. Refill at [Wells|Wells] or by killing monsters.",
+                    "flavourText": [
+                      "What is life, but a dreamlike spiral of panic?"
+                    ],
+                    "frameType": 3,
+                    "frameTypeId": "Unique"
+                  },
+                  "role": "embedded_item_example",
+                  "limit": "개별 품질/ilvl/roll 예시. 일반 고유 또는 베이스 수치에 합치지 않음."
+                }
+              ],
+              "table_rows": [
+                {
+                  "line": 259,
+                  "class": "",
+                  "text": "Name Show Full Descriptions",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Name",
+                  "value": "Show Full Descriptions"
+                },
+                {
+                  "line": 260,
+                  "class": "",
+                  "text": "Limit 「 Kosis, The Revelation 」Dropped by",
+                  "links": [
+                    {
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_MonsterVarieties_hover/cf95ce5698e80acb457a35b1f0a88c7346c76e8c6cf1b179e11f6e14cbf07ad2",
+                      "href": "/us/Kosis%2C_The_Revelation"
+                    }
+                  ],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Limit",
+                  "value": "「 Kosis, The Revelation 」Dropped by"
+                },
+                {
+                  "line": 261,
+                  "class": "",
+                  "text": "The Market The Market",
+                  "links": [
+                    {
+                      "target": "_blank",
+                      "href": "https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur?q=%7B%22query%22%3A%7B%22name%22%3A%22Melting+Maelstrom%22%7D%7D"
+                    }
+                  ],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "The Market",
+                  "value": "The Market"
+                },
+                {
+                  "line": 262,
+                  "class": "",
+                  "text": "Acronym Duration , Mana",
+                  "links": [
+                    {
+                      "href": "/us/Duration"
+                    },
+                    {
+                      "href": "/us/Mana"
+                    }
+                  ],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Acronym",
+                  "value": "Duration , Mana"
+                },
+                {
+                  "line": 263,
+                  "class": "",
+                  "text": "Icon Art/2DItems/Flasks/Uniques/MeltingMaelstrom",
+                  "links": [],
+                  "numeric_tokens": [
+                    "2"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Icon",
+                  "value": "Art/2DItems/Flasks/Uniques/MeltingMaelstrom"
+                },
+                {
+                  "line": 264,
+                  "class": "",
+                  "text": "Release Version Version 0.1.0",
+                  "links": [
+                    {
+                      "href": "Version_0.1.0_league"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "0.1",
+                    "0"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Release Version",
+                  "value": "Version 0.1.0"
+                },
+                {
+                  "line": 265,
+                  "class": "",
+                  "text": "BaseType Ultimate Mana Flask",
+                  "links": [
+                    {
+                      "class": "whiteitem ManaFlask",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/c296644582c090a6775f4bf7c04796d8ca2e97419e39acac3331352889b4b5b5",
+                      "href": "Ultimate_Mana_Flask"
+                    }
+                  ],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "BaseType",
+                  "value": "Ultimate Mana Flask"
+                },
+                {
+                  "line": 266,
+                  "class": "",
+                  "text": "Version Changes",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Version",
+                  "value": "Changes"
+                },
+                {
+                  "line": 266,
+                  "class": "",
+                  "text": "0.5.0 * Fixed a bug where the Melting Maelstrom Unique Ultimate Mana Flask was unable to hit enemies. * Fixed a bug where the Melting Maelstrom Unique Ultimate Mana Flask was unable to hit enemies.",
+                  "links": [
+                    {
+                      "href": "Version_0.5.0"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "0.5",
+                    "0"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "0.5.0",
+                  "value": "* Fixed a bug where the Melting Maelstrom Unique Ultimate Mana Flask was unable to hit enemies. * Fixed a bug where the Melting Maelstrom Unique Ultimate Mana Flask was unable to hit enemies."
+                },
+                {
+                  "line": 266,
+                  "class": "",
+                  "text": "0.4.0 Melting Maelstrom now has \"Every 3 Seconds During Effect, Deal 100% of Mana Spent in Those Seconds as Chaos Damage to Enemies within 3 Metres\" (previously 50% of Mana).",
+                  "links": [
+                    {
+                      "href": "Version_0.4.0"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "0.4",
+                    "0",
+                    "3",
+                    "100",
+                    "3",
+                    "50"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "0.4.0",
+                  "value": "Melting Maelstrom now has \"Every 3 Seconds During Effect, Deal 100% of Mana Spent in Those Seconds as Chaos Damage to Enemies within 3 Metres\" (previously 50% of Mana)."
+                },
+                {
+                  "line": 266,
+                  "class": "",
+                  "text": "0.2.0 The Melting Maelstrom Unique Flask no longer has the property of \"Recover all Mana when Used\". This change does not affect existing versions of the item.",
+                  "links": [
+                    {
+                      "href": "Version_0.2.0"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "0.2",
+                    "0"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "0.2.0",
+                  "value": "The Melting Maelstrom Unique Flask no longer has the property of \"Recover all Mana when Used\". This change does not affect existing versions of the item."
+                }
+              ],
+              "mutation_comparison_rows": [],
+              "base_metadata": [],
+              "identity_rows_unscoped": [],
+              "unique_internal_id": {
+                "status": "정상 페이지에 명시 ID 행 없음",
+                "value": null
+              },
+              "base_links": [
+                {
+                  "line": 265,
+                  "class": "",
+                  "text": "BaseType Ultimate Mana Flask",
+                  "links": [
+                    {
+                      "class": "whiteitem ManaFlask",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/c296644582c090a6775f4bf7c04796d8ca2e97419e39acac3331352889b4b5b5",
+                      "href": "Ultimate_Mana_Flask"
+                    }
+                  ],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "BaseType",
+                  "value": "Ultimate Mana Flask"
+                }
+              ],
+              "version_mentions": [
+                {
+                  "line": 264,
+                  "class": "",
+                  "text": "Release Version Version 0.1.0",
+                  "links": [
+                    {
+                      "href": "Version_0.1.0_league"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "0.1",
+                    "0"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Release Version",
+                  "value": "Version 0.1.0"
+                }
+              ],
+              "english_name": {
+                "status": "PoE2DB 영문 페이지 원문",
+                "values": [],
+                "official_status": "공식 출처 대조 미완료"
+              },
+              "errors": [],
+              "version": "version_unconfirmed",
+              "unclassified_mutated_blocks": [],
+              "source": {
+                "requested_url": "https://poe2db.tw/us/Melting_Maelstrom",
+                "final_url": "https://poe2db.tw/us/Melting_Maelstrom",
+                "collected_at": "2026-09-09T11:22:49.633289+00:00",
+                "response_status": 200,
+                "version": "version_unconfirmed",
+                "headers": {
+                  "Date": "Wed, 09 Sep 2026 11:22:51 GMT",
+                  "Content-Type": "text/html; charset=utf-8",
+                  "Transfer-Encoding": "chunked",
+                  "Connection": "close",
+                  "Server": "cloudflare",
+                  "Expires": "Thu, 10 Sep 2026 11:22:50 GMT",
+                  "Pragma": "cache",
+                  "Cache-Control": "max-age=86400",
+                  "Set-Cookie": "PHPSESSID=pkgfqq1bachgqjkfp8dh7d3upk; path=/",
+                  "Vary": "Accept-Encoding",
+                  "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+                  "X-Frame-Options": "SAMEORIGIN",
+                  "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+                  "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Jaxjx7SFeXmdNRN5Hh5qxoL%2BNqD0e9Cj6JEsikLUyoQFK%2F5xwH7nWsA3IUw8pL8Amg7J7Fme0yIGtKQNRGXrne9gy%2FEIsaka81dGv1Dl99NO5r%2FzH1zNbiTUS5A%3D\"}]}",
+                  "cf-cache-status": "DYNAMIC",
+                  "CF-RAY": "a385d144bd3e5240-HKG",
+                  "alt-svc": "h3=\":443\"; ma=86400"
+                },
+                "path": "collections/poe2db_unique_details/html/781c265df90dd865811a83d0e26be94b360821c8e76b102a7d5ee10a84a63392.html",
+                "sha256": "9f4392f2ecaac81bfdd0e72e2aeba5ce36be26b1ee4f744e8155998f605f6c96",
+                "bytes": 38508,
+                "reused_from": "research/unique_detail_probe/html/781c265df90dd865811a83d0e26be94b360821c8e76b102a7d5ee10a84a63392.html",
+                "role": "representative_reused"
+              },
+              "source_row_linkage": "페이지 수준 출처 연결. 팝업별 게임 표현 확정 연결 아님.",
+              "all_popup_source_text_preserved": true,
+              "field_status": {
+                "itemName": "원문 확보",
+                "typeLine": "원문 확보",
+                "property": "원문 확보",
+                "requirements": "원문 확보",
+                "implicitMod": "정상 페이지에 해당 블록 표기 없음",
+                "explicitMod": "원문 확보",
+                "base_metadata": "베이스 상세 추가 확인 필요",
+                "unique_internal_id": "정상 페이지에 명시 ID 행 없음",
+                "calculation_context": "추출/해석 미확정",
+                "game_representation": "연결 미확정",
+                "official_english": "공식 대조 미완료",
+                "embedded_example": "원문 확보"
+              },
+              "unique_displays": [
+                {
+                  "line": 216,
+                  "class": "newItemPopup UniquePopup item-popup--poe2 ",
+                  "text": "Melting Maelstrom Ultimate Mana Flask Mana Flasks Recovers 310 Mana over 3 Second Consumes 10 of 75 Charges on use Currently has 75 Charges Requires: Level 60 Effect is not removed when Unreserved Mana is Filled (200 — 250) % increased Duration Deals 25 % of current Mana as Chaos Damage to you when Effect ends Every 3 seconds during Effect, deal 100 % of Mana spent in those seconds as Chaos Damage to Enemies within 3 metres What is life, but a dreamlike spiral of panic? Right click to drink. Can only hold charges while in belt. Refill at Wells or by killing monsters.",
+                  "links": [
+                    {
+                      "data-keyword": "Chaos",
+                      "href": "Chaos_Damage",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943"
+                    },
+                    {
+                      "data-keyword": "Chaos",
+                      "href": "Chaos_Damage",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943"
+                    },
+                    {
+                      "data-keyword": "Wells",
+                      "href": "Wells",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/29ded4c10ebb760c9fc7529cf3277381fdad44a1c6629e6afcfe63bde5985683"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "310",
+                    "3",
+                    "10",
+                    "75",
+                    "75",
+                    "60",
+                    "200",
+                    "250",
+                    "25",
+                    "3",
+                    "100",
+                    "3"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "source_representation_id": "781c265df90dd865:popup:0",
+                  "role": "unique_display",
+                  "unlabelled_footer_text": [],
+                  "fields": [
+                    {
+                      "line": 220,
+                      "class": "itemName",
+                      "text": "Melting Maelstrom",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "itemName",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 223,
+                      "class": "itemName typeLine",
+                      "text": "Ultimate Mana Flask",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "typeLine",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 229,
+                      "class": "property",
+                      "text": "Mana Flasks",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "property",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                      "display_kind": "context_unconfirmed"
+                    },
+                    {
+                      "line": 229,
+                      "class": "property",
+                      "text": "Recovers 310 Mana over 3 Second",
+                      "links": [],
+                      "numeric_tokens": [
+                        "310",
+                        "3"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "property",
+                      "colour_markers": [
+                        "colourDefault"
+                      ],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                      "display_kind": "context_unconfirmed"
+                    },
+                    {
+                      "line": 229,
+                      "class": "property",
+                      "text": "Consumes 10 of 75 Charges on use",
+                      "links": [],
+                      "numeric_tokens": [
+                        "10",
+                        "75"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "property",
+                      "colour_markers": [
+                        "colourDefault"
+                      ],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                      "display_kind": "context_unconfirmed"
+                    },
+                    {
+                      "line": 229,
+                      "class": "property",
+                      "text": "Currently has 75 Charges",
+                      "links": [],
+                      "numeric_tokens": [
+                        "75"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "property",
+                      "colour_markers": [
+                        "colourDefault"
+                      ],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                      "display_kind": "context_unconfirmed"
+                    },
+                    {
+                      "line": 229,
+                      "class": "requirements",
+                      "text": "Requires: Level 60",
+                      "links": [],
+                      "numeric_tokens": [
+                        "60"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "requirements",
+                      "colour_markers": [
+                        "colourDefault"
+                      ],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 229,
+                      "class": "explicitMod",
+                      "text": "Effect is not removed when Unreserved Mana is Filled",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "explicitMod",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 229,
+                      "class": "explicitMod",
+                      "text": "(200 — 250) % increased Duration",
+                      "links": [],
+                      "numeric_tokens": [
+                        "200",
+                        "250"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "explicitMod",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 229,
+                      "class": "explicitMod",
+                      "text": "Deals 25 % of current Mana as Chaos Damage to you when Effect ends",
+                      "links": [
+                        {
+                          "data-keyword": "Chaos",
+                          "href": "Chaos_Damage",
+                          "class": "KeywordPopups",
+                          "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943"
+                        }
+                      ],
+                      "numeric_tokens": [
+                        "25"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "explicitMod",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 229,
+                      "class": "explicitMod",
+                      "text": "Every 3 seconds during Effect, deal 100 % of Mana spent in those seconds as Chaos Damage to Enemies within 3 metres",
+                      "links": [
+                        {
+                          "data-keyword": "Chaos",
+                          "href": "Chaos_Damage",
+                          "class": "KeywordPopups",
+                          "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d5e91fde5dc8d1d0b9cfdb8a42b1eda58c5d5c3b17836c8aa5ea96385c550943"
+                        }
+                      ],
+                      "numeric_tokens": [
+                        "3",
+                        "100",
+                        "3"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "explicitMod",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    }
+                  ],
+                  "container_path": [
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "d-flex flex-wrap"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "my-2"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "page-content theme-showcase container"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "page poe2"
+                    },
+                    {
+                      "tag": "body",
+                      "id": null,
+                      "class": null
+                    }
+                  ],
+                  "game_identity_status": "연결 미확정",
+                  "calculation_status": "기본값/옵션 반영 범위 미확정. colourAugmented는 사이트 표시 근거이며 전체 계산 검증이 아님.",
+                  "quality_context": "표기된 원문/개별 예시 외 미확정",
+                  "unclassified_blocks": [
+                    {
+                      "line": 229,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 229,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 232,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 233,
+                      "class": "FlavourText",
+                      "text": "What is life, but a dreamlike spiral of panic?"
+                    },
+                    {
+                      "line": 237,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 238,
+                      "class": "default fst-italic",
+                      "text": "Right click to drink. Can only hold charges while in belt. Refill at Wells or by killing monsters."
+                    }
+                  ]
+                }
+              ],
+              "base_displays": [],
+              "related_source_popups": [],
+              "shown_popup_count": 1,
+              "total_popup_count": 1,
+              "notice_ko": "저장된 PoE2DB 추가 live 상세 자료. 출처 행과 URL의 페이지 수준 연결이며 표현 동일성·고유 내부 ID·계산 조건·공식 영문명 대조는 미확정입니다. 표기 없음은 게임상 0이 아닙니다."
+            }
+          }
+        ],
+        "base_source_pages": [
+          {
+            "page": {
+              "status": "success",
+              "cultivated_rows": [],
+              "embedded_item_examples": [],
+              "table_rows": [
+                {
+                  "line": 248,
+                  "class": "",
+                  "text": "Name Show Full Descriptions",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Name",
+                  "value": "Show Full Descriptions"
+                },
+                {
+                  "line": 249,
+                  "class": "",
+                  "text": "DropLevel 60",
+                  "links": [],
+                  "numeric_tokens": [
+                    "60"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "DropLevel",
+                  "value": "60"
+                },
+                {
+                  "line": 250,
+                  "class": "",
+                  "text": "BaseType Ultimate Mana Flask",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "BaseType",
+                  "value": "Ultimate Mana Flask"
+                },
+                {
+                  "line": 251,
+                  "class": "",
+                  "text": "Class Mana Flasks",
+                  "links": [
+                    {
+                      "class": "ItemClasses ",
+                      "href": "Mana_Flasks"
+                    }
+                  ],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Class",
+                  "value": "Mana Flasks"
+                },
+                {
+                  "line": 252,
+                  "class": "",
+                  "text": "Flags CanBeCorrupted , CanHaveAspects",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Flags",
+                  "value": "CanBeCorrupted , CanHaveAspects"
+                },
+                {
+                  "line": 253,
+                  "class": "",
+                  "text": "Type Metadata/Items/Flasks/FourFlaskMana9",
+                  "links": [],
+                  "numeric_tokens": [
+                    "9"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Type",
+                  "value": "Metadata/Items/Flasks/FourFlaskMana9"
+                },
+                {
+                  "line": 254,
+                  "class": "",
+                  "text": "Tags mana_flask, flask",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Tags",
+                  "value": "mana_flask, flask"
+                },
+                {
+                  "line": 255,
+                  "class": "",
+                  "text": "Icon Art/2DItems/Flasks/Basetypes/FlaskMana09",
+                  "links": [],
+                  "numeric_tokens": [
+                    "2",
+                    "09"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Icon",
+                  "value": "Art/2DItems/Flasks/Basetypes/FlaskMana09"
+                },
+                {
+                  "line": 256,
+                  "class": "",
+                  "text": "key val",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "key",
+                  "value": "val"
+                },
+                {
+                  "line": 256,
+                  "class": "",
+                  "text": "Base.base_level 1",
+                  "links": [],
+                  "numeric_tokens": [
+                    "1"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Base.base_level",
+                  "value": "1"
+                },
+                {
+                  "line": 256,
+                  "class": "",
+                  "text": "Base.tag default, flask, mana_flask",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Base.tag",
+                  "value": "default, flask, mana_flask"
+                },
+                {
+                  "line": 256,
+                  "class": "",
+                  "text": "Base.x_size 1",
+                  "links": [],
+                  "numeric_tokens": [
+                    "1"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Base.x_size",
+                  "value": "1"
+                },
+                {
+                  "line": 256,
+                  "class": "",
+                  "text": "Base.y_size 2",
+                  "links": [],
+                  "numeric_tokens": [
+                    "2"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Base.y_size",
+                  "value": "2"
+                },
+                {
+                  "line": 256,
+                  "class": "",
+                  "text": "Base.description_text ItemDescriptionFlask",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Base.description_text",
+                  "value": "ItemDescriptionFlask"
+                },
+                {
+                  "line": 256,
+                  "class": "",
+                  "text": "Quality.max_quality 20",
+                  "links": [],
+                  "numeric_tokens": [
+                    "20"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Quality.max_quality",
+                  "value": "20"
+                },
+                {
+                  "line": 256,
+                  "class": "",
+                  "text": "Charges.max_charges 2",
+                  "links": [],
+                  "numeric_tokens": [
+                    "2"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Charges.max_charges",
+                  "value": "2"
+                },
+                {
+                  "line": 256,
+                  "class": "",
+                  "text": "Mods.stat_description_list Data/StatDescriptions/stat_descriptions.csd",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Mods.stat_description_list",
+                  "value": "Data/StatDescriptions/stat_descriptions.csd"
+                },
+                {
+                  "line": 256,
+                  "class": "",
+                  "text": "Mods.enable_rarity normal, magic, unique",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Mods.enable_rarity",
+                  "value": "normal, magic, unique"
+                },
+                {
+                  "line": 256,
+                  "class": "",
+                  "text": "Mods.disable_rarity rare",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Mods.disable_rarity",
+                  "value": "rare"
+                },
+                {
+                  "line": 256,
+                  "class": "",
+                  "text": "Mods.inventory_type Flask",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Mods.inventory_type",
+                  "value": "Flask"
+                },
+                {
+                  "line": 256,
+                  "class": "",
+                  "text": "Usable.use_type Usable",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Usable.use_type",
+                  "value": "Usable"
+                },
+                {
+                  "line": 256,
+                  "class": "",
+                  "text": "Usable.action flask",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Usable.action",
+                  "value": "flask"
+                }
+              ],
+              "mutation_comparison_rows": [],
+              "base_metadata": [
+                {
+                  "line": 253,
+                  "class": "",
+                  "text": "Type Metadata/Items/Flasks/FourFlaskMana9",
+                  "links": [],
+                  "numeric_tokens": [
+                    "9"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Type",
+                  "value": "Metadata/Items/Flasks/FourFlaskMana9"
+                }
+              ],
+              "identity_rows_unscoped": [],
+              "unique_internal_id": {
+                "status": "정상 페이지에 명시 ID 행 없음",
+                "value": null
+              },
+              "base_links": [
+                {
+                  "line": 250,
+                  "class": "",
+                  "text": "BaseType Ultimate Mana Flask",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "BaseType",
+                  "value": "Ultimate Mana Flask"
+                }
+              ],
+              "version_mentions": [],
+              "english_name": {
+                "status": "PoE2DB 영문 페이지 원문",
+                "values": [],
+                "official_status": "공식 출처 대조 미완료"
+              },
+              "errors": [],
+              "version": "version_unconfirmed",
+              "unclassified_mutated_blocks": [],
+              "source": {
+                "requested_url": "https://poe2db.tw/us/Ultimate_Mana_Flask",
+                "final_url": "https://poe2db.tw/us/Ultimate_Mana_Flask",
+                "collected_at": "2026-09-09T11:24:03.057862+00:00",
+                "response_status": 200,
+                "version": "version_unconfirmed",
+                "headers": {
+                  "Date": "Wed, 09 Sep 2026 11:24:04 GMT",
+                  "Content-Type": "text/html; charset=utf-8",
+                  "Transfer-Encoding": "chunked",
+                  "Connection": "close",
+                  "Server": "cloudflare",
+                  "Expires": "Thu, 10 Sep 2026 11:24:04 GMT",
+                  "Pragma": "cache",
+                  "Cache-Control": "max-age=86400",
+                  "Set-Cookie": "PHPSESSID=ib6hb8akc8csk5mv1ko9jaovhv; path=/",
+                  "Vary": "Accept-Encoding",
+                  "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+                  "X-Frame-Options": "SAMEORIGIN",
+                  "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+                  "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=9Vz0hGFSjY6YH8bidfOXJgXsO3AIAzjGLdVnIEhIv9GRL4yaC4rgaPx%2FUnT1ZFXORn46N3vkhk1MFfqdF%2FZbwvQqtAfqakm0jhucVG1QVTlIknchAQwdAoCwGDc%3D\"}]}",
+                  "cf-cache-status": "DYNAMIC",
+                  "CF-RAY": "a385d30f38169590-HKG",
+                  "alt-svc": "h3=\":443\"; ma=86400"
+                },
+                "path": "collections/poe2db_unique_details/html/b8c689243c3f771834f887f2bea223291d851bca314ccc6f81a47c350c174f00.html",
+                "sha256": "1d1c48e95954705958eee8109b4b6addc30308e7eed7f91de079a2f86e00cf29",
+                "bytes": 33622,
+                "reused_from": "research/unique_detail_probe/html/b8c689243c3f771834f887f2bea223291d851bca314ccc6f81a47c350c174f00.html",
+                "role": "representative_reused"
+              },
+              "source_row_linkage": "페이지 수준 출처 연결. 팝업별 게임 표현 확정 연결 아님.",
+              "all_popup_source_text_preserved": true,
+              "field_status": {
+                "itemName": "정상 페이지에 해당 블록 표기 없음",
+                "typeLine": "정상 페이지에 해당 블록 표기 없음",
+                "property": "정상 페이지에 해당 블록 표기 없음",
+                "requirements": "정상 페이지에 해당 블록 표기 없음",
+                "implicitMod": "정상 페이지에 해당 블록 표기 없음",
+                "explicitMod": "정상 페이지에 해당 블록 표기 없음",
+                "base_metadata": "직접 표기 확보",
+                "unique_internal_id": "정상 페이지에 명시 ID 행 없음",
+                "calculation_context": "추출/해석 미확정",
+                "game_representation": "연결 미확정",
+                "official_english": "공식 대조 미완료",
+                "embedded_example": "표기 없음"
+              },
+              "unique_displays": [],
+              "base_displays": [
+                {
+                  "line": 212,
+                  "class": "newItemPopup NormalPopup item-popup--poe2 ",
+                  "text": "Ultimate Mana Flask Mana Flasks Recovers 310 Mana over 3 Second Consumes 10 of 75 Charges on use Currently has 75 Charges Requires: Level 60 Right click to drink. Can only hold charges while in belt. Refill at Wells or by killing monsters.",
+                  "links": [
+                    {
+                      "data-keyword": "Wells",
+                      "href": "Wells",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/29ded4c10ebb760c9fc7529cf3277381fdad44a1c6629e6afcfe63bde5985683"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "310",
+                    "3",
+                    "10",
+                    "75",
+                    "75",
+                    "60"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "source_representation_id": "b8c689243c3f7718:popup:0",
+                  "role": "base_display",
+                  "unlabelled_footer_text": [],
+                  "fields": [
+                    {
+                      "line": 216,
+                      "class": "itemName typeLine",
+                      "text": "Ultimate Mana Flask",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "typeLine",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 222,
+                      "class": "property",
+                      "text": "Mana Flasks",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "property",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                      "display_kind": "base_display"
+                    },
+                    {
+                      "line": 222,
+                      "class": "property",
+                      "text": "Recovers 310 Mana over 3 Second",
+                      "links": [],
+                      "numeric_tokens": [
+                        "310",
+                        "3"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "property",
+                      "colour_markers": [
+                        "colourDefault"
+                      ],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                      "display_kind": "base_display"
+                    },
+                    {
+                      "line": 222,
+                      "class": "property",
+                      "text": "Consumes 10 of 75 Charges on use",
+                      "links": [],
+                      "numeric_tokens": [
+                        "10",
+                        "75"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "property",
+                      "colour_markers": [
+                        "colourDefault"
+                      ],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                      "display_kind": "base_display"
+                    },
+                    {
+                      "line": 222,
+                      "class": "property",
+                      "text": "Currently has 75 Charges",
+                      "links": [],
+                      "numeric_tokens": [
+                        "75"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "property",
+                      "colour_markers": [
+                        "colourDefault"
+                      ],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                      "display_kind": "base_display"
+                    },
+                    {
+                      "line": 222,
+                      "class": "requirements",
+                      "text": "Requires: Level 60",
+                      "links": [],
+                      "numeric_tokens": [
+                        "60"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "requirements",
+                      "colour_markers": [
+                        "colourDefault"
+                      ],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    }
+                  ],
+                  "container_path": [
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "d-flex flex-wrap"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "py-2"
+                    },
+                    {
+                      "tag": "div",
+                      "id": "UltimateManaFlaskFourFlaskMana9",
+                      "class": "tab-pane fade show active"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "tab-content"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "page-content theme-showcase container"
+                    }
+                  ],
+                  "game_identity_status": "연결 미확정",
+                  "calculation_status": "기본값/옵션 반영 범위 미확정. colourAugmented는 사이트 표시 근거이며 전체 계산 검증이 아님.",
+                  "quality_context": "표기된 원문/개별 예시 외 미확정",
+                  "unclassified_blocks": [
+                    {
+                      "line": 222,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 226,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 227,
+                      "class": "default fst-italic",
+                      "text": "Right click to drink. Can only hold charges while in belt. Refill at Wells or by killing monsters."
+                    }
+                  ]
+                }
+              ],
+              "related_source_popups": [],
+              "shown_popup_count": 1,
+              "total_popup_count": 1,
+              "notice_ko": "저장된 PoE2DB 추가 live 상세 자료. 출처 행과 URL의 페이지 수준 연결이며 표현 동일성·고유 내부 ID·계산 조건·공식 영문명 대조는 미확정입니다. 표기 없음은 게임상 0이 아닙니다."
+            },
+            "link_evidence": [
+              {
+                "from_source": {
+                  "requested_url": "https://poe2db.tw/us/Melting_Maelstrom",
+                  "final_url": "https://poe2db.tw/us/Melting_Maelstrom",
+                  "collected_at": "2026-09-09T11:22:49.633289+00:00",
+                  "response_status": 200,
+                  "version": "version_unconfirmed",
+                  "headers": {
+                    "Date": "Wed, 09 Sep 2026 11:22:51 GMT",
+                    "Content-Type": "text/html; charset=utf-8",
+                    "Transfer-Encoding": "chunked",
+                    "Connection": "close",
+                    "Server": "cloudflare",
+                    "Expires": "Thu, 10 Sep 2026 11:22:50 GMT",
+                    "Pragma": "cache",
+                    "Cache-Control": "max-age=86400",
+                    "Set-Cookie": "PHPSESSID=pkgfqq1bachgqjkfp8dh7d3upk; path=/",
+                    "Vary": "Accept-Encoding",
+                    "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+                    "X-Frame-Options": "SAMEORIGIN",
+                    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+                    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Jaxjx7SFeXmdNRN5Hh5qxoL%2BNqD0e9Cj6JEsikLUyoQFK%2F5xwH7nWsA3IUw8pL8Amg7J7Fme0yIGtKQNRGXrne9gy%2FEIsaka81dGv1Dl99NO5r%2FzH1zNbiTUS5A%3D\"}]}",
+                    "cf-cache-status": "DYNAMIC",
+                    "CF-RAY": "a385d144bd3e5240-HKG",
+                    "alt-svc": "h3=\":443\"; ma=86400"
+                  },
+                  "path": "collections/poe2db_unique_details/html/781c265df90dd865811a83d0e26be94b360821c8e76b102a7d5ee10a84a63392.html",
+                  "sha256": "9f4392f2ecaac81bfdd0e72e2aeba5ce36be26b1ee4f744e8155998f605f6c96",
+                  "bytes": 38508,
+                  "reused_from": "research/unique_detail_probe/html/781c265df90dd865811a83d0e26be94b360821c8e76b102a7d5ee10a84a63392.html",
+                  "role": "representative_reused"
+                },
+                "table_row": {
+                  "line": 265,
+                  "class": "",
+                  "text": "BaseType Ultimate Mana Flask",
+                  "links": [
+                    {
+                      "class": "whiteitem ManaFlask",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/c296644582c090a6775f4bf7c04796d8ca2e97419e39acac3331352889b4b5b5",
+                      "href": "Ultimate_Mana_Flask"
+                    }
+                  ],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "BaseType",
+                  "value": "Ultimate Mana Flask"
+                },
+                "scope": "페이지 BaseType 직접 링크. 모든 고유 팝업에 상속하지 않음."
+              }
+            ],
+            "representation_link_status": "link_unconfirmed"
+          }
+        ],
+        "base_source_status": "직접 링크로 연결된 저장 베이스 자료"
+      }
+    }
+  ],
+  "baseline_0_5": {
+    "version": "0.5",
+    "source": "repoe-fork/pob-data PoB export",
+    "status": "link_unconfirmed",
+    "notice_ko": "0.5 과거 원문 보충. 현재 값으로 채우지 않으며 이름 후보의 동일성·패치 변경을 확정하지 않습니다.",
+    "records": [
+      {
+        "pointer": "/items/205",
+        "path": "raw/gemling_table/uniques.json",
+        "value": {
+          "name": "Melting Maelstrom",
+          "slot": "flask",
+          "baseType": "Ultimate Mana Flask",
+          "requirements": {},
+          "implicits": [],
+          "explicits": [
+            "Effect is not removed when Unreserved Mana is Filled",
+            "(200-250)% increased Duration",
+            "Every 3 seconds during Effect, deal 100% of Mana spent in those seconds as Chaos Damage to Enemies within 3 metres",
+            "Deals 25% of current Mana as Chaos Damage to you when Effect ends"
+          ],
+          "source": "Drops from unique{Kosis, The Revelation}",
+          "league": "",
+          "tags": []
+        }
+      }
+    ]
+  }
+}

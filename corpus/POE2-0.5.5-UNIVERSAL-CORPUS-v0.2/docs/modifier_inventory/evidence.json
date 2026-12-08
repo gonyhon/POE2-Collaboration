@@ -1,0 +1,1403 @@
+{
+  "sources": [
+    {
+      "ok": true,
+      "url": "https://raw.githubusercontent.com/spik3erickson/Gemling_Table/main/data/bases.json",
+      "path": "raw\\gemling_table\\bases.json",
+      "bytes": 993317,
+      "sha256": "8c447859770702cdb3572f4019be73a60ec4fc51eab6c0bdb1bb170aafce99ba",
+      "fetched_at": "2026-09-08T04:55:00.905422+00:00"
+    },
+    {
+      "ok": true,
+      "url": "https://raw.githubusercontent.com/spik3erickson/Gemling_Table/main/data/runes.json",
+      "path": "raw\\gemling_table\\runes.json",
+      "bytes": 112093,
+      "sha256": "197134064c28d97e237d4a597be4185727578510e44ebbe4fc29fde6c861701a",
+      "fetched_at": "2026-09-08T04:55:01.555247+00:00"
+    },
+    {
+      "ok": true,
+      "url": "https://raw.githubusercontent.com/spik3erickson/Gemling_Table/main/data/corruptions.json",
+      "path": "raw\\gemling_table\\corruptions.json",
+      "bytes": 48779,
+      "sha256": "746bc7cfd700ffde66cddc2beecdfe0f7233c22791c125692f5cd87a7eccd313",
+      "fetched_at": "2026-09-08T04:55:02.151548+00:00"
+    },
+    {
+      "ok": true,
+      "url": "https://repoe-fork.github.io/poe2/mods.min.json",
+      "path": "raw\\repoe\\mods.min.json",
+      "bytes": 8704555,
+      "sha256": "63c0e720daddeb8bfc679e676333287e79006f914ac76ee43ad0ba6277856e30",
+      "fetched_at": "2026-09-08T04:55:05.239483+00:00"
+    },
+    {
+      "ok": true,
+      "url": "https://repoe-fork.github.io/poe2/mods_by_base.min.json",
+      "path": "raw\\repoe\\mods_by_base.min.json",
+      "bytes": 3652143,
+      "sha256": "f7b36482847fad7ab3c518b5e641b64422716968aa737ced9c61e0fafe0f374c",
+      "fetched_at": "2026-09-08T04:55:05.829142+00:00"
+    },
+    {
+      "ok": true,
+      "url": "https://repoe-fork.github.io/poe2/base_items.min.json",
+      "path": "raw\\repoe\\base_items.min.json",
+      "bytes": 3097514,
+      "sha256": "c95315f5198e37c162b154c167a4c2c7deed98d751c628e7fd4327286e430a9f",
+      "fetched_at": "2026-09-08T04:55:06.386702+00:00"
+    },
+    {
+      "ok": false,
+      "url": "https://repoe-fork.github.io/poe2/stat_translations.min.json",
+      "path": "raw\\repoe\\stat_translations.min.json",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "fetched_at": "2026-09-08T04:55:12.741980+00:00"
+    },
+    {
+      "ok": false,
+      "url": "https://repoe-fork.github.io/poe2/stats.min.json",
+      "path": "raw\\repoe\\stats.min.json",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "fetched_at": "2026-09-08T04:55:19.121799+00:00"
+    },
+    {
+      "ok": true,
+      "url": "https://repoe-fork.github.io/poe2/item_classes.min.json",
+      "path": "raw\\repoe\\item_classes.min.json",
+      "bytes": 8763,
+      "sha256": "34971a7a2453d2ebcd77f4fd3a7b9251cab17534d8c215742101cb2437fbd380",
+      "fetched_at": "2026-09-08T04:55:19.387223+00:00"
+    },
+    {
+      "ok": true,
+      "url": "https://repoe-fork.github.io/poe2/tags.min.json",
+      "path": "raw\\repoe\\tags.min.json",
+      "bytes": 25084,
+      "sha256": "9240cf83b237ca1b80e41940477d91128ffd64a89ec27f23de33762de714ef30",
+      "fetched_at": "2026-09-08T04:55:19.640418+00:00"
+    },
+    {
+      "ok": false,
+      "url": "https://repoe-fork.github.io/poe2/essences.min.json",
+      "path": "raw\\repoe\\essences.min.json",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "fetched_at": "2026-09-08T04:55:26.011713+00:00"
+    },
+    {
+      "ok": true,
+      "url": "https://poe2db.tw/kr/Modifiers",
+      "path": "raw\\poe2db_kr\\modifiers.html",
+      "bytes": 463628,
+      "sha256": "9b743bbb5707023d6ed0abe0aef064933a7f262621286e8f0bb3390a5e83157e",
+      "fetched_at": "2026-09-08T04:55:29.439239+00:00"
+    }
+  ],
+  "examples": {
+    "Strength1": {
+      "path": "raw/repoe/mods.min.json",
+      "pointer": "/Strength1",
+      "value": {
+        "adds_tags": [],
+        "domain": "item",
+        "generation_type": "suffix",
+        "generation_weights": [],
+        "grants_effects": [],
+        "groups": [
+          "Strength"
+        ],
+        "implicit_tags": [
+          "attribute"
+        ],
+        "is_essence_only": false,
+        "name": "of the Brute",
+        "required_level": 1,
+        "spawn_weights": [
+          {
+            "tag": "ring",
+            "weight": 1
+          },
+          {
+            "tag": "amulet",
+            "weight": 1
+          },
+          {
+            "tag": "belt",
+            "weight": 1
+          },
+          {
+            "tag": "str_armour",
+            "weight": 1
+          },
+          {
+            "tag": "str_dex_armour",
+            "weight": 1
+          },
+          {
+            "tag": "str_int_armour",
+            "weight": 1
+          },
+          {
+            "tag": "str_dex_int_armour",
+            "weight": 1
+          },
+          {
+            "tag": "mace",
+            "weight": 1
+          },
+          {
+            "tag": "axe",
+            "weight": 1
+          },
+          {
+            "tag": "sword",
+            "weight": 1
+          },
+          {
+            "tag": "spear",
+            "weight": 1
+          },
+          {
+            "tag": "flail",
+            "weight": 1
+          },
+          {
+            "tag": "crossbow",
+            "weight": 1
+          },
+          {
+            "tag": "sceptre",
+            "weight": 1
+          },
+          {
+            "tag": "talisman",
+            "weight": 1
+          },
+          {
+            "tag": "default",
+            "weight": 0
+          }
+        ],
+        "stats": [
+          {
+            "id": "additional_strength",
+            "max": 8,
+            "min": 5
+          }
+        ],
+        "text": "+(5-8) to [Strength|Strength]",
+        "type": "Strength"
+      }
+    },
+    "Strength8": {
+      "path": "raw/repoe/mods.min.json",
+      "pointer": "/Strength8",
+      "value": {
+        "adds_tags": [],
+        "domain": "item",
+        "generation_type": "suffix",
+        "generation_weights": [],
+        "grants_effects": [],
+        "groups": [
+          "Strength"
+        ],
+        "implicit_tags": [
+          "attribute"
+        ],
+        "is_essence_only": false,
+        "name": "of the Titan",
+        "required_level": 74,
+        "spawn_weights": [
+          {
+            "tag": "ring",
+            "weight": 1
+          },
+          {
+            "tag": "amulet",
+            "weight": 1
+          },
+          {
+            "tag": "belt",
+            "weight": 1
+          },
+          {
+            "tag": "str_armour",
+            "weight": 1
+          },
+          {
+            "tag": "str_dex_armour",
+            "weight": 1
+          },
+          {
+            "tag": "str_int_armour",
+            "weight": 1
+          },
+          {
+            "tag": "str_dex_int_armour",
+            "weight": 1
+          },
+          {
+            "tag": "mace",
+            "weight": 1
+          },
+          {
+            "tag": "axe",
+            "weight": 1
+          },
+          {
+            "tag": "sword",
+            "weight": 1
+          },
+          {
+            "tag": "spear",
+            "weight": 1
+          },
+          {
+            "tag": "flail",
+            "weight": 1
+          },
+          {
+            "tag": "crossbow",
+            "weight": 1
+          },
+          {
+            "tag": "sceptre",
+            "weight": 1
+          },
+          {
+            "tag": "talisman",
+            "weight": 1
+          },
+          {
+            "tag": "default",
+            "weight": 0
+          }
+        ],
+        "stats": [
+          {
+            "id": "additional_strength",
+            "max": 33,
+            "min": 31
+          }
+        ],
+        "text": "+(31-33) to [Strength|Strength]",
+        "type": "Strength"
+      }
+    },
+    "MonsterLesserEssenceModFire1": {
+      "path": "raw/repoe/mods.min.json",
+      "pointer": "/MonsterLesserEssenceModFire1",
+      "value": {
+        "adds_tags": [],
+        "domain": "monster",
+        "generation_type": "essence",
+        "generation_weights": [],
+        "grants_effects": [],
+        "groups": [
+          "EssenceDaemon"
+        ],
+        "implicit_tags": [],
+        "is_essence_only": false,
+        "name": "Essence of Flames",
+        "required_level": 1,
+        "spawn_weights": [
+          {
+            "tag": "default",
+            "weight": 0
+          }
+        ],
+        "stats": [],
+        "type": "EssenceDaemon"
+      }
+    },
+    "CorruptionLocalIncreasedPhysicalDamageReductionRatingPercent1": {
+      "path": "raw/repoe/mods.min.json",
+      "pointer": "/CorruptionLocalIncreasedPhysicalDamageReductionRatingPercent1",
+      "value": {
+        "adds_tags": [],
+        "domain": "item",
+        "generation_type": "corrupted",
+        "generation_weights": [],
+        "grants_effects": [],
+        "groups": [
+          "DefencesPercent"
+        ],
+        "implicit_tags": [
+          "defences",
+          "armour"
+        ],
+        "is_essence_only": false,
+        "name": "",
+        "required_level": 1,
+        "spawn_weights": [
+          {
+            "tag": "str_armour",
+            "weight": 1
+          },
+          {
+            "tag": "default",
+            "weight": 0
+          }
+        ],
+        "stats": [
+          {
+            "id": "local_physical_damage_reduction_rating_+%",
+            "max": 25,
+            "min": 15
+          }
+        ],
+        "text": "(15-25)% increased [Armour|Armour]",
+        "type": "LocalPhysicalDamageReductionRatingPercent"
+      }
+    },
+    "EssenceLocalRuneAndSoulCoreEffect1": {
+      "path": "raw/repoe/mods.min.json",
+      "pointer": "/EssenceLocalRuneAndSoulCoreEffect1",
+      "value": {
+        "adds_tags": [],
+        "domain": "item",
+        "generation_type": "suffix",
+        "generation_weights": [],
+        "grants_effects": [],
+        "groups": [
+          "SoulCore"
+        ],
+        "implicit_tags": [],
+        "is_essence_only": false,
+        "name": "of the Essence",
+        "required_level": 1,
+        "spawn_weights": [
+          {
+            "tag": "default",
+            "weight": 0
+          }
+        ],
+        "stats": [
+          {
+            "id": "local_socketed_items_effect_+%",
+            "max": 60,
+            "min": 60
+          }
+        ],
+        "text": "60% increased effect of Socketed [Augment] Items",
+        "type": "LocalSocketItemsEffect"
+      },
+      "status": "ID 문자열 후보; Rune 관계 확정 아님"
+    }
+  },
+  "relation_leaf_samples": [
+    {
+      "pointer": "/Hidden Items/one_hand_weapon,sword,default/mods/suffix/Strength/Strength1",
+      "mod_id": "Strength1",
+      "value": 1,
+      "base_ids": [
+        "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSwordGamble"
+      ]
+    },
+    {
+      "pointer": "/Hidden Items/one_hand_weapon,sword,default/mods/suffix/Strength/Strength2",
+      "mod_id": "Strength2",
+      "value": 11,
+      "base_ids": [
+        "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSwordGamble"
+      ]
+    },
+    {
+      "pointer": "/Hidden Items/one_hand_weapon,sword,default/mods/suffix/Strength/Strength3",
+      "mod_id": "Strength3",
+      "value": 22,
+      "base_ids": [
+        "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSwordGamble"
+      ]
+    }
+  ],
+  "html_index_links": [
+    {
+      "line": 210,
+      "text": "속성 부여",
+      "attrs": {
+        "href": "Modifiers",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "퀄리티",
+      "attrs": {
+        "href": "Quality",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "퀄리티",
+      "attrs": {
+        "data-keyword": "Quality",
+        "href": "Quality",
+        "class": "KeywordPopups",
+        "data-hover": "/cache2/kr/Poe_Data_KeywordPopups_hover/b2d31d3254676649803a76fab353926ea37807d8d8875acabbdd9ea39f40b431"
+      }
+    },
+    {
+      "line": 210,
+      "text": "액체 감정",
+      "attrs": {
+        "href": "Liquid_Emotions",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "탐험 일지",
+      "attrs": {
+        "href": "Expedition_Logbook",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "타락",
+      "attrs": {
+        "href": "Corrupted",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "금고",
+      "attrs": {
+        "href": "Strongbox",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "유물",
+      "attrs": {
+        "href": "Relics",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "경로석",
+      "attrs": {
+        "href": "Waystones",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "새겨진 결전",
+      "attrs": {
+        "href": "Inscribed_Ultimatum",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "훼손된 속성",
+      "attrs": {
+        "href": "Desecrated_Modifiers",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "클로",
+      "attrs": {
+        "href": "/kr/Claws#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "단검",
+      "attrs": {
+        "href": "/kr/Daggers#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "마법봉",
+      "attrs": {
+        "href": "/kr/Wands#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "한손 검",
+      "attrs": {
+        "href": "/kr/One_Hand_Swords#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "한손 도끼",
+      "attrs": {
+        "href": "/kr/One_Hand_Axes#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "한손 철퇴",
+      "attrs": {
+        "href": "/kr/One_Hand_Maces#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "셉터",
+      "attrs": {
+        "href": "/kr/Sceptres#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "창",
+      "attrs": {
+        "href": "/kr/Spears#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "도리깨",
+      "attrs": {
+        "href": "/kr/Flails#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "활",
+      "attrs": {
+        "href": "/kr/Bows#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "지팡이",
+      "attrs": {
+        "href": "/kr/Staves#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "양손 검",
+      "attrs": {
+        "href": "/kr/Two_Hand_Swords#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "양손 도끼",
+      "attrs": {
+        "href": "/kr/Two_Hand_Axes#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "양손 철퇴",
+      "attrs": {
+        "href": "/kr/Two_Hand_Maces#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "육척봉",
+      "attrs": {
+        "href": "/kr/Quarterstaves#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "쇠뇌",
+      "attrs": {
+        "href": "/kr/Crossbows#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "덫",
+      "attrs": {
+        "href": "/kr/Traps#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "부적",
+      "attrs": {
+        "href": "/kr/Talismans#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "목걸이",
+      "attrs": {
+        "href": "/kr/Amulets#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "반지",
+      "attrs": {
+        "href": "/kr/Rings#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "허리띠",
+      "attrs": {
+        "href": "/kr/Belts#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "장갑(str)",
+      "attrs": {
+        "href": "/kr/Gloves_str#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "장갑(dex)",
+      "attrs": {
+        "href": "/kr/Gloves_dex#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "장갑(int)",
+      "attrs": {
+        "href": "/kr/Gloves_int#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "장갑(str_dex)",
+      "attrs": {
+        "href": "/kr/Gloves_str_dex#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "장갑(str_int)",
+      "attrs": {
+        "href": "/kr/Gloves_str_int#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "장갑(dex_int)",
+      "attrs": {
+        "href": "/kr/Gloves_dex_int#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "장화(str)",
+      "attrs": {
+        "href": "/kr/Boots_str#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "장화(dex)",
+      "attrs": {
+        "href": "/kr/Boots_dex#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "장화(int)",
+      "attrs": {
+        "href": "/kr/Boots_int#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "장화(str_dex)",
+      "attrs": {
+        "href": "/kr/Boots_str_dex#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "장화(str_int)",
+      "attrs": {
+        "href": "/kr/Boots_str_int#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "장화(dex_int)",
+      "attrs": {
+        "href": "/kr/Boots_dex_int#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "갑옷(str)",
+      "attrs": {
+        "href": "/kr/Body_Armours_str#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "갑옷(dex)",
+      "attrs": {
+        "href": "/kr/Body_Armours_dex#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "갑옷(int)",
+      "attrs": {
+        "href": "/kr/Body_Armours_int#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "갑옷(str_dex)",
+      "attrs": {
+        "href": "/kr/Body_Armours_str_dex#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "갑옷(str_int)",
+      "attrs": {
+        "href": "/kr/Body_Armours_str_int#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "갑옷(dex_int)",
+      "attrs": {
+        "href": "/kr/Body_Armours_dex_int#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "갑옷(str_dex_int)",
+      "attrs": {
+        "href": "/kr/Body_Armours_str_dex_int#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "투구(str)",
+      "attrs": {
+        "href": "/kr/Helmets_str#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "투구(dex)",
+      "attrs": {
+        "href": "/kr/Helmets_dex#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "투구(int)",
+      "attrs": {
+        "href": "/kr/Helmets_int#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "투구(str_dex)",
+      "attrs": {
+        "href": "/kr/Helmets_str_dex#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "투구(str_int)",
+      "attrs": {
+        "href": "/kr/Helmets_str_int#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "투구(dex_int)",
+      "attrs": {
+        "href": "/kr/Helmets_dex_int#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "화살통",
+      "attrs": {
+        "href": "/kr/Quivers#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "방패(str)",
+      "attrs": {
+        "href": "/kr/Shields_str#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "방패(str_dex)",
+      "attrs": {
+        "href": "/kr/Shields_str_dex#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "방패(str_int)",
+      "attrs": {
+        "href": "/kr/Shields_str_int#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "버클러",
+      "attrs": {
+        "href": "/kr/Bucklers#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "집중구",
+      "attrs": {
+        "href": "/kr/Foci#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "루비",
+      "attrs": {
+        "href": "/kr/Ruby#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "에메랄드",
+      "attrs": {
+        "href": "/kr/Emerald#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "사파이어",
+      "attrs": {
+        "href": "/kr/Sapphire#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "다이아몬드",
+      "attrs": {
+        "href": "/kr/Diamond#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "오래된 루비",
+      "attrs": {
+        "href": "/kr/Time-Lost_Ruby#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "오래된 에메랄드",
+      "attrs": {
+        "href": "/kr/Time-Lost_Emerald#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "오래된 사파이어",
+      "attrs": {
+        "href": "/kr/Time-Lost_Sapphire#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "오래된 다이아몬드",
+      "attrs": {
+        "href": "/kr/Time-Lost_Diamond#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "생명력 플라스크",
+      "attrs": {
+        "href": "/kr/Life_Flasks#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "마나 플라스크",
+      "attrs": {
+        "href": "/kr/Mana_Flasks#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "호신부",
+      "attrs": {
+        "href": "/kr/Charms#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "단지 유물",
+      "attrs": {
+        "href": "Urn_Relic#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "손잡이 항아리 유물",
+      "attrs": {
+        "href": "Amphora_Relic#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "화병 유물",
+      "attrs": {
+        "href": "Vase_Relic#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "인장 유물",
+      "attrs": {
+        "href": "Seal_Relic#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "궤짝 유물",
+      "attrs": {
+        "href": "Coffer_Relic#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "융단 유물",
+      "attrs": {
+        "href": "Tapestry_Relic#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "향 유물",
+      "attrs": {
+        "href": "Incense_Relic#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "균열 서판",
+      "attrs": {
+        "href": "Breach_Tablet#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "탐험 서판",
+      "attrs": {
+        "href": "Expedition_Tablet#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "환영 서판",
+      "attrs": {
+        "href": "Delirium_Tablet#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "의식 서판",
+      "attrs": {
+        "href": "Ritual_Tablet#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "방사능 노출 서판",
+      "attrs": {
+        "href": "Irradiated_Tablet#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "감독관 서판",
+      "attrs": {
+        "href": "Overseer_Tablet#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "심연 서판",
+      "attrs": {
+        "href": "Abyss_Tablet#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "사원 서판",
+      "attrs": {
+        "href": "Temple_Tablet#ModifiersCalc",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "경로석(Low)",
+      "attrs": {
+        "href": "/kr/Waystones_low_tier",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "경로석(Mid)",
+      "attrs": {
+        "href": "/kr/Waystones_mid_tier",
+        "class": ""
+      }
+    },
+    {
+      "line": 210,
+      "text": "경로석(Top)",
+      "attrs": {
+        "href": "/kr/Waystones_top_tier",
+        "class": ""
+      }
+    }
+  ],
+  "html_table_rows": [
+    {
+      "line": 226,
+      "text": "이름 레벨 Pre/Suf Description Weight",
+      "attrs": {}
+    },
+    {
+      "line": 226,
+      "text": "1 고유 밀려날 수 없음 기절 할 수 없음 not affected by action speed modifiers [1]",
+      "attrs": {}
+    },
+    {
+      "line": 226,
+      "text": "1 고유 unaffected by life modifiers [1] 생명력",
+      "attrs": {}
+    },
+    {
+      "line": 226,
+      "text": "1 고유 희귀 몬스터가 속성 부여 1 개 추가 보유",
+      "attrs": {}
+    },
+    {
+      "line": 226,
+      "text": "1 고유 map number of magic and rare packs +% final and rare monster modifiers chance +% final from map [100]",
+      "attrs": {}
+    },
+    {
+      "line": 226,
+      "text": "1 고유 map rare monster modifiers chance % [100]",
+      "attrs": {}
+    },
+    {
+      "line": 227,
+      "text": "이름 레벨 Pre/Suf Description Weight",
+      "attrs": {}
+    },
+    {
+      "line": 227,
+      "text": "통증의 1 접두어 몬스터 피해 (5 — 9) % 증가 마법 및 희귀 몬스터 25 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 25 % 증폭 지역에서 발견하는 경로석 20 % 증폭 map_key_low 1 default 0",
+      "attrs": {}
+    },
+    {
+      "line": 227,
+      "text": "통증의 1 접두어 몬스터 피해 (10 — 14) % 증가 마법 및 희귀 몬스터 25 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 25 % 증폭 지역에서 발견하는 경로석 20 % 증폭 map_key_medium 1 default 0",
+      "attrs": {}
+    },
+    {
+      "line": 227,
+      "text": "통증의 1 접두어 몬스터 피해 (15 — 19) % 증가 마법 및 희귀 몬스터 25 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 25 % 증폭 지역에서 발견하는 경로석 20 % 증폭 map_key_high 1 default 0",
+      "attrs": {}
+    },
+    {
+      "line": 227,
+      "text": "통증의 1 접두어 몬스터 피해 (20 — 24) % 증가 마법 및 희귀 몬스터 25 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 25 % 증폭 지역에서 발견하는 경로석 20 % 증폭 map_key_highest 1 default 0",
+      "attrs": {}
+    },
+    {
+      "line": 227,
+      "text": "강인한 1 접두어 몬스터의 생명력 (10 — 14) % 증폭 마법 및 희귀 몬스터 23 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 23 % 증폭 지역에서 발견하는 경로석 15 % 증폭 map_key_low 1 default 0",
+      "attrs": {}
+    },
+    {
+      "line": 227,
+      "text": "강인한 1 접두어 몬스터의 생명력 (15 — 19) % 증폭 마법 및 희귀 몬스터 23 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 23 % 증폭 지역에서 발견하는 경로석 15 % 증폭 map_key_medium 1 default 0",
+      "attrs": {}
+    },
+    {
+      "line": 227,
+      "text": "강인한 1 접두어 몬스터의 생명력 (20 — 25) % 증폭 마법 및 희귀 몬스터 23 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 23 % 증폭 지역에서 발견하는 경로석 15 % 증폭 map_key_high 1 default 0",
+      "attrs": {}
+    },
+    {
+      "line": 227,
+      "text": "강인한 1 접두어 몬스터의 생명력 (26 — 30) % 증폭 마법 및 희귀 몬스터 23 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 23 % 증폭 지역에서 발견하는 경로석 15 % 증폭 map_key_highest 1 default 0",
+      "attrs": {}
+    },
+    {
+      "line": 227,
+      "text": "- 인내 1 접미어 몬스터가 장갑을 두른 몬스터 마법 및 희귀 몬스터 18 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 18 % 증폭 지역에서 발견하는 경로석 15 % 증폭 default 1",
+      "attrs": {}
+    },
+    {
+      "line": 227,
+      "text": "산산조각의 1 접두어 몬스터가 준 물리 피해 의 (15 — 20) %와 동일한 방어구 파괴 마법 및 희귀 몬스터 19 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 19 % 증폭 지역에서 발견하는 경로석 10 % 증폭 map_key_low 1 default 0",
+      "attrs": {}
+    },
+    {
+      "line": 227,
+      "text": "산산조각의 1 접두어 몬스터가 준 물리 피해 의 (20 — 25) %와 동일한 방어구 파괴 마법 및 희귀 몬스터 19 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 19 % 증폭 지역에서 발견하는 경로석 10 % 증폭 map_key_medium 1 default 0",
+      "attrs": {}
+    },
+    {
+      "line": 227,
+      "text": "산산조각의 1 접두어 몬스터가 준 물리 피해 의 (25 — 30) %와 동일한 방어구 파괴 마법 및 희귀 몬스터 19 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 19 % 증폭 지역에서 발견하는 경로석 10 % 증폭 map_key_high 1 default 0",
+      "attrs": {}
+    },
+    {
+      "line": 227,
+      "text": "산산조각의 1 접두어 몬스터가 준 물리 피해 의 (30 — 45) %와 동일한 방어구 파괴 마법 및 희귀 몬스터 19 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 19 % 증폭 지역에서 발견하는 경로석 10 % 증폭 map_key_highest 1 default 0",
+      "attrs": {}
+    },
+    {
+      "line": 227,
+      "text": "- 장애물 1 접미어 몬스터가 치명타 명중 으로 받는 추가 피해 (15 — 19) % 감소 마법 및 희귀 몬스터 18 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 18 % 증폭 지역에서 발견하는 경로석 10 % 증폭 map_key_low 1 default 0",
+      "attrs": {}
+    },
+    {
+      "line": 227,
+      "text": "- 장애물 1 접미어 몬스터가 치명타 명중 으로 받는 추가 피해 (20 — 25) % 감소 마법 및 희귀 몬스터 18 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 18 % 증폭 지역에서 발견하는 경로석 10 % 증폭 map_key_medium 1 default 0",
+      "attrs": {}
+    },
+    {
+      "line": 227,
+      "text": "- 장애물 1 접미어 몬스터가 치명타 명중 으로 받는 추가 피해 (26 — 30) % 감소 마법 및 희귀 몬스터 18 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 18 % 증폭 지역에서 발견하는 경로석 10 % 증폭 map_key_high 1 default 0",
+      "attrs": {}
+    },
+    {
+      "line": 227,
+      "text": "- 장애물 1 접미어 몬스터가 치명타 명중 으로 받는 추가 피해 (26 — 30) % 감소 마법 및 희귀 몬스터 18 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 18 % 증폭 지역에서 발견하는 경로석 10 % 증폭 map_key_highest 1 default 0",
+      "attrs": {}
+    },
+    {
+      "line": 227,
+      "text": "- 궤적 74 고유 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 바알 그릇에 고정 속성 2개가 부여된 타락한 고유 아이템 1 개 추가 map item drop quantity +% [10] map_device 0 secret_area 1 default 0",
+      "attrs": {}
+    },
+    {
+      "line": 228,
+      "text": "이름 레벨 Domain Pre/Suf Description Weight",
+      "attrs": {}
+    },
+    {
+      "line": 228,
+      "text": "1 Jewel 고유 반경 내 주요 스킬 4개가 할당된 상태에서 희귀 몬스터 처치 시 20초 동안 해당 몬스터의 속성 중 1 개 획득 local jewel effect base radius [800]",
+      "attrs": {}
+    },
+    {
+      "line": 228,
+      "text": "1 Jewel 고유 반경 내 근접 및 근접 무기 유형 속성 부여가 활 속성 부여로 전환 local jewel effect base radius [1200] 공격",
+      "attrs": {}
+    },
+    {
+      "line": 228,
+      "text": "1 Atlas 접두어 지도에서 발견하는 지도 아이템이 타락한 지도로 떨어지며 속성 8개 보유 사용 횟수 3 회 남음 default 1",
+      "attrs": {}
+    },
+    {
+      "line": 228,
+      "text": "1 Atlas 접두어 지도에서 발견하는 지도 아이템이 타락한 지도로 떨어지며 속성 8개 보유 사용 횟수 15 회 남음 default 1",
+      "attrs": {}
+    },
+    {
+      "line": 228,
+      "text": "1 MapDevice 고유 탐험 인카운터 1개 추가 등장 지역에 탐험 인카운터 1개 등장 탐험 폭발물 개수 20 % 증가 지역에 룬 몬스터 표시물 수량 50 % 증가 유적에 접미어 속성 1 개 추가 부여",
+      "attrs": {}
+    },
+    {
+      "line": 228,
+      "text": "심연의 1 Abyss 접두어 지역 내 자연 생성 희귀 몬스터에게 추가 심연 속성 1 개 부여 map map item drop chance +% final from map [25] map number of rare packs +% [30] map 1 default 0",
+      "attrs": {}
+    },
+    {
+      "line": 228,
+      "text": "1 Sentinel 고유 캐릭터가 강화된 희귀 몬스터 처치 시 20초 동안 해당 몬스터의 속성 획득",
+      "attrs": {}
+    },
+    {
+      "line": 228,
+      "text": "- 과업 1 Tower 접미어 지도에 무작위 속성 부여 (1 — 2) 개 추가 default 1",
+      "attrs": {}
+    },
+    {
+      "line": 228,
+      "text": "- 투쟁 1 Tower 접미어 고유 몬스터가 속성 1 개 추가 보유 default 1",
+      "attrs": {}
+    },
+    {
+      "line": 228,
+      "text": "- 고대 마귀 1 Tower 접미어 지도 내 베리시움 유적 이 추가 룬 속성 을 추가할 확률 + (25 — 35) % tower_augment_expedition 1 default 0",
+      "attrs": {}
+    },
+    {
+      "line": 228,
+      "text": "1 Tower 고유 고유 보스가 속성 1 개 추가 보유",
+      "attrs": {}
+    },
+    {
+      "line": 228,
+      "text": "- 어둠의 힘 1 Tower 접미어 지도 내 심연 몬스터가 심연 속성 을 보유할 확률 (20 — 30) % 증가 tower_augment_abyss 1 default 0",
+      "attrs": {}
+    }
+  ],
+  "db_schemas": {
+    "modifiers": "CREATE TABLE modifiers (\n        mod_id TEXT PRIMARY KEY,\n        name TEXT,\n        generation_type TEXT,\n        domain TEXT,\n        required_level INTEGER,\n        groups_json TEXT,\n        stats_json TEXT,\n        spawn_weights_json TEXT,\n        raw_json TEXT NOT NULL\n    )",
+    "repoe_base_items": "CREATE TABLE repoe_base_items (\n        base_id TEXT PRIMARY KEY,\n        name TEXT,\n        item_class TEXT,\n        drop_level INTEGER,\n        tags_json TEXT,\n        raw_json TEXT NOT NULL\n    )",
+    "mods_by_base": "CREATE TABLE mods_by_base (\n    item_class TEXT,\n    tag_group TEXT,\n    base_id TEXT,\n    generation_type TEXT,\n    mod_family TEXT,\n    mod_id TEXT,\n    required_level INTEGER,\n    PRIMARY KEY(item_class, tag_group, base_id, generation_type, mod_family, mod_id)\n)"
+  },
+  "baseline_metadata": {
+    "runes.json": {
+      "version": "0.5",
+      "source": "repoe-fork/pob-data PoB export",
+      "count": 283,
+      "type_breakdown": {
+        "Rune": 213,
+        "AbyssalEye": 4,
+        "SoulCore": 34,
+        "Idol": 31,
+        "CongealedMist": 1
+      }
+    },
+    "corruptions.json": {
+      "version": "0.5",
+      "source": "repoe-fork/pob-data poe2/ModCorrupted.json",
+      "built_at": "2026-06-09T14:07:14",
+      "notes": "Item class membership is derived from weightKey/weightVal pairs in ModCorrupted.json. A tag is considered active when its weight > 0; the 'default' tag is always excluded. Armour sub-type tags (str_armour, dex_armour, etc.) reflect PoB's defence-combo encoding and are separate from the generic 'armour' tag which covers all slot armour pieces. The 'weapon' tag covers all weapon slots; specific weapon-type tags are more granular.  The following 13 mod(s) have no active weight in the source data (all weights are 0 or the weightKey list is empty) and are bucketed under 'Unknown (no active weight)': CorruptionEnergyShieldDelay1, CorruptionGlobalTrapSkillGemsLevel1, CorruptionIncreasedSlowEffect1, CorruptionLifeRegenerationPercent1, CorruptionWeaponSwapSpeed1, SpecialCorruptionAreaOfEffect1, SpecialCorruptionCooldownRecovery1, SpecialCorruptionCurseEffect1, SpecialCorruptionDamageGainedAsChaos1, SpecialCorruptionEnergyGeneration1, SpecialCorruptionPresenceRadius1, SpecialCorruptionSkillEffectDuration1, SpecialCorruptionWarcrySpeed1. These may be disabled/unreleased corruptions or PoB placeholders. Unique-specific transforming corruption outcomes (e.g. alternate unique forms) are NOT encoded in ModCorrupted.json or the Uniques/*.json files in this PoB data export. The Uniques/*.json files store item stat text as raw strings with no corruption-transform field; no unique-specific corruption data is derivable from this source."
+    },
+    "bases.json": {
+      "version": "0.5",
+      "source": "repoe-fork/pob-data PoB export",
+      "count": 1715,
+      "per_slot": {
+        "amulet": 23,
+        "belt": 17,
+        "body": 347,
+        "boots": 191,
+        "bow": 33,
+        "crossbow": 34,
+        "dagger": 14,
+        "claw": 13,
+        "flail": 13,
+        "mace": 76,
+        "sceptre": 16,
+        "spear": 36,
+        "staff": 46,
+        "sword": 30,
+        "wand": 16,
+        "focus": 51,
+        "quiver": 11,
+        "shield": 193,
+        "gloves": 200,
+        "helmet": 257,
+        "ring": 27,
+        "jewel": 9,
+        "flask": 31,
+        "talisman": 31
+      }
+    }
+  }
+}

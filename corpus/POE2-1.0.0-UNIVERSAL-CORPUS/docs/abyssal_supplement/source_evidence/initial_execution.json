@@ -1,0 +1,14 @@
+[
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/test_character_source_evidence.py"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "test_hash_only_and_unmatched (__main__.Tests.test_hash_only_and_unmatched) ... ok\ntest_same_store_missing_source_restore_filters (__main__.Tests.test_same_store_missing_source_restore_filters) ... FAIL\n\n======================================================================\nFAIL: test_same_store_missing_source_restore_filters (__main__.Tests.test_same_store_missing_source_restore_filters)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\POE2-0.5.5-UNIVERSAL-CORPUS-v0.2\\scripts\\test_character_source_evidence.py\", line 79, in test_same_store_missing_source_restore_filters\n    f.restore();self.assertEqual(s.search(EID,extra=0),normal)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: {'sta[3963 chars]6': 'fa4090fbe9756798f2ac4433f5cbf4de4d5e73ce8[18865 chars]': 1} != {'sta[3963 chars]6': '3748c60e1ea09b662abf270e91f2c03a67c320af6[18877 chars]': 1}\nDiff is 62526 characters long. Set self.maxDiff to None to see it.\n\n----------------------------------------------------------------------\nRan 2 tests in 27.364s\n\nFAILED (failures=1)\n"
+  }
+]

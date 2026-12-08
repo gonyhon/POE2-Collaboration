@@ -1,0 +1,50 @@
+{
+  "version": "1.0.0",
+  "status": "OFFICIAL_NOTICE_SOURCE_LINKED_CLIENT_UNVERIFIED",
+  "official_source": "https://pathofexile2.com/community/post/683",
+  "search": "scripts/search_release.cjs",
+  "view": "1.0.0 변경 목록.html",
+  "database": "db/poe2_1_0_0_reference.sqlite",
+  "historical_database": "db/poe2_0_5_5_reference.sqlite",
+  "historical_compatibility": "docs\\0.5.5-to-1.0.0-crosswalk.csv",
+  "crosswalk": {
+    "links": 643,
+    "notice_rows_linked": 614,
+    "ambiguous_links": 56,
+    "counts": {
+      "스킬": 175,
+      "룬·소울 코어·부적": 4,
+      "기본 아이템": 30,
+      "보조젬": 191,
+      "고유 아이템": 243
+    }
+  },
+  "corpus_status": "AUDITED_PARTIAL",
+  "scope": "existing_fact_layers_preserved_plus_official_notice_delta",
+  "source_manifest": "research/release_1_0_followup/20261208/sources/manifest.json",
+  "source": {
+    "request_url": "https://pathofexile2.com/internal-api/community/posts/683",
+    "collected_at_utc": "2026-12-08T04:29:06.760232+00:00",
+    "final_url": "https://pathofexile2.com/internal-api/community/posts/683",
+    "http_status": 200,
+    "content_type": "application/json",
+    "path": "research/release_1_0_followup/20261208/sources/d2252d10d0afb7ce.bin",
+    "bytes": 446569,
+    "sha256": "2ae5498862f905e15ec86b90135bcc4bd6ac6e76c4eebe84eb7dc73f2c0d04cf",
+    "page_url": "https://pathofexile2.com/community/post/683",
+    "title": "Content Update 1.0.0 — Path of Exile 2: Full Release",
+    "source_locale": "en_US",
+    "publication_time": "2026-12-08T01:14:23+00:00",
+    "post_id": 683,
+    "version_status": "official_notice_labeled_1.0.0",
+    "client_status": "UNVERIFIED",
+    "version_effect_identity": "not_certified"
+  },
+  "documentation": "docs/release_1_0/README.md",
+  "report": "docs/release_1_0/REPORT.md",
+  "notice_rows": 1738,
+  "context_rows": 2,
+  "review_status": "implementation_self_checked_independent_review_pending",
+  "original_install_manifest": "INSTALL_1.0.0.json",
+  "followup_manifest": "research/release_1_0_followup/20261208/after_hashes.json"
+}

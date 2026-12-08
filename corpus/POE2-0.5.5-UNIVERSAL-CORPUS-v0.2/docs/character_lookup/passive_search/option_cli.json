@@ -1,0 +1,56 @@
+[
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "x",
+      "--character",
+      "--character-flag",
+      "bad",
+      "--json"
+    ],
+    "exit_code": 0,
+    "status": "invalid_filter",
+    "stdout": "{\n  \"status\": \"invalid_filter\",\n  \"notice\": \"AUDITED_PARTIAL. 공식 commit_labeled_0.5.5와 PoE2DB version_unconfirmed를 분리합니다. 식별 문자열 일치는 효과·버전 동일성 및 인게임 검증이 아닙니다. override를 적용하지 않았습니다. baseline 0.5는 이번 조회에 포함하지 않습니다.\",\n  \"query\": \"x\",\n  \"filters\": {\n    \"kind\": \"all\",\n    \"character_class\": null,\n    \"ascendancy\": null\n  },\n  \"results\": [],\n  \"diagnostics\": [],\n  \"total\": 0,\n  \"shown\": 0,\n  \"omitted\": 0,\n  \"corpus_counts\": {\n    \"classes\": 12,\n    \"ascendancies\": 25,\n    \"nodes\": 5153,\n    \"skillOverrides\": 80\n  },\n  \"passive_options\": {\n    \"search_mode\": \"identity\",\n    \"scope\": \"all\",\n    \"flags\": [\n      \"bad\"\n    ],\n    \"notice\": \"stats는 공식 표시 문구이며 한국어 효과 대응 확정이 아닙니다.\"\n  }\n}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "*",
+      "--character",
+      "--character-search",
+      "stats",
+      "--character-kind",
+      "classes",
+      "--json"
+    ],
+    "exit_code": 0,
+    "status": "filtered_out",
+    "stdout": "{\n  \"status\": \"filtered_out\",\n  \"notice\": \"AUDITED_PARTIAL. 공식 commit_labeled_0.5.5와 PoE2DB version_unconfirmed를 분리합니다. 식별 문자열 일치는 효과·버전 동일성 및 인게임 검증이 아닙니다. override를 적용하지 않았습니다. baseline 0.5는 이번 조회에 포함하지 않습니다.\",\n  \"query\": \"*\",\n  \"filters\": {\n    \"kind\": \"classes\",\n    \"character_class\": null,\n    \"ascendancy\": null\n  },\n  \"results\": [],\n  \"diagnostics\": [],\n  \"total\": 0,\n  \"shown\": 0,\n  \"omitted\": 0,\n  \"corpus_counts\": {\n    \"classes\": 12,\n    \"ascendancies\": 25,\n    \"nodes\": 5153,\n    \"skillOverrides\": 80\n  },\n  \"passive_options\": {\n    \"search_mode\": \"stats\",\n    \"scope\": \"all\",\n    \"flags\": [],\n    \"notice\": \"stats는 공식 표시 문구이며 한국어 효과 대응 확정이 아닙니다.\"\n  },\n  \"matched_before_filters\": 4574,\n  \"eligible_before_validation\": 0\n}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "x",
+      "--character-search",
+      "stats"
+    ],
+    "exit_code": 2,
+    "status": null,
+    "stdout": "",
+    "stderr": "usage: search_corpus.py [-h] [--dataset DATASET] [--mods] [--modifiers]\n                        [--korean-pages] [--page PAGE] [--category CATEGORY]\n                        [--base-id BASE_ID] [--item-class ITEM_CLASS]\n                        [--generation-type GENERATION_TYPE] [--domain DOMAIN]\n                        [--limit LIMIT] [--gems] [--uniques] [--details]\n                        [--json] [--baseline] [--output OUTPUT] [--character]\n                        [--character-search CHARACTER_SEARCH]\n                        [--character-scope CHARACTER_SCOPE]\n                        [--character-flag CHARACTER_FLAG]\n                        [--character-kind CHARACTER_KIND]\n                        [--character-class CHARACTER_CLASS]\n                        [--character-ascendancy CHARACTER_ASCENDANCY]\n                        [--character-extra-limit CHARACTER_EXTRA_LIMIT]\n                        [--supported-by | --supports-skills]\n                        [--relation-limit RELATION_LIMIT]\n                        [--skill-id SKILL_ID] [--support SUPPORT]\n                        query\nsearch_corpus.py: error: Character 전용 옵션은 --character와 함께 사용하세요.\n"
+  }
+]

@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="us" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <title>Titan - PoE2DB, Path of Exile Wiki us</title>
+    <meta name="description" content="path of exile is simply a tool to test your path of building creation">
+    <link rel="alternate" hreflang="en" href="https://poe2db.tw/us/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2db.tw/tw/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://poe2db.tw/cn/" />
+        <link href="/favicon2.png" rel="shortcut icon" >
+    
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css" integrity="sha512-aOG0c6nPNzGk+5zjwyJaoRUgCdOrfSDhmMID2u4+OIslr0GjpLKo7Xm0Ao3xmpM4T8AmIouRkqwj1nrdVsLKEQ==" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/datatables/1.10.21/css/jquery.dataTables.min.css" integrity="sha512-1k7mWiTNoyx2XtmI96o+hdjP8nn0f3Z2N4oF/9ZZRgijyV4omsKOXEnqL1gKQNPy2MTSP9rIEWGcH/CInulptA==" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/css/select2.min.css" integrity="sha512-nMNlpuaDPrqlEls3IX/Q56H36qvBASwb3ipuo3MxeWbsQB1881ox0cRv7UPTgBlriqoynt35KjEwgGUeUXIPnw==" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/select2-bootstrap-5-theme/1.3.0/select2-bootstrap-5-theme.min.css" integrity="sha512-z/90a5SWiu4MWVelb5+ny7sAayYUfMmdXKEAbpj27PfdkamNdyI3hcjxPxkOPbrXoKIm7r9V2mElt5f1OtVhqA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tippy.js/6.3.7/tippy.min.css" integrity="sha512-HbPh+j4V7pXprvQMt2dtmK/zCEsUeZWYXRln4sOwmoyHPQAPqy/k9lIquKUyKNpNbDGAY06UdiDHcEkBc72yCQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/11.2.1/sweetalert2.min.css" integrity="sha512-OkYLbkJ4DB7ewvcpNLF9DSFmhdmxFXQ1Cs+XyjMsMMC94LynFJaA9cPXOokugkmZo6O6lwZg+V5dwQMH4S5/3g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/modal-video@2.4.6/css/modal-video.min.css" integrity="sha256-nd8IBqNn9uqwZKfZcLIXQcNxk5TjqrxiLx7PzN5PFW0=" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.10.0/css/lightbox.min.css" integrity="sha256-auPoJwk/+RK6KSkib92Dkq1Y5hEkZvKtvSwucs15Skg=" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/video.js/8.19.1/video-js.min.css" integrity="sha512-J3tx4ssoARFr4U9VmZmQe2q672q0jUeYizJW3vglkOBTlQ/N6kF3eVqZZzaey/TdIXH69s3HYe2nQwyxK/Emzw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+        <link rel="stylesheet" href="https://cdn.poe2db.tw/css/stdtheme.b9911322bcc6417a.css" />
+    
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.3/jquery.min.js" integrity="sha512-STof4xm1wgkfm7heWqFJVn58Hm3EtS31XFaagaa8VMReCXAkQnJZ+jEy8PCC/iT18dFy95WcExNHFTqLyp72eQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js" integrity="sha512-uto9mlQzrs59VwILcLiRYeLKPPbS/bT71da/OEBYEwcdNUk8jYIy+D176RYoop1Da+f9mvkYrmj5MCLZWEtQuA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js" integrity="sha512-HvOjJrdwNpDbkGJIG2ZNqDlVqMo77qbs4Me4cah0HoDrfhrbA+8SBlZn1KrvAQw7cILLPFJvdwIgphzQmMm+Pw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.tablesorter/2.31.3/js/jquery.tablesorter.min.js" integrity="sha512-qzgd5cYSZcosqpzpn7zF2ZId8f/8CHmFKZ8j7mU4OUXTNRd5g+ZHBPsgKEwoqxCtdQvExE5LprwwPAgoicguNg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.countdown/2.2.0/jquery.countdown.min.js" integrity="sha256-Ikk5myJowmDQaYVCUD0Wr+vIDkN8hGI58SGWdE671A8=" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/datatables/1.10.21/js/jquery.dataTables.min.js" integrity="sha512-BkpSL20WETFylMrcirBahHfSnY++H2O1W+UnEEO4yNIl+jI2+zowyoGJpbtk6bx97fBXf++WJHSSK2MV4ghPcg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/js/select2.full.min.js" integrity="sha512-RtZU3AyMVArmHLiW0suEZ9McadTdegwbgtiQl5Qqo9kunkVg1ofwueXD8/8wv3Af8jkME3DDe3yLfR8HSJfT2g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.6.0/umd/popper.min.js" integrity="sha512-BmM0/BQlqh02wuK5Gz9yrbe7VyIVwOzD1o40yi1IsTjriX/NGF37NyXHfmFzIlMmoSIBXgqDiG1VNU6kB5dBbA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/tippy.js/6.3.7/tippy-bundle.umd.min.js" integrity="sha512-gbruucq/Opx9jlHfqqZeAg2LNK3Y4BbpXHKDhRC88/tARL/izPOE4Zt2w6X9Sn1UeWaGbL38zW7nkL2jdn5JIw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/3.0.1/marked.min.js" integrity="sha512-VUuO/d6MS7hXmiFGEj7HtUa2FCI6Ll+xPvX9yX3bxn7ZqDWwleqXa8dtW13brbZ1ld2jiTrv8hWbpfp4B5mi4Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/11.2.1/sweetalert2.all.js" integrity="sha512-A7LzqKE/pm9ofgS0Lxu7qroQS5SkKJQaYJkJ/66nQiWZfEdeGlBq5zEXQ63VRmXZK8zPpCgFf2WQJIAljI0Vdw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdn.jsdelivr.net/npm/modal-video@2.4.6/js/modal-video.min.js" integrity="sha256-VqINwNxkS4VEDMq5O52YTckX+Mx84X6bafO8NxF21Xw=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.10.0/js/lightbox.min.js" integrity="sha256-DiHJ7hbvMejsMyP76bpVWacb5HSHQ2sQlrJV8n7KEvA=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/6.0.0/echarts.min.js" integrity="sha512-4/g9GAdOdTpUP2mKClpKsEzaK7FQNgMjq+No0rX8XZlfrCGtbi4r+T/p5fnacsEC3zIAmHKLJUL7sh3/yVA4OQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/6.0.0/theme/dark.min.js" integrity="sha512-3Zm64ayK7DflnnyO2pKkLJX3v9Sb90mvahbwPUuMzEf42HI6k8tquIx5VsNBjEWAcYJWzvimbqnTkLl2QdCUmw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/video.js/8.19.1/video.min.js" integrity="sha512-48NkCweTzA9u2sP4GgKcEDm6IScPIMga142ipKFNcHfz7feUJXDJxO1jwc2l+5MvWfwMj4BDfQv8WIMhrPxZLQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mustache.js/3.2.1/mustache.min.js" integrity="sha512-Qjrukx28QnvFWISw9y4wCB0kTB/ISnWXPz5/RME5o8OlZqllWygc1AB64dOBlngeTeStmYmNTNcM6kfEjUdnnQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.11/clipboard.min.js" integrity="sha512-7O5pXpc0oCRrxk8RUfDYFgn0nO1t+jLuIOQdOMRp4APB7uZ4vSjspzp5y6YDtDs4VzUSTbWzBFZ/LKJhnyFOKw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/masonry/4.2.2/masonry.pkgd.min.js" integrity="sha512-JRlcvSZAXT8+5SQQAvklXGJuxXTouyq8oIMaYERZQasB8SBDHZaUbeASsJWpk0UUrf89DP3/aefPPrlMR1h1yQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/pako/2.1.0/pako.min.js" integrity="sha512-g2TeAWw5GPnX7z0Kn8nFbYfeHcvAu/tx6d6mrLe/90mkCxO+RcptyYpksUz35EO337F83bZwcmUyHiHamspkfg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+        <script src="https://cdn.poe2db.tw/js/ModsView.f39fca410dd746d3.js"></script>
+        <script src="https://cdn.poe2db.tw/js/poedb_header.29bf8e795e0a583f.js"></script>
+    
+    <script data-cfasync="false">window.nitroAds=window.nitroAds||{createAd:function(){return new Promise(e=>{window.nitroAds.queue.push(["createAd",arguments,e])})},addUserToken:function(){window.nitroAds.queue.push(["addUserToken",arguments])},queue:[]};</script>
+    <script data-cfasync="false" async src="https://s.nitropay.com/ads-2013.js"></script>
+
+    <meta property="og:site_name" content="poe2db.tw">
+<meta property="og:title" content="Titan" />
+<meta property="og:image" content="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/damage.webp" />
+
+  </head>
+
+  <body>
+
+    <div id="consent-box" style="display:none">
+      <button onclick="window.__cmp('showModal');">
+        Update cookie preferences
+      </button>
+    </div>
+    
+    <script>
+      if (window["nitroAds"] && window["nitroAds"].loaded) {
+        document.getElementById("consent-box").style.display = window["__tcfapi"]
+          ? ""
+          : "none";
+      } else {
+        document.addEventListener(
+          "nitroAds.loaded",
+          () =>
+            (document.getElementById("consent-box").style.display = window["__tcfapi"]
+              ? ""
+              : "none")
+        );
+      }
+    </script>
+
+
+    <div class="background-image item-popup--poe2"></div>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6598Z863E2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-6598Z863E2');
+</script>
+
+
+    <header>
+        <!-- Fixed navbar -->
+        <nav class="navbar navbar-expand-lg navbar-dark">
+          <div class="container">
+            <a class="navbar-brand fw-bold" href="/us/">PoE2<span class='brand-suffix'>DB</span><sub></sub></a>
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target=".navbar-collapse"  aria-controls="navbarsExample07" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse">
+              <ul class="navbar-nav me-auto">
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span data-i18n="ClientStrings|UIOptionsSectionTitleItems|Name">Item</span> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu" aria-labelledby="themes">
+                    <li><a class="dropdown-item" href="/us/Items" data-i18n="ClientStrings|UIOptionsSectionTitleItems|Name">Item</a></li>
+                    <li><a class="dropdown-item" href="/us/Unique_item" data-i18n="ClientStrings|ItemDisplayStringUnique|Name"></a></li>
+                    <li><a class="dropdown-item" href="/us/Reforging_Bench" data-i18n="ClientStrings|RecipeBenchTitle|Name"></a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="/us/Gem" data-i18n="ClientStrings|ItemDisplayStringGem|Name">Gem</a></li>
+                    <li><a class="dropdown-item" href="/us/Skill_Gems" data-i18n="ItemClasses|Active Skill Gem|Name">Skill Gems</a></li>
+                    <li><a class="dropdown-item" href="/us/Support_Gems" data-i18n="ItemClasses|Support Skill Gem|Name">Support Gems</a></li>
+                    <li><a class="dropdown-item" href="/us/Spirit_Gems" data-i18n-tw="精神寶石">Spirit Gems</a></li>
+                    <li><a class="dropdown-item" href="/us/Lineage_Supports" data-i18n="KeywordPopups|LineageSupports|Name">Lineage Supports</a></li>
+                  </ul>
+                </li>
+    
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span data-i18n="ClientStrings|ExpeditionModsTitle|Name">Modifiers</span> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu" aria-labelledby="themes">
+                    <li><a class="dropdown-item" href="/us/Modifiers" data-i18n="ClientStrings|ExpeditionModsTitle|Name">Modifiers</a></li>
+                    <li><a class="dropdown-item" href="/us/Keywords" data-i18n-tw="提示字">Keywords</a></li>
+                    <li><a class="dropdown-item" href="/us/Desecrated_Modifiers" data-i18n="KeywordPopups|Abyssalify|Name">Desecrated Modifiers</a></li>
+                    <li><a class="dropdown-item" href="/us/Crafting" data-i18n="ClientStrings|CraftingWindowTitle|Name">Crafting</a></li>
+                    <li><a class="dropdown-item" href="/us/Liquid_Emotions" data-i18n="KeywordPopups|DistilledEmotion|Name"></a></li>
+                  </ul>
+                </li>
+    
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span data-i18n="ClientStrings|ItemDisplayStringQuest|Name">Quest</span> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu">
+                    <li><a class="dropdown-item" href="/us/Quest" data-i18n="ClientStrings|ItemDisplayStringQuest|Name">Quest</a></li>
+                    <li><a class="dropdown-item" href="/us/Ascendancy_class" data-i18n="ClientStrings|TutorialPanelAscendancies|Name">Ascendancy Classes</a></li>
+                    <li><a class="dropdown-item" href="/us/passive-skill-tree/" data-i18n="ClientStrings|ActionOpenPassivePanel|Name">Passive Skill Tree</a></li>
+                    <li><a class="dropdown-item" href="/us/Act" data-i18n-tw="章節">Act</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="/us/Waystones" data-i18n="ItemClasses|Map|Name">Waystones</a></li>
+                    <li><a class="dropdown-item" href="/us/EndGame" data-i18n="Acts|Endgame|Name"></a></li>
+                    <li><a class="dropdown-item" href="/us/atlas-skill-tree/" data-i18n="ClientStrings|ActionOpenAtlasPassivesScreen|Name"></a></li>
+                  </ul>
+                </li>
+    
+                <li class="nav-item"><a class="nav-link" href="Economy" data-i18n-tw="經濟" data-i18n-cn="经济">Economy</a></li>
+    
+                <li class="nav-item"><a class="ms-4 nav-link  bg-warning rounded-circle" style="color: white" href="/us/patreon">Patreon</a></li>
+              </ul>
+    
+    
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link fw-bold" aria-current="page" href="https://poedb.tw/us/">PoE<span class="brand-suffix">DB</span></a>
+                </li>
+    
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> <i class="fas fa-language fa-lg"></i> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu">
+                    <li><a class="dropdown-item" href="/tw/Titan">TW 繁體中文</a></li>
+                    <li><a class="dropdown-item" href="/cn/Titan">CN 简体中文</a></li>
+                    <li><a class="dropdown-item" href="/us/Titan">US English</a></li>
+                    <li><a class="dropdown-item" href="/kr/Titan">KR 한국어</a></li>
+                    <li><a class="dropdown-item" href="/ru/Titan">RU Русский</a></li>
+                    <li><a class="dropdown-item" href="/jp/Titan">JP Japanese</a></li>
+                    <li><a class="dropdown-item" href="/fr/Titan">FR Français</a></li>
+                    <li><a class="dropdown-item" href="/de/Titan">DE Deutsch</a></li>
+                    <li><a class="dropdown-item" href="/th/Titan">TH ภาษาไทย</a></li>
+                    <li><a class="dropdown-item" href="/pt/Titan">PO Português</a></li>
+                    <li><a class="dropdown-item" href="/sp/Titan">ES Spanish</a></li>
+                  </ul>
+                </li>
+              </ul>
+    
+            <form class="form-inline my-2 my-lg-0" role="search" action="search">
+              <input type="hidden" name="token" value="135235f9c789a4597fd6c7eb9e1f30977d073beb5212fe2f81b6002a748cdff70309cd">
+              <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search" name="q" id="navautosearch">
+            </form>
+    
+            </div><!--/.nav-collapse -->
+          </div><!--/.container-fluid -->
+        </nav>
+    </header>
+
+<script>sidebar160("leftside_banner", "left");</script>
+<script>sidebar160("rightside_banner", "right");</script>
+
+
+
+    <div class="page poe2">
+    <div class="page-content theme-showcase container" role="main">
+
+
+<div class="card mb-2" id="head_toolbar">
+  <div class="card-body p-1">
+    <div class="league_bar text-center">
+      <a href="Runes_of_Aldur_league" data-bs-toggle="tooltip" title="Runes of Aldur v0.5" ><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Expedition2RemnantActive.webp" alt="Expedition2RemnantActive" class="league_minimap" /></span></a><a href="Atziris_Temple" data-bs-toggle="tooltip" title="Atziri v0.4" ><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/IncursionAtziriActive.webp" alt="IncursionAtziriActive" class="league_minimap" /></span></a><a href="Waystones" data-bs-toggle="tooltip" title="Waystones" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/6967bef8f8e36673401bdc8734ca568f3658e345535c2de9861db9d98a3c6efa"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2ditems/maps/endgamemaps/endgamemap1.webp" class="league_minimap"/></a><a href="Shrine" data-bs-toggle="tooltip" title="Shrine" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/f3b7bd4d1b71efea5337f642ee2290b988c01bd82715f47a5fabd7b8806ffeed"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/ShrineActive.webp" alt="ShrineActive" class="league_minimap" /></span></a><a href="Strongbox" data-bs-toggle="tooltip" title="Strongbox" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/dd8569610376eaeaf3c76bac2aca75f93dfeeb0b08b8677b44aecf4aa7bd597a"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Strongbox.webp" alt="Strongbox" class="league_minimap" /></span></a><a href="Essence" data-bs-toggle="tooltip" title="Essence" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/c300ee10453c0d3d4676fe3426f3cfa05d5758ec6d2c191dbc688110ed74c5ac"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp" alt="Essence" class="league_minimap" /></span></a><a href="Archnemesis" data-bs-toggle="tooltip" title="Archnemesis" ><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/RareMonsterAlive.webp" alt="RareMonsterAlive" class="league_minimap" /></span></a><a href="Azmeri_Spirit" data-bs-toggle="tooltip" title="Azmeri Spirit v0.2" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/c10c2802f88f4e4bc5c5d836b14b9783ba4e9401fc73703f23a6ba31fa09dd29"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/SpiritActivated.webp" alt="SpiritActivated" class="league_minimap" /></span></a><a href="Rogue_Exile" data-bs-toggle="tooltip" title="Rogue Exile" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/e2f177b41880870c4a928311cf516fed73a7566e723389f13d8fcbc86608a561"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/RogueExile.webp" alt="RogueExile" class="league_minimap" /></span></a><a href="Abyss" data-bs-toggle="tooltip" title="Abyss v0.3" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/6003fdff81f9d17ef8f0e7a87283185b667c6616526433d662e01bf5db25c440"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/textures/interface/2d/2dart/uiimages/ingame/worldmap/mapbuttonabysshub.webp" class="league_minimap"/></a><a href="Breach" data-bs-toggle="tooltip" title="Breach" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/0eac14cede43f4ac369319d118f9e058fad773b652259373cea970a34422c789"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentbreach.webp" class="league_minimap"/></a><a href="Ritual" data-bs-toggle="tooltip" title="Ritual" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/422d58c1d59cfa4eaa519e1b080f6805f7a953495d5e87b32161edf941ba6a55"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentritual.webp" class="league_minimap"/></a><a href="Delirium" data-bs-toggle="tooltip" title="Delirium" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/ee3f90b5c813b08eb8f10086acd631a6c320b3a2c44cb0683d6755557213ff29"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentdelirium.webp" class="league_minimap"/></a><a href="Expedition" data-bs-toggle="tooltip" title="Expedition" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/82090e1f6b3f4f6bbe404b10bc48aed4a89fdf72cb8f07822951dbbda7b001f1"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentexpedition.webp" class="league_minimap"/></a><a href="The_Burning_Monolith" data-bs-toggle="tooltip" title="The Burning Monolith" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/4e64bc88d5ecc1043e97cef77776c3a7578900ce6c2b439d9c611ee1d162a88d"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/maplegend/monolith.webp" class="league_minimap"/></a><a href="Trial_of_the_Sekhemas" data-bs-toggle="tooltip" title="Trial of the Sekhemas" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/105f81cab9c06cbc40ac8051a29ccc806981200b1acaf3680d95a4c508eec89a"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/WorldMap/MapButtonSanctum.webp" class="league_minimap"/></a><a href="The_Trial_of_Chaos" data-bs-toggle="tooltip" title="The Trial of Chaos" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/105f81cab9c06cbc40ac8051a29ccc806981200b1acaf3680d95a4c508eec89a"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/WorldMap/MapButtonUltimatum.webp" class="league_minimap"/></a>
+    </div>
+  </div>
+</div>
+
+
+
+<div id="topbanner970"></div><script>topbanner970("topbanner970");</script>
+
+<ul class="nav nav-tabs d-flex flex-wrap" role="tablist"><li class="nav-item"><a class="nav-link active" data-bs-toggle="tab" role="tab" aria-selected="true" href="#TitanAscendancy">Titan Ascendancy /16 </a></li><li class="nav-item"><a class="nav-link" data-bs-toggle="tab" role="tab" aria-selected="false" href="#AscendancyWarrior1Start">Titan Attr /5 </a></li></ul><div class="tab-content"><div id="TitanAscendancy" class="tab-pane fade show active"><div   class="card mb-2 ">
+   <h5 class="card-header">Titan Ascendancy /16 </h5> <svg id="passive_skill_tree" viewBox='-19318.13 2181.19 3000 3000' class='ascendancySVG'
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:xlink="http://www.w3.org/1999/xlink">
+<style>
+svg {
+    background-color: #222;
+}
+.nodes, .connections {
+    color: gray;
+}
+.connections .black {
+    color: black;
+    stroke-width: 3;
+}
+circle.notable.Druid1 {
+    stroke: lightblue;
+}
+circle.normal.Druid1 {
+    fill: lightblue;
+}
+image.circle-image {
+    clip-path: circle(50%);
+}
+
+</style>
+<defs>
+  <image id="basic" width="96" height="96" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameSmallCanAllocate.webp"/>
+  <image id="notable" width="160" height="160" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameLargeCanAllocate.webp"/>
+  <image id="keystone" width="160" height="160" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameLargeCanAllocate.webp"/>
+  <image id="basic2" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameSmallCanAllocate.webp"/>
+  <image id="notable2" width="240" height="240" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameLargeCanAllocate.webp"/>
+  <image id="keystone2" width="240" height="240" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameLargeCanAllocate.webp"/>
+</defs>
+<g class="connections" fill="none" stroke-width="12" stroke="currentColor">
+<image x="-19318" y="2181" width="3000" height="3000" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/BaseClassIllustrations/TitanAscendancy.webp"/><path d='M -18262.69 2903.41 A 662 662 0 0 0 -18801.43 2788.39' id='c38014-3762'/>
+<path d='M -18084.77 3412.2 A 662 662 0 0 0 -18262.69 2903.41' id='c42275-38014'/>
+<line x1='-18397' y1='4015' x2='-18250' y2='3930' id='c60634-27418'/>
+<line class='black' x1='-18397' y1='4015' x2='-18250' y2='3930' id='c60634-27418'/>
+<line x1='-18475' y1='3799' x2='-18084' y2='3412' id='c35453-42275'/>
+<line class='black' x1='-18475' y1='3799' x2='-18084' y2='3412' id='c35453-42275'/>
+<line x1='-18249' y1='4191' x2='-17717' y2='4045' id='c13715-59372'/>
+<line class='black' x1='-18249' y1='4191' x2='-17717' y2='4045' id='c13715-59372'/>
+<line x1='-18556' y1='4107' x2='-18397' y2='4015' id='c19424-60634'/>
+<line class='black' x1='-18556' y1='4107' x2='-18397' y2='4015' id='c19424-60634'/>
+<line x1='-18250' y1='3930' x2='-18038' y2='3808' id='c27418-30115'/>
+<line class='black' x1='-18250' y1='3930' x2='-18038' y2='3808' id='c27418-30115'/>
+<path d='M -18309.03 4377.19 A 662 662 0 0 1 -17758.33 4687.11' id='c51690-12000'/>
+<path d='M -18666.63 3757.89 A 493 493 0 0 0 -18659.64 3126.31' id='c29323-24807'/>
+<line x1='-18972' y1='4347' x2='-18475' y2='3799' id='c32534-35453'/>
+<line class='black' x1='-18972' y1='4347' x2='-18475' y2='3799' id='c32534-35453'/>
+<line x1='-18972' y1='4347' x2='-18556' y2='4107' id='c32534-19424'/>
+<line class='black' x1='-18972' y1='4347' x2='-18556' y2='4107' id='c32534-19424'/>
+<line x1='-18972' y1='4347' x2='-18249' y2='4191' id='c32534-13715'/>
+<line class='black' x1='-18972' y1='4347' x2='-18249' y2='4191' id='c32534-13715'/>
+<line x1='-18972' y1='4347' x2='-18309' y2='4377' id='c32534-51690'/>
+<line class='black' x1='-18972' y1='4347' x2='-18309' y2='4377' id='c32534-51690'/>
+<line x1='-18972' y1='4347' x2='-18666' y2='3757' id='c32534-29323'/>
+<line class='black' x1='-18972' y1='4347' x2='-18666' y2='3757' id='c32534-29323'/>
+<path d='M -17717.96 4045.96 A 662 662 0 0 1 -17364.34 4461.71' id='c59372-56842'/>
+<path d='M -17364.34 4461.71 A 662 662 0 0 1 -17536.83 4978.79' id='c56842-59540'/>
+
+</g>
+<g class="nodes" stroke="currentColor" fill="currentColor">
+<image class="circle-image" x="-18734" y="3051" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanMoreBodyArmour.webp" />
+<a xlink:href="Stone_Skin#"><use x="-18779" y="3006" id="n24807" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/734e88186b802ca5904d6f39c380f87b7a2269509b1f2610fc9f0939d83008be" xlink:href="#notable2"/></a><image class="circle-image" x="-18307" y="2858" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp" />
+<a xlink:href="Slam_Area_of_Effect#"><use x="-18334" y="2831" id="n38014" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/567db7a04820a25732f857b4165a3f3cdac239dbb60c50e7974fa444db13cc33" xlink:href="#basic2"/></a><image class="circle-image" x="-18159" y="3337" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanSlamSkillsAftershock.webp" />
+<a xlink:href="Earthbreaker#"><use x="-18204" y="3292" id="n42275" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/44f2fdf8de04741eff07de76cf11287fcdc520a402fe3867c4920d192e1cb507" xlink:href="#notable2"/></a><image class="circle-image" x="-18876" y="2713" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanSlamSkillsFistOfWar.webp" />
+<a xlink:href="Ancestral_Empowerment#"><use x="-18921" y="2668" id="n3762" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/f0655b647b5c56750c9d3b89ebd1ca53aa61c8bff0793d7423a743daf3617813" xlink:href="#notable2"/></a><image class="circle-image" x="-17611" y="4903" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanMountainSplitter.webp" />
+<a xlink:href="Mountain_Splitter#"><use x="-17656" y="4858" id="n59540" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/5518ab6c07782bd85c7525e209726b0d1332dac2279fe7c6300d0a8134377b17" xlink:href="#notable2"/></a><image class="circle-image" x="-18113" y="3733" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanSmallPassiveDoubled.webp" />
+<a xlink:href="Hulking_Form#"><use x="-18158" y="3688" id="n30115" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4c149a33839544fce383e1332fe49a255982082abea4615ac60e359fbebab000" xlink:href="#notable2"/></a><image class="circle-image" x="-18472" y="3940" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanAdditionalInventory.webp" />
+<a xlink:href="Colossal_Capacity#"><use x="-18517" y="3895" id="n60634" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/acbf847162b2a252607e2448c672738e8896313272617d4b18f4826a8d67d914" xlink:href="#notable2"/></a><image class="circle-image" x="-18520" y="3754" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp" />
+<a xlink:href="Slam_Area_of_Effect#"><use x="-18547" y="3727" id="n35453" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/3ed6ecd736cb1a2b09fe28d627466f7118a60f555d134c78ba1be851b0f718f9" xlink:href="#basic2"/></a><image class="circle-image" x="-18294" y="4146" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp" />
+<a xlink:href="Stun_Buildup#"><use x="-18321" y="4119" id="n13715" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/34eb5e3899e4fbe3f7cf9d7e1f865e2ce1de1e211a26f9e8a994b699f67f2585" xlink:href="#basic2"/></a><image class="circle-image" x="-18601" y="4062" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp" />
+<a xlink:href="Strength#"><use x="-18628" y="4035" id="n19424" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/70abe9f913265fce3e5402bbf3e111a8f6e889bae28ec6773d765e21138d30f7" xlink:href="#basic2"/></a><image class="circle-image" x="-18295" y="3885" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp" />
+<a xlink:href="Strength#"><use x="-18322" y="3858" id="n27418" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/f58b9ea08b27297a1fa70100f6de5b5fe6ea0b190c4b4ec7bc99d6a2e00f4124" xlink:href="#basic2"/></a><image class="circle-image" x="-18354" y="4332" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp" />
+<a xlink:href="Life_Regeneration#"><use x="-18381" y="4305" id="n51690" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4e62cb4a452486108184107f6ff47450e215e38f338734f7b2ba4482f0ea6e49" xlink:href="#basic2"/></a><image class="circle-image" x="-18711" y="3712" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp" />
+<a xlink:href="Armour#"><use x="-18738" y="3685" id="n29323" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4ec19bbd74e22dfed4dfd7243a08c37ab5ab2bc8d8781364861fb42f0d901d13" xlink:href="#basic2"/></a><image class="circle-image" x="-19017" y="4302" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyMiddle.webp" />
+<image class="circle-image" x="-17833" y="4612" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanMoreMaxLife.webp" />
+<a xlink:href="Mysterious_Lineage#"><use x="-17878" y="4567" id="n12000" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/0531920c345d0e5d8ce27815386448a523fc885079975aec71efa64ad348705e" xlink:href="#notable2"/></a><image class="circle-image" x="-17792" y="3970" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanYourHitsCrushEnemies.webp" />
+<a xlink:href="Crushing_Impacts#"><use x="-17837" y="3925" id="n59372" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/3f662b5a729ed138a87d2f87a245a7f44b1dff2d8837ed711ebe26d9c3ab3cb7" xlink:href="#notable2"/></a><image class="circle-image" x="-17409" y="4416" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp" />
+<a xlink:href="Stun_Buildup#"><use x="-17436" y="4389" id="n56842" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/34eb5e3899e4fbe3f7cf9d7e1f865e2ce1de1e211a26f9e8a994b699f67f2585" xlink:href="#basic2"/></a>
+</g>
+</svg><style>#n32534 {color:yellow}
+</style><div class="d-flex flex-wrap">
+
+<div class="newItemPopup NormalItemPopup item-popup--poe2 "
+>
+    <div class="itemHeader singleLine">
+
+        <div class="itemName typeLine">
+            <span class="lc">Titan</span>
+        </div>
+    </div>
+    <div class="content">
+        <div class="Stats">
+            <div class="property">Character: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Characters_hover/2f348a72ee5fb872a3b22df6680e2bfb34f163f5af2a0cd7a2e4f5d2424d474b" href="/us/Warrior">Warrior</a></span></div>
+        </div>
+
+        <div class="separator"></div>
+        <div class="FlavourText">
+            Incredible might has always laid buried within you. Now is the time to rise.
+        </div>
+
+
+        <div>
+            
+        </div>
+    </div>
+</div>
+
+
+        <div class="itemboximage">
+
+                <img loading="lazy" class="" src="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrFourb_Warrior1.webp"/>
+
+        </div>
+
+
+
+</div>
+<style>.background-image.item-popup--poe2 { background-image: url(https://cdn.poe2db.tw/image/character-classes/backgrounds/titan.webp); }</style>  <div class="row row-cols-1 row-cols-lg-2 g-2 bg-dark"><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">  <div class="passive-icon-container passive-icon-type__ascendancy_basic ">
+    <div class="passive-icon-frame"></div>
+    <a href="/us/Titan" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/aadadad81addc7a1074886f132ebbfed43bd7b715aa4426a48a20b750863c10e">
+      <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/damage.webp">
+    </a>
+  </div></div><div class="flex-grow-1 ms-2"><div><a class="PassiveSkills" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/aadadad81addc7a1074886f132ebbfed43bd7b715aa4426a48a20b750863c10e" href="Titan">Titan</a></div><div class="property">Ascendancy: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Ascendancy_hover/92f6ee7b780d934871ccfb11711b4d5b6a22b419ae2ac6cc967e0c7c2b126d38" href="/us/Titan">Titan</a></span></div><div class="property">Character: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Characters_hover/2f348a72ee5fb872a3b22df6680e2bfb34f163f5af2a0cd7a2e4f5d2424d474b" href="/us/Warrior">Warrior</a></span></div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">  <div class="passive-icon-container passive-icon-type__ascendancy_basic ">
+    <div class="passive-icon-frame"></div>
+    <a href="/us/Slam_Area_of_Effect" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/3ed6ecd736cb1a2b09fe28d627466f7118a60f555d134c78ba1be851b0f718f9">
+      <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp">
+    </a>
+  </div></div><div class="flex-grow-1 ms-2"><div><a class="PassiveSkills" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/3ed6ecd736cb1a2b09fe28d627466f7118a60f555d134c78ba1be851b0f718f9" href="Slam_Area_of_Effect">Slam Area of Effect</a></div><div class="property">Ascendancy: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Ascendancy_hover/92f6ee7b780d934871ccfb11711b4d5b6a22b419ae2ac6cc967e0c7c2b126d38" href="/us/Titan">Titan</a></span></div><div class="property">Character: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Characters_hover/2f348a72ee5fb872a3b22df6680e2bfb34f163f5af2a0cd7a2e4f5d2424d474b" href="/us/Warrior">Warrior</a></span></div><div class="separator"></div><div class="implicitMod"><a data-keyword="Slam" href="Slams" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/5ba94084ed60bfd93c55f4ce76339c745fd6ac806f4b8cd531173f53408f3e8e">Slam</a> Skills have <span class='mod-value'>8</span>% increased Area of Effect</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">  <div class="passive-icon-container passive-icon-type__ascendancy_basic ">
+    <div class="passive-icon-frame"></div>
+    <a href="/us/Slam_Area_of_Effect" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/567db7a04820a25732f857b4165a3f3cdac239dbb60c50e7974fa444db13cc33">
+      <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp">
+    </a>
+  </div></div><div class="flex-grow-1 ms-2"><div><a class="PassiveSkills" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/567db7a04820a25732f857b4165a3f3cdac239dbb60c50e7974fa444db13cc33" href="Slam_Area_of_Effect">Slam Area of Effect</a></div><div class="property">Ascendancy: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Ascendancy_hover/92f6ee7b780d934871ccfb11711b4d5b6a22b419ae2ac6cc967e0c7c2b126d38" href="/us/Titan">Titan</a></span></div><div class="property">Character: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Characters_hover/2f348a72ee5fb872a3b22df6680e2bfb34f163f5af2a0cd7a2e4f5d2424d474b" href="/us/Warrior">Warrior</a></span></div><div class="separator"></div><div class="implicitMod"><a data-keyword="Slam" href="Slams" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/5ba94084ed60bfd93c55f4ce76339c745fd6ac806f4b8cd531173f53408f3e8e">Slam</a> Skills have <span class='mod-value'>8</span>% increased Area of Effect</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">  <div class="passive-icon-container passive-icon-type__ascendancy_basic ">
+    <div class="passive-icon-frame"></div>
+    <a href="/us/Stun_Buildup" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/34eb5e3899e4fbe3f7cf9d7e1f865e2ce1de1e211a26f9e8a994b699f67f2585">
+      <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp">
+    </a>
+  </div></div><div class="flex-grow-1 ms-2"><div><a class="PassiveSkills" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/34eb5e3899e4fbe3f7cf9d7e1f865e2ce1de1e211a26f9e8a994b699f67f2585" href="Stun_Buildup">Stun Buildup</a></div><div class="property">Ascendancy: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Ascendancy_hover/92f6ee7b780d934871ccfb11711b4d5b6a22b419ae2ac6cc967e0c7c2b126d38" href="/us/Titan">Titan</a></span></div><div class="property">Character: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Characters_hover/2f348a72ee5fb872a3b22df6680e2bfb34f163f5af2a0cd7a2e4f5d2424d474b" href="/us/Warrior">Warrior</a></span></div><div class="separator"></div><div class="implicitMod"><span class='mod-value'>18</span>% increased <a data-keyword="Stun" href="Stun" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/7fd631a746c07318565cae97bd5042fe53af275f0b800fffd35a7498823763c8">Stun</a> Buildup</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">  <div class="passive-icon-container passive-icon-type__ascendancy_basic ">
+    <div class="passive-icon-frame"></div>
+    <a href="/us/Strength" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/70abe9f913265fce3e5402bbf3e111a8f6e889bae28ec6773d765e21138d30f7">
+      <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp">
+    </a>
+  </div></div><div class="flex-grow-1 ms-2"><div><a class="PassiveSkills" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/70abe9f913265fce3e5402bbf3e111a8f6e889bae28ec6773d765e21138d30f7" href="Strength">Strength</a></div><div class="property">Ascendancy: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Ascendancy_hover/92f6ee7b780d934871ccfb11711b4d5b6a22b419ae2ac6cc967e0c7c2b126d38" href="/us/Titan">Titan</a></span></div><div class="property">Character: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Characters_hover/2f348a72ee5fb872a3b22df6680e2bfb34f163f5af2a0cd7a2e4f5d2424d474b" href="/us/Warrior">Warrior</a></span></div><div class="separator"></div><div class="implicitMod"><span class='mod-value'>4</span>% increased <a data-keyword="Strength" href="Strength" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/2ea6e76e7d01e72a7c096dab165a79af0bdf4d7f571c108018ca28dae24ec273">Strength</a></div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">  <div class="passive-icon-container passive-icon-type__ascendancy_basic ">
+    <div class="passive-icon-frame"></div>
+    <a href="/us/Strength" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/f58b9ea08b27297a1fa70100f6de5b5fe6ea0b190c4b4ec7bc99d6a2e00f4124">
+      <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp">
+    </a>
+  </div></div><div class="flex-grow-1 ms-2"><div><a class="PassiveSkills" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/f58b9ea08b27297a1fa70100f6de5b5fe6ea0b190c4b4ec7bc99d6a2e00f4124" href="Strength">Strength</a></div><div class="property">Ascendancy: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Ascendancy_hover/92f6ee7b780d934871ccfb11711b4d5b6a22b419ae2ac6cc967e0c7c2b126d38" href="/us/Titan">Titan</a></span></div><div class="property">Character: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Characters_hover/2f348a72ee5fb872a3b22df6680e2bfb34f163f5af2a0cd7a2e4f5d2424d474b" href="/us/Warrior">Warrior</a></span></div><div class="separator"></div><div class="implicitMod"><span class='mod-value'>4</span>% increased <a data-keyword="Strength" href="Strength" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/2ea6e76e7d01e72a7c096dab165a79af0bdf4d7f571c108018ca28dae24ec273">Strength</a></div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">  <div class="passive-icon-container passive-icon-type__ascendancy_basic ">
+    <div class="passive-icon-frame"></div>
+    <a href="/us/Life_Regeneration" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4e62cb4a452486108184107f6ff47450e215e38f338734f7b2ba4482f0ea6e49">
+      <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp">
+    </a>
+  </div></div><div class="flex-grow-1 ms-2"><div><a class="PassiveSkills" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4e62cb4a452486108184107f6ff47450e215e38f338734f7b2ba4482f0ea6e49" href="Life_Regeneration">Life Regeneration</a></div><div class="property">Ascendancy: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Ascendancy_hover/92f6ee7b780d934871ccfb11711b4d5b6a22b419ae2ac6cc967e0c7c2b126d38" href="/us/Titan">Titan</a></span></div><div class="property">Character: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Characters_hover/2f348a72ee5fb872a3b22df6680e2bfb34f163f5af2a0cd7a2e4f5d2424d474b" href="/us/Warrior">Warrior</a></span></div><div class="separator"></div><div class="implicitMod">Regenerate <span class='mod-value'>0.5</span>% of maximum Life per second</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">  <div class="passive-icon-container passive-icon-type__ascendancy_basic ">
+    <div class="passive-icon-frame"></div>
+    <a href="/us/Armour" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4ec19bbd74e22dfed4dfd7243a08c37ab5ab2bc8d8781364861fb42f0d901d13">
+      <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp">
+    </a>
+  </div></div><div class="flex-grow-1 ms-2"><div><a class="PassiveSkills" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4ec19bbd74e22dfed4dfd7243a08c37ab5ab2bc8d8781364861fb42f0d901d13" href="Armour">Armour</a></div><div class="property">Ascendancy: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Ascendancy_hover/92f6ee7b780d934871ccfb11711b4d5b6a22b419ae2ac6cc967e0c7c2b126d38" href="/us/Titan">Titan</a></span></div><div class="property">Character: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Characters_hover/2f348a72ee5fb872a3b22df6680e2bfb34f163f5af2a0cd7a2e4f5d2424d474b" href="/us/Warrior">Warrior</a></span></div><div class="separator"></div><div class="implicitMod"><span class='mod-value'>20</span>% increased <a data-keyword="Armour" href="Armour" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/7c65e1f3a35da0dbec7a97f88c1f0880d4ef3de7a00825138eb3fb970c68a76c">Armour</a></div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">  <div class="passive-icon-container passive-icon-type__ascendancy_notable ">
+    <div class="passive-icon-frame"></div>
+    <a href="/us/Earthbreaker" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/44f2fdf8de04741eff07de76cf11287fcdc520a402fe3867c4920d192e1cb507">
+      <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanSlamSkillsAftershock.webp">
+    </a>
+  </div></div><div class="flex-grow-1 ms-2"><div><a class="PassiveSkills" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/44f2fdf8de04741eff07de76cf11287fcdc520a402fe3867c4920d192e1cb507" href="Earthbreaker">Earthbreaker</a></div><div class="property">Ascendancy: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Ascendancy_hover/92f6ee7b780d934871ccfb11711b4d5b6a22b419ae2ac6cc967e0c7c2b126d38" href="/us/Titan">Titan</a></span></div><div class="property">Character: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Characters_hover/2f348a72ee5fb872a3b22df6680e2bfb34f163f5af2a0cd7a2e4f5d2424d474b" href="/us/Warrior">Warrior</a></span></div><div class="separator"></div><div class="implicitMod"><span class='mod-value'>25</span>% chance for <a data-keyword="Slam" href="Slams" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/5ba94084ed60bfd93c55f4ce76339c745fd6ac806f4b8cd531173f53408f3e8e">Slam</a> Skills you use yourself to cause an additional <a data-keyword="Aftershock" href="Aftershocks" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/024b930c0948ac1c5c6dc6d903cb812212f50025254bf8ad35fbaf58cae9d674">Aftershock</a></div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">  <div class="passive-icon-container passive-icon-type__ascendancy_notable ">
+    <div class="passive-icon-frame"></div>
+    <a href="/us/Ancestral_Empowerment" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/f0655b647b5c56750c9d3b89ebd1ca53aa61c8bff0793d7423a743daf3617813">
+      <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanSlamSkillsFistOfWar.webp">
+    </a>
+  </div></div><div class="flex-grow-1 ms-2"><div><a class="PassiveSkills" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/f0655b647b5c56750c9d3b89ebd1ca53aa61c8bff0793d7423a743daf3617813" href="Ancestral_Empowerment">Ancestral Empowerment</a></div><div class="property">Ascendancy: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Ascendancy_hover/92f6ee7b780d934871ccfb11711b4d5b6a22b419ae2ac6cc967e0c7c2b126d38" href="/us/Titan">Titan</a></span></div><div class="property">Character: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Characters_hover/2f348a72ee5fb872a3b22df6680e2bfb34f163f5af2a0cd7a2e4f5d2424d474b" href="/us/Warrior">Warrior</a></span></div><div class="separator"></div><div class="implicitMod">Every second <a data-keyword="Slam" href="Slams" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/5ba94084ed60bfd93c55f4ce76339c745fd6ac806f4b8cd531173f53408f3e8e">Slam</a> Skill you use yourself is <a data-keyword="AncestralBoost" href="Ancestral_Boost" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/d17741e022b04668335d41e5188665bec08a136fc5b6a33c0979f20eb6f7e7da">Ancestrally Boosted</a></div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">  <div class="passive-icon-container passive-icon-type__ascendancy_notable ">
+    <div class="passive-icon-frame"></div>
+    <a href="/us/Mountain_Splitter" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/5518ab6c07782bd85c7525e209726b0d1332dac2279fe7c6300d0a8134377b17">
+      <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanMountainSplitter.webp">
+    </a>
+  </div></div><div class="flex-grow-1 ms-2"><div><a class="PassiveSkills" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/5518ab6c07782bd85c7525e209726b0d1332dac2279fe7c6300d0a8134377b17" href="Mountain_Splitter">Mountain Splitter</a></div><div class="property">Ascendancy: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Ascendancy_hover/92f6ee7b780d934871ccfb11711b4d5b6a22b419ae2ac6cc967e0c7c2b126d38" href="/us/Titan">Titan</a></span></div><div class="property">Character: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Characters_hover/2f348a72ee5fb872a3b22df6680e2bfb34f163f5af2a0cd7a2e4f5d2424d474b" href="/us/Warrior">Warrior</a></span></div><div class="separator"></div><div class="implicitMod">Every Third <a data-keyword="Slam" href="Slams" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/5ba94084ed60bfd93c55f4ce76339c745fd6ac806f4b8cd531173f53408f3e8e">Slam</a> skill that doesn't create Fissures which you use yourself causes <span class='mod-value'>3</span> additional <a data-keyword="Aftershock" href="Aftershocks" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/024b930c0948ac1c5c6dc6d903cb812212f50025254bf8ad35fbaf58cae9d674">Aftershocks</a> ahead and to each side of the initial area</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">  <div class="passive-icon-container passive-icon-type__ascendancy_notable ">
+    <div class="passive-icon-frame"></div>
+    <a href="/us/Crushing_Impacts" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/3f662b5a729ed138a87d2f87a245a7f44b1dff2d8837ed711ebe26d9c3ab3cb7">
+      <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanYourHitsCrushEnemies.webp">
+    </a>
+  </div></div><div class="flex-grow-1 ms-2"><div><a class="PassiveSkills" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/3f662b5a729ed138a87d2f87a245a7f44b1dff2d8837ed711ebe26d9c3ab3cb7" href="Crushing_Impacts">Crushing Impacts</a></div><div class="property">Ascendancy: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Ascendancy_hover/92f6ee7b780d934871ccfb11711b4d5b6a22b419ae2ac6cc967e0c7c2b126d38" href="/us/Titan">Titan</a></span></div><div class="property">Character: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Characters_hover/2f348a72ee5fb872a3b22df6680e2bfb34f163f5af2a0cd7a2e4f5d2424d474b" href="/us/Warrior">Warrior</a></span></div><div class="separator"></div><div class="implicitMod">Your <a data-keyword="Hit" href="Hit_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/9fb0bf92aa33225486352994a9cc3684f07d3bd018928e8bf977821f346ee0b8">Hits</a> are <a data-keyword="CrushingBlow" href="Crushing_Blows" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/0fac16b62251c2fc4d2531ae5b0d4718582f6f90b4fc617f4833fa7999e2222d">Crushing Blows</a></div><div class="implicitMod"><span class='mod-value'>25</span>% more Damage against <a data-keyword="HeavyStun" href="Heavy_Stun" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/6107bad1230c2ff5c0341099d27e33304a701c819ba67f336c7ae7ee3b0f9d82">Heavy Stunned</a> Enemies</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">  <div class="passive-icon-container passive-icon-type__ascendancy_notable ">
+    <div class="passive-icon-frame"></div>
+    <a href="/us/Hulking_Form" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4c149a33839544fce383e1332fe49a255982082abea4615ac60e359fbebab000">
+      <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanSmallPassiveDoubled.webp">
+    </a>
+  </div></div><div class="flex-grow-1 ms-2"><div><a class="PassiveSkills" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4c149a33839544fce383e1332fe49a255982082abea4615ac60e359fbebab000" href="Hulking_Form">Hulking Form</a></div><div class="property">Ascendancy: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Ascendancy_hover/92f6ee7b780d934871ccfb11711b4d5b6a22b419ae2ac6cc967e0c7c2b126d38" href="/us/Titan">Titan</a></span></div><div class="property">Character: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Characters_hover/2f348a72ee5fb872a3b22df6680e2bfb34f163f5af2a0cd7a2e4f5d2424d474b" href="/us/Warrior">Warrior</a></span></div><div class="separator"></div><div class="implicitMod"><span class='mod-value'>50</span>% increased effect of <a data-keyword="SmallPassive" href="Small_Passives" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/6cdb350de1a6e5ae9d570cb45d840672f6e12d713d033e0186a76d778cfe6f28">Small Passive</a> Skills</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">  <div class="passive-icon-container passive-icon-type__ascendancy_notable ">
+    <div class="passive-icon-frame"></div>
+    <a href="/us/Colossal_Capacity" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/acbf847162b2a252607e2448c672738e8896313272617d4b18f4826a8d67d914">
+      <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanAdditionalInventory.webp">
+    </a>
+  </div></div><div class="flex-grow-1 ms-2"><div><a class="PassiveSkills" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/acbf847162b2a252607e2448c672738e8896313272617d4b18f4826a8d67d914" href="Colossal_Capacity">Colossal Capacity</a></div><div class="property">Ascendancy: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Ascendancy_hover/92f6ee7b780d934871ccfb11711b4d5b6a22b419ae2ac6cc967e0c7c2b126d38" href="/us/Titan">Titan</a></span></div><div class="property">Character: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Characters_hover/2f348a72ee5fb872a3b22df6680e2bfb34f163f5af2a0cd7a2e4f5d2424d474b" href="/us/Warrior">Warrior</a></span></div><div class="separator"></div><div class="implicitMod">Carry a Chest which adds 20 Inventory Slots</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">  <div class="passive-icon-container passive-icon-type__ascendancy_notable ">
+    <div class="passive-icon-frame"></div>
+    <a href="/us/Mysterious_Lineage" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/0531920c345d0e5d8ce27815386448a523fc885079975aec71efa64ad348705e">
+      <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanMoreMaxLife.webp">
+    </a>
+  </div></div><div class="flex-grow-1 ms-2"><div><a class="PassiveSkills" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/0531920c345d0e5d8ce27815386448a523fc885079975aec71efa64ad348705e" href="Mysterious_Lineage">Mysterious Lineage</a></div><div class="property">Ascendancy: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Ascendancy_hover/92f6ee7b780d934871ccfb11711b4d5b6a22b419ae2ac6cc967e0c7c2b126d38" href="/us/Titan">Titan</a></span></div><div class="property">Character: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Characters_hover/2f348a72ee5fb872a3b22df6680e2bfb34f163f5af2a0cd7a2e4f5d2424d474b" href="/us/Warrior">Warrior</a></span></div><div class="separator"></div><div class="implicitMod"><span class='mod-value'>15</span>% more Maximum Life</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">  <div class="passive-icon-container passive-icon-type__ascendancy_notable ">
+    <div class="passive-icon-frame"></div>
+    <a href="/us/Stone_Skin" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/734e88186b802ca5904d6f39c380f87b7a2269509b1f2610fc9f0939d83008be">
+      <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanMoreBodyArmour.webp">
+    </a>
+  </div></div><div class="flex-grow-1 ms-2"><div><a class="PassiveSkills" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/734e88186b802ca5904d6f39c380f87b7a2269509b1f2610fc9f0939d83008be" href="Stone_Skin">Stone Skin</a></div><div class="property">Ascendancy: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Ascendancy_hover/92f6ee7b780d934871ccfb11711b4d5b6a22b419ae2ac6cc967e0c7c2b126d38" href="/us/Titan">Titan</a></span></div><div class="property">Character: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Characters_hover/2f348a72ee5fb872a3b22df6680e2bfb34f163f5af2a0cd7a2e4f5d2424d474b" href="/us/Warrior">Warrior</a></span></div><div class="separator"></div><div class="implicitMod"><span class='mod-value'>50</span>% more <a data-keyword="Armour" href="Armour" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/7c65e1f3a35da0dbec7a97f88c1f0880d4ef3de7a00825138eb3fb970c68a76c">Armour</a> from Equipped Body Armour</div></div></div></div></div>  </div></div><div id="AscendancyWarrior1Start" class="tab-pane fade"><div class="my-2"><div class="d-flex flex-wrap">
+
+<div class="newItemPopup ascendancyPassivePopup item-popup--poe2 "
+>
+    <div class="itemHeader singleLine">
+
+        <div class="itemName typeLine">
+            <span class="lc">Titan</span>
+        </div>
+    </div>
+    <div class="content">
+        <div class="Stats">
+            <div class="property">Ascendancy: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Ascendancy_hover/92f6ee7b780d934871ccfb11711b4d5b6a22b419ae2ac6cc967e0c7c2b126d38" href="/us/Titan">Titan</a></span></div><div class="property">Character: <span class='colourDefault'><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Characters_hover/2f348a72ee5fb872a3b22df6680e2bfb34f163f5af2a0cd7a2e4f5d2424d474b" href="/us/Warrior">Warrior</a></span></div>
+        </div>
+
+
+
+        <div>
+            
+        </div>
+    </div>
+</div>
+
+
+        <div class="itemboximage">
+
+          <div class="passive-icon-container passive-icon-type__ascendancy_basic ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/damage.webp">
+            </a>
+          </div>
+
+        </div>
+
+
+
+</div>
+</div><div  data-tabid="AscendancyWarrior1Start" class="card mb-2 ">
+   <h5 class="card-header">Titan Attr /5 </h5>   <div class='table-responsive'><table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>Name</th><th>Show Full Descriptions</th></tr></thead><tbody>
+<tr><td>ID</td><td>AscendancyWarrior1Start</td></tr>
+<tr><td>Icon</td><td><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/damage.webp" alt="damage" /></td></tr>
+<tr><td>AscendancyID</td><td><a class="Warrior" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_Ascendancy_hover/92f6ee7b780d934871ccfb11711b4d5b6a22b419ae2ac6cc967e0c7c2b126d38" href="/us/Titan">Titan</a></td></tr>
+<tr><td>PassiveSkillsHash</td><td>32534</td></tr>
+<tr><td>Tags</td><td><span class="badge bg-info">isAscendancyStart: true</span> <span class="badge bg-info">isUsed: true</span></td></tr></tbody></table></div>  </div><style>#n32534 {color:yellow}
+</style><svg id="passive_skill_tree" viewBox='-19318.13 2181.19 3000 3000' class='ascendancySVG'
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:xlink="http://www.w3.org/1999/xlink">
+<style>
+svg {
+    background-color: #222;
+}
+.nodes, .connections {
+    color: gray;
+}
+.connections .black {
+    color: black;
+    stroke-width: 3;
+}
+circle.notable.Druid1 {
+    stroke: lightblue;
+}
+circle.normal.Druid1 {
+    fill: lightblue;
+}
+image.circle-image {
+    clip-path: circle(50%);
+}
+
+</style>
+<defs>
+  <image id="basic" width="96" height="96" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameSmallCanAllocate.webp"/>
+  <image id="notable" width="160" height="160" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameLargeCanAllocate.webp"/>
+  <image id="keystone" width="160" height="160" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameLargeCanAllocate.webp"/>
+  <image id="basic2" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameSmallCanAllocate.webp"/>
+  <image id="notable2" width="240" height="240" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameLargeCanAllocate.webp"/>
+  <image id="keystone2" width="240" height="240" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameLargeCanAllocate.webp"/>
+</defs>
+<g class="connections" fill="none" stroke-width="12" stroke="currentColor">
+<image x="-19318" y="2181" width="3000" height="3000" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/BaseClassIllustrations/TitanAscendancy.webp"/><path d='M -18262.69 2903.41 A 662 662 0 0 0 -18801.43 2788.39' id='c38014-3762'/>
+<path d='M -18084.77 3412.2 A 662 662 0 0 0 -18262.69 2903.41' id='c42275-38014'/>
+<line x1='-18397' y1='4015' x2='-18250' y2='3930' id='c60634-27418'/>
+<line class='black' x1='-18397' y1='4015' x2='-18250' y2='3930' id='c60634-27418'/>
+<line x1='-18475' y1='3799' x2='-18084' y2='3412' id='c35453-42275'/>
+<line class='black' x1='-18475' y1='3799' x2='-18084' y2='3412' id='c35453-42275'/>
+<line x1='-18249' y1='4191' x2='-17717' y2='4045' id='c13715-59372'/>
+<line class='black' x1='-18249' y1='4191' x2='-17717' y2='4045' id='c13715-59372'/>
+<line x1='-18556' y1='4107' x2='-18397' y2='4015' id='c19424-60634'/>
+<line class='black' x1='-18556' y1='4107' x2='-18397' y2='4015' id='c19424-60634'/>
+<line x1='-18250' y1='3930' x2='-18038' y2='3808' id='c27418-30115'/>
+<line class='black' x1='-18250' y1='3930' x2='-18038' y2='3808' id='c27418-30115'/>
+<path d='M -18309.03 4377.19 A 662 662 0 0 1 -17758.33 4687.11' id='c51690-12000'/>
+<path d='M -18666.63 3757.89 A 493 493 0 0 0 -18659.64 3126.31' id='c29323-24807'/>
+<line x1='-18972' y1='4347' x2='-18475' y2='3799' id='c32534-35453'/>
+<line class='black' x1='-18972' y1='4347' x2='-18475' y2='3799' id='c32534-35453'/>
+<line x1='-18972' y1='4347' x2='-18556' y2='4107' id='c32534-19424'/>
+<line class='black' x1='-18972' y1='4347' x2='-18556' y2='4107' id='c32534-19424'/>
+<line x1='-18972' y1='4347' x2='-18249' y2='4191' id='c32534-13715'/>
+<line class='black' x1='-18972' y1='4347' x2='-18249' y2='4191' id='c32534-13715'/>
+<line x1='-18972' y1='4347' x2='-18309' y2='4377' id='c32534-51690'/>
+<line class='black' x1='-18972' y1='4347' x2='-18309' y2='4377' id='c32534-51690'/>
+<line x1='-18972' y1='4347' x2='-18666' y2='3757' id='c32534-29323'/>
+<line class='black' x1='-18972' y1='4347' x2='-18666' y2='3757' id='c32534-29323'/>
+<path d='M -17717.96 4045.96 A 662 662 0 0 1 -17364.34 4461.71' id='c59372-56842'/>
+<path d='M -17364.34 4461.71 A 662 662 0 0 1 -17536.83 4978.79' id='c56842-59540'/>
+
+</g>
+<g class="nodes" stroke="currentColor" fill="currentColor">
+<image class="circle-image" x="-18734" y="3051" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanMoreBodyArmour.webp" />
+<a xlink:href="Stone_Skin#"><use x="-18779" y="3006" id="n24807" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/734e88186b802ca5904d6f39c380f87b7a2269509b1f2610fc9f0939d83008be" xlink:href="#notable2"/></a><image class="circle-image" x="-18307" y="2858" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp" />
+<a xlink:href="Slam_Area_of_Effect#"><use x="-18334" y="2831" id="n38014" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/567db7a04820a25732f857b4165a3f3cdac239dbb60c50e7974fa444db13cc33" xlink:href="#basic2"/></a><image class="circle-image" x="-18159" y="3337" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanSlamSkillsAftershock.webp" />
+<a xlink:href="Earthbreaker#"><use x="-18204" y="3292" id="n42275" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/44f2fdf8de04741eff07de76cf11287fcdc520a402fe3867c4920d192e1cb507" xlink:href="#notable2"/></a><image class="circle-image" x="-18876" y="2713" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanSlamSkillsFistOfWar.webp" />
+<a xlink:href="Ancestral_Empowerment#"><use x="-18921" y="2668" id="n3762" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/f0655b647b5c56750c9d3b89ebd1ca53aa61c8bff0793d7423a743daf3617813" xlink:href="#notable2"/></a><image class="circle-image" x="-17611" y="4903" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanMountainSplitter.webp" />
+<a xlink:href="Mountain_Splitter#"><use x="-17656" y="4858" id="n59540" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/5518ab6c07782bd85c7525e209726b0d1332dac2279fe7c6300d0a8134377b17" xlink:href="#notable2"/></a><image class="circle-image" x="-18113" y="3733" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanSmallPassiveDoubled.webp" />
+<a xlink:href="Hulking_Form#"><use x="-18158" y="3688" id="n30115" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4c149a33839544fce383e1332fe49a255982082abea4615ac60e359fbebab000" xlink:href="#notable2"/></a><image class="circle-image" x="-18472" y="3940" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanAdditionalInventory.webp" />
+<a xlink:href="Colossal_Capacity#"><use x="-18517" y="3895" id="n60634" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/acbf847162b2a252607e2448c672738e8896313272617d4b18f4826a8d67d914" xlink:href="#notable2"/></a><image class="circle-image" x="-18520" y="3754" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp" />
+<a xlink:href="Slam_Area_of_Effect#"><use x="-18547" y="3727" id="n35453" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/3ed6ecd736cb1a2b09fe28d627466f7118a60f555d134c78ba1be851b0f718f9" xlink:href="#basic2"/></a><image class="circle-image" x="-18294" y="4146" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp" />
+<a xlink:href="Stun_Buildup#"><use x="-18321" y="4119" id="n13715" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/34eb5e3899e4fbe3f7cf9d7e1f865e2ce1de1e211a26f9e8a994b699f67f2585" xlink:href="#basic2"/></a><image class="circle-image" x="-18601" y="4062" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp" />
+<a xlink:href="Strength#"><use x="-18628" y="4035" id="n19424" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/70abe9f913265fce3e5402bbf3e111a8f6e889bae28ec6773d765e21138d30f7" xlink:href="#basic2"/></a><image class="circle-image" x="-18295" y="3885" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp" />
+<a xlink:href="Strength#"><use x="-18322" y="3858" id="n27418" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/f58b9ea08b27297a1fa70100f6de5b5fe6ea0b190c4b4ec7bc99d6a2e00f4124" xlink:href="#basic2"/></a><image class="circle-image" x="-18354" y="4332" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp" />
+<a xlink:href="Life_Regeneration#"><use x="-18381" y="4305" id="n51690" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4e62cb4a452486108184107f6ff47450e215e38f338734f7b2ba4482f0ea6e49" xlink:href="#basic2"/></a><image class="circle-image" x="-18711" y="3712" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp" />
+<a xlink:href="Armour#"><use x="-18738" y="3685" id="n29323" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4ec19bbd74e22dfed4dfd7243a08c37ab5ab2bc8d8781364861fb42f0d901d13" xlink:href="#basic2"/></a><image class="circle-image" x="-19017" y="4302" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyMiddle.webp" />
+<image class="circle-image" x="-17833" y="4612" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanMoreMaxLife.webp" />
+<a xlink:href="Mysterious_Lineage#"><use x="-17878" y="4567" id="n12000" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/0531920c345d0e5d8ce27815386448a523fc885079975aec71efa64ad348705e" xlink:href="#notable2"/></a><image class="circle-image" x="-17792" y="3970" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanYourHitsCrushEnemies.webp" />
+<a xlink:href="Crushing_Impacts#"><use x="-17837" y="3925" id="n59372" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/3f662b5a729ed138a87d2f87a245a7f44b1dff2d8837ed711ebe26d9c3ab3cb7" xlink:href="#notable2"/></a><image class="circle-image" x="-17409" y="4416" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Titan/TitanNode.webp" />
+<a xlink:href="Stun_Buildup#"><use x="-17436" y="4389" id="n56842" data-hover="https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/34eb5e3899e4fbe3f7cf9d7e1f865e2ce1de1e211a26f9e8a994b699f67f2585" xlink:href="#basic2"/></a>
+</g>
+</svg></div></div><div class="card mb-1">
+    <div class="card-body markdown-body">
+        <a class="btn btn-primary float-end" href='/us/marked?id=Titan' data-i18n="ClientStrings|HideoutEditControlEdit|Name">Edit</a>
+        
+        <div><hr style='border-top: 1px solid white'>Wikis Content is available under <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/" target="_blank">CC BY-NC-SA 3.0</a> unless otherwise noted.</div>
+    </div>
+</div>
+
+
+<footer class="ccontainer text-center text-lg-left">
+  <div class="card p-4">
+    <div class="row">
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">Sites</h5>
+        <ul class="list-unstyled mb-0">
+          <li> <a target="_blank" href="https://poedb.tw/">poedb.tw</a> </li>
+          <li> <a target="_blank" href="https://tlidb.com/">tlidb.com</a> </li>
+          <!--<li> <a target="_blank" href="https://diablo4.cc/">diablo4.cc</a> </li>-->
+          <li> <a target="_blank" href="https://poe2db.tw/">poe2db.tw</a> </li>
+              <li> <a target="_blank" href="https://paldb.cc/">paldb.cc</a> </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">News</h5>
+        <ul class="list-unstyled mb-0">
+          <li> <a href="news">GGG Tracker</a> </li>
+          <li> <a href="League#ConcurrentPlayers">Concurrent Players</a> </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">About Site</h5>
+        <ul class="list-unstyled mb-0">
+          <li> <a href="privacy">Privacy</a> </li>
+          <li> <a href="General_disclaimer">Disclaimers</a> </li>
+          <li> <a href="patreon">Patreon</a> </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">Community</h5>
+        <ul class="list-unstyled mb-0">
+
+
+
+          <li><a target="_blank" href="https://www.reddit.com/user/chuanhsing">/u/chuanhsing</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+    Copyright &copy; 2014-2026 PoE2DB.
+  </div>
+</footer>
+
+<div style=""></div>
+<div class="clearfix"></div><div id="bottom_banner"></div><script>topbanner970("bottom_banner");</script>
+    </div>
+    </div>
+
+    <a href="#top" id="toTop"><span class="fas fa-arrow-circle-up fa-3x"></span></a>
+<script>
+ $(document).ready(function()
+ {
+    if (window.location.hostname != "poedb.tw" && window.location.hostname != "poe2db.tw") {
+        window.location.href="https://poedb.tw/";
+    }
+ });
+</script>
+    <script src="https://cdn.poe2db.tw/js/poedb_footer.4e9aa29eb48d77c7.js"></script>
+
+  </body>
+</html>

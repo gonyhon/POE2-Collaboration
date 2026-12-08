@@ -1,0 +1,80 @@
+{
+  "request_count": 9,
+  "saved_responses": 9,
+  "failed_requests": 0,
+  "actual_tree_json_count": 1,
+  "assessments": [
+    {
+      "request_url": "https://poe2db.tw/us/passive-skill-tree/",
+      "local_path": "collections/poe2db_korean_passives/20260918/responses/7319db046889fa31f937.bin",
+      "http_status": 200,
+      "content_assessment": "source_discovery_html",
+      "tree_data_acquired": false,
+      "version_status": "version_unconfirmed"
+    },
+    {
+      "request_url": "https://cdn.poe2db.tw/js/passive-skill-tree.e0cc6da0156e37d5.js",
+      "local_path": "collections/poe2db_korean_passives/20260918/responses/10b339060e42cb75b8bd.bin",
+      "http_status": 200,
+      "content_assessment": "public_tree_script",
+      "tree_data_acquired": false,
+      "version_status": "version_unconfirmed"
+    },
+    {
+      "request_url": "https://api.github.com/repos/grindinggear/poe2-skilltree-export/contents/",
+      "local_path": "collections/poe2db_korean_passives/20260918/responses/24cdcc50886e1139acdf.bin",
+      "http_status": 200,
+      "content_assessment": "official_repository_root_listing_no_korean_export_observed",
+      "tree_data_acquired": false,
+      "version_status": "version_unconfirmed"
+    },
+    {
+      "request_url": "https://poe2db.tw/kr/passive-skill-tree/",
+      "local_path": "collections/poe2db_korean_passives/20260918/responses/40009a42ad56fbf50a05.bin",
+      "http_status": 200,
+      "content_assessment": "source_discovery_html",
+      "tree_data_acquired": false,
+      "version_status": "version_unconfirmed"
+    },
+    {
+      "request_url": "https://pathofexile2.com/ko",
+      "local_path": "collections/poe2db_korean_passives/20260918/responses/9485ac0a490c5b12729a.bin",
+      "http_status": 200,
+      "content_assessment": "source_discovery_html",
+      "tree_data_acquired": false,
+      "version_status": "version_unconfirmed"
+    },
+    {
+      "request_url": "https://poe2db.tw/kr/Passive_Skill_Tree",
+      "local_path": "collections/poe2db_korean_passives/20260918/responses/a0e912be3ec86bc3cef8.bin",
+      "http_status": 200,
+      "content_assessment": "source_discovery_html",
+      "tree_data_acquired": false,
+      "version_status": "version_unconfirmed"
+    },
+    {
+      "request_url": "https://poe2db.tw/data/passive-skill-tree/4.5/data_kr.json?5",
+      "local_path": "collections/poe2db_korean_passives/20260918/responses/77fa7debd25626bdf0c1.bin",
+      "http_status": 200,
+      "content_assessment": "korean_tree_data",
+      "tree_data_acquired": true,
+      "version_status": "version_unconfirmed"
+    },
+    {
+      "request_url": "https://poe2.kakaogames.com/ko",
+      "local_path": "collections/poe2db_korean_passives/20260918/responses/ac3bb9435fe4cf679f5d.bin",
+      "http_status": 200,
+      "content_assessment": "source_discovery_html",
+      "tree_data_acquired": false,
+      "version_status": "version_unconfirmed"
+    },
+    {
+      "request_url": "https://poe2.kakaogames.com/internal-api/content.json",
+      "local_path": "collections/poe2db_korean_passives/20260918/responses/a14e7e9728932c7ce320.bin",
+      "http_status": 200,
+      "content_assessment": "official_marketing_configuration_not_passive_data",
+      "tree_data_acquired": false,
+      "version_status": "version_unconfirmed"
+    }
+  ]
+}

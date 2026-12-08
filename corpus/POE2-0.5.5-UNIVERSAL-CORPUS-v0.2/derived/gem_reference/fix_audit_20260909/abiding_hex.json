@@ -1,0 +1,439 @@
+{
+  "query": "abiding_hex",
+  "total_matches": 1,
+  "returned": 1,
+  "results": [
+    {
+      "current_snapshot": {
+        "slug": "abiding_hex",
+        "names_ko": [
+          "변치 않는 사술"
+        ],
+        "names_en": [
+          "Abiding Hex"
+        ],
+        "name_status_en": "present_in_tooltip",
+        "categories": [
+          "Support"
+        ],
+        "tags": [
+          {
+            "ko": "보조",
+            "keyword": "SupportGem",
+            "href": "Support_Gems"
+          },
+          {
+            "ko": "저주",
+            "keyword": "Curse",
+            "href": "Curses"
+          }
+        ],
+        "source_rows": [
+          {
+            "row_id": "support_gems:409",
+            "dataset": "support_gems",
+            "source_row": 409,
+            "source_path": "derived/poe2db_live_support_gems.json",
+            "slug_key": "abiding_hex",
+            "name": "변치 않는 사술",
+            "language": "ko",
+            "source_record": {
+              "dataset": "support_gems_live",
+              "row_index": 409,
+              "slug": "Abiding_Hex",
+              "href": "/kr/Abiding_Hex",
+              "name_ko": "변치 않는 사술",
+              "gem_level": 2,
+              "color": "blue",
+              "tags": [
+                {
+                  "ko": "보조",
+                  "keyword": "SupportGem",
+                  "href": "Support_Gems"
+                },
+                {
+                  "ko": "저주",
+                  "keyword": "Curse",
+                  "href": "Curses"
+                }
+              ],
+              "filters": "보조 저주 Abiding Hex"
+            },
+            "normalized_pointer": "/rows/889"
+          }
+        ],
+        "variant_ids": [
+          "5e79463c22732f1e6d24f1a60ed34f14f48d8fac86d3b1f7aa461d1840944d91:0"
+        ],
+        "row_variant_links": {
+          "support_gems:409": [
+            "5e79463c22732f1e6d24f1a60ed34f14f48d8fac86d3b1f7aa461d1840944d91:0"
+          ]
+        },
+        "compatibility": {
+          "current_verified": false,
+          "status": "current_snapshot_pair_matrix_absent",
+          "note": "baseline pairs are not verified current-version compatibility"
+        }
+      },
+      "popups": [
+        {
+          "variant_id": "5e79463c22732f1e6d24f1a60ed34f14f48d8fac86d3b1f7aa461d1840944d91:0",
+          "position": 0,
+          "source_url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/e538fbee48f2dbc692c6706370b38091bc8ba8e289e7cea85f4fd1d3aae28451",
+          "source_path": "raw/poe2db_hover/e538fbee48f2dbc692c6706370b38091bc8ba8e289e7cea85f4fd1d3aae28451.html",
+          "source_sha256": "e538fbee48f2dbc692c6706370b38091bc8ba8e289e7cea85f4fd1d3aae28451",
+          "locale": "ko",
+          "property_availability": {
+            "피해": "absent_in_snapshot_numeric_text",
+            "비용": "extraction_interpretation_unsupported",
+            "비용 배율": "absent_in_snapshot_numeric_text",
+            "점유": "absent_in_snapshot_numeric_text",
+            "요구 레벨": "absent_in_snapshot_numeric_text",
+            "속성 요구": "text_available_numeric_extraction_unsupported",
+            "속도": "absent_in_snapshot_numeric_text",
+            "쿨다운": "absent_in_snapshot_numeric_text",
+            "지속시간": "text_available_numeric_extraction_unsupported"
+          },
+          "english_names": [
+            "Abiding Hex"
+          ],
+          "fields": {
+            "effects_conditions": [
+              {
+                "text": "직접 시전하는 저주 스킬에 적용됩니다. 보조 대상 스킬이 사용 시 권능 충전을 소모하여 상당한 저주 지속시간을 획득합니다. 권능 충전을 소모하는 스킬에는 적용되지 않습니다.",
+                "classes": [
+                  "secDescrText"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 6,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/e538fbee48f2dbc692c6706370b38091bc8ba8e289e7cea85f4fd1d3aae28451.html",
+                "raw_locator": "GemPopup[0]/block[6] class=secDescrText",
+                "normalized_pointers": [
+                  "/lines/14381/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "보조 대상 스킬 사용 시 권능 충전 소모 권능 충전 소모 시 보조 대상 스킬의 지속시간 80% 증폭",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 7,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/e538fbee48f2dbc692c6706370b38091bc8ba8e289e7cea85f4fd1d3aae28451.html",
+                "raw_locator": "GemPopup[0]/block[7] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/14382/text",
+                  "/lines/14383/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "properties": [
+              {
+                "text": "유형: 변치 않는 사술",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 3,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/e538fbee48f2dbc692c6706370b38091bc8ba8e289e7cea85f4fd1d3aae28451.html",
+                "raw_locator": "GemPopup[0]/block[3] class=property",
+                "normalized_pointers": [
+                  "/lines/14378/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "등급: 2",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 4,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/e538fbee48f2dbc692c6706370b38091bc8ba8e289e7cea85f4fd1d3aae28451.html",
+                "raw_locator": "GemPopup[0]/block[4] class=property",
+                "normalized_pointers": [
+                  "/lines/14379/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "requirements": [
+              {
+                "text": "보조 요구사항: +5 지능",
+                "classes": [
+                  "requirements"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 5,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/e538fbee48f2dbc692c6706370b38091bc8ba8e289e7cea85f4fd1d3aae28451.html",
+                "raw_locator": "GemPopup[0]/block[5] class=requirements",
+                "normalized_pointers": [
+                  "/lines/14380/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "quality_general": [],
+            "quality_gemling": [],
+            "tags": [
+              {
+                "text": "보조",
+                "classes": [
+                  "itemName",
+                  "typeLine"
+                ],
+                "has_gem_tags": true,
+                "popup": 0,
+                "block_index": 1,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/e538fbee48f2dbc692c6706370b38091bc8ba8e289e7cea85f4fd1d3aae28451.html",
+                "raw_locator": "GemPopup[0]/block[1] class=itemName typeLine",
+                "normalized_pointers": [
+                  "/lines/14376/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "저주",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": true,
+                "popup": 0,
+                "block_index": 2,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/e538fbee48f2dbc692c6706370b38091bc8ba8e289e7cea85f4fd1d3aae28451.html",
+                "raw_locator": "GemPopup[0]/block[2] class=property",
+                "normalized_pointers": [
+                  "/lines/14377/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "other": [
+              {
+                "text": "변치 않는 사술",
+                "classes": [
+                  "itemName"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 0,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/e538fbee48f2dbc692c6706370b38091bc8ba8e289e7cea85f4fd1d3aae28451.html",
+                "raw_locator": "GemPopup[0]/block[0] class=itemName",
+                "normalized_pointers": [
+                  "/lines/14375/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "application_restrictions": [
+              {
+                "text": "스킬 창에서 스킬의 보조 젬 홈에 삽입해서 젬의 효과를 해당 스킬에 적용합니다. 한 스킬에 동일한 유형의 보조 젬을 동시에 여러 개 삽입할 수 없습니다.",
+                "classes": [
+                  "default",
+                  "fst-italic"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 8,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/e538fbee48f2dbc692c6706370b38091bc8ba8e289e7cea85f4fd1d3aae28451.html",
+                "raw_locator": "GemPopup[0]/block[8] class=default fst-italic",
+                "normalized_pointers": [
+                  "/lines/14384/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "cost_multiplier": [],
+            "level_conditions": [],
+            "unclassified": [],
+            "instructions": []
+          },
+          "all_blocks": [
+            {
+              "text": "변치 않는 사술",
+              "classes": [
+                "itemName"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 0,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/e538fbee48f2dbc692c6706370b38091bc8ba8e289e7cea85f4fd1d3aae28451.html",
+              "raw_locator": "GemPopup[0]/block[0] class=itemName",
+              "normalized_pointers": [
+                "/lines/14375/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "보조",
+              "classes": [
+                "itemName",
+                "typeLine"
+              ],
+              "has_gem_tags": true,
+              "popup": 0,
+              "block_index": 1,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/e538fbee48f2dbc692c6706370b38091bc8ba8e289e7cea85f4fd1d3aae28451.html",
+              "raw_locator": "GemPopup[0]/block[1] class=itemName typeLine",
+              "normalized_pointers": [
+                "/lines/14376/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "저주",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": true,
+              "popup": 0,
+              "block_index": 2,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/e538fbee48f2dbc692c6706370b38091bc8ba8e289e7cea85f4fd1d3aae28451.html",
+              "raw_locator": "GemPopup[0]/block[2] class=property",
+              "normalized_pointers": [
+                "/lines/14377/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "유형: 변치 않는 사술",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 3,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/e538fbee48f2dbc692c6706370b38091bc8ba8e289e7cea85f4fd1d3aae28451.html",
+              "raw_locator": "GemPopup[0]/block[3] class=property",
+              "normalized_pointers": [
+                "/lines/14378/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "등급: 2",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 4,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/e538fbee48f2dbc692c6706370b38091bc8ba8e289e7cea85f4fd1d3aae28451.html",
+              "raw_locator": "GemPopup[0]/block[4] class=property",
+              "normalized_pointers": [
+                "/lines/14379/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "보조 요구사항: +5 지능",
+              "classes": [
+                "requirements"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 5,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/e538fbee48f2dbc692c6706370b38091bc8ba8e289e7cea85f4fd1d3aae28451.html",
+              "raw_locator": "GemPopup[0]/block[5] class=requirements",
+              "normalized_pointers": [
+                "/lines/14380/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "직접 시전하는 저주 스킬에 적용됩니다. 보조 대상 스킬이 사용 시 권능 충전을 소모하여 상당한 저주 지속시간을 획득합니다. 권능 충전을 소모하는 스킬에는 적용되지 않습니다.",
+              "classes": [
+                "secDescrText"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 6,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/e538fbee48f2dbc692c6706370b38091bc8ba8e289e7cea85f4fd1d3aae28451.html",
+              "raw_locator": "GemPopup[0]/block[6] class=secDescrText",
+              "normalized_pointers": [
+                "/lines/14381/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "보조 대상 스킬 사용 시 권능 충전 소모 권능 충전 소모 시 보조 대상 스킬의 지속시간 80% 증폭",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 7,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/e538fbee48f2dbc692c6706370b38091bc8ba8e289e7cea85f4fd1d3aae28451.html",
+              "raw_locator": "GemPopup[0]/block[7] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/14382/text",
+                "/lines/14383/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "스킬 창에서 스킬의 보조 젬 홈에 삽입해서 젬의 효과를 해당 스킬에 적용합니다. 한 스킬에 동일한 유형의 보조 젬을 동시에 여러 개 삽입할 수 없습니다.",
+              "classes": [
+                "default",
+                "fst-italic"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 8,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/e538fbee48f2dbc692c6706370b38091bc8ba8e289e7cea85f4fd1d3aae28451.html",
+              "raw_locator": "GemPopup[0]/block[8] class=default fst-italic",
+              "normalized_pointers": [
+                "/lines/14384/text"
+              ],
+              "classification_status": "classified"
+            }
+          ],
+          "verification": "raw_sha256_matches_normalized_and_manifest",
+          "numeric_status": "text_available_numeric_extraction_unsupported",
+          "field_status": {
+            "effects_conditions": "text_available",
+            "properties": "text_available",
+            "requirements": "text_available",
+            "quality_general": "absent_in_snapshot_popup",
+            "quality_gemling": "absent_in_snapshot_popup",
+            "tags": "text_available",
+            "other": "text_available",
+            "application_restrictions": "text_available",
+            "cost_multiplier": "absent_in_snapshot_popup",
+            "level_conditions": "absent_in_snapshot_popup",
+            "unclassified": "absent_in_snapshot_popup",
+            "instructions": "absent_in_snapshot_popup"
+          },
+          "snapshot_target": "0.5.5",
+          "snapshot_generated_at": "2026-09-08T09:48:41.972490+00:00"
+        }
+      ]
+    }
+  ]
+}

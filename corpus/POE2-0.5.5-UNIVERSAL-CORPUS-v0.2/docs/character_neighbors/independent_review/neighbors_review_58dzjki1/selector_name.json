@@ -1,0 +1,73 @@
+{
+  "status": "invalid_selector",
+  "notice": "공식 commit_labeled_0.5.5와 한국어 version_unconfirmed를 분리합니다. 원문 방향은 게임 이동·배분 방향이 아닙니다. 식별 대응은 문장별 효과·버전 동일성 인증이 아닙니다. 빈 stats는 효과 없음이 아닙니다. baseline 0.5 보충·override 적용·경로/포인트 계산·인게임 검증 없음.",
+  "query": "Fire Penetration",
+  "official_source": {
+    "commit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+    "version_status": "commit_labeled_0.5.5",
+    "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+    "git_blob_sha1": "04f67f6704c9076ddd4ae6ca67174224dfb72899",
+    "bytes": 5140821,
+    "local_path": "research/character_source_probe/sources/cb2bea1941d74198815c.bin",
+    "manifest": {
+      "request_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+      "final_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+      "collected_at": "2026-09-16T22:51:32.370314+00:00",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 5140821,
+      "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+      "path": "sources/cb2bea1941d74198815c.bin",
+      "source_kind": "official_repository",
+      "version_status": "commit_labeled_0.5.5"
+    }
+  },
+  "korean_source": {
+    "request_url": "https://poe2db.tw/data/passive-skill-tree/4.5/data_kr.json?5",
+    "discovery_reason": "트리 HTML lang=kr 및 직접 script getUrl의 /data/${t}/${s}/${n}_${e}.json?5, poe2version=4.5, type=data로 산출",
+    "collected_at_utc": "2026-09-18T05:04:36.216262+00:00",
+    "version_status": "version_unconfirmed",
+    "snapshot": "20260918",
+    "final_url": "https://poe2db.tw/data/passive-skill-tree/4.5/data_kr.json?5",
+    "http_status": 200,
+    "content_type": "application/json",
+    "response_headers": {
+      "Date": "Fri, 18 Sep 2026 05:04:36 GMT",
+      "Content-Type": "application/json",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Server": "cloudflare",
+      "Last-Modified": "Sat, 05 Sep 2026 11:25:53 GMT",
+      "Vary": "Accept-Encoding",
+      "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Cache-Control": "max-age=31536000, public",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=m57UMYrFNZWwY3ivQx77zy7SaQWBjomCiRoHOMjr2rX5K9VIQFsoHNEu9IViC9TBzjSHlAvh%2FqRNaU9JMoSBVQiX6XT1zLqtzGi%2FLeuzb3n4BmyBmVx%2BEk9gGak%3D\"}]}",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "cf-cache-status": "DYNAMIC",
+      "ETag": "W/\"1ed2db-65abaa5dbbdba-br\"",
+      "CF-RAY": "a3cdcf93b84ed748-NRT",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "status": "http_success_content_unchecked",
+    "path": "collections/poe2db_korean_passives/20260918/responses/77fa7debd25626bdf0c1.bin",
+    "bytes": 2020059,
+    "sha256": "745fb4c358bed25ba6d3f41ceca53df6eb457af358010d68b128b5ed93696963"
+  },
+  "korean_snapshot": "20260918",
+  "node": null,
+  "neighbors": [],
+  "relations": [],
+  "diagnostics": [
+    {
+      "kind": "exact_nodes_pointer_required",
+      "message": "/nodes/<원문 key> 또는 해당 고정 commit의 record_id를 지정하세요. 이름·id·skill·skillOverrides를 암묵 변환하지 않습니다."
+    }
+  ],
+  "counts": {
+    "total_targets": 0,
+    "shown_targets": 0,
+    "omitted_targets": 0,
+    "source_reference_occurrences": 0
+  }
+}

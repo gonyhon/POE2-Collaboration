@@ -1,0 +1,77 @@
+[
+  {
+    "case": "동명 오결합",
+    "status": "FAIL_rejected",
+    "diagnostic": "expression_binding_mismatch"
+  },
+  {
+    "case": "추가 팝업의 본 표현 연결",
+    "status": "FAIL_rejected",
+    "diagnostic": "popup_expression_mismatch"
+  },
+  {
+    "case": "본/추가 혼합",
+    "status": "FAIL_rejected",
+    "diagnostic": "popup_role_mismatch"
+  },
+  {
+    "case": "expression_id",
+    "status": "FAIL_rejected",
+    "diagnostic": "expression_binding_mismatch"
+  },
+  {
+    "case": "효과 text",
+    "status": "FAIL_rejected",
+    "diagnostic": "record_text_mismatch:8e69504e88185c49:effects:24838"
+  },
+  {
+    "case": "hash-only 승격",
+    "status": "FAIL_rejected",
+    "diagnostic": "official_status_mismatch"
+  },
+  {
+    "case": "source page",
+    "status": "FAIL_rejected",
+    "diagnostic": "page_source_mismatch"
+  },
+  {
+    "case": "source row",
+    "status": "FAIL_rejected",
+    "diagnostic": "source_row_identity_mismatch"
+  },
+  {
+    "case": "effect offset",
+    "status": "FAIL_rejected",
+    "diagnostic": "record_offset_mismatch:8e69504e88185c49:effects:24838"
+  },
+  {
+    "case": "정상 대표 실패 오분류",
+    "status": "FAIL_rejected",
+    "diagnostic": "diagnostic_mismatch"
+  },
+  {
+    "case": "근거 없는 진단",
+    "status": "FAIL_rejected",
+    "diagnostic": "diagnostic_mismatch"
+  },
+  {
+    "case": "근거 없는 공식 연결",
+    "status": "FAIL_rejected",
+    "diagnostic": "official_link_count_mismatch"
+  },
+  {
+    "case": "expression 누락",
+    "status": "FAIL_rejected",
+    "diagnostic": "missing_record:8e69504e88185c49:table:25976"
+  },
+  {
+    "case": "popup 누락",
+    "status": "FAIL_rejected",
+    "diagnostic": "missing_record:8e69504e88185c49:popup:24029"
+  },
+  {
+    "case": "효과 누락",
+    "status": "FAIL_rejected",
+    "diagnostic": "missing_record:8e69504e88185c49:effects:24838"
+  }
+]

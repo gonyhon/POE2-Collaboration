@@ -1,0 +1,62 @@
+[
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/test_character_source_evidence.py"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_hash_only_and_unmatched (__main__.Tests.test_hash_only_and_unmatched) ... ok\ntest_same_store_missing_source_restore_filters (__main__.Tests.test_same_store_missing_source_restore_filters) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 50.512s\n\nOK\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/test_character_origin_validation.py"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_mutations_filters_limits_and_restore (__main__.OriginTests.test_mutations_filters_limits_and_restore) ... ok\ntest_no_independent_official_and_existing_cases (__main__.OriginTests.test_no_independent_official_and_existing_cases) ... ok\ntest_precise_multiple_identifier_spaces (__main__.OriginTests.test_precise_multiple_identifier_spaces) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 70.732s\n\nOK\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/test_character_lookup.py"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_broken_link_filter_and_limit (__main__.LookupTests.test_broken_link_filter_and_limit) ... ok\ntest_duplicate_spaces_and_multiple_candidates (__main__.LookupTests.test_duplicate_spaces_and_multiple_candidates) ... ok\ntest_filters_and_no_result (__main__.LookupTests.test_filters_and_no_result) ... ok\ntest_main_additional_not_mixed (__main__.LookupTests.test_main_additional_not_mixed) ... ok\ntest_missing_expression_and_broken_row_not_hidden (__main__.LookupTests.test_missing_expression_and_broken_row_not_hidden) ... ok\ntest_representatives (__main__.LookupTests.test_representatives) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 43.973s\n\nOK\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/test_character_effect_integrity.py"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_actual_cli_json_markdown (__main__.EffectTests.test_actual_cli_json_markdown) ... ok\ntest_additional_context_and_no_effect_expression (__main__.EffectTests.test_additional_context_and_no_effect_expression) ... ok\ntest_equal_counts_duplicate_and_substitution (__main__.EffectTests.test_equal_counts_duplicate_and_substitution) ... ok\ntest_filter_limit_cache_and_mixed (__main__.EffectTests.test_filter_limit_cache_and_mixed) ... ok\ntest_main_missing_all_and_references (__main__.EffectTests.test_main_missing_all_and_references) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 116.648s\n\nOK\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/test_character_store_refresh.py"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_current_search_terms_and_owners (__main__.RefreshTests.test_current_search_terms_and_owners) ... ok\ntest_normal_output_unchanged (__main__.RefreshTests.test_normal_output_unchanged) ... ok\ntest_same_store_mutations_and_restore (__main__.RefreshTests.test_same_store_mutations_and_restore) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 58.449s\n\nOK\n"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "scripts/collect_unique_details.py",
+      "--collect"
+    ],
+    "exit_code": 0,
+    "stdout": "수집 실행 종료\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "scripts/test_unique_details.py"
+    ],
+    "exit_code": 0,
+    "stdout": "1: https://example.test/0 403 6\n2: https://example.test/1 403 6\n3: https://example.test/2 403 6\n수집 실행 종료\n1: https://example.test/0 200 18\n2: https://example.test/1 200 18\n수집 실행 종료\n수집 실행 종료\n",
+    "stderr": "...........\n----------------------------------------------------------------------\nRan 11 tests in 0.205s\n\nOK\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "scripts/normalize_unique_details.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"candidate_urls\": 445, \"source_rows\": 493, \"collection_outcomes\": {\"success\": 445}, \"saved_response_records\": 459, \"reused_records\": 15, \"candidate_unique_popups\": 498, \"candidate_cultivated_rows\": 48, \"candidate_embedded_examples\": 444, \"field_coverage_pages\": {\"itemName\": {\"pages\": 445, \"denominator\": 445, \"percent\": 100.0}, \"typeLine\": {\"pages\": 445, \"denominator\": 445, \"percent\": 100.0}, \"property\": {\"pages\": 445, \"denominator\": 445, \"percent\": 100.0}, \"requirements\": {\"pages\": 445, \"denominator\": 445, \"percent\": 100.0}, \"implicitMod\": {\"pages\": 255, \"denominator\": 445, \"percent\": 57.3}, \"explicitMod\": {\"pages\": 445, \"denominator\": 445, \"percent\": 100.0}, \"base_metadata\": {\"pages\": 0, \"denominator\": 445, \"percent\": 0.0}, \"embedded_item_examples\": {\"pages\": 444, \"denominator\": 445, \"percent\": 99.78}, \"cultivated_rows\": {\"pages\": 48, \"denominator\": 445, \"percent\": 10.79}, \"unique_internal_id_verified\": {\"pages\": 0, \"denominator\": 445, \"percent\": 0.0}, \"calculation_fully_verified\": {\"pages\": 0, \"denominator\": 445, \"percent\": 0.0}, \"official_english_verified\": {\"pages\": 0, \"denominator\": 445, \"percent\": 0.0}}, \"protected_files\": 3432, \"protected_unchanged\": true, \"all_evidence_checks_pass\": true, \"deterministic_repeat\": true}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "scripts/normalize_unique_details.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"candidate_urls\": 445, \"source_rows\": 493, \"collection_outcomes\": {\"success\": 445}, \"saved_response_records\": 459, \"reused_records\": 15, \"candidate_unique_popups\": 498, \"candidate_cultivated_rows\": 48, \"candidate_embedded_examples\": 444, \"field_coverage_pages\": {\"itemName\": {\"pages\": 445, \"denominator\": 445, \"percent\": 100.0}, \"typeLine\": {\"pages\": 445, \"denominator\": 445, \"percent\": 100.0}, \"property\": {\"pages\": 445, \"denominator\": 445, \"percent\": 100.0}, \"requirements\": {\"pages\": 445, \"denominator\": 445, \"percent\": 100.0}, \"implicitMod\": {\"pages\": 255, \"denominator\": 445, \"percent\": 57.3}, \"explicitMod\": {\"pages\": 445, \"denominator\": 445, \"percent\": 100.0}, \"base_metadata\": {\"pages\": 0, \"denominator\": 445, \"percent\": 0.0}, \"embedded_item_examples\": {\"pages\": 444, \"denominator\": 445, \"percent\": 99.78}, \"cultivated_rows\": {\"pages\": 48, \"denominator\": 445, \"percent\": 10.79}, \"unique_internal_id_verified\": {\"pages\": 0, \"denominator\": 445, \"percent\": 0.0}, \"calculation_fully_verified\": {\"pages\": 0, \"denominator\": 445, \"percent\": 0.0}, \"official_english_verified\": {\"pages\": 0, \"denominator\": 445, \"percent\": 0.0}}, \"protected_files\": 3432, \"protected_unchanged\": true, \"all_evidence_checks_pass\": true, \"deterministic_repeat\": true}\n",
+    "stderr": ""
+  }
+]

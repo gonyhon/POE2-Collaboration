@@ -1,0 +1,53 @@
+{
+  "collection_command": [
+    "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "scripts/collect_modifier_pages.py",
+    "--delay",
+    "1.5"
+  ],
+  "collection_exit_code": 0,
+  "checks": [
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/test_collect_modifier_pages.py"
+      ],
+      "exit_code": 0,
+      "stdout": "1/1 success 200 https://poe2db.tw/kr/Rings\n",
+      "stderr": "test_candidate_urls_from_saved_links (__main__.CollectionTests.test_candidate_urls_from_saved_links) ... ok\ntest_http_success_not_data_success (__main__.CollectionTests.test_http_success_not_data_success) ... ok\ntest_outside_redirect_is_not_followed (__main__.CollectionTests.test_outside_redirect_is_not_followed) ... ok\ntest_reuse_and_resume_without_requests (__main__.CollectionTests.test_reuse_and_resume_without_requests) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.630s\n\nOK\n"
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/collect_modifier_pages.py",
+        "--verify-only"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"corpus_status\": \"AUDITED_PARTIAL\", \"candidates\": 78, \"outcomes\": {\"success\": 78, \"access_failure\": 0, \"response_anomaly\": 0, \"unprocessed\": 0}, \"acquisitions\": {\"new\": 77, \"reused\": 1}, \"http_statuses\": {\"200\": 78}, \"data_statuses\": {\"embedded_data_validated\": 78}, \"stored_responses\": 78, \"unprocessed\": 0}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/collect_modifier_pages.py",
+        "--delay",
+        "1.5"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"corpus_status\": \"AUDITED_PARTIAL\", \"candidates\": 78, \"outcomes\": {\"success\": 78, \"access_failure\": 0, \"response_anomaly\": 0, \"unprocessed\": 0}, \"acquisitions\": {\"new\": 77, \"reused\": 1}, \"http_statuses\": {\"200\": 78}, \"data_statuses\": {\"embedded_data_validated\": 78}, \"stored_responses\": 78, \"unprocessed\": 0}\n",
+      "stderr": ""
+    }
+  ]
+}

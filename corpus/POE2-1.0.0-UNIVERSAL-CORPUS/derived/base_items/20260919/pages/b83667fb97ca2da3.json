@@ -1,0 +1,994 @@
+{
+  "record_id": "b83667fb97ca2da3:page",
+  "url": "https://poe2db.tw/kr/Studded_Sandals",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Studded_Sandals",
+    "origin": "new",
+    "collected_at": "2026-09-19T03:20:26.122269+00:00",
+    "version_status": "version_unconfirmed",
+    "final_url": "https://poe2db.tw/kr/Studded_Sandals",
+    "http_status": 200,
+    "bytes": 30650,
+    "sha256": "5fd309b5858ac6c73ed94084f6e079451f539068835b047519d6a313979c83a9",
+    "local_path": "collections/poe2db_base_items/20260919/html/b83667fb97ca2da3.html",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:54f7e7352873a75c:card:6",
+      "ordinal": 6,
+      "category": "Boots",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Boots_int",
+        "final_url": "https://poe2db.tw/kr/Boots_int",
+        "http_status": 200,
+        "collected_at": "2026-09-14T12:20:00.951651+00:00",
+        "bytes": 473609,
+        "sha256": "ba9019f858015a442d1c25fd92fdf906531c54c7d266fa1ddad6160285de9c56",
+        "local_path": "collections/poe2db_modifier_pages/html/54f7e7352873a75c.html",
+        "origin": "reused",
+        "original_manifest": "collections/poe2db_modifier_pages/manifest.json",
+        "version_status": "version_unconfirmed",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 410981,
+        "character_end": 453118
+      },
+      "links": [
+        {
+          "name": "징 박힌 샌들",
+          "href": "Studded_Sandals",
+          "url": "https://poe2db.tw/kr/Studded_Sandals",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/f92a7fecc669d08a903aab87f4f2fb4ca809a8831a424e25ecaadb4f5fbd88fd",
+          "location": {
+            "character_start": 418024,
+            "character_end": 418224
+          },
+          "classes": [
+            "whiteitem",
+            "Boots"
+          ]
+        }
+      ],
+      "text": "징 박힌 샌들\n\n에너지 보호막: 57\n\n\n\n요구 사항:  레벨 52, 69 지능",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem Boots\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/f92a7fecc669d08a903aab87f4f2fb4ca809a8831a424e25ecaadb4f5fbd88fd\" href=\"Studded_Sandals\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt01.webp\" alt=\"BootsInt01\" class=\"w2\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem Boots\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/f92a7fecc669d08a903aab87f4f2fb4ca809a8831a424e25ecaadb4f5fbd88fd\" href=\"Studded_Sandals\">징 박힌 샌들</a><div><div class=\"property\"><a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/feed60494eddf21ded67a2ed1caefad5dd0f7bd9bbc19ddebca74ff491144a52\">에너지 보호막</a>: <span class='colourDefault'>57</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 52</span>, <span class=\"colourDefault\">69 지능</span></div></div></div></div></div>",
+      "location": {
+        "character_start": 417576,
+        "character_end": 418695
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "에너지 보호막: 57",
+            "raw_html": "<div class=\"property\"><a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/feed60494eddf21ded67a2ed1caefad5dd0f7bd9bbc19ddebca74ff491144a52\">에너지 보호막</a>: <span class='colourDefault'>57</span></div>",
+            "location": {
+              "character_start": 418229,
+              "character_end": 418520
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 52, 69 지능",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 52</span>, <span class=\"colourDefault\">69 지능</span></div>",
+            "location": {
+              "character_start": 418549,
+              "character_end": 418671
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "장화BaseItem",
+        "location": {
+          "character_start": 410514,
+          "character_end": 453132
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "b83667fb97ca2da3:popup:0",
+      "role": "base_expression",
+      "names": [
+        "징 박힌 샌들"
+      ],
+      "tab_context": null,
+      "text": "징 박힌 샌들\n        \n\n    \n\n    \n\n        \n\n            \n장화\n\n에너지 보호막: 57\n\n\n\n요구 사항:  레벨 52, 69 지능\n\n        \n\n\n\n\n        \n\n            Studded Sandals",
+      "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">징 박힌 샌들</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">장화</div><div class=\"property\"><a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/feed60494eddf21ded67a2ed1caefad5dd0f7bd9bbc19ddebca74ff491144a52\">에너지 보호막</a>: <span class='colourDefault'>57</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 52</span>, <span class=\"colourDefault\">69 지능</span></div>\n        </div>\n\n\n\n        <div>\n            Studded Sandals\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 24036,
+        "character_end": 24876
+      },
+      "attributes": {
+        "class": "newItemPopup NormalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "장화",
+            "raw_html": "<div class=\"property\">장화</div>",
+            "location": {
+              "character_start": 24311,
+              "character_end": 24341
+            },
+            "attributes": {
+              "class": "property"
+            }
+          },
+          {
+            "text": "에너지 보호막: 57",
+            "raw_html": "<div class=\"property\"><a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/feed60494eddf21ded67a2ed1caefad5dd0f7bd9bbc19ddebca74ff491144a52\">에너지 보호막</a>: <span class='colourDefault'>57</span></div>",
+            "location": {
+              "character_start": 24341,
+              "character_end": 24632
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 52, 69 지능",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 52</span>, <span class=\"colourDefault\">69 지능</span></div>",
+            "location": {
+              "character_start": 24661,
+              "character_end": 24783
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "b83667fb97ca2da3:table:0",
+      "role": "identity_table",
+      "tab_context": null,
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 25277,
+                "character_end": 25288
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 25288,
+                "character_end": 25305
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 25273,
+            "character_end": 25310
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "52"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25330,
+                "character_end": 25434
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "52",
+              "raw_html": "<td>52</td>",
+              "location": {
+                "character_start": 25434,
+                "character_end": 25445
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 52",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>52</td></tr>",
+          "location": {
+            "character_start": 25326,
+            "character_end": 25450
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Studded Sandals"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25455,
+                "character_end": 25558
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Studded Sandals",
+              "raw_html": "<td>Studded Sandals</td>",
+              "location": {
+                "character_start": 25558,
+                "character_end": 25582
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Studded Sandals",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Studded Sandals</td></tr>",
+          "location": {
+            "character_start": 25451,
+            "character_end": 25587
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "징 박힌 샌들"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25592,
+                "character_end": 25695
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "징 박힌 샌들",
+              "raw_html": "<td>징 박힌 샌들</td>",
+              "location": {
+                "character_start": 25695,
+                "character_end": 25711
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 징 박힌 샌들",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>징 박힌 샌들</td></tr>",
+          "location": {
+            "character_start": 25588,
+            "character_end": 25716
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "장화"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25721,
+                "character_end": 25821
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "장화",
+              "raw_html": "<td><a class=\"ItemClasses \" href=\"Boots\">장화</a></td>",
+              "location": {
+                "character_start": 25821,
+                "character_end": 25873
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 장화",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Boots\">장화</a></td></tr>",
+          "location": {
+            "character_start": 25717,
+            "character_end": 25878
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 25883,
+                "character_end": 25897
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+              "raw_html": "<td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td>",
+              "location": {
+                "character_start": 25897,
+                "character_end": 26117
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+          "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>",
+          "location": {
+            "character_start": 25879,
+            "character_end": 26122
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/Armours/Boots/FourBootsInt7"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 26127,
+                "character_end": 26140
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/Armours/Boots/FourBootsInt7",
+              "raw_html": "<td>Metadata/Items/Armours/Boots/FourBootsInt7</td>",
+              "location": {
+                "character_start": 26140,
+                "character_end": 26191
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/Armours/Boots/FourBootsInt7",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/Armours/Boots/FourBootsInt7</td></tr>",
+          "location": {
+            "character_start": 26123,
+            "character_end": 26196
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "int_armour, boots, armour"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 26201,
+                "character_end": 26214
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "int_armour, boots, armour",
+              "raw_html": "<td>int_armour, boots, armour</td>",
+              "location": {
+                "character_start": 26214,
+                "character_end": 26248
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagsint_armour, boots, armour",
+          "raw_html": "<tr><td>Tags</td><td>int_armour, boots, armour</td></tr>",
+          "location": {
+            "character_start": 26197,
+            "character_end": 26253
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Armours/Boots/Basetypes/BootsInt01"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 26258,
+                "character_end": 26271
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Armours/Boots/Basetypes/BootsInt01",
+              "raw_html": "<td>Art/2DItems/Armours/Boots/Basetypes/BootsInt01</td>",
+              "location": {
+                "character_start": 26271,
+                "character_end": 26326
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Armours/Boots/Basetypes/BootsInt01",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Armours/Boots/Basetypes/BootsInt01</td></tr>",
+          "location": {
+            "character_start": 26254,
+            "character_end": 26331
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 52\n\n\nBaseType Studded Sandals\n\n\nBaseType 징 박힌 샌들\n\n\nClass 장화\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge\n\n\nTypeMetadata/Items/Armours/Boots/FourBootsInt7\n\n\nTagsint_armour, boots, armour\n\n\nIconArt/2DItems/Armours/Boots/Basetypes/BootsInt01",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>52</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Studded Sandals</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>징 박힌 샌들</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Boots\">장화</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Armours/Boots/FourBootsInt7</td></tr>\n<tr><td>Tags</td><td>int_armour, boots, armour</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Armours/Boots/Basetypes/BootsInt01</td></tr></tbody></table>",
+      "location": {
+        "character_start": 25197,
+        "character_end": 26347
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "b83667fb97ca2da3:table:1",
+      "role": "inheritance_parameters",
+      "tab_context": null,
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 26536,
+                "character_end": 26548
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 26548,
+                "character_end": 26560
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 26532,
+            "character_end": 26565
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 26600,
+                "character_end": 26624
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 26624,
+                "character_end": 26634
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 26596,
+            "character_end": 26639
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default, armour, boots"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 26643,
+                "character_end": 26660
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default, armour, boots",
+              "raw_html": "<td>default, armour, boots</td>",
+              "location": {
+                "character_start": 26660,
+                "character_end": 26691
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault, armour, boots",
+          "raw_html": "<tr><td>Base.tag</td><td>default, armour, boots</td></tr>",
+          "location": {
+            "character_start": 26639,
+            "character_end": 26696
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Base.x_size",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.x_size",
+              "raw_html": "<td>Base.x_size</td>",
+              "location": {
+                "character_start": 26700,
+                "character_end": 26720
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 26720,
+                "character_end": 26730
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.x_size2",
+          "raw_html": "<tr><td>Base.x_size</td><td>2</td></tr>",
+          "location": {
+            "character_start": 26696,
+            "character_end": 26735
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Base.y_size",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.y_size",
+              "raw_html": "<td>Base.y_size</td>",
+              "location": {
+                "character_start": 26739,
+                "character_end": 26759
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 26759,
+                "character_end": 26769
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.y_size2",
+          "raw_html": "<tr><td>Base.y_size</td><td>2</td></tr>",
+          "location": {
+            "character_start": 26735,
+            "character_end": 26774
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 26778,
+                "character_end": 26813
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 26813,
+                "character_end": 26865
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 26774,
+            "character_end": 26870
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Mods.mod_stat_description_list",
+            "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.mod_stat_description_list",
+              "raw_html": "<td>Mods.mod_stat_description_list</td>",
+              "location": {
+                "character_start": 26874,
+                "character_end": 26913
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 26913,
+                "character_end": 26978
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 26870,
+            "character_end": 26983
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Mods.enable_rarity",
+            "normal, magic, rare, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 26987,
+                "character_end": 27014
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "normal, magic, rare, unique",
+              "raw_html": "<td>normal, magic, rare, unique</td>",
+              "location": {
+                "character_start": 27014,
+                "character_end": 27050
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritynormal, magic, rare, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+          "location": {
+            "character_start": 26983,
+            "character_end": 27055
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Mods.inventory_type",
+            "Boots"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.inventory_type",
+              "raw_html": "<td>Mods.inventory_type</td>",
+              "location": {
+                "character_start": 27059,
+                "character_end": 27087
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Boots",
+              "raw_html": "<td>Boots</td>",
+              "location": {
+                "character_start": 27087,
+                "character_end": 27101
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.inventory_typeBoots",
+          "raw_html": "<tr><td>Mods.inventory_type</td><td>Boots</td></tr>",
+          "location": {
+            "character_start": 27055,
+            "character_end": 27106
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 9,
+          "cells": [
+            "Quality.max_quality",
+            "20"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Quality.max_quality",
+              "raw_html": "<td>Quality.max_quality</td>",
+              "location": {
+                "character_start": 27110,
+                "character_end": 27138
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "20",
+              "raw_html": "<td>20</td>",
+              "location": {
+                "character_start": 27138,
+                "character_end": 27149
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Quality.max_quality20",
+          "raw_html": "<tr><td>Quality.max_quality</td><td>20</td></tr>",
+          "location": {
+            "character_start": 27106,
+            "character_end": 27154
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 10,
+          "cells": [
+            "Sockets.socket_info",
+            "1:5:100"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Sockets.socket_info",
+              "raw_html": "<td>Sockets.socket_info</td>",
+              "location": {
+                "character_start": 27158,
+                "character_end": 27186
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1:5:100",
+              "raw_html": "<td>1:5:100</td>",
+              "location": {
+                "character_start": 27186,
+                "character_end": 27202
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Sockets.socket_info1:5:100",
+          "raw_html": "<tr><td>Sockets.socket_info</td><td>1:5:100</td></tr>",
+          "location": {
+            "character_start": 27154,
+            "character_end": 27207
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, armour, boots\n\nBase.x_size2\n\nBase.y_size2\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeBoots\n\nQuality.max_quality20\n\nSockets.socket_info1:5:100",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"jNan6rouao\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, armour, boots</td></tr><tr><td>Base.x_size</td><td>2</td></tr><tr><td>Base.y_size</td><td>2</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Boots</td></tr><tr><td>Quality.max_quality</td><td>20</td></tr><tr><td>Sockets.socket_info</td><td>1:5:100</td></tr></tbody></table>",
+      "location": {
+        "character_start": 26456,
+        "character_end": 27223
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/Armours/Boots/FourBootsInt7",
+      "table_id": "b83667fb97ca2da3:table:0",
+      "row_index": 6,
+      "location": {
+        "character_start": 26123,
+        "character_end": 26196
+      },
+      "tab_context": null,
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/Armours/Boots/FourBootsInt7",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1Armours~1Boots~1FourBootsInt7",
+      "raw_value": {
+        "domain": "item",
+        "drop_level": 52,
+        "implicits": [],
+        "inventory_height": 2,
+        "inventory_width": 2,
+        "inherits_from": "Metadata/Items/Armours/Boots/AbstractBoots",
+        "item_class": "Boots",
+        "name": "Studded Sandals",
+        "properties": {
+          "energy_shield": {
+            "max": 57,
+            "min": 57
+          }
+        },
+        "release_state": "released",
+        "tags": [
+          "int_armour",
+          "boots",
+          "armour",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsInt01.dds",
+          "id": "FourBootsInt7"
+        },
+        "requirements": {
+          "dexterity": 0,
+          "intelligence": 69,
+          "level": 52,
+          "strength": 0
+        }
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "징 박힌 샌들 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

@@ -1,0 +1,509 @@
+{
+  "status": "linked",
+  "notice": "AUDITED_PARTIAL. 공식 commit_labeled_0.5.5와 PoE2DB version_unconfirmed를 분리합니다. 식별 문자열 일치는 효과·버전 동일성 및 인게임 검증이 아닙니다. override를 적용하지 않았습니다. baseline 0.5는 이번 조회에 포함하지 않습니다.",
+  "query": "Tactician",
+  "filters": {
+    "kind": "all",
+    "character_class": null,
+    "ascendancy": null
+  },
+  "results": [
+    {
+      "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/9/ascendancies/0",
+      "kind": "ascendancies",
+      "match_evidence": [
+        {
+          "space": "ascendancies",
+          "field": "name",
+          "value": "Tactician",
+          "match": "exact",
+          "matched_owner": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/9/ascendancies/0"
+        }
+      ],
+      "official": {
+        "record": {
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/9/ascendancies/0",
+          "pointer": "/classes/9/ascendancies/0",
+          "source_key": 0,
+          "raw": {
+            "id": "Mercenary1",
+            "name": "Tactician",
+            "image": "Art/2DArt/BaseClassIllustrations/TacticianAscendancy.png",
+            "offsetX": 1.58839e-05,
+            "offsetY": -1332,
+            "flavourText": "Countless wars have left you with skills somewhat resembling a decent officer...",
+            "flavourTextColour": "f0e6ae",
+            "flavourTextSize": 135,
+            "flavourTextRect": {
+              "x": 0,
+              "y": -600,
+              "width": 1000,
+              "height": 500
+            },
+            "overridePairs": []
+          },
+          "identifiers": {
+            "id": "Mercenary1",
+            "name": "Tactician"
+          }
+        },
+        "source": {
+          "commit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+          "version_status": "commit_labeled_0.5.5",
+          "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+          "git_blob_sha1": "04f67f6704c9076ddd4ae6ca67174224dfb72899",
+          "bytes": 5140821,
+          "local_path": "research/character_source_probe/sources/cb2bea1941d74198815c.bin",
+          "manifest": {
+            "request_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+            "final_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+            "collected_at": "2026-09-16T22:51:32.370314+00:00",
+            "http_status": 200,
+            "content_type": "text/plain; charset=utf-8",
+            "bytes": 5140821,
+            "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+            "path": "sources/cb2bea1941d74198815c.bin",
+            "source_kind": "official_repository",
+            "version_status": "commit_labeled_0.5.5"
+          }
+        },
+        "nested_ascendancies": [],
+        "members": [
+          {
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/16249",
+            "pointer": "/nodes/16249",
+            "area": "nodes",
+            "name": "Watch How I Do It",
+            "id": "AscendancyMercenary1Notable2",
+            "skill": 16249,
+            "evidence": [
+              {
+                "type": "node_ascendancyId",
+                "pointer": "/nodes/16249/ascendancyId",
+                "value": "Mercenary1",
+                "declaration_pointers": [
+                  "/classes/9/ascendancies/0"
+                ],
+                "status": "declared"
+              }
+            ]
+          },
+          {
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/32560",
+            "pointer": "/nodes/32560",
+            "area": "nodes",
+            "name": "Presence Area",
+            "id": "AscendancyMercenary1Small3",
+            "skill": 32560,
+            "evidence": [
+              {
+                "type": "node_ascendancyId",
+                "pointer": "/nodes/32560/ascendancyId",
+                "value": "Mercenary1",
+                "declaration_pointers": [
+                  "/classes/9/ascendancies/0"
+                ],
+                "status": "declared"
+              }
+            ]
+          },
+          {
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/10371",
+            "pointer": "/nodes/10371",
+            "area": "nodes",
+            "name": "Whoever Pays Best",
+            "id": "AscendancyMercenary1Notable3",
+            "skill": 10371,
+            "evidence": [
+              {
+                "type": "node_ascendancyId",
+                "pointer": "/nodes/10371/ascendancyId",
+                "value": "Mercenary1",
+                "declaration_pointers": [
+                  "/classes/9/ascendancies/0"
+                ],
+                "status": "declared"
+              }
+            ]
+          },
+          {
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/15044",
+            "pointer": "/nodes/15044",
+            "area": "nodes",
+            "name": "A Solid Plan",
+            "id": "AscendancyMercenary1Notable1",
+            "skill": 15044,
+            "evidence": [
+              {
+                "type": "node_ascendancyId",
+                "pointer": "/nodes/15044/ascendancyId",
+                "value": "Mercenary1",
+                "declaration_pointers": [
+                  "/classes/9/ascendancies/0"
+                ],
+                "status": "declared"
+              }
+            ]
+          },
+          {
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/42845",
+            "pointer": "/nodes/42845",
+            "area": "nodes",
+            "name": "Banner Area",
+            "id": "AscendancyMercenary1Small2",
+            "skill": 42845,
+            "evidence": [
+              {
+                "type": "node_ascendancyId",
+                "pointer": "/nodes/42845/ascendancyId",
+                "value": "Mercenary1",
+                "declaration_pointers": [
+                  "/classes/9/ascendancies/0"
+                ],
+                "status": "declared"
+              }
+            ]
+          },
+          {
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/29162",
+            "pointer": "/nodes/29162",
+            "area": "nodes",
+            "name": "Spirit",
+            "id": "AscendancyMercenary1Small1",
+            "skill": 29162,
+            "evidence": [
+              {
+                "type": "node_ascendancyId",
+                "pointer": "/nodes/29162/ascendancyId",
+                "value": "Mercenary1",
+                "declaration_pointers": [
+                  "/classes/9/ascendancies/0"
+                ],
+                "status": "declared"
+              }
+            ]
+          },
+          {
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/54838",
+            "pointer": "/nodes/54838",
+            "area": "nodes",
+            "name": "Right Where We Want Them",
+            "id": "AscendancyMercenary1Notable5",
+            "skill": 54838,
+            "evidence": [
+              {
+                "type": "node_ascendancyId",
+                "pointer": "/nodes/54838/ascendancyId",
+                "value": "Mercenary1",
+                "declaration_pointers": [
+                  "/classes/9/ascendancies/0"
+                ],
+                "status": "declared"
+              }
+            ]
+          },
+          {
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/4245",
+            "pointer": "/nodes/4245",
+            "area": "nodes",
+            "name": "Pin Buildup",
+            "id": "AscendancyMercenary1Small4",
+            "skill": 4245,
+            "evidence": [
+              {
+                "type": "node_ascendancyId",
+                "pointer": "/nodes/4245/ascendancyId",
+                "value": "Mercenary1",
+                "declaration_pointers": [
+                  "/classes/9/ascendancies/0"
+                ],
+                "status": "declared"
+              }
+            ]
+          },
+          {
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/44746",
+            "pointer": "/nodes/44746",
+            "area": "nodes",
+            "name": "Suppressing Fire",
+            "id": "AscendancyMercenary1Notable4_",
+            "skill": 44746,
+            "evidence": [
+              {
+                "type": "node_ascendancyId",
+                "pointer": "/nodes/44746/ascendancyId",
+                "value": "Mercenary1",
+                "declaration_pointers": [
+                  "/classes/9/ascendancies/0"
+                ],
+                "status": "declared"
+              }
+            ]
+          },
+          {
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/46522",
+            "pointer": "/nodes/46522",
+            "area": "nodes",
+            "name": "Pin Buildup",
+            "id": "AscendancyMercenary1Small5_",
+            "skill": 46522,
+            "evidence": [
+              {
+                "type": "node_ascendancyId",
+                "pointer": "/nodes/46522/ascendancyId",
+                "value": "Mercenary1",
+                "declaration_pointers": [
+                  "/classes/9/ascendancies/0"
+                ],
+                "status": "declared"
+              }
+            ]
+          },
+          {
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/36252",
+            "pointer": "/nodes/36252",
+            "area": "nodes",
+            "name": "Tactician",
+            "id": "AscendancyMercenary1Start",
+            "skill": 36252,
+            "evidence": [
+              {
+                "type": "node_ascendancyId",
+                "pointer": "/nodes/36252/ascendancyId",
+                "value": "Mercenary1",
+                "declaration_pointers": [
+                  "/classes/9/ascendancies/0"
+                ],
+                "status": "declared"
+              }
+            ]
+          },
+          {
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/54892",
+            "pointer": "/nodes/54892",
+            "area": "nodes",
+            "name": "Armour and Evasion",
+            "id": "AscendancyMercenary1Small7_",
+            "skill": 54892,
+            "evidence": [
+              {
+                "type": "node_ascendancyId",
+                "pointer": "/nodes/54892/ascendancyId",
+                "value": "Mercenary1",
+                "declaration_pointers": [
+                  "/classes/9/ascendancies/0"
+                ],
+                "status": "declared"
+              }
+            ]
+          },
+          {
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/32637",
+            "pointer": "/nodes/32637",
+            "area": "nodes",
+            "name": "Stay Light, Use Cover",
+            "id": "AscendancyMercenary1Notable7",
+            "skill": 32637,
+            "evidence": [
+              {
+                "type": "node_ascendancyId",
+                "pointer": "/nodes/32637/ascendancyId",
+                "value": "Mercenary1",
+                "declaration_pointers": [
+                  "/classes/9/ascendancies/0"
+                ],
+                "status": "declared"
+              }
+            ]
+          },
+          {
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/30151",
+            "pointer": "/nodes/30151",
+            "area": "nodes",
+            "name": "Armour and Evasion",
+            "id": "AscendancyMercenary1Small6",
+            "skill": 30151,
+            "evidence": [
+              {
+                "type": "node_ascendancyId",
+                "pointer": "/nodes/30151/ascendancyId",
+                "value": "Mercenary1",
+                "declaration_pointers": [
+                  "/classes/9/ascendancies/0"
+                ],
+                "status": "declared"
+              }
+            ]
+          },
+          {
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/44371",
+            "pointer": "/nodes/44371",
+            "area": "nodes",
+            "name": "Polish That Gear",
+            "id": "AscendancyMercenary1Notable6",
+            "skill": 44371,
+            "evidence": [
+              {
+                "type": "node_ascendancyId",
+                "pointer": "/nodes/44371/ascendancyId",
+                "value": "Mercenary1",
+                "declaration_pointers": [
+                  "/classes/9/ascendancies/0"
+                ],
+                "status": "declared"
+              }
+            ]
+          },
+          {
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/762",
+            "pointer": "/nodes/762",
+            "area": "nodes",
+            "name": "Minion Damage",
+            "id": "AscendancyMercenary1Small9",
+            "skill": 762,
+            "evidence": [
+              {
+                "type": "node_ascendancyId",
+                "pointer": "/nodes/762/ascendancyId",
+                "value": "Mercenary1",
+                "declaration_pointers": [
+                  "/classes/9/ascendancies/0"
+                ],
+                "status": "declared"
+              }
+            ]
+          },
+          {
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/12054",
+            "pointer": "/nodes/12054",
+            "area": "nodes",
+            "name": "Totem Damage",
+            "id": "AscendancyMercenary1Small8",
+            "skill": 12054,
+            "evidence": [
+              {
+                "type": "node_ascendancyId",
+                "pointer": "/nodes/12054/ascendancyId",
+                "value": "Mercenary1",
+                "declaration_pointers": [
+                  "/classes/9/ascendancies/0"
+                ],
+                "status": "declared"
+              }
+            ]
+          },
+          {
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/1988",
+            "pointer": "/nodes/1988",
+            "area": "nodes",
+            "name": "Unleash Hell!",
+            "id": "AscendancyMercenary1Notable9_",
+            "skill": 1988,
+            "evidence": [
+              {
+                "type": "node_ascendancyId",
+                "pointer": "/nodes/1988/ascendancyId",
+                "value": "Mercenary1",
+                "declaration_pointers": [
+                  "/classes/9/ascendancies/0"
+                ],
+                "status": "declared"
+              }
+            ]
+          },
+          {
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/37523",
+            "pointer": "/nodes/37523",
+            "area": "nodes",
+            "name": "Cannons, Ready!",
+            "id": "AscendancyMercenary1Notable8",
+            "skill": 37523,
+            "evidence": [
+              {
+                "type": "node_ascendancyId",
+                "pointer": "/nodes/37523/ascendancyId",
+                "value": "Mercenary1",
+                "declaration_pointers": [
+                  "/classes/9/ascendancies/0"
+                ],
+                "status": "declared"
+              }
+            ]
+          },
+          {
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/24696",
+            "pointer": "/nodes/24696",
+            "area": "nodes",
+            "name": "Totem Damage",
+            "id": "AscendancyMercenary1Small10",
+            "skill": 24696,
+            "evidence": [
+              {
+                "type": "node_ascendancyId",
+                "pointer": "/nodes/24696/ascendancyId",
+                "value": "Mercenary1",
+                "declaration_pointers": [
+                  "/classes/9/ascendancies/0"
+                ],
+                "status": "declared"
+              }
+            ]
+          },
+          {
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/4086",
+            "pointer": "/nodes/4086",
+            "area": "nodes",
+            "name": "Strategic Embankments",
+            "id": "AscendancyMercenary1Notable10_",
+            "skill": 4086,
+            "evidence": [
+              {
+                "type": "node_ascendancyId",
+                "pointer": "/nodes/4086/ascendancyId",
+                "value": "Mercenary1",
+                "declaration_pointers": [
+                  "/classes/9/ascendancies/0"
+                ],
+                "status": "declared"
+              }
+            ]
+          }
+        ],
+        "owned_override_pairs": [],
+        "referencing_override_pairs": [],
+        "exceptions": []
+      },
+      "membership": {
+        "classes": [
+          "/classes/9"
+        ],
+        "ascendancies": [
+          "Mercenary1"
+        ],
+        "evidence": [
+          {
+            "type": "nested_ascendancy",
+            "pointer": "/classes/9/ascendancies/0",
+            "owner": "/classes/9"
+          }
+        ]
+      },
+      "poe2db": [],
+      "poe2db_availability": "not_observed_for_official_record",
+      "matched_local_records": [],
+      "matched_source_rows": []
+    }
+  ],
+  "diagnostics": [],
+  "total": 2,
+  "shown": 1,
+  "omitted": 1,
+  "corpus_counts": {
+    "classes": 12,
+    "ascendancies": 25,
+    "nodes": 5153,
+    "skillOverrides": 80
+  },
+  "matched_before_filters": 2,
+  "eligible_before_validation": 2
+}

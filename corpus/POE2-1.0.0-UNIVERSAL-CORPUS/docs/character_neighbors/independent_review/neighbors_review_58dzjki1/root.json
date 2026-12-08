@@ -1,0 +1,1168 @@
+{
+  "status": "found_with_observations",
+  "notice": "공식 commit_labeled_0.5.5와 한국어 version_unconfirmed를 분리합니다. 원문 방향은 게임 이동·배분 방향이 아닙니다. 식별 대응은 문장별 효과·버전 동일성 인증이 아닙니다. 빈 stats는 효과 없음이 아닙니다. baseline 0.5 보충·override 적용·경로/포인트 계산·인게임 검증 없음.",
+  "query": "/nodes/root",
+  "official_source": {
+    "commit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+    "version_status": "commit_labeled_0.5.5",
+    "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+    "git_blob_sha1": "04f67f6704c9076ddd4ae6ca67174224dfb72899",
+    "bytes": 5140821,
+    "local_path": "research/character_source_probe/sources/cb2bea1941d74198815c.bin",
+    "manifest": {
+      "request_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+      "final_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+      "collected_at": "2026-09-16T22:51:32.370314+00:00",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 5140821,
+      "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+      "path": "sources/cb2bea1941d74198815c.bin",
+      "source_kind": "official_repository",
+      "version_status": "commit_labeled_0.5.5"
+    }
+  },
+  "korean_source": {
+    "request_url": "https://poe2db.tw/data/passive-skill-tree/4.5/data_kr.json?5",
+    "discovery_reason": "트리 HTML lang=kr 및 직접 script getUrl의 /data/${t}/${s}/${n}_${e}.json?5, poe2version=4.5, type=data로 산출",
+    "collected_at_utc": "2026-09-18T05:04:36.216262+00:00",
+    "version_status": "version_unconfirmed",
+    "snapshot": "20260918",
+    "final_url": "https://poe2db.tw/data/passive-skill-tree/4.5/data_kr.json?5",
+    "http_status": 200,
+    "content_type": "application/json",
+    "response_headers": {
+      "Date": "Fri, 18 Sep 2026 05:04:36 GMT",
+      "Content-Type": "application/json",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Server": "cloudflare",
+      "Last-Modified": "Sat, 05 Sep 2026 11:25:53 GMT",
+      "Vary": "Accept-Encoding",
+      "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Cache-Control": "max-age=31536000, public",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=m57UMYrFNZWwY3ivQx77zy7SaQWBjomCiRoHOMjr2rX5K9VIQFsoHNEu9IViC9TBzjSHlAvh%2FqRNaU9JMoSBVQiX6XT1zLqtzGi%2FLeuzb3n4BmyBmVx%2BEk9gGak%3D\"}]}",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "cf-cache-status": "DYNAMIC",
+      "ETag": "W/\"1ed2db-65abaa5dbbdba-br\"",
+      "CF-RAY": "a3cdcf93b84ed748-NRT",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "status": "http_success_content_unchecked",
+    "path": "collections/poe2db_korean_passives/20260918/responses/77fa7debd25626bdf0c1.bin",
+    "bytes": 2020059,
+    "sha256": "745fb4c358bed25ba6d3f41ceca53df6eb457af358010d68b128b5ed93696963"
+  },
+  "korean_snapshot": "20260918",
+  "node": {
+    "official": {
+      "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/root",
+      "pointer": "/nodes/root",
+      "space": "nodes",
+      "source_key": "root",
+      "raw": {
+        "group": 0,
+        "orbit": 0,
+        "orbitIndex": 0,
+        "out": [
+          "50459",
+          "47175",
+          "50986",
+          "61525",
+          "54447",
+          "44683"
+        ],
+        "in": [],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "stats_state": "absent"
+    },
+    "korean": {
+      "status": "no_identifier_candidate",
+      "total": 0,
+      "candidates": [],
+      "diagnostics": []
+    },
+    "context_exceptions": [
+      {
+        "kind": "unresolved_reference",
+        "pointer": "/nodes/root/group",
+        "value": 0,
+        "reason": "원본 명시 참조의 후보 부재 또는 복수 후보; 사용 불가를 의미하지 않음",
+        "relation_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/root/group:group",
+        "side": "target",
+        "searched_areas": [
+          "groups"
+        ],
+        "candidates": []
+      }
+    ]
+  },
+  "neighbors": [
+    {
+      "target_key": "50459",
+      "status": "resolved_reference",
+      "relation_occurrences": [
+        0,
+        6
+      ],
+      "record": {
+        "official": {
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/50459",
+          "pointer": "/nodes/50459",
+          "space": "nodes",
+          "source_key": "50459",
+          "raw": {
+            "id": "ranger596",
+            "skill": 50459,
+            "name": "RANGER",
+            "icon": "Art/2DArt/SkillIcons/passives/blankDex.png",
+            "stats": [],
+            "classStartIndex": [
+              2,
+              8
+            ],
+            "group": 912,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": 1274.68,
+            "y": 735.845,
+            "out": [
+              "46990",
+              "1583",
+              "24665",
+              "41736",
+              "63493",
+              "36365",
+              "13828",
+              "56651"
+            ],
+            "in": [],
+            "edges": [
+              0,
+              3518,
+              3519,
+              3520,
+              3521,
+              3522,
+              3523,
+              3524,
+              3525
+            ]
+          },
+          "stats_state": "empty_array"
+        },
+        "korean": {
+          "status": "identifier_candidate",
+          "total": 1,
+          "candidates": [
+            {
+              "source_row_id": "ko-tree:20260918:50459",
+              "pointer": "/nodes/50459",
+              "name": "레인저",
+              "effects": [],
+              "stats_state": "empty_array",
+              "effect_attribution": "no_display_effects_extracted",
+              "placeholder_observed": false,
+              "official_match_status": "id_and_skill_match",
+              "matched_candidate": {
+                "space": "nodes",
+                "pointer": "/nodes/50459",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/50459",
+                "evidence": [
+                  {
+                    "source_field": "id",
+                    "source_value": "ranger596",
+                    "official_field": "id",
+                    "comparison": "identifier_string_match"
+                  },
+                  {
+                    "source_field": "skill",
+                    "source_value": 50459,
+                    "official_field": "skill",
+                    "comparison": "identifier_string_match"
+                  }
+                ],
+                "effect_version_identity": "unconfirmed",
+                "in_game_validation": "unverified"
+              },
+              "all_official_candidates": [
+                {
+                  "space": "nodes",
+                  "pointer": "/nodes/50459",
+                  "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/50459",
+                  "evidence": [
+                    {
+                      "source_field": "id",
+                      "source_value": "ranger596",
+                      "official_field": "id",
+                      "comparison": "identifier_string_match"
+                    },
+                    {
+                      "source_field": "skill",
+                      "source_value": 50459,
+                      "official_field": "skill",
+                      "comparison": "identifier_string_match"
+                    }
+                  ],
+                  "effect_version_identity": "unconfirmed",
+                  "in_game_validation": "unverified"
+                }
+              ]
+            }
+          ],
+          "diagnostics": []
+        },
+        "context_exceptions": []
+      }
+    },
+    {
+      "target_key": "47175",
+      "status": "resolved_reference",
+      "relation_occurrences": [
+        1,
+        7
+      ],
+      "record": {
+        "official": {
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/47175",
+          "pointer": "/nodes/47175",
+          "space": "nodes",
+          "source_key": "47175",
+          "raw": {
+            "id": "marauder594",
+            "skill": 47175,
+            "name": "MARAUDER",
+            "icon": "Art/2DArt/SkillIcons/passives/blankStr.png",
+            "stats": [],
+            "classStartIndex": [
+              0,
+              6
+            ],
+            "group": 746,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": -1271.19,
+            "y": 733.095,
+            "out": [
+              "16732",
+              "51916",
+              "54579",
+              "5852",
+              "33812",
+              "32534",
+              "3936",
+              "38646"
+            ],
+            "in": [],
+            "edges": [
+              1,
+              2815,
+              2816,
+              2817,
+              2818,
+              2819,
+              2820,
+              2821,
+              2822
+            ]
+          },
+          "stats_state": "empty_array"
+        },
+        "korean": {
+          "status": "identifier_candidate",
+          "total": 1,
+          "candidates": [
+            {
+              "source_row_id": "ko-tree:20260918:47175",
+              "pointer": "/nodes/47175",
+              "name": "머라우더",
+              "effects": [],
+              "stats_state": "empty_array",
+              "effect_attribution": "no_display_effects_extracted",
+              "placeholder_observed": false,
+              "official_match_status": "id_and_skill_match",
+              "matched_candidate": {
+                "space": "nodes",
+                "pointer": "/nodes/47175",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/47175",
+                "evidence": [
+                  {
+                    "source_field": "id",
+                    "source_value": "marauder594",
+                    "official_field": "id",
+                    "comparison": "identifier_string_match"
+                  },
+                  {
+                    "source_field": "skill",
+                    "source_value": 47175,
+                    "official_field": "skill",
+                    "comparison": "identifier_string_match"
+                  }
+                ],
+                "effect_version_identity": "unconfirmed",
+                "in_game_validation": "unverified"
+              },
+              "all_official_candidates": [
+                {
+                  "space": "nodes",
+                  "pointer": "/nodes/47175",
+                  "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/47175",
+                  "evidence": [
+                    {
+                      "source_field": "id",
+                      "source_value": "marauder594",
+                      "official_field": "id",
+                      "comparison": "identifier_string_match"
+                    },
+                    {
+                      "source_field": "skill",
+                      "source_value": 47175,
+                      "official_field": "skill",
+                      "comparison": "identifier_string_match"
+                    }
+                  ],
+                  "effect_version_identity": "unconfirmed",
+                  "in_game_validation": "unverified"
+                }
+              ]
+            }
+          ],
+          "diagnostics": []
+        },
+        "context_exceptions": []
+      }
+    },
+    {
+      "target_key": "50986",
+      "status": "resolved_reference",
+      "relation_occurrences": [
+        2,
+        8
+      ],
+      "record": {
+        "official": {
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/50986",
+          "pointer": "/nodes/50986",
+          "space": "nodes",
+          "source_key": "50986",
+          "raw": {
+            "id": "duelist597",
+            "skill": 50986,
+            "name": "DUELIST",
+            "icon": "Art/2DArt/SkillIcons/passives/damagedualwield.png",
+            "stats": [],
+            "classStartIndex": [
+              3,
+              9
+            ],
+            "group": 825,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": 1.945,
+            "y": 1469.82,
+            "out": [
+              "39383",
+              "10889",
+              "62386",
+              "36252",
+              "7120",
+              "55536",
+              "59915"
+            ],
+            "in": [
+              "59779"
+            ],
+            "edges": [
+              2,
+              3085,
+              3193,
+              3194,
+              3195,
+              3196,
+              3197,
+              3198,
+              3199
+            ]
+          },
+          "stats_state": "empty_array"
+        },
+        "korean": {
+          "status": "identifier_candidate",
+          "total": 1,
+          "candidates": [
+            {
+              "source_row_id": "ko-tree:20260918:50986",
+              "pointer": "/nodes/50986",
+              "name": "듀얼리스트",
+              "effects": [],
+              "stats_state": "empty_array",
+              "effect_attribution": "no_display_effects_extracted",
+              "placeholder_observed": false,
+              "official_match_status": "id_and_skill_match",
+              "matched_candidate": {
+                "space": "nodes",
+                "pointer": "/nodes/50986",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/50986",
+                "evidence": [
+                  {
+                    "source_field": "id",
+                    "source_value": "duelist597",
+                    "official_field": "id",
+                    "comparison": "identifier_string_match"
+                  },
+                  {
+                    "source_field": "skill",
+                    "source_value": 50986,
+                    "official_field": "skill",
+                    "comparison": "identifier_string_match"
+                  }
+                ],
+                "effect_version_identity": "unconfirmed",
+                "in_game_validation": "unverified"
+              },
+              "all_official_candidates": [
+                {
+                  "space": "nodes",
+                  "pointer": "/nodes/50986",
+                  "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/50986",
+                  "evidence": [
+                    {
+                      "source_field": "id",
+                      "source_value": "duelist597",
+                      "official_field": "id",
+                      "comparison": "identifier_string_match"
+                    },
+                    {
+                      "source_field": "skill",
+                      "source_value": 50986,
+                      "official_field": "skill",
+                      "comparison": "identifier_string_match"
+                    }
+                  ],
+                  "effect_version_identity": "unconfirmed",
+                  "in_game_validation": "unverified"
+                }
+              ]
+            }
+          ],
+          "diagnostics": []
+        },
+        "context_exceptions": []
+      }
+    },
+    {
+      "target_key": "61525",
+      "status": "resolved_reference",
+      "relation_occurrences": [
+        3,
+        9
+      ],
+      "record": {
+        "official": {
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/61525",
+          "pointer": "/nodes/61525",
+          "space": "nodes",
+          "source_key": "61525",
+          "raw": {
+            "id": "templar598",
+            "skill": 61525,
+            "name": "TEMPLAR",
+            "icon": "Art/2DArt/SkillIcons/passives/axedmgspeed.png",
+            "stats": [],
+            "classStartIndex": [
+              5,
+              11
+            ],
+            "group": 747,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": -1245.18,
+            "y": -728.895,
+            "out": [
+              "13855",
+              "35715",
+              "26353",
+              "950",
+              "28429",
+              "35535",
+              "42761"
+            ],
+            "in": [
+              "50084"
+            ],
+            "edges": [
+              3,
+              2737,
+              2823,
+              2824,
+              2825,
+              2826,
+              2827,
+              2828,
+              2829
+            ]
+          },
+          "stats_state": "empty_array"
+        },
+        "korean": {
+          "status": "identifier_candidate",
+          "total": 1,
+          "candidates": [
+            {
+              "source_row_id": "ko-tree:20260918:61525",
+              "pointer": "/nodes/61525",
+              "name": "템플러",
+              "effects": [],
+              "stats_state": "empty_array",
+              "effect_attribution": "no_display_effects_extracted",
+              "placeholder_observed": false,
+              "official_match_status": "id_and_skill_match",
+              "matched_candidate": {
+                "space": "nodes",
+                "pointer": "/nodes/61525",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/61525",
+                "evidence": [
+                  {
+                    "source_field": "id",
+                    "source_value": "templar598",
+                    "official_field": "id",
+                    "comparison": "identifier_string_match"
+                  },
+                  {
+                    "source_field": "skill",
+                    "source_value": 61525,
+                    "official_field": "skill",
+                    "comparison": "identifier_string_match"
+                  }
+                ],
+                "effect_version_identity": "unconfirmed",
+                "in_game_validation": "unverified"
+              },
+              "all_official_candidates": [
+                {
+                  "space": "nodes",
+                  "pointer": "/nodes/61525",
+                  "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/61525",
+                  "evidence": [
+                    {
+                      "source_field": "id",
+                      "source_value": "templar598",
+                      "official_field": "id",
+                      "comparison": "identifier_string_match"
+                    },
+                    {
+                      "source_field": "skill",
+                      "source_value": 61525,
+                      "official_field": "skill",
+                      "comparison": "identifier_string_match"
+                    }
+                  ],
+                  "effect_version_identity": "unconfirmed",
+                  "in_game_validation": "unverified"
+                }
+              ]
+            }
+          ],
+          "diagnostics": []
+        },
+        "context_exceptions": []
+      }
+    },
+    {
+      "target_key": "54447",
+      "status": "resolved_reference",
+      "relation_occurrences": [
+        4,
+        10
+      ],
+      "record": {
+        "official": {
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/54447",
+          "pointer": "/nodes/54447",
+          "space": "nodes",
+          "source_key": "54447",
+          "raw": {
+            "id": "witch595",
+            "skill": 54447,
+            "name": "WITCH",
+            "icon": "Art/2DArt/SkillIcons/passives/blankInt.png",
+            "stats": [],
+            "classStartIndex": [
+              1,
+              7
+            ],
+            "group": 818,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": 0.005,
+            "y": -1490.58,
+            "out": [
+              "23710",
+              "59822",
+              "32699",
+              "40721",
+              "22147",
+              "8305",
+              "4739"
+            ],
+            "in": [
+              "44871"
+            ],
+            "edges": [
+              4,
+              3111,
+              3147,
+              3148,
+              3149,
+              3150,
+              3151,
+              3152,
+              3153
+            ]
+          },
+          "stats_state": "empty_array"
+        },
+        "korean": {
+          "status": "identifier_candidate",
+          "total": 1,
+          "candidates": [
+            {
+              "source_row_id": "ko-tree:20260918:54447",
+              "pointer": "/nodes/54447",
+              "name": "위치",
+              "effects": [],
+              "stats_state": "empty_array",
+              "effect_attribution": "no_display_effects_extracted",
+              "placeholder_observed": false,
+              "official_match_status": "id_and_skill_match",
+              "matched_candidate": {
+                "space": "nodes",
+                "pointer": "/nodes/54447",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/54447",
+                "evidence": [
+                  {
+                    "source_field": "id",
+                    "source_value": "witch595",
+                    "official_field": "id",
+                    "comparison": "identifier_string_match"
+                  },
+                  {
+                    "source_field": "skill",
+                    "source_value": 54447,
+                    "official_field": "skill",
+                    "comparison": "identifier_string_match"
+                  }
+                ],
+                "effect_version_identity": "unconfirmed",
+                "in_game_validation": "unverified"
+              },
+              "all_official_candidates": [
+                {
+                  "space": "nodes",
+                  "pointer": "/nodes/54447",
+                  "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/54447",
+                  "evidence": [
+                    {
+                      "source_field": "id",
+                      "source_value": "witch595",
+                      "official_field": "id",
+                      "comparison": "identifier_string_match"
+                    },
+                    {
+                      "source_field": "skill",
+                      "source_value": 54447,
+                      "official_field": "skill",
+                      "comparison": "identifier_string_match"
+                    }
+                  ],
+                  "effect_version_identity": "unconfirmed",
+                  "in_game_validation": "unverified"
+                }
+              ]
+            }
+          ],
+          "diagnostics": []
+        },
+        "context_exceptions": []
+      }
+    },
+    {
+      "target_key": "44683",
+      "status": "resolved_reference",
+      "relation_occurrences": [
+        5,
+        11
+      ],
+      "record": {
+        "official": {
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/44683",
+          "pointer": "/nodes/44683",
+          "space": "nodes",
+          "source_key": "44683",
+          "raw": {
+            "id": "six704",
+            "skill": 44683,
+            "name": "SIX",
+            "icon": "Art/2DArt/SkillIcons/passives/tempint.png",
+            "stats": [],
+            "classStartIndex": [
+              4,
+              10
+            ],
+            "group": 911,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": 1270.43,
+            "y": -728.835,
+            "out": [
+              "5162",
+              "45406",
+              "50198",
+              "11495",
+              "9994",
+              "74",
+              "52980"
+            ],
+            "in": [
+              "10364"
+            ],
+            "edges": [
+              5,
+              3673,
+              3511,
+              3512,
+              3513,
+              3514,
+              3515,
+              3516,
+              3517
+            ]
+          },
+          "stats_state": "empty_array"
+        },
+        "korean": {
+          "status": "identifier_candidate",
+          "total": 1,
+          "candidates": [
+            {
+              "source_row_id": "ko-tree:20260918:44683",
+              "pointer": "/nodes/44683",
+              "name": "6",
+              "effects": [],
+              "stats_state": "empty_array",
+              "effect_attribution": "no_display_effects_extracted",
+              "placeholder_observed": false,
+              "official_match_status": "id_and_skill_match",
+              "matched_candidate": {
+                "space": "nodes",
+                "pointer": "/nodes/44683",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/44683",
+                "evidence": [
+                  {
+                    "source_field": "id",
+                    "source_value": "six704",
+                    "official_field": "id",
+                    "comparison": "identifier_string_match"
+                  },
+                  {
+                    "source_field": "skill",
+                    "source_value": 44683,
+                    "official_field": "skill",
+                    "comparison": "identifier_string_match"
+                  }
+                ],
+                "effect_version_identity": "unconfirmed",
+                "in_game_validation": "unverified"
+              },
+              "all_official_candidates": [
+                {
+                  "space": "nodes",
+                  "pointer": "/nodes/44683",
+                  "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/44683",
+                  "evidence": [
+                    {
+                      "source_field": "id",
+                      "source_value": "six704",
+                      "official_field": "id",
+                      "comparison": "identifier_string_match"
+                    },
+                    {
+                      "source_field": "skill",
+                      "source_value": 44683,
+                      "official_field": "skill",
+                      "comparison": "identifier_string_match"
+                    }
+                  ],
+                  "effect_version_identity": "unconfirmed",
+                  "in_game_validation": "unverified"
+                }
+              ]
+            }
+          ],
+          "diagnostics": []
+        },
+        "context_exceptions": []
+      }
+    }
+  ],
+  "relations": [
+    {
+      "kind": "out",
+      "pointer": "/nodes/root/out/0",
+      "reference_value": "50459",
+      "from_key": "root",
+      "to_key": "50459",
+      "reciprocal_pointers": [],
+      "reciprocity": "absent",
+      "occurrence_id": 0,
+      "target_key": "50459",
+      "target_space": "nodes",
+      "self_loop": false,
+      "status": "resolved_reference"
+    },
+    {
+      "kind": "out",
+      "pointer": "/nodes/root/out/1",
+      "reference_value": "47175",
+      "from_key": "root",
+      "to_key": "47175",
+      "reciprocal_pointers": [],
+      "reciprocity": "absent",
+      "occurrence_id": 1,
+      "target_key": "47175",
+      "target_space": "nodes",
+      "self_loop": false,
+      "status": "resolved_reference"
+    },
+    {
+      "kind": "out",
+      "pointer": "/nodes/root/out/2",
+      "reference_value": "50986",
+      "from_key": "root",
+      "to_key": "50986",
+      "reciprocal_pointers": [],
+      "reciprocity": "absent",
+      "occurrence_id": 2,
+      "target_key": "50986",
+      "target_space": "nodes",
+      "self_loop": false,
+      "status": "resolved_reference"
+    },
+    {
+      "kind": "out",
+      "pointer": "/nodes/root/out/3",
+      "reference_value": "61525",
+      "from_key": "root",
+      "to_key": "61525",
+      "reciprocal_pointers": [],
+      "reciprocity": "absent",
+      "occurrence_id": 3,
+      "target_key": "61525",
+      "target_space": "nodes",
+      "self_loop": false,
+      "status": "resolved_reference"
+    },
+    {
+      "kind": "out",
+      "pointer": "/nodes/root/out/4",
+      "reference_value": "54447",
+      "from_key": "root",
+      "to_key": "54447",
+      "reciprocal_pointers": [],
+      "reciprocity": "absent",
+      "occurrence_id": 4,
+      "target_key": "54447",
+      "target_space": "nodes",
+      "self_loop": false,
+      "status": "resolved_reference"
+    },
+    {
+      "kind": "out",
+      "pointer": "/nodes/root/out/5",
+      "reference_value": "44683",
+      "from_key": "root",
+      "to_key": "44683",
+      "reciprocal_pointers": [],
+      "reciprocity": "absent",
+      "occurrence_id": 5,
+      "target_key": "44683",
+      "target_space": "nodes",
+      "self_loop": false,
+      "status": "resolved_reference"
+    },
+    {
+      "kind": "edges",
+      "pointer": "/nodes/root/edges/0",
+      "reference_value": 0,
+      "edge_pointer": "/edges/0",
+      "edge_raw": {
+        "from": "root",
+        "to": 50459
+      },
+      "from_key": "root",
+      "to_key": "50459",
+      "from_pointer": "/edges/0/from",
+      "to_pointer": "/edges/0/to",
+      "duplicate_index_positions": [
+        "/nodes/root/edges/0"
+      ],
+      "owner_endpoint": "from",
+      "out_pointer_observed": [
+        "/nodes/root/out/0"
+      ],
+      "in_pointer_observed": [],
+      "occurrence_id": 6,
+      "target_key": "50459",
+      "target_space": "nodes",
+      "self_loop": false,
+      "status": "resolved_reference"
+    },
+    {
+      "kind": "edges",
+      "pointer": "/nodes/root/edges/1",
+      "reference_value": 1,
+      "edge_pointer": "/edges/1",
+      "edge_raw": {
+        "from": "root",
+        "to": 47175
+      },
+      "from_key": "root",
+      "to_key": "47175",
+      "from_pointer": "/edges/1/from",
+      "to_pointer": "/edges/1/to",
+      "duplicate_index_positions": [
+        "/nodes/root/edges/1"
+      ],
+      "owner_endpoint": "from",
+      "out_pointer_observed": [
+        "/nodes/root/out/1"
+      ],
+      "in_pointer_observed": [],
+      "occurrence_id": 7,
+      "target_key": "47175",
+      "target_space": "nodes",
+      "self_loop": false,
+      "status": "resolved_reference"
+    },
+    {
+      "kind": "edges",
+      "pointer": "/nodes/root/edges/2",
+      "reference_value": 2,
+      "edge_pointer": "/edges/2",
+      "edge_raw": {
+        "from": "root",
+        "to": 50986
+      },
+      "from_key": "root",
+      "to_key": "50986",
+      "from_pointer": "/edges/2/from",
+      "to_pointer": "/edges/2/to",
+      "duplicate_index_positions": [
+        "/nodes/root/edges/2"
+      ],
+      "owner_endpoint": "from",
+      "out_pointer_observed": [
+        "/nodes/root/out/2"
+      ],
+      "in_pointer_observed": [],
+      "occurrence_id": 8,
+      "target_key": "50986",
+      "target_space": "nodes",
+      "self_loop": false,
+      "status": "resolved_reference"
+    },
+    {
+      "kind": "edges",
+      "pointer": "/nodes/root/edges/3",
+      "reference_value": 3,
+      "edge_pointer": "/edges/3",
+      "edge_raw": {
+        "from": "root",
+        "to": 61525
+      },
+      "from_key": "root",
+      "to_key": "61525",
+      "from_pointer": "/edges/3/from",
+      "to_pointer": "/edges/3/to",
+      "duplicate_index_positions": [
+        "/nodes/root/edges/3"
+      ],
+      "owner_endpoint": "from",
+      "out_pointer_observed": [
+        "/nodes/root/out/3"
+      ],
+      "in_pointer_observed": [],
+      "occurrence_id": 9,
+      "target_key": "61525",
+      "target_space": "nodes",
+      "self_loop": false,
+      "status": "resolved_reference"
+    },
+    {
+      "kind": "edges",
+      "pointer": "/nodes/root/edges/4",
+      "reference_value": 4,
+      "edge_pointer": "/edges/4",
+      "edge_raw": {
+        "from": "root",
+        "to": 54447
+      },
+      "from_key": "root",
+      "to_key": "54447",
+      "from_pointer": "/edges/4/from",
+      "to_pointer": "/edges/4/to",
+      "duplicate_index_positions": [
+        "/nodes/root/edges/4"
+      ],
+      "owner_endpoint": "from",
+      "out_pointer_observed": [
+        "/nodes/root/out/4"
+      ],
+      "in_pointer_observed": [],
+      "occurrence_id": 10,
+      "target_key": "54447",
+      "target_space": "nodes",
+      "self_loop": false,
+      "status": "resolved_reference"
+    },
+    {
+      "kind": "edges",
+      "pointer": "/nodes/root/edges/5",
+      "reference_value": 5,
+      "edge_pointer": "/edges/5",
+      "edge_raw": {
+        "from": "root",
+        "to": 44683
+      },
+      "from_key": "root",
+      "to_key": "44683",
+      "from_pointer": "/edges/5/from",
+      "to_pointer": "/edges/5/to",
+      "duplicate_index_positions": [
+        "/nodes/root/edges/5"
+      ],
+      "owner_endpoint": "from",
+      "out_pointer_observed": [
+        "/nodes/root/out/5"
+      ],
+      "in_pointer_observed": [],
+      "occurrence_id": 11,
+      "target_key": "44683",
+      "target_space": "nodes",
+      "self_loop": false,
+      "status": "resolved_reference"
+    }
+  ],
+  "diagnostics": [
+    {
+      "kind": "asymmetric_out_in",
+      "pointer": "/nodes/root/out/0",
+      "expected_reciprocal_field": "/nodes/50459/in",
+      "source_exception_not_repaired": true
+    },
+    {
+      "kind": "asymmetric_out_in",
+      "pointer": "/nodes/root/out/1",
+      "expected_reciprocal_field": "/nodes/47175/in",
+      "source_exception_not_repaired": true
+    },
+    {
+      "kind": "asymmetric_out_in",
+      "pointer": "/nodes/root/out/2",
+      "expected_reciprocal_field": "/nodes/50986/in",
+      "source_exception_not_repaired": true
+    },
+    {
+      "kind": "asymmetric_out_in",
+      "pointer": "/nodes/root/out/3",
+      "expected_reciprocal_field": "/nodes/61525/in",
+      "source_exception_not_repaired": true
+    },
+    {
+      "kind": "asymmetric_out_in",
+      "pointer": "/nodes/root/out/4",
+      "expected_reciprocal_field": "/nodes/54447/in",
+      "source_exception_not_repaired": true
+    },
+    {
+      "kind": "asymmetric_out_in",
+      "pointer": "/nodes/root/out/5",
+      "expected_reciprocal_field": "/nodes/44683/in",
+      "source_exception_not_repaired": true
+    },
+    {
+      "kind": "edge_out_in_representation_gap",
+      "pointer": "/nodes/root/edges/0",
+      "edge_pointer": "/edges/0",
+      "out_pointers": [
+        "/nodes/root/out/0"
+      ],
+      "in_pointers": []
+    },
+    {
+      "kind": "edge_out_in_representation_gap",
+      "pointer": "/nodes/root/edges/1",
+      "edge_pointer": "/edges/1",
+      "out_pointers": [
+        "/nodes/root/out/1"
+      ],
+      "in_pointers": []
+    },
+    {
+      "kind": "edge_out_in_representation_gap",
+      "pointer": "/nodes/root/edges/2",
+      "edge_pointer": "/edges/2",
+      "out_pointers": [
+        "/nodes/root/out/2"
+      ],
+      "in_pointers": []
+    },
+    {
+      "kind": "edge_out_in_representation_gap",
+      "pointer": "/nodes/root/edges/3",
+      "edge_pointer": "/edges/3",
+      "out_pointers": [
+        "/nodes/root/out/3"
+      ],
+      "in_pointers": []
+    },
+    {
+      "kind": "edge_out_in_representation_gap",
+      "pointer": "/nodes/root/edges/4",
+      "edge_pointer": "/edges/4",
+      "out_pointers": [
+        "/nodes/root/out/4"
+      ],
+      "in_pointers": []
+    },
+    {
+      "kind": "edge_out_in_representation_gap",
+      "pointer": "/nodes/root/edges/5",
+      "edge_pointer": "/edges/5",
+      "out_pointers": [
+        "/nodes/root/out/5"
+      ],
+      "in_pointers": []
+    }
+  ],
+  "counts": {
+    "total_targets": 6,
+    "shown_targets": 6,
+    "omitted_targets": 0,
+    "source_reference_occurrences": 12
+  },
+  "source_field_states": {
+    "out": "present",
+    "in": "empty_array",
+    "edges": "present"
+  }
+}

@@ -1,0 +1,42 @@
+# synthesis_bonus
+
+저장 자료 기반 조회 · AUDITED_PARTIAL. required_level 의미·수치 단위 해석 미확정. spawn weight는 제작 확률이 아님. 관계 미관측은 적용 불가가 아님. 한국어 대응 미확보: 원문 영어/내부 ID 유지.
+
+- `SynthesisMapDoubleGlobalMods`
+- `SynthesisMapTripleGlobalMods1`
+- `SynthesisMapMonsterExperience`
+- `SynthesisMapMemoriesDoNotCollapse`
+- `SynthesisMapNearbyMemoriesHaveBonus`
+- `SynthesisMapNodeGrantsNoGlobalMod`
+- `SynthesisMapAdjacentNodesGlobalModValuesDoubled`
+- `SynthesisMapNodeAdditionalUses`
+- `SynthesisMapNodeLevel`
+- `SynthesisMapNodeMonstersDropNoItems`
+- `SynthesisMapNodeItemQuantityIncreasesDoubled`
+- `SynthesisMapNodeItemRarityIncreasesDoubled`
+- `SynthesisMapNodePackSizeIncreasesDoubled_`
+- `SynthesisMapNodeGrantsAdditionalGlobalMod`
+- `SynthesisMapNodeSignatureMonstersReplacedBySynthesisedMonsters`
+- `SynthesisMapNodeGlobalModValuesTrippledIfAdjacentSquaresHaveMemories`
+- `SynthesisMapNodeGrantsNoGlobalModAndAdjacentMemoryGlobalModEffectsDoubled`
+- `SynthesisMapNodeMonstersDropNoItemsAndGrantIncreasedExperience`
+- `SynthesisMapNodeDoubledQuantityRarityPackSize`
+- `SynthesisMapNodeIncreasedItemRarity`
+- `SynthesisMapNodeIncreasedItemRarityMid`
+- `SynthesisMapNodeIncreasedItemRarityHigh`
+- `SynthesisMapNodeIncreasedItemQuantity`
+- `SynthesisMapNodeIncreasedItemQuantityMid__`
+- `SynthesisMapNodeIncreasedItemQuantityHigh`
+- `SynthesisMapNodeIncreasedPackSize`
+- `SynthesisMapNodeIncreasedPackSizeMid`
+- `SynthesisMapNodeIncreasedPackSizeHigh`
+- `SynthesisMapNodeIncreasedExperience`
+- `SynthesisMapNodeIncreasedExperienceMid`
+- `SynthesisMapNodeAdditionalUsesMid`
+- `SynthesisMapNodeAdditionalUsesHigh_`
+- `SynthesisMapNodeAdditionalUsesHighest`
+- `SynthesisMapNodeGrantsAdditionalGlobalModMid`
+- `SynthesisMapNodeGrantsAdditionalGlobalModHigh_`
+- `SynthesisMapNodeLevelMid`
+- `SynthesisMapNodeLevelHigh`
+- `SynthesisMapNodeGlobalModValuesDoubledOnAdjacentSquares_`

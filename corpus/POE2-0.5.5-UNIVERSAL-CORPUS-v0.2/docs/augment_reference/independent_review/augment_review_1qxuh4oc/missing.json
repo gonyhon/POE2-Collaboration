@@ -1,0 +1,54 @@
+{
+  "status": "not_found",
+  "notice": "AUDITED_PARTIAL · version_unconfirmed. 기재 대상은 실제 장착 가능성이 아닙니다. Metadata 문자열 일치는 효과·버전 동일성 인증이 아닙니다. 한국어 문장별 stat 대응·인게임 검증 미확정. baseline 0.5 보충·수치 역산 없음.",
+  "query": "Metadata/Items/NotInStoredAugments",
+  "search_mode": "exact_metadata",
+  "total": 0,
+  "shown": 0,
+  "omitted": 0,
+  "sources": {
+    "augment": {
+      "url": "https://repoe-fork.github.io/poe2/augments.min.json",
+      "final_url": "https://repoe-fork.github.io/poe2/augments.min.json",
+      "local_path": "research/modifier_source_probe/sources/a17f3a4f283e71aa.bin",
+      "collected_at": "2026-09-12T13:17:07.951952+00:00",
+      "collection_time_status": "recorded",
+      "version_status": "version_unconfirmed",
+      "sha256": "8f39db1eec0f927c30bd944a3a5bf62d6ce74d9d4a655161a91fce3e85d76977",
+      "http_status": 200,
+      "bytes": 206170,
+      "recording_status": {
+        "url": "recorded",
+        "final_url": "recorded",
+        "local_path": "recorded",
+        "collected_at": "recorded",
+        "sha256": "recorded",
+        "http_status": "recorded",
+        "bytes": "recorded"
+      },
+      "version_basis": "source_manifest"
+    },
+    "base": {
+      "url": "https://repoe-fork.github.io/poe2/base_items.min.json",
+      "final_url": null,
+      "local_path": "raw/repoe/base_items.min.json",
+      "collected_at": "2026-09-08T04:55:06.386702+00:00",
+      "collection_time_status": "recorded",
+      "version_status": "version_unconfirmed",
+      "sha256": "c95315f5198e37c162b154c167a4c2c7deed98d751c628e7fd4327286e430a9f",
+      "http_status": null,
+      "bytes": 3097514,
+      "recording_status": {
+        "url": "recorded",
+        "final_url": "not_recorded",
+        "local_path": "recorded",
+        "collected_at": "recorded",
+        "sha256": "recorded",
+        "http_status": "not_recorded",
+        "bytes": "recorded"
+      },
+      "version_basis": "버전 인증 근거 미기록; version_unconfirmed로 분리"
+    }
+  },
+  "results": []
+}

@@ -1,0 +1,1879 @@
+{
+  "query": "doedres_undoing",
+  "total_matches": 1,
+  "returned": 1,
+  "results": [
+    {
+      "current_snapshot": {
+        "slug": "doedres_undoing",
+        "names_ko": [
+          "도이드리의 파멸"
+        ],
+        "names_en": [
+          "Doedre's Undoing"
+        ],
+        "name_status_en": "present_in_tooltip",
+        "categories": [
+          "Lineage",
+          "Support",
+          "Trigger 관련 (snapshot 태그)"
+        ],
+        "tags": [
+          {
+            "ko": "보조",
+            "keyword": "SupportGem",
+            "href": "Support_Gems"
+          },
+          {
+            "ko": "혈통",
+            "keyword": "LineageSupports",
+            "href": "Lineage_Supports"
+          },
+          {
+            "ko": "주문",
+            "keyword": "Spell",
+            "href": "Spells"
+          },
+          {
+            "ko": "효과 범위",
+            "keyword": "AoESkill",
+            "href": "Area_of_Effect_Skills"
+          },
+          {
+            "ko": "발동",
+            "keyword": "Trigger",
+            "href": "Triggered_Skills"
+          },
+          {
+            "ko": "카오스",
+            "keyword": "Chaos",
+            "href": "Chaos_Damage"
+          },
+          {
+            "ko": "저주",
+            "keyword": "Curse",
+            "href": "Curses"
+          },
+          {
+            "ko": "보조",
+            "keyword": null,
+            "href": "Support"
+          },
+          {
+            "ko": "혈통",
+            "keyword": null,
+            "href": "Lineage"
+          },
+          {
+            "ko": "주문",
+            "keyword": null,
+            "href": "Spell"
+          },
+          {
+            "ko": "효과 범위",
+            "keyword": null,
+            "href": "AoE"
+          },
+          {
+            "ko": "발동",
+            "keyword": null,
+            "href": "Trigger"
+          },
+          {
+            "ko": "카오스",
+            "keyword": null,
+            "href": "Chaos"
+          },
+          {
+            "ko": "저주",
+            "keyword": null,
+            "href": "Curse"
+          }
+        ],
+        "source_rows": [
+          {
+            "row_id": "support_gems:355",
+            "dataset": "support_gems",
+            "source_row": 355,
+            "source_path": "derived/poe2db_live_support_gems.json",
+            "slug_key": "doedres_undoing",
+            "name": "도이드리의 파멸",
+            "language": "ko",
+            "source_record": {
+              "dataset": "support_gems_live",
+              "row_index": 355,
+              "slug": "Doedres_Undoing",
+              "href": "/kr/Doedres_Undoing",
+              "name_ko": "도이드리의 파멸",
+              "gem_level": 1,
+              "color": "blue",
+              "tags": [
+                {
+                  "ko": "보조",
+                  "keyword": "SupportGem",
+                  "href": "Support_Gems"
+                },
+                {
+                  "ko": "혈통",
+                  "keyword": "LineageSupports",
+                  "href": "Lineage_Supports"
+                },
+                {
+                  "ko": "주문",
+                  "keyword": "Spell",
+                  "href": "Spells"
+                },
+                {
+                  "ko": "효과 범위",
+                  "keyword": "AoESkill",
+                  "href": "Area_of_Effect_Skills"
+                },
+                {
+                  "ko": "발동",
+                  "keyword": "Trigger",
+                  "href": "Triggered_Skills"
+                },
+                {
+                  "ko": "카오스",
+                  "keyword": "Chaos",
+                  "href": "Chaos_Damage"
+                },
+                {
+                  "ko": "저주",
+                  "keyword": "Curse",
+                  "href": "Curses"
+                }
+              ],
+              "filters": "보조 혈통 주문 효과 범위 발동 카오스 저주 Doedre's Undoing"
+            },
+            "normalized_pointer": "/rows/835"
+          },
+          {
+            "row_id": "lineage_supports:11",
+            "dataset": "lineage_supports",
+            "source_row": 11,
+            "source_path": "derived/poe2db_live_lineage_supports.json",
+            "slug_key": "doedres_undoing",
+            "name": "도이드리의 파멸",
+            "language": "ko",
+            "source_record": {
+              "dataset": "lineage_supports_live",
+              "row_index": 11,
+              "slug": "Doedres_Undoing",
+              "href": "/kr/Doedres_Undoing",
+              "name_ko": "도이드리의 파멸",
+              "gem_level": null,
+              "color": "blue",
+              "tags": [
+                {
+                  "ko": "보조",
+                  "keyword": null,
+                  "href": "Support"
+                },
+                {
+                  "ko": "혈통",
+                  "keyword": null,
+                  "href": "Lineage"
+                },
+                {
+                  "ko": "주문",
+                  "keyword": null,
+                  "href": "Spell"
+                },
+                {
+                  "ko": "효과 범위",
+                  "keyword": null,
+                  "href": "AoE"
+                },
+                {
+                  "ko": "발동",
+                  "keyword": null,
+                  "href": "Trigger"
+                },
+                {
+                  "ko": "카오스",
+                  "keyword": null,
+                  "href": "Chaos"
+                },
+                {
+                  "ko": "저주",
+                  "keyword": null,
+                  "href": "Curse"
+                },
+                {
+                  "ko": "저주",
+                  "keyword": "Curse",
+                  "href": "Curses"
+                },
+                {
+                  "ko": "저주",
+                  "keyword": "Curse",
+                  "href": "Curses"
+                },
+                {
+                  "ko": "저주",
+                  "keyword": "Curse",
+                  "href": "Curses"
+                },
+                {
+                  "ko": "발동",
+                  "keyword": "Trigger",
+                  "href": "Triggered_Skills"
+                }
+              ],
+              "text_ko": "도이드리의 파멸 보조 , 혈통 , 주문 , 효과 범위 , 발동 , 카오스 , 저주 저주 스킬에 적용됩니다. 보조 대상 스킬이 안에 있는 적에게 저주 를 거는 영역을 생성하고, 해당 영역 안에 마녀두꺼비를 생성합니다. 마녀두꺼비는 가까이 오는 적에게 도약하고, 저주 받은 적들을 더 공격적으로 찾아다닙니다. 마녀두꺼비가 도약으로 적을 명중시킬 시 암울한 결과가 발동 되어, 마녀두꺼비가 강력한 폭발을 일으킵니다. Dropped by: Global"
+            },
+            "normalized_pointer": "/rows/1048"
+          }
+        ],
+        "variant_ids": [
+          "1a029b06ca8b3be6575ca3eea65339f6eab74bd8cbbbb67aedcdb942efd61774:0",
+          "8da94e404323f474ce2560bf2ca9a9547549cbfd4e9b9e6337e5e81660e56f58:0"
+        ],
+        "row_variant_links": {
+          "support_gems:355": [
+            "1a029b06ca8b3be6575ca3eea65339f6eab74bd8cbbbb67aedcdb942efd61774:0",
+            "8da94e404323f474ce2560bf2ca9a9547549cbfd4e9b9e6337e5e81660e56f58:0"
+          ],
+          "lineage_supports:11": [
+            "1a029b06ca8b3be6575ca3eea65339f6eab74bd8cbbbb67aedcdb942efd61774:0",
+            "8da94e404323f474ce2560bf2ca9a9547549cbfd4e9b9e6337e5e81660e56f58:0"
+          ]
+        },
+        "compatibility": {
+          "current_verified": false,
+          "status": "current_snapshot_pair_matrix_absent",
+          "note": "baseline pairs are not verified current-version compatibility"
+        }
+      },
+      "popups": [
+        {
+          "variant_id": "1a029b06ca8b3be6575ca3eea65339f6eab74bd8cbbbb67aedcdb942efd61774:0",
+          "position": 0,
+          "source_url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406",
+          "source_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+          "source_sha256": "11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406",
+          "locale": "ko",
+          "property_availability": {
+            "피해": "text_available_numeric_extraction_unsupported",
+            "비용": "text_available_numeric_extraction_unsupported",
+            "비용 배율": "absent_in_snapshot_numeric_text",
+            "점유": "absent_in_snapshot_numeric_text",
+            "요구 레벨": "text_available_numeric_extraction_unsupported",
+            "속성 요구": "text_available_numeric_extraction_unsupported",
+            "속도": "text_available_numeric_extraction_unsupported",
+            "쿨다운": "absent_in_snapshot_numeric_text",
+            "지속시간": "absent_in_snapshot_numeric_text"
+          },
+          "english_names": [
+            "Doedre's Undoing"
+          ],
+          "fields": {
+            "effects_conditions": [
+              {
+                "text": "저주 스킬에 적용됩니다. 보조 대상 스킬이 안에 있는 적에게 저주를 거는 영역을 생성하고, 해당 영역 안에 마녀두꺼비를 생성합니다. 마녀두꺼비는 가까이 오는 적에게 도약하고, 저주받은 적들을 더 공격적으로 찾아다닙니다. 마녀두꺼비가 도약으로 적을 명중시킬 시 암울한 결과가 발동되어, 마녀두꺼비가 강력한 폭발을 일으킵니다.",
+                "classes": [
+                  "secDescrText"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 6,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[6] class=secDescrText",
+                "normalized_pointers": [
+                  "/lines/13650/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "보조 대상 스킬이 저주받은 지대 생성 보조 대상 스킬로 생성된 저주받은 지대에 있는 적들이 해당 지대 안에 있는 동안 저주에 걸림",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 8,
+                "section": "보조",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[8] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/13652/text",
+                  "/lines/13653/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "보조 대상 스킬로 생성된 저주받은 지대가 각각 0.25초마다 마녀두꺼비 생성, 최대 4마리로 제한",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 9,
+                "section": "보조",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[9] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/13654/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "저주받은 지대 범위 2개로 제한",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 10,
+                "section": "보조",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[10] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/13655/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "마녀두꺼비를 폭발시켜 범위 내에 주문 피해를 줍니다.",
+                "classes": [
+                  "secDescrText"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 17,
+                "section": "암울한 결과",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[17] class=secDescrText",
+                "normalized_pointers": [
+                  "/lines/13662/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "(5—186)~(10—345) 카오스 피해",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 18,
+                "section": "암울한 결과",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[18] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/13663/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "폭발 반경 1.6미터",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 19,
+                "section": "암울한 결과",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[19] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/13664/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "이 스킬은 마녀두꺼비가 적에게 도약하면 발동",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 20,
+                "section": "암울한 결과",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[20] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/13665/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "properties": [
+              {
+                "text": "유형: 저주받은 지대",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 3,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[3] class=property",
+                "normalized_pointers": [
+                  "/lines/13647/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "레벨: (1—20)",
+                "classes": [
+                  "hybridProperty"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 12,
+                "section": "암울한 결과",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[12] class=hybridProperty",
+                "normalized_pointers": [
+                  "/lines/13657/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "소모: 마나 0",
+                "classes": [
+                  "hybridProperty"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 14,
+                "section": "암울한 결과",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[14] class=hybridProperty",
+                "normalized_pointers": [
+                  "/lines/13659/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "시전 속도: 1.00 초",
+                "classes": [
+                  "hybridProperty"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 15,
+                "section": "암울한 결과",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[15] class=hybridProperty",
+                "normalized_pointers": [
+                  "/lines/13660/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "치명타 명중 확률: 7.00%",
+                "classes": [
+                  "hybridProperty"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 16,
+                "section": "암울한 결과",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[16] class=hybridProperty",
+                "normalized_pointers": [
+                  "/lines/13661/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "requirements": [
+              {
+                "text": "요구 사항: 레벨 65",
+                "classes": [
+                  "requirements"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 4,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[4] class=requirements",
+                "normalized_pointers": [
+                  "/lines/13648/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "보조 요구사항: +5 지능",
+                "classes": [
+                  "requirements"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 5,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[5] class=requirements",
+                "normalized_pointers": [
+                  "/lines/13649/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "quality_general": [],
+            "quality_gemling": [],
+            "tags": [
+              {
+                "text": "보조",
+                "classes": [
+                  "itemName",
+                  "typeLine"
+                ],
+                "has_gem_tags": true,
+                "popup": 0,
+                "block_index": 1,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[1] class=itemName typeLine",
+                "normalized_pointers": [
+                  "/lines/13645/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "혈통, 주문, 효과 범위, 발동, 카오스, 저주",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": true,
+                "popup": 0,
+                "block_index": 2,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[2] class=property",
+                "normalized_pointers": [
+                  "/lines/13646/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "other": [
+              {
+                "text": "도이드리의 파멸",
+                "classes": [
+                  "itemName"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 0,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[0] class=itemName",
+                "normalized_pointers": [
+                  "/lines/13644/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "보조",
+                "classes": [
+                  "TextGem",
+                  "TitleBar"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 7,
+                "section": "보조",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[7] class=TextGem TitleBar",
+                "normalized_pointers": [
+                  "/lines/13651/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "암울한 결과",
+                "classes": [
+                  "TextGem",
+                  "TitleBar"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 11,
+                "section": "암울한 결과",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[11] class=TextGem TitleBar",
+                "normalized_pointers": [
+                  "/lines/13656/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "도이드리의 타락에는 끝이 없었다. 그녀는 본래의 형상을 잊을 때까지 자신의 몸을 늘이고, 부수고, 다시 빚기를 반복했다. 그리고는 익숙한 모습으로 돌아가 다시 시작했다.",
+                "classes": [
+                  "FlavourText"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 21,
+                "section": "암울한 결과",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[21] class=FlavourText",
+                "normalized_pointers": [
+                  "/lines/13666/text",
+                  "/lines/13667/text",
+                  "/lines/13668/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "application_restrictions": [
+              {
+                "text": "스킬 창에서 스킬의 보조 젬 홈에 삽입해서 젬의 효과를 해당 스킬에 적용합니다. 한 스킬에 동일한 유형의 보조 젬을 동시에 여러 개 삽입할 수 없습니다.",
+                "classes": [
+                  "default",
+                  "fst-italic"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 22,
+                "section": "암울한 결과",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[22] class=default fst-italic",
+                "normalized_pointers": [
+                  "/lines/13669/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "cost_multiplier": [],
+            "level_conditions": [
+              {
+                "text": "이 스킬은 스킬이 장착되어 있는 젬의 레벨을 따릅니다.",
+                "classes": [
+                  "hybridProperty"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 13,
+                "section": "암울한 결과",
+                "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+                "raw_locator": "GemPopup[0]/block[13] class=hybridProperty",
+                "normalized_pointers": [
+                  "/lines/13658/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "unclassified": [],
+            "instructions": []
+          },
+          "all_blocks": [
+            {
+              "text": "도이드리의 파멸",
+              "classes": [
+                "itemName"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 0,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[0] class=itemName",
+              "normalized_pointers": [
+                "/lines/13644/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "보조",
+              "classes": [
+                "itemName",
+                "typeLine"
+              ],
+              "has_gem_tags": true,
+              "popup": 0,
+              "block_index": 1,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[1] class=itemName typeLine",
+              "normalized_pointers": [
+                "/lines/13645/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "혈통, 주문, 효과 범위, 발동, 카오스, 저주",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": true,
+              "popup": 0,
+              "block_index": 2,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[2] class=property",
+              "normalized_pointers": [
+                "/lines/13646/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "유형: 저주받은 지대",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 3,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[3] class=property",
+              "normalized_pointers": [
+                "/lines/13647/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "요구 사항: 레벨 65",
+              "classes": [
+                "requirements"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 4,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[4] class=requirements",
+              "normalized_pointers": [
+                "/lines/13648/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "보조 요구사항: +5 지능",
+              "classes": [
+                "requirements"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 5,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[5] class=requirements",
+              "normalized_pointers": [
+                "/lines/13649/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "저주 스킬에 적용됩니다. 보조 대상 스킬이 안에 있는 적에게 저주를 거는 영역을 생성하고, 해당 영역 안에 마녀두꺼비를 생성합니다. 마녀두꺼비는 가까이 오는 적에게 도약하고, 저주받은 적들을 더 공격적으로 찾아다닙니다. 마녀두꺼비가 도약으로 적을 명중시킬 시 암울한 결과가 발동되어, 마녀두꺼비가 강력한 폭발을 일으킵니다.",
+              "classes": [
+                "secDescrText"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 6,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[6] class=secDescrText",
+              "normalized_pointers": [
+                "/lines/13650/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "보조",
+              "classes": [
+                "TextGem",
+                "TitleBar"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 7,
+              "section": "보조",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[7] class=TextGem TitleBar",
+              "normalized_pointers": [
+                "/lines/13651/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "보조 대상 스킬이 저주받은 지대 생성 보조 대상 스킬로 생성된 저주받은 지대에 있는 적들이 해당 지대 안에 있는 동안 저주에 걸림",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 8,
+              "section": "보조",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[8] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/13652/text",
+                "/lines/13653/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "보조 대상 스킬로 생성된 저주받은 지대가 각각 0.25초마다 마녀두꺼비 생성, 최대 4마리로 제한",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 9,
+              "section": "보조",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[9] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/13654/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "저주받은 지대 범위 2개로 제한",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 10,
+              "section": "보조",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[10] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/13655/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "암울한 결과",
+              "classes": [
+                "TextGem",
+                "TitleBar"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 11,
+              "section": "암울한 결과",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[11] class=TextGem TitleBar",
+              "normalized_pointers": [
+                "/lines/13656/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "레벨: (1—20)",
+              "classes": [
+                "hybridProperty"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 12,
+              "section": "암울한 결과",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[12] class=hybridProperty",
+              "normalized_pointers": [
+                "/lines/13657/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "이 스킬은 스킬이 장착되어 있는 젬의 레벨을 따릅니다.",
+              "classes": [
+                "hybridProperty"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 13,
+              "section": "암울한 결과",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[13] class=hybridProperty",
+              "normalized_pointers": [
+                "/lines/13658/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "소모: 마나 0",
+              "classes": [
+                "hybridProperty"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 14,
+              "section": "암울한 결과",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[14] class=hybridProperty",
+              "normalized_pointers": [
+                "/lines/13659/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "시전 속도: 1.00 초",
+              "classes": [
+                "hybridProperty"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 15,
+              "section": "암울한 결과",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[15] class=hybridProperty",
+              "normalized_pointers": [
+                "/lines/13660/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "치명타 명중 확률: 7.00%",
+              "classes": [
+                "hybridProperty"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 16,
+              "section": "암울한 결과",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[16] class=hybridProperty",
+              "normalized_pointers": [
+                "/lines/13661/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "마녀두꺼비를 폭발시켜 범위 내에 주문 피해를 줍니다.",
+              "classes": [
+                "secDescrText"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 17,
+              "section": "암울한 결과",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[17] class=secDescrText",
+              "normalized_pointers": [
+                "/lines/13662/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "(5—186)~(10—345) 카오스 피해",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 18,
+              "section": "암울한 결과",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[18] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/13663/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "폭발 반경 1.6미터",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 19,
+              "section": "암울한 결과",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[19] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/13664/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "이 스킬은 마녀두꺼비가 적에게 도약하면 발동",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 20,
+              "section": "암울한 결과",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[20] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/13665/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "도이드리의 타락에는 끝이 없었다. 그녀는 본래의 형상을 잊을 때까지 자신의 몸을 늘이고, 부수고, 다시 빚기를 반복했다. 그리고는 익숙한 모습으로 돌아가 다시 시작했다.",
+              "classes": [
+                "FlavourText"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 21,
+              "section": "암울한 결과",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[21] class=FlavourText",
+              "normalized_pointers": [
+                "/lines/13666/text",
+                "/lines/13667/text",
+                "/lines/13668/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "스킬 창에서 스킬의 보조 젬 홈에 삽입해서 젬의 효과를 해당 스킬에 적용합니다. 한 스킬에 동일한 유형의 보조 젬을 동시에 여러 개 삽입할 수 없습니다.",
+              "classes": [
+                "default",
+                "fst-italic"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 22,
+              "section": "암울한 결과",
+              "raw_path": "raw/poe2db_hover/11a6214022d0de2ee2b6a1cd5ceda26533f21bfca66f7af1d509ba0c75020406.html",
+              "raw_locator": "GemPopup[0]/block[22] class=default fst-italic",
+              "normalized_pointers": [
+                "/lines/13669/text"
+              ],
+              "classification_status": "classified"
+            }
+          ],
+          "verification": "raw_sha256_matches_normalized_and_manifest",
+          "numeric_status": "text_available_numeric_extraction_unsupported",
+          "field_status": {
+            "effects_conditions": "text_available",
+            "properties": "text_available",
+            "requirements": "text_available",
+            "quality_general": "absent_in_snapshot_popup",
+            "quality_gemling": "absent_in_snapshot_popup",
+            "tags": "text_available",
+            "other": "text_available",
+            "application_restrictions": "text_available",
+            "cost_multiplier": "absent_in_snapshot_popup",
+            "level_conditions": "text_available",
+            "unclassified": "absent_in_snapshot_popup",
+            "instructions": "absent_in_snapshot_popup"
+          },
+          "snapshot_target": "0.5.5",
+          "snapshot_generated_at": "2026-09-08T09:48:41.972490+00:00"
+        },
+        {
+          "variant_id": "8da94e404323f474ce2560bf2ca9a9547549cbfd4e9b9e6337e5e81660e56f58:0",
+          "position": 0,
+          "source_url": "https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70",
+          "source_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+          "source_sha256": "f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70",
+          "locale": "en",
+          "property_availability": {
+            "피해": "text_available_numeric_extraction_unsupported",
+            "비용": "text_available_numeric_extraction_unsupported",
+            "비용 배율": "absent_in_snapshot_numeric_text",
+            "점유": "absent_in_snapshot_numeric_text",
+            "요구 레벨": "text_available_numeric_extraction_unsupported",
+            "속성 요구": "text_available_numeric_extraction_unsupported",
+            "속도": "text_available_numeric_extraction_unsupported",
+            "쿨다운": "absent_in_snapshot_numeric_text",
+            "지속시간": "absent_in_snapshot_numeric_text"
+          },
+          "english_names": [
+            "Doedre's Undoing"
+          ],
+          "fields": {
+            "effects_conditions": [
+              {
+                "text": "Supports Curse Skills. Supported Skills create an area which Curses Enemies within it, and spawns Witchtoads in that area. Witchtoads leap at eneimes that get close, and seek out Cursed enemies with higher aggression. Dark Consequences will be Triggered when they hit enemies with their leap, violently exploding the Witchtoad.",
+                "classes": [
+                  "secDescrText"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 6,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[6] class=secDescrText",
+                "normalized_pointers": [
+                  "/lines/16363/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "Supported Skills create Cursed Ground Enemies on the Cursed Ground from a Supported Skill are Cursed while within it",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 8,
+                "section": "Support",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[8] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/16365/text",
+                  "/lines/16366/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "Each Cursed Ground area from Supported Skills spawns a Witchtoad every 0.25 seconds, up to a Limit of 4",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 9,
+                "section": "Support",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[9] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/16367/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "Limit 2 areas of Cursed Ground",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 10,
+                "section": "Support",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[10] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/16368/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "Explodes a Witchtoad to deal spell damage in an area.",
+                "classes": [
+                  "secDescrText"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 17,
+                "section": "Dark Consequences",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[17] class=secDescrText",
+                "normalized_pointers": [
+                  "/lines/16375/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "Deals (5—186) to (10—345) Chaos Damage",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 18,
+                "section": "Dark Consequences",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[18] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/16376/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "Explosion radius is 1.6 metres",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 19,
+                "section": "Dark Consequences",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[19] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/16377/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "This skill is Triggered when Witchtoads leap at enemies",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 20,
+                "section": "Dark Consequences",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[20] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/16378/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "properties": [
+              {
+                "text": "Category: Cursed Ground",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 3,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[3] class=property",
+                "normalized_pointers": [
+                  "/lines/16360/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "Level: (1—20)",
+                "classes": [
+                  "hybridProperty"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 12,
+                "section": "Dark Consequences",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[12] class=hybridProperty",
+                "normalized_pointers": [
+                  "/lines/16370/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "Cost: 0 Mana",
+                "classes": [
+                  "hybridProperty"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 14,
+                "section": "Dark Consequences",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[14] class=hybridProperty",
+                "normalized_pointers": [
+                  "/lines/16372/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "Cast Time: 1.00 sec",
+                "classes": [
+                  "hybridProperty"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 15,
+                "section": "Dark Consequences",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[15] class=hybridProperty",
+                "normalized_pointers": [
+                  "/lines/16373/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "Critical Hit Chance: 7.00%",
+                "classes": [
+                  "hybridProperty"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 16,
+                "section": "Dark Consequences",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[16] class=hybridProperty",
+                "normalized_pointers": [
+                  "/lines/16374/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "requirements": [
+              {
+                "text": "Requires: Level 65",
+                "classes": [
+                  "requirements"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 4,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[4] class=requirements",
+                "normalized_pointers": [
+                  "/lines/16361/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "Support Requirements: +5 Int",
+                "classes": [
+                  "requirements"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 5,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[5] class=requirements",
+                "normalized_pointers": [
+                  "/lines/16362/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "quality_general": [],
+            "quality_gemling": [],
+            "tags": [
+              {
+                "text": "Support",
+                "classes": [
+                  "itemName",
+                  "typeLine"
+                ],
+                "has_gem_tags": true,
+                "popup": 0,
+                "block_index": 1,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[1] class=itemName typeLine",
+                "normalized_pointers": [
+                  "/lines/16358/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "Lineage, Spell, AoE, Trigger, Chaos, Curse",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": true,
+                "popup": 0,
+                "block_index": 2,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[2] class=property",
+                "normalized_pointers": [
+                  "/lines/16359/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "other": [
+              {
+                "text": "Doedre's Undoing",
+                "classes": [
+                  "itemName"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 0,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[0] class=itemName",
+                "normalized_pointers": [
+                  "/lines/16357/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "Support",
+                "classes": [
+                  "TextGem",
+                  "TitleBar"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 7,
+                "section": "Support",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[7] class=TextGem TitleBar",
+                "normalized_pointers": [
+                  "/lines/16364/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "Dark Consequences",
+                "classes": [
+                  "TextGem",
+                  "TitleBar"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 11,
+                "section": "Dark Consequences",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[11] class=TextGem TitleBar",
+                "normalized_pointers": [
+                  "/lines/16369/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "Doedre's depravity knew no limits. She stretched and broke and rebuilt herself until she forgot her own shape. She reverted to a familiar form, and began anew.",
+                "classes": [
+                  "FlavourText"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 21,
+                "section": "Dark Consequences",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[21] class=FlavourText",
+                "normalized_pointers": [
+                  "/lines/16379/text",
+                  "/lines/16380/text",
+                  "/lines/16381/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "application_restrictions": [
+              {
+                "text": "Place into a Skill's Support Gem socket in the Skills Panel to apply its effects to that Skill. You cannot have multiple Support Gems of the same Category socketed within one Skill.",
+                "classes": [
+                  "default",
+                  "fst-italic"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 22,
+                "section": "Dark Consequences",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[22] class=default fst-italic",
+                "normalized_pointers": [
+                  "/lines/16382/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "cost_multiplier": [],
+            "level_conditions": [
+              {
+                "text": "This Skill will copy the Level of the Gem it is Socketed in",
+                "classes": [
+                  "hybridProperty"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 13,
+                "section": "Dark Consequences",
+                "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+                "raw_locator": "GemPopup[0]/block[13] class=hybridProperty",
+                "normalized_pointers": [
+                  "/lines/16371/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "unclassified": [],
+            "instructions": []
+          },
+          "all_blocks": [
+            {
+              "text": "Doedre's Undoing",
+              "classes": [
+                "itemName"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 0,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[0] class=itemName",
+              "normalized_pointers": [
+                "/lines/16357/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "Support",
+              "classes": [
+                "itemName",
+                "typeLine"
+              ],
+              "has_gem_tags": true,
+              "popup": 0,
+              "block_index": 1,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[1] class=itemName typeLine",
+              "normalized_pointers": [
+                "/lines/16358/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "Lineage, Spell, AoE, Trigger, Chaos, Curse",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": true,
+              "popup": 0,
+              "block_index": 2,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[2] class=property",
+              "normalized_pointers": [
+                "/lines/16359/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "Category: Cursed Ground",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 3,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[3] class=property",
+              "normalized_pointers": [
+                "/lines/16360/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "Requires: Level 65",
+              "classes": [
+                "requirements"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 4,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[4] class=requirements",
+              "normalized_pointers": [
+                "/lines/16361/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "Support Requirements: +5 Int",
+              "classes": [
+                "requirements"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 5,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[5] class=requirements",
+              "normalized_pointers": [
+                "/lines/16362/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "Supports Curse Skills. Supported Skills create an area which Curses Enemies within it, and spawns Witchtoads in that area. Witchtoads leap at eneimes that get close, and seek out Cursed enemies with higher aggression. Dark Consequences will be Triggered when they hit enemies with their leap, violently exploding the Witchtoad.",
+              "classes": [
+                "secDescrText"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 6,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[6] class=secDescrText",
+              "normalized_pointers": [
+                "/lines/16363/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "Support",
+              "classes": [
+                "TextGem",
+                "TitleBar"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 7,
+              "section": "Support",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[7] class=TextGem TitleBar",
+              "normalized_pointers": [
+                "/lines/16364/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "Supported Skills create Cursed Ground Enemies on the Cursed Ground from a Supported Skill are Cursed while within it",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 8,
+              "section": "Support",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[8] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/16365/text",
+                "/lines/16366/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "Each Cursed Ground area from Supported Skills spawns a Witchtoad every 0.25 seconds, up to a Limit of 4",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 9,
+              "section": "Support",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[9] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/16367/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "Limit 2 areas of Cursed Ground",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 10,
+              "section": "Support",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[10] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/16368/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "Dark Consequences",
+              "classes": [
+                "TextGem",
+                "TitleBar"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 11,
+              "section": "Dark Consequences",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[11] class=TextGem TitleBar",
+              "normalized_pointers": [
+                "/lines/16369/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "Level: (1—20)",
+              "classes": [
+                "hybridProperty"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 12,
+              "section": "Dark Consequences",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[12] class=hybridProperty",
+              "normalized_pointers": [
+                "/lines/16370/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "This Skill will copy the Level of the Gem it is Socketed in",
+              "classes": [
+                "hybridProperty"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 13,
+              "section": "Dark Consequences",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[13] class=hybridProperty",
+              "normalized_pointers": [
+                "/lines/16371/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "Cost: 0 Mana",
+              "classes": [
+                "hybridProperty"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 14,
+              "section": "Dark Consequences",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[14] class=hybridProperty",
+              "normalized_pointers": [
+                "/lines/16372/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "Cast Time: 1.00 sec",
+              "classes": [
+                "hybridProperty"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 15,
+              "section": "Dark Consequences",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[15] class=hybridProperty",
+              "normalized_pointers": [
+                "/lines/16373/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "Critical Hit Chance: 7.00%",
+              "classes": [
+                "hybridProperty"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 16,
+              "section": "Dark Consequences",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[16] class=hybridProperty",
+              "normalized_pointers": [
+                "/lines/16374/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "Explodes a Witchtoad to deal spell damage in an area.",
+              "classes": [
+                "secDescrText"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 17,
+              "section": "Dark Consequences",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[17] class=secDescrText",
+              "normalized_pointers": [
+                "/lines/16375/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "Deals (5—186) to (10—345) Chaos Damage",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 18,
+              "section": "Dark Consequences",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[18] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/16376/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "Explosion radius is 1.6 metres",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 19,
+              "section": "Dark Consequences",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[19] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/16377/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "This skill is Triggered when Witchtoads leap at enemies",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 20,
+              "section": "Dark Consequences",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[20] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/16378/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "Doedre's depravity knew no limits. She stretched and broke and rebuilt herself until she forgot her own shape. She reverted to a familiar form, and began anew.",
+              "classes": [
+                "FlavourText"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 21,
+              "section": "Dark Consequences",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[21] class=FlavourText",
+              "normalized_pointers": [
+                "/lines/16379/text",
+                "/lines/16380/text",
+                "/lines/16381/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "Place into a Skill's Support Gem socket in the Skills Panel to apply its effects to that Skill. You cannot have multiple Support Gems of the same Category socketed within one Skill.",
+              "classes": [
+                "default",
+                "fst-italic"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 22,
+              "section": "Dark Consequences",
+              "raw_path": "raw/poe2db_hover/f78a27cc5aebc4ecb5d86d9da31d6e3c30e12a98848d1b7514f080043b39db70.html",
+              "raw_locator": "GemPopup[0]/block[22] class=default fst-italic",
+              "normalized_pointers": [
+                "/lines/16382/text"
+              ],
+              "classification_status": "classified"
+            }
+          ],
+          "verification": "raw_sha256_matches_normalized_and_manifest",
+          "numeric_status": "text_available_numeric_extraction_unsupported",
+          "field_status": {
+            "effects_conditions": "text_available",
+            "properties": "text_available",
+            "requirements": "text_available",
+            "quality_general": "absent_in_snapshot_popup",
+            "quality_gemling": "absent_in_snapshot_popup",
+            "tags": "text_available",
+            "other": "text_available",
+            "application_restrictions": "text_available",
+            "cost_multiplier": "absent_in_snapshot_popup",
+            "level_conditions": "text_available",
+            "unclassified": "absent_in_snapshot_popup",
+            "instructions": "absent_in_snapshot_popup"
+          },
+          "snapshot_target": "0.5.5",
+          "snapshot_generated_at": "2026-09-08T09:48:41.972490+00:00"
+        }
+      ]
+    }
+  ]
+}

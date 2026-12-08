@@ -1,0 +1,40 @@
+# nemesis
+
+저장 자료 기반 조회 · AUDITED_PARTIAL. required_level 의미·수치 단위 해석 미확정. spawn weight는 제작 확률이 아님. 관계 미관측은 적용 불가가 아님. 한국어 대응 미확보: 원문 영어/내부 ID 유지.
+
+- `MonsterThornsPhysical1`
+- `MonsterThornsElemental1`
+- `MonsterThornsPhysical1Large`
+- `MonsterThornsElemental1Large`
+- `MonsterExplodesOnDeathFire1`
+- `MonsterExplodesOnDeathFireNoDelete_`
+- `MonsterNemesisRaisesAfterDeath`
+- `MonsterNemesisApparition`
+- `MonsterNemesisSpawnsMonsters`
+- `MonsterNemesisCorruptedBlood`
+- `MonsterNemesisUniqueDrop`
+- `MonsterNemesisElementalHit`
+- `MonsterNemesisTransformOnLowLife`
+- `MonsterNemesisTransformed`
+- `MonsterNemesisSoulEater`
+- `MonsterNemesisRemoveFlaskAndChargeBuffsOnHit`
+- `MonsterNemesisSmokeDaemon`
+- `MonsterNemesisSummonSkeletons`
+- `MonsterNemesisProximityShield`
+- `MonsterNemesisAttacksPoison`
+- `MonsterNemesisEnfeebleOnHit`
+- `MonsterNemesisVulnerabilityOnHit`
+- `MonsterNemesisTemporalChainsOnHit`
+- `MonsterNemesisCurseDaemon`
+- `MonsterNemesisTotemDaemon`
+- `MonsterNemesisLightningStormDaemon`
+- `MonsterNemesisStealthMode`
+- `MonsterNemesisVines`
+- `MonsterNemesisVinesLarge`
+- `MonsterNemesisImmortalGhost`
+- `MonsterNemesisPhysicalProjectiles_`
+- `MonsterNemesisFireProjectiles`
+- `MonsterNemesisLightningClone`
+- `MonsterNemesisLightningCloneLarge`
+- `MonsterNemesisColdBeam`
+- `NemesisAlliesTakeNoDamagePulse_`

@@ -1,0 +1,502 @@
+{
+  "query": "fist_of_war_i",
+  "total_matches": 1,
+  "returned": 1,
+  "results": [
+    {
+      "current_snapshot": {
+        "slug": "fist_of_war_i",
+        "names_ko": [
+          "전쟁의 주먹 I"
+        ],
+        "names_en": [
+          "Fist of War I"
+        ],
+        "name_status_en": "present_in_tooltip",
+        "categories": [
+          "Support"
+        ],
+        "tags": [
+          {
+            "ko": "보조",
+            "keyword": "SupportGem",
+            "href": "Support_Gems"
+          },
+          {
+            "ko": "공격",
+            "keyword": "Attack",
+            "href": "Attacks"
+          },
+          {
+            "ko": "근접",
+            "keyword": "Melee",
+            "href": "Melee"
+          },
+          {
+            "ko": "강타",
+            "keyword": "Slam",
+            "href": "Slams"
+          }
+        ],
+        "source_rows": [
+          {
+            "row_id": "support_gems:37",
+            "dataset": "support_gems",
+            "source_row": 37,
+            "source_path": "derived/poe2db_live_support_gems.json",
+            "slug_key": "fist_of_war_i",
+            "name": "전쟁의 주먹 I",
+            "language": "mixed",
+            "source_record": {
+              "dataset": "support_gems_live",
+              "row_index": 37,
+              "slug": "Fist_of_War_I",
+              "href": "/kr/Fist_of_War_I",
+              "name_ko": "전쟁의 주먹 I",
+              "gem_level": 1,
+              "color": "red",
+              "tags": [
+                {
+                  "ko": "보조",
+                  "keyword": "SupportGem",
+                  "href": "Support_Gems"
+                },
+                {
+                  "ko": "공격",
+                  "keyword": "Attack",
+                  "href": "Attacks"
+                },
+                {
+                  "ko": "근접",
+                  "keyword": "Melee",
+                  "href": "Melee"
+                },
+                {
+                  "ko": "강타",
+                  "keyword": "Slam",
+                  "href": "Slams"
+                }
+              ],
+              "filters": "보조 공격 근접 강타 Fist of War I"
+            },
+            "normalized_pointer": "/rows/517"
+          }
+        ],
+        "variant_ids": [
+          "e11691dac87e21434b49506eddf508670e0d71c6c2ea1bfaf969c6790e854800:0"
+        ],
+        "row_variant_links": {
+          "support_gems:37": [
+            "e11691dac87e21434b49506eddf508670e0d71c6c2ea1bfaf969c6790e854800:0"
+          ]
+        },
+        "compatibility": {
+          "current_verified": false,
+          "status": "current_snapshot_pair_matrix_absent",
+          "note": "baseline pairs are not verified current-version compatibility"
+        }
+      },
+      "popups": [
+        {
+          "variant_id": "e11691dac87e21434b49506eddf508670e0d71c6c2ea1bfaf969c6790e854800:0",
+          "position": 0,
+          "source_url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411",
+          "source_path": "raw/poe2db_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411.html",
+          "source_sha256": "320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411",
+          "locale": "ko",
+          "property_availability": {
+            "피해": "absent_in_snapshot_numeric_text",
+            "비용": "absent_in_snapshot_numeric_text",
+            "비용 배율": "text_available_numeric_extraction_unsupported",
+            "점유": "absent_in_snapshot_numeric_text",
+            "요구 레벨": "absent_in_snapshot_numeric_text",
+            "속성 요구": "text_available_numeric_extraction_unsupported",
+            "속도": "absent_in_snapshot_numeric_text",
+            "쿨다운": "absent_in_snapshot_numeric_text",
+            "지속시간": "absent_in_snapshot_numeric_text"
+          },
+          "english_names": [
+            "Fist of War I"
+          ],
+          "fields": {
+            "effects_conditions": [
+              {
+                "text": "직접 사용하는 강타에 적용되어, 몇 초마다 강력한 선대의 힘 증폭을 부여합니다.",
+                "classes": [
+                  "secDescrText"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 7,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411.html",
+                "raw_locator": "GemPopup[0]/block[7] class=secDescrText",
+                "normalized_pointers": [
+                  "/lines/9849/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "보조 대상 스킬 공격이 선대의 힘으로 증폭, 6초마다 최대 1번 적용",
+                "classes": [
+                  "explicitMod"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 8,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411.html",
+                "raw_locator": "GemPopup[0]/block[8] class=explicitMod",
+                "normalized_pointers": [
+                  "/lines/9850/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "properties": [
+              {
+                "text": "유형: 전쟁의 주먹",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 3,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411.html",
+                "raw_locator": "GemPopup[0]/block[3] class=property",
+                "normalized_pointers": [
+                  "/lines/9845/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "등급: 1",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 4,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411.html",
+                "raw_locator": "GemPopup[0]/block[4] class=property",
+                "normalized_pointers": [
+                  "/lines/9846/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "requirements": [
+              {
+                "text": "보조 요구사항: +5 힘",
+                "classes": [
+                  "requirements"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 6,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411.html",
+                "raw_locator": "GemPopup[0]/block[6] class=requirements",
+                "normalized_pointers": [
+                  "/lines/9848/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "quality_general": [],
+            "quality_gemling": [],
+            "tags": [
+              {
+                "text": "보조",
+                "classes": [
+                  "itemName",
+                  "typeLine"
+                ],
+                "has_gem_tags": true,
+                "popup": 0,
+                "block_index": 1,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411.html",
+                "raw_locator": "GemPopup[0]/block[1] class=itemName typeLine",
+                "normalized_pointers": [
+                  "/lines/9843/text"
+                ],
+                "classification_status": "classified"
+              },
+              {
+                "text": "공격, 근접, 강타",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": true,
+                "popup": 0,
+                "block_index": 2,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411.html",
+                "raw_locator": "GemPopup[0]/block[2] class=property",
+                "normalized_pointers": [
+                  "/lines/9844/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "other": [
+              {
+                "text": "전쟁의 주먹 I",
+                "classes": [
+                  "itemName"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 0,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411.html",
+                "raw_locator": "GemPopup[0]/block[0] class=itemName",
+                "normalized_pointers": [
+                  "/lines/9842/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "application_restrictions": [
+              {
+                "text": "스킬 창에서 스킬의 보조 젬 홈에 삽입해서 젬의 효과를 해당 스킬에 적용합니다. 한 스킬에 동일한 유형의 보조 젬을 동시에 여러 개 삽입할 수 없습니다.",
+                "classes": [
+                  "default",
+                  "fst-italic"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 9,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411.html",
+                "raw_locator": "GemPopup[0]/block[9] class=default fst-italic",
+                "normalized_pointers": [
+                  "/lines/9851/text"
+                ],
+                "classification_status": "classified"
+              }
+            ],
+            "cost_multiplier": [
+              {
+                "text": "소모 배율: 150%",
+                "classes": [
+                  "property"
+                ],
+                "has_gem_tags": false,
+                "popup": 0,
+                "block_index": 5,
+                "section": "기본 / Main",
+                "raw_path": "raw/poe2db_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411.html",
+                "raw_locator": "GemPopup[0]/block[5] class=property",
+                "normalized_pointers": [
+                  "/lines/9847/text"
+                ],
+                "classification_status": "classified",
+                "parsed_value": {
+                  "unit": "percent",
+                  "role": "cost_multiplier",
+                  "value_percent": 150.0,
+                  "status": "display_scalar_parsed"
+                }
+              }
+            ],
+            "level_conditions": [],
+            "unclassified": [],
+            "instructions": []
+          },
+          "all_blocks": [
+            {
+              "text": "전쟁의 주먹 I",
+              "classes": [
+                "itemName"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 0,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411.html",
+              "raw_locator": "GemPopup[0]/block[0] class=itemName",
+              "normalized_pointers": [
+                "/lines/9842/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "보조",
+              "classes": [
+                "itemName",
+                "typeLine"
+              ],
+              "has_gem_tags": true,
+              "popup": 0,
+              "block_index": 1,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411.html",
+              "raw_locator": "GemPopup[0]/block[1] class=itemName typeLine",
+              "normalized_pointers": [
+                "/lines/9843/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "공격, 근접, 강타",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": true,
+              "popup": 0,
+              "block_index": 2,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411.html",
+              "raw_locator": "GemPopup[0]/block[2] class=property",
+              "normalized_pointers": [
+                "/lines/9844/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "유형: 전쟁의 주먹",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 3,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411.html",
+              "raw_locator": "GemPopup[0]/block[3] class=property",
+              "normalized_pointers": [
+                "/lines/9845/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "등급: 1",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 4,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411.html",
+              "raw_locator": "GemPopup[0]/block[4] class=property",
+              "normalized_pointers": [
+                "/lines/9846/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "소모 배율: 150%",
+              "classes": [
+                "property"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 5,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411.html",
+              "raw_locator": "GemPopup[0]/block[5] class=property",
+              "normalized_pointers": [
+                "/lines/9847/text"
+              ],
+              "classification_status": "classified",
+              "parsed_value": {
+                "unit": "percent",
+                "role": "cost_multiplier",
+                "value_percent": 150.0,
+                "status": "display_scalar_parsed"
+              }
+            },
+            {
+              "text": "보조 요구사항: +5 힘",
+              "classes": [
+                "requirements"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 6,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411.html",
+              "raw_locator": "GemPopup[0]/block[6] class=requirements",
+              "normalized_pointers": [
+                "/lines/9848/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "직접 사용하는 강타에 적용되어, 몇 초마다 강력한 선대의 힘 증폭을 부여합니다.",
+              "classes": [
+                "secDescrText"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 7,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411.html",
+              "raw_locator": "GemPopup[0]/block[7] class=secDescrText",
+              "normalized_pointers": [
+                "/lines/9849/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "보조 대상 스킬 공격이 선대의 힘으로 증폭, 6초마다 최대 1번 적용",
+              "classes": [
+                "explicitMod"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 8,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411.html",
+              "raw_locator": "GemPopup[0]/block[8] class=explicitMod",
+              "normalized_pointers": [
+                "/lines/9850/text"
+              ],
+              "classification_status": "classified"
+            },
+            {
+              "text": "스킬 창에서 스킬의 보조 젬 홈에 삽입해서 젬의 효과를 해당 스킬에 적용합니다. 한 스킬에 동일한 유형의 보조 젬을 동시에 여러 개 삽입할 수 없습니다.",
+              "classes": [
+                "default",
+                "fst-italic"
+              ],
+              "has_gem_tags": false,
+              "popup": 0,
+              "block_index": 9,
+              "section": "기본 / Main",
+              "raw_path": "raw/poe2db_hover/320546a3a542db045352c990b2747f756600d06e5cd968df200d1c978f349411.html",
+              "raw_locator": "GemPopup[0]/block[9] class=default fst-italic",
+              "normalized_pointers": [
+                "/lines/9851/text"
+              ],
+              "classification_status": "classified"
+            }
+          ],
+          "verification": "raw_sha256_matches_normalized_and_manifest",
+          "numeric_status": "text_available_numeric_extraction_unsupported",
+          "field_status": {
+            "effects_conditions": "text_available",
+            "properties": "text_available",
+            "requirements": "text_available",
+            "quality_general": "absent_in_snapshot_popup",
+            "quality_gemling": "absent_in_snapshot_popup",
+            "tags": "text_available",
+            "other": "text_available",
+            "application_restrictions": "text_available",
+            "cost_multiplier": "text_available",
+            "level_conditions": "absent_in_snapshot_popup",
+            "unclassified": "absent_in_snapshot_popup",
+            "instructions": "absent_in_snapshot_popup"
+          },
+          "snapshot_target": "0.5.5",
+          "snapshot_generated_at": "2026-09-08T09:48:41.972490+00:00"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,994 @@
+{
+  "record_id": "ca9639c852ecaaf7:page",
+  "url": "https://poe2db.tw/kr/Totemic_Greaves",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Totemic_Greaves",
+    "origin": "new",
+    "collected_at": "2026-09-19T03:20:57.923986+00:00",
+    "version_status": "version_unconfirmed",
+    "final_url": "https://poe2db.tw/kr/Totemic_Greaves",
+    "http_status": 200,
+    "bytes": 30619,
+    "sha256": "d31e5f60374f42b8664ab5f73e82267145446e223815f202d02423f2114534fe",
+    "local_path": "collections/poe2db_base_items/20260919/html/ca9639c852ecaaf7.html",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:12a3cf7466d5ba0c:card:7",
+      "ordinal": 7,
+      "category": "Boots",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Boots_str",
+        "final_url": "https://poe2db.tw/kr/Boots_str",
+        "http_status": 200,
+        "collected_at": "2026-09-14T12:20:02.446131+00:00",
+        "bytes": 476627,
+        "sha256": "e5901e1ccd0b7e6aa0464e7502580fad1699db1ce271a769206387248a94b3f2",
+        "local_path": "collections/poe2db_modifier_pages/html/12a3cf7466d5ba0c.html",
+        "origin": "reused",
+        "original_manifest": "collections/poe2db_modifier_pages/manifest.json",
+        "version_status": "version_unconfirmed",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 414917,
+        "character_end": 456524
+      },
+      "links": [
+        {
+          "name": "토템의 각반",
+          "href": "Totemic_Greaves",
+          "url": "https://poe2db.tw/kr/Totemic_Greaves",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/4fd9945f917114c99edc7c559ad00af49a5808e6424a23472cac7bb7ae0674f6",
+          "location": {
+            "character_start": 422959,
+            "character_end": 423158
+          },
+          "classes": [
+            "whiteitem",
+            "Boots"
+          ]
+        }
+      ],
+      "text": "토템의 각반\n\n방어도: 244\n\n\n\n요구 사항:  레벨 65, 86 힘",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem Boots\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/4fd9945f917114c99edc7c559ad00af49a5808e6424a23472cac7bb7ae0674f6\" href=\"Totemic_Greaves\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr08.webp\" alt=\"BootsStr08\" class=\"w2\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem Boots\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/4fd9945f917114c99edc7c559ad00af49a5808e6424a23472cac7bb7ae0674f6\" href=\"Totemic_Greaves\">토템의 각반</a><div><div class=\"property\"><a data-keyword=\"Armour\" href=\"Armour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d819a650ab65114850089c55d36532e3cafb0903e79146fd086d6b92e66d21ad\">방어도</a>: <span class='colourDefault'>244</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 65</span>, <span class=\"colourDefault\">86 힘</span></div></div></div></div></div>",
+      "location": {
+        "character_start": 422511,
+        "character_end": 423612
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "방어도: 244",
+            "raw_html": "<div class=\"property\"><a data-keyword=\"Armour\" href=\"Armour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d819a650ab65114850089c55d36532e3cafb0903e79146fd086d6b92e66d21ad\">방어도</a>: <span class='colourDefault'>244</span></div>",
+            "location": {
+              "character_start": 423163,
+              "character_end": 423438
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 65, 86 힘",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 65</span>, <span class=\"colourDefault\">86 힘</span></div>",
+            "location": {
+              "character_start": 423467,
+              "character_end": 423588
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "장화BaseItem",
+        "location": {
+          "character_start": 414450,
+          "character_end": 456538
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "ca9639c852ecaaf7:popup:0",
+      "role": "base_expression",
+      "names": [
+        "토템의 각반"
+      ],
+      "tab_context": null,
+      "text": "토템의 각반\n        \n\n    \n\n    \n\n        \n\n            \n장화\n\n방어도: 244\n\n\n\n요구 사항:  레벨 65, 86 힘\n\n        \n\n\n\n\n        \n\n            Totemic Greaves",
+      "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">토템의 각반</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">장화</div><div class=\"property\"><a data-keyword=\"Armour\" href=\"Armour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f1ab1c4f26afe32f35ba8c570de40a04dfb871a4472c4decf7c24ea41ad028a6\">방어도</a>: <span class='colourDefault'>244</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 65</span>, <span class=\"colourDefault\">86 힘</span></div>\n        </div>\n\n\n\n        <div>\n            Totemic Greaves\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 24033,
+        "character_end": 24855
+      },
+      "attributes": {
+        "class": "newItemPopup NormalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "장화",
+            "raw_html": "<div class=\"property\">장화</div>",
+            "location": {
+              "character_start": 24307,
+              "character_end": 24337
+            },
+            "attributes": {
+              "class": "property"
+            }
+          },
+          {
+            "text": "방어도: 244",
+            "raw_html": "<div class=\"property\"><a data-keyword=\"Armour\" href=\"Armour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f1ab1c4f26afe32f35ba8c570de40a04dfb871a4472c4decf7c24ea41ad028a6\">방어도</a>: <span class='colourDefault'>244</span></div>",
+            "location": {
+              "character_start": 24337,
+              "character_end": 24612
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 65, 86 힘",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 65</span>, <span class=\"colourDefault\">86 힘</span></div>",
+            "location": {
+              "character_start": 24641,
+              "character_end": 24762
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "ca9639c852ecaaf7:table:0",
+      "role": "identity_table",
+      "tab_context": null,
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 25255,
+                "character_end": 25266
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 25266,
+                "character_end": 25283
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 25251,
+            "character_end": 25288
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "65"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25308,
+                "character_end": 25412
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "65",
+              "raw_html": "<td>65</td>",
+              "location": {
+                "character_start": 25412,
+                "character_end": 25423
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 65",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>65</td></tr>",
+          "location": {
+            "character_start": 25304,
+            "character_end": 25428
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Totemic Greaves"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25433,
+                "character_end": 25536
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Totemic Greaves",
+              "raw_html": "<td>Totemic Greaves</td>",
+              "location": {
+                "character_start": 25536,
+                "character_end": 25560
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Totemic Greaves",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Totemic Greaves</td></tr>",
+          "location": {
+            "character_start": 25429,
+            "character_end": 25565
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "토템의 각반"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25570,
+                "character_end": 25673
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "토템의 각반",
+              "raw_html": "<td>토템의 각반</td>",
+              "location": {
+                "character_start": 25673,
+                "character_end": 25688
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 토템의 각반",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>토템의 각반</td></tr>",
+          "location": {
+            "character_start": 25566,
+            "character_end": 25693
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "장화"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25698,
+                "character_end": 25798
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "장화",
+              "raw_html": "<td><a class=\"ItemClasses \" href=\"Boots\">장화</a></td>",
+              "location": {
+                "character_start": 25798,
+                "character_end": 25850
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 장화",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Boots\">장화</a></td></tr>",
+          "location": {
+            "character_start": 25694,
+            "character_end": 25855
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 25860,
+                "character_end": 25874
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+              "raw_html": "<td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td>",
+              "location": {
+                "character_start": 25874,
+                "character_end": 26094
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+          "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>",
+          "location": {
+            "character_start": 25856,
+            "character_end": 26099
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/Armours/Boots/FourBootsStr8"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 26104,
+                "character_end": 26117
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/Armours/Boots/FourBootsStr8",
+              "raw_html": "<td>Metadata/Items/Armours/Boots/FourBootsStr8</td>",
+              "location": {
+                "character_start": 26117,
+                "character_end": 26168
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/Armours/Boots/FourBootsStr8",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/Armours/Boots/FourBootsStr8</td></tr>",
+          "location": {
+            "character_start": 26100,
+            "character_end": 26173
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "str_armour, boots, armour"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 26178,
+                "character_end": 26191
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "str_armour, boots, armour",
+              "raw_html": "<td>str_armour, boots, armour</td>",
+              "location": {
+                "character_start": 26191,
+                "character_end": 26225
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagsstr_armour, boots, armour",
+          "raw_html": "<tr><td>Tags</td><td>str_armour, boots, armour</td></tr>",
+          "location": {
+            "character_start": 26174,
+            "character_end": 26230
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Armours/Boots/Basetypes/BootsStr08"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 26235,
+                "character_end": 26248
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Armours/Boots/Basetypes/BootsStr08",
+              "raw_html": "<td>Art/2DItems/Armours/Boots/Basetypes/BootsStr08</td>",
+              "location": {
+                "character_start": 26248,
+                "character_end": 26303
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Armours/Boots/Basetypes/BootsStr08",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Armours/Boots/Basetypes/BootsStr08</td></tr>",
+          "location": {
+            "character_start": 26231,
+            "character_end": 26308
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 65\n\n\nBaseType Totemic Greaves\n\n\nBaseType 토템의 각반\n\n\nClass 장화\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge\n\n\nTypeMetadata/Items/Armours/Boots/FourBootsStr8\n\n\nTagsstr_armour, boots, armour\n\n\nIconArt/2DItems/Armours/Boots/Basetypes/BootsStr08",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>65</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Totemic Greaves</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>토템의 각반</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Boots\">장화</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Armours/Boots/FourBootsStr8</td></tr>\n<tr><td>Tags</td><td>str_armour, boots, armour</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Armours/Boots/Basetypes/BootsStr08</td></tr></tbody></table>",
+      "location": {
+        "character_start": 25175,
+        "character_end": 26324
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "ca9639c852ecaaf7:table:1",
+      "role": "inheritance_parameters",
+      "tab_context": null,
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 26513,
+                "character_end": 26525
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 26525,
+                "character_end": 26537
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 26509,
+            "character_end": 26542
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 26577,
+                "character_end": 26601
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 26601,
+                "character_end": 26611
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 26573,
+            "character_end": 26616
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default, armour, boots"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 26620,
+                "character_end": 26637
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default, armour, boots",
+              "raw_html": "<td>default, armour, boots</td>",
+              "location": {
+                "character_start": 26637,
+                "character_end": 26668
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault, armour, boots",
+          "raw_html": "<tr><td>Base.tag</td><td>default, armour, boots</td></tr>",
+          "location": {
+            "character_start": 26616,
+            "character_end": 26673
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Base.x_size",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.x_size",
+              "raw_html": "<td>Base.x_size</td>",
+              "location": {
+                "character_start": 26677,
+                "character_end": 26697
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 26697,
+                "character_end": 26707
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.x_size2",
+          "raw_html": "<tr><td>Base.x_size</td><td>2</td></tr>",
+          "location": {
+            "character_start": 26673,
+            "character_end": 26712
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Base.y_size",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.y_size",
+              "raw_html": "<td>Base.y_size</td>",
+              "location": {
+                "character_start": 26716,
+                "character_end": 26736
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 26736,
+                "character_end": 26746
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.y_size2",
+          "raw_html": "<tr><td>Base.y_size</td><td>2</td></tr>",
+          "location": {
+            "character_start": 26712,
+            "character_end": 26751
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 26755,
+                "character_end": 26790
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 26790,
+                "character_end": 26842
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 26751,
+            "character_end": 26847
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Mods.mod_stat_description_list",
+            "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.mod_stat_description_list",
+              "raw_html": "<td>Mods.mod_stat_description_list</td>",
+              "location": {
+                "character_start": 26851,
+                "character_end": 26890
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 26890,
+                "character_end": 26955
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 26847,
+            "character_end": 26960
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Mods.enable_rarity",
+            "normal, magic, rare, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 26964,
+                "character_end": 26991
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "normal, magic, rare, unique",
+              "raw_html": "<td>normal, magic, rare, unique</td>",
+              "location": {
+                "character_start": 26991,
+                "character_end": 27027
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritynormal, magic, rare, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+          "location": {
+            "character_start": 26960,
+            "character_end": 27032
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Mods.inventory_type",
+            "Boots"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.inventory_type",
+              "raw_html": "<td>Mods.inventory_type</td>",
+              "location": {
+                "character_start": 27036,
+                "character_end": 27064
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Boots",
+              "raw_html": "<td>Boots</td>",
+              "location": {
+                "character_start": 27064,
+                "character_end": 27078
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.inventory_typeBoots",
+          "raw_html": "<tr><td>Mods.inventory_type</td><td>Boots</td></tr>",
+          "location": {
+            "character_start": 27032,
+            "character_end": 27083
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 9,
+          "cells": [
+            "Quality.max_quality",
+            "20"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Quality.max_quality",
+              "raw_html": "<td>Quality.max_quality</td>",
+              "location": {
+                "character_start": 27087,
+                "character_end": 27115
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "20",
+              "raw_html": "<td>20</td>",
+              "location": {
+                "character_start": 27115,
+                "character_end": 27126
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Quality.max_quality20",
+          "raw_html": "<tr><td>Quality.max_quality</td><td>20</td></tr>",
+          "location": {
+            "character_start": 27083,
+            "character_end": 27131
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 10,
+          "cells": [
+            "Sockets.socket_info",
+            "1:5:100"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Sockets.socket_info",
+              "raw_html": "<td>Sockets.socket_info</td>",
+              "location": {
+                "character_start": 27135,
+                "character_end": 27163
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1:5:100",
+              "raw_html": "<td>1:5:100</td>",
+              "location": {
+                "character_start": 27163,
+                "character_end": 27179
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Sockets.socket_info1:5:100",
+          "raw_html": "<tr><td>Sockets.socket_info</td><td>1:5:100</td></tr>",
+          "location": {
+            "character_start": 27131,
+            "character_end": 27184
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, armour, boots\n\nBase.x_size2\n\nBase.y_size2\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeBoots\n\nQuality.max_quality20\n\nSockets.socket_info1:5:100",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"f9DRVOT0xs\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, armour, boots</td></tr><tr><td>Base.x_size</td><td>2</td></tr><tr><td>Base.y_size</td><td>2</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Boots</td></tr><tr><td>Quality.max_quality</td><td>20</td></tr><tr><td>Sockets.socket_info</td><td>1:5:100</td></tr></tbody></table>",
+      "location": {
+        "character_start": 26433,
+        "character_end": 27200
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/Armours/Boots/FourBootsStr8",
+      "table_id": "ca9639c852ecaaf7:table:0",
+      "row_index": 6,
+      "location": {
+        "character_start": 26100,
+        "character_end": 26173
+      },
+      "tab_context": null,
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/Armours/Boots/FourBootsStr8",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1Armours~1Boots~1FourBootsStr8",
+      "raw_value": {
+        "domain": "item",
+        "drop_level": 65,
+        "implicits": [],
+        "inventory_height": 2,
+        "inventory_width": 2,
+        "inherits_from": "Metadata/Items/Armours/Boots/AbstractBoots",
+        "item_class": "Boots",
+        "name": "Totemic Greaves",
+        "properties": {
+          "armour": {
+            "max": 244,
+            "min": 244
+          }
+        },
+        "release_state": "released",
+        "tags": [
+          "str_armour",
+          "boots",
+          "armour",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsStr08.dds",
+          "id": "FourBootsStr8"
+        },
+        "requirements": {
+          "dexterity": 0,
+          "intelligence": 0,
+          "level": 65,
+          "strength": 86
+        }
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "토템의 각반 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "-c",
+      "import sys,unittest;sys.path.insert(0,'scripts');import test_character_filter_integrity as m;from pathlib import Path;m.OUT=Path('C:\\\\Users\\\\gonyh\\\\Desktop\\\\POE2-UNIVERSAL-CORPUS\\\\POE2-0.5.5-UNIVERSAL-CORPUS-v0.2\\\\docs\\\\character_lookup\\\\filter_integrity\\\\test_character_filter_integrity');r=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromModule(m));sys.exit(not r.wasSuccessful())"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_and_unknown_reference (test_character_filter_integrity.Tests.test_and_unknown_reference) ... ok\ntest_declarations_from_raw (test_character_filter_integrity.Tests.test_declarations_from_raw) ... ok\ntest_flag_scope_membership_mutations (test_character_filter_integrity.Tests.test_flag_scope_membership_mutations) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 23.859s\n\nOK\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "-c",
+      "import sys,unittest;sys.path.insert(0,'scripts');import test_character_passive_search as m;from pathlib import Path;m.OUT=Path('C:\\\\Users\\\\gonyh\\\\Desktop\\\\POE2-UNIVERSAL-CORPUS\\\\POE2-0.5.5-UNIVERSAL-CORPUS-v0.2\\\\docs\\\\character_lookup\\\\filter_integrity\\\\test_character_passive_search');r=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromModule(m));sys.exit(not r.wasSuccessful())"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_actual_cli_and_legacy (test_character_passive_search.Tests.test_actual_cli_and_legacy) ... ok\ntest_current_stats_and_unsupported_states (test_character_passive_search.Tests.test_current_stats_and_unsupported_states) ... ok\ntest_evidence_scopes_flags_and_limits (test_character_passive_search.Tests.test_evidence_scopes_flags_and_limits) ... ok\ntest_independent_sets_and_filters (test_character_passive_search.Tests.test_independent_sets_and_filters) ... ok\ntest_isolated_overlapping_flags_and_stats_shapes (test_character_passive_search.Tests.test_isolated_overlapping_flags_and_stats_shapes) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 51.246s\n\nOK\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "-c",
+      "import sys,unittest;sys.path.insert(0,'scripts');import test_character_source_evidence as m;from pathlib import Path;m.OUT=Path('C:\\\\Users\\\\gonyh\\\\Desktop\\\\POE2-UNIVERSAL-CORPUS\\\\POE2-0.5.5-UNIVERSAL-CORPUS-v0.2\\\\docs\\\\character_lookup\\\\filter_integrity\\\\test_character_source_evidence');r=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromModule(m));sys.exit(not r.wasSuccessful())"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_hash_only_and_unmatched (test_character_source_evidence.Tests.test_hash_only_and_unmatched) ... ok\ntest_same_store_missing_source_restore_filters (test_character_source_evidence.Tests.test_same_store_missing_source_restore_filters) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 47.560s\n\nOK\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "-c",
+      "import sys,unittest;sys.path.insert(0,'scripts');import test_character_origin_validation as m;from pathlib import Path;m.OUT=Path('C:\\\\Users\\\\gonyh\\\\Desktop\\\\POE2-UNIVERSAL-CORPUS\\\\POE2-0.5.5-UNIVERSAL-CORPUS-v0.2\\\\docs\\\\character_lookup\\\\filter_integrity\\\\test_character_origin_validation');r=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromModule(m));sys.exit(not r.wasSuccessful())"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_mutations_filters_limits_and_restore (test_character_origin_validation.OriginTests.test_mutations_filters_limits_and_restore) ... ok\ntest_no_independent_official_and_existing_cases (test_character_origin_validation.OriginTests.test_no_independent_official_and_existing_cases) ... ok\ntest_precise_multiple_identifier_spaces (test_character_origin_validation.OriginTests.test_precise_multiple_identifier_spaces) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 64.655s\n\nOK\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "-c",
+      "import sys,unittest;sys.path.insert(0,'scripts');import test_character_lookup as m;from pathlib import Path;m.OUT=Path('C:\\\\Users\\\\gonyh\\\\Desktop\\\\POE2-UNIVERSAL-CORPUS\\\\POE2-0.5.5-UNIVERSAL-CORPUS-v0.2\\\\docs\\\\character_lookup\\\\filter_integrity\\\\test_character_lookup');r=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromModule(m));sys.exit(not r.wasSuccessful())"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_broken_link_filter_and_limit (test_character_lookup.LookupTests.test_broken_link_filter_and_limit) ... ok\ntest_duplicate_spaces_and_multiple_candidates (test_character_lookup.LookupTests.test_duplicate_spaces_and_multiple_candidates) ... ok\ntest_filters_and_no_result (test_character_lookup.LookupTests.test_filters_and_no_result) ... ok\ntest_main_additional_not_mixed (test_character_lookup.LookupTests.test_main_additional_not_mixed) ... ok\ntest_missing_expression_and_broken_row_not_hidden (test_character_lookup.LookupTests.test_missing_expression_and_broken_row_not_hidden) ... ok\ntest_representatives (test_character_lookup.LookupTests.test_representatives) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 44.350s\n\nOK\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "-c",
+      "import sys,unittest;sys.path.insert(0,'scripts');import test_character_effect_integrity as m;from pathlib import Path;m.OUT=Path('C:\\\\Users\\\\gonyh\\\\Desktop\\\\POE2-UNIVERSAL-CORPUS\\\\POE2-0.5.5-UNIVERSAL-CORPUS-v0.2\\\\docs\\\\character_lookup\\\\filter_integrity\\\\test_character_effect_integrity');r=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromModule(m));sys.exit(not r.wasSuccessful())"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_actual_cli_json_markdown (test_character_effect_integrity.EffectTests.test_actual_cli_json_markdown) ... ok\ntest_additional_context_and_no_effect_expression (test_character_effect_integrity.EffectTests.test_additional_context_and_no_effect_expression) ... ok\ntest_equal_counts_duplicate_and_substitution (test_character_effect_integrity.EffectTests.test_equal_counts_duplicate_and_substitution) ... ok\ntest_filter_limit_cache_and_mixed (test_character_effect_integrity.EffectTests.test_filter_limit_cache_and_mixed) ... ok\ntest_main_missing_all_and_references (test_character_effect_integrity.EffectTests.test_main_missing_all_and_references) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 119.745s\n\nOK\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "-c",
+      "import sys,unittest;sys.path.insert(0,'scripts');import test_character_store_refresh as m;from pathlib import Path;m.OUT=Path('C:\\\\Users\\\\gonyh\\\\Desktop\\\\POE2-UNIVERSAL-CORPUS\\\\POE2-0.5.5-UNIVERSAL-CORPUS-v0.2\\\\docs\\\\character_lookup\\\\filter_integrity\\\\test_character_store_refresh');r=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromModule(m));sys.exit(not r.wasSuccessful())"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "test_current_search_terms_and_owners (test_character_store_refresh.RefreshTests.test_current_search_terms_and_owners) ... ok\ntest_normal_output_unchanged (test_character_store_refresh.RefreshTests.test_normal_output_unchanged) ... ERROR\ntest_same_store_mutations_and_restore (test_character_store_refresh.RefreshTests.test_same_store_mutations_and_restore) ... ok\n\n======================================================================\nERROR: test_normal_output_unchanged (test_character_store_refresh.RefreshTests.test_normal_output_unchanged)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\POE2-0.5.5-UNIVERSAL-CORPUS-v0.2\\scripts\\test_character_store_refresh.py\", line 87, in test_normal_output_unchanged\n    expected=json.loads((OUT/'normal_before.json').read_text(encoding='utf-8'))\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1027, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\gonyh\\\\Desktop\\\\POE2-UNIVERSAL-CORPUS\\\\POE2-0.5.5-UNIVERSAL-CORPUS-v0.2\\\\docs\\\\character_lookup\\\\filter_integrity\\\\test_character_store_refresh\\\\normal_before.json'\n\n----------------------------------------------------------------------\nRan 3 tests in 59.317s\n\nFAILED (errors=1)\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "-c",
+      "import sys,unittest;sys.path.insert(0,'scripts');import test_character_store_refresh as m;from pathlib import Path;m.OUT=Path('C:\\\\Users\\\\gonyh\\\\Desktop\\\\POE2-UNIVERSAL-CORPUS\\\\POE2-0.5.5-UNIVERSAL-CORPUS-v0.2\\\\docs\\\\character_lookup\\\\filter_integrity\\\\test_character_store_refresh');r=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromModule(m));sys.exit(not r.wasSuccessful())"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_current_search_terms_and_owners (test_character_store_refresh.RefreshTests.test_current_search_terms_and_owners) ... ok\ntest_normal_output_unchanged (test_character_store_refresh.RefreshTests.test_normal_output_unchanged) ... ok\ntest_same_store_mutations_and_restore (test_character_store_refresh.RefreshTests.test_same_store_mutations_and_restore) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 64.720s\n\nOK\n"
+  }
+]

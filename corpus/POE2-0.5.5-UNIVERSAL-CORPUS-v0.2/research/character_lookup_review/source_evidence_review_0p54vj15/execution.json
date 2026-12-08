@@ -1,0 +1,97 @@
+{
+  "same_store_cli": [
+    {
+      "phase": "normal",
+      "mode": "labels",
+      "format": "json",
+      "exit_code": 0,
+      "file": "labels_normal.json"
+    },
+    {
+      "phase": "normal",
+      "mode": "labels",
+      "format": "md",
+      "exit_code": 0,
+      "file": "labels_normal.md"
+    },
+    {
+      "phase": "damaged",
+      "mode": "labels",
+      "format": "json",
+      "exit_code": 0,
+      "file": "labels_damaged.json"
+    },
+    {
+      "phase": "damaged",
+      "mode": "labels",
+      "format": "md",
+      "exit_code": 0,
+      "file": "labels_damaged.md"
+    },
+    {
+      "phase": "restored",
+      "mode": "labels",
+      "format": "json",
+      "exit_code": 0,
+      "file": "labels_restored.json"
+    },
+    {
+      "phase": "restored",
+      "mode": "labels",
+      "format": "md",
+      "exit_code": 0,
+      "file": "labels_restored.md"
+    },
+    {
+      "phase": "normal",
+      "mode": "table",
+      "format": "json",
+      "exit_code": 0,
+      "file": "table_normal.json"
+    },
+    {
+      "phase": "normal",
+      "mode": "table",
+      "format": "md",
+      "exit_code": 0,
+      "file": "table_normal.md"
+    },
+    {
+      "phase": "damaged",
+      "mode": "table",
+      "format": "json",
+      "exit_code": 0,
+      "file": "table_damaged.json"
+    },
+    {
+      "phase": "damaged",
+      "mode": "table",
+      "format": "md",
+      "exit_code": 0,
+      "file": "table_damaged.md"
+    },
+    {
+      "phase": "restored",
+      "mode": "table",
+      "format": "json",
+      "exit_code": 0,
+      "file": "table_restored.json"
+    },
+    {
+      "phase": "restored",
+      "mode": "table",
+      "format": "md",
+      "exit_code": 0,
+      "file": "table_restored.md"
+    }
+  ],
+  "normal_regression": [
+    "엄청난 역량",
+    "38389652e0982ab5:effects:24878",
+    "Titan",
+    "38813",
+    "/skillOverrides/390",
+    "키타바의 각인"
+  ],
+  "result": "PASS"
+}

@@ -1,0 +1,521 @@
+{
+  "status": "found",
+  "notice": "공식 commit_labeled_0.5.5와 한국어 version_unconfirmed를 분리합니다. 원문 방향은 게임 이동·배분 방향이 아닙니다. 식별 대응은 문장별 효과·버전 동일성 인증이 아닙니다. 빈 stats는 효과 없음이 아닙니다. baseline 0.5 보충·override 적용·경로/포인트 계산·인게임 검증 없음.",
+  "query": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/47753",
+  "official_source": {
+    "commit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+    "version_status": "commit_labeled_0.5.5",
+    "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+    "git_blob_sha1": "04f67f6704c9076ddd4ae6ca67174224dfb72899",
+    "bytes": 5140821,
+    "local_path": "research/character_source_probe/sources/cb2bea1941d74198815c.bin",
+    "manifest": {
+      "request_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+      "final_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+      "collected_at": "2026-09-16T22:51:32.370314+00:00",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 5140821,
+      "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+      "path": "sources/cb2bea1941d74198815c.bin",
+      "source_kind": "official_repository",
+      "version_status": "commit_labeled_0.5.5"
+    }
+  },
+  "korean_source": {
+    "request_url": "https://poe2db.tw/data/passive-skill-tree/4.5/data_kr.json?5",
+    "discovery_reason": "트리 HTML lang=kr 및 직접 script getUrl의 /data/${t}/${s}/${n}_${e}.json?5, poe2version=4.5, type=data로 산출",
+    "collected_at_utc": "2026-09-18T05:04:36.216262+00:00",
+    "version_status": "version_unconfirmed",
+    "snapshot": "20260918",
+    "final_url": "https://poe2db.tw/data/passive-skill-tree/4.5/data_kr.json?5",
+    "http_status": 200,
+    "content_type": "application/json",
+    "response_headers": {
+      "Date": "Fri, 18 Sep 2026 05:04:36 GMT",
+      "Content-Type": "application/json",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Server": "cloudflare",
+      "Last-Modified": "Sat, 05 Sep 2026 11:25:53 GMT",
+      "Vary": "Accept-Encoding",
+      "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Cache-Control": "max-age=31536000, public",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=m57UMYrFNZWwY3ivQx77zy7SaQWBjomCiRoHOMjr2rX5K9VIQFsoHNEu9IViC9TBzjSHlAvh%2FqRNaU9JMoSBVQiX6XT1zLqtzGi%2FLeuzb3n4BmyBmVx%2BEk9gGak%3D\"}]}",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "cf-cache-status": "DYNAMIC",
+      "ETag": "W/\"1ed2db-65abaa5dbbdba-br\"",
+      "CF-RAY": "a3cdcf93b84ed748-NRT",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "status": "http_success_content_unchecked",
+    "path": "collections/poe2db_korean_passives/20260918/responses/77fa7debd25626bdf0c1.bin",
+    "bytes": 2020059,
+    "sha256": "745fb4c358bed25ba6d3f41ceca53df6eb457af358010d68b128b5ed93696963"
+  },
+  "korean_snapshot": "20260918",
+  "node": {
+    "official": {
+      "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/47753",
+      "pointer": "/nodes/47753",
+      "space": "nodes",
+      "source_key": "47753",
+      "raw": {
+        "id": "fire48",
+        "skill": 47753,
+        "name": "Fire Penetration",
+        "icon": "Art/2DArt/SkillIcons/passives/firedamagestr.png",
+        "stats": [
+          "Damage [Penetration|Penetrates] 8% [Resistances|Fire Resistance]"
+        ],
+        "group": 87,
+        "orbit": 0,
+        "orbitIndex": 0,
+        "x": -11896.8,
+        "y": -1926.84,
+        "out": [
+          "51868"
+        ],
+        "in": [
+          "64819"
+        ],
+        "edges": [
+          252,
+          215
+        ]
+      },
+      "stats_state": "display_strings"
+    },
+    "korean": {
+      "status": "identifier_candidate",
+      "total": 1,
+      "candidates": [
+        {
+          "source_row_id": "ko-tree:20260918:47753",
+          "pointer": "/nodes/47753",
+          "name": "화염 관통",
+          "effects": [
+            {
+              "index": 0,
+              "pointer": "/nodes/47753/stats/0",
+              "raw": "피해가 [Fire|화염] 저항 8% [Penetration|관통]",
+              "display": "피해가 화염 저항 8% 관통"
+            }
+          ],
+          "stats_state": "display_strings",
+          "effect_attribution": "same_source_node_stats",
+          "placeholder_observed": false,
+          "official_match_status": "id_and_skill_match",
+          "matched_candidate": {
+            "space": "nodes",
+            "pointer": "/nodes/47753",
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/47753",
+            "evidence": [
+              {
+                "source_field": "id",
+                "source_value": "fire48",
+                "official_field": "id",
+                "comparison": "identifier_string_match"
+              },
+              {
+                "source_field": "skill",
+                "source_value": 47753,
+                "official_field": "skill",
+                "comparison": "identifier_string_match"
+              }
+            ],
+            "effect_version_identity": "unconfirmed",
+            "in_game_validation": "unverified"
+          },
+          "all_official_candidates": [
+            {
+              "space": "nodes",
+              "pointer": "/nodes/47753",
+              "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/47753",
+              "evidence": [
+                {
+                  "source_field": "id",
+                  "source_value": "fire48",
+                  "official_field": "id",
+                  "comparison": "identifier_string_match"
+                },
+                {
+                  "source_field": "skill",
+                  "source_value": 47753,
+                  "official_field": "skill",
+                  "comparison": "identifier_string_match"
+                }
+              ],
+              "effect_version_identity": "unconfirmed",
+              "in_game_validation": "unverified"
+            }
+          ]
+        }
+      ],
+      "diagnostics": []
+    },
+    "context_exceptions": []
+  },
+  "neighbors": [
+    {
+      "target_key": "51868",
+      "status": "resolved_reference",
+      "relation_occurrences": [
+        0,
+        3
+      ],
+      "record": {
+        "official": {
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/51868",
+          "pointer": "/nodes/51868",
+          "space": "nodes",
+          "source_key": "51868",
+          "raw": {
+            "id": "ignite_mitigation4",
+            "skill": 51868,
+            "name": "Molten Carapace",
+            "icon": "Art/2DArt/SkillIcons/passives/firedamagestr.png",
+            "isNotable": true,
+            "recipe": [
+              "DilutedLiquidGuilt",
+              "LiquidDisgust",
+              "ConcentratedLiquidSuffering"
+            ],
+            "stats": [
+              "50% increased [Armour] while [Ignite|Ignited]",
+              "+2% to [MaximumResistances|Maximum Fire Resistance] while [Ignite|Ignited]",
+              "50% increased [Fire] Damage while [Ignite|Ignited]"
+            ],
+            "group": 92,
+            "orbit": 5,
+            "orbitIndex": 64,
+            "x": -11761.2,
+            "y": -2554.1,
+            "out": [
+              "19794",
+              "38320"
+            ],
+            "in": [
+              "47753"
+            ],
+            "edges": [
+              215,
+              255,
+              256
+            ]
+          },
+          "stats_state": "display_strings"
+        },
+        "korean": {
+          "status": "identifier_candidate",
+          "total": 1,
+          "candidates": [
+            {
+              "source_row_id": "ko-tree:20260918:51868",
+              "pointer": "/nodes/51868",
+              "name": "녹아내린 갑각",
+              "effects": [
+                {
+                  "index": 0,
+                  "pointer": "/nodes/51868/stats/0",
+                  "raw": "[Ignite|점화] 상태일 때 [Armour|방어도] 50% 증가",
+                  "display": "점화 상태일 때 방어도 50% 증가"
+                },
+                {
+                  "index": 1,
+                  "pointer": "/nodes/51868/stats/1",
+                  "raw": "[Ignite|점화] 상태일 때 [MaximumResistances|최대 화염 저항] +2%",
+                  "display": "점화 상태일 때 최대 화염 저항 +2%"
+                },
+                {
+                  "index": 2,
+                  "pointer": "/nodes/51868/stats/2",
+                  "raw": "[Ignite|점화] 상태일 때 [Fire|화염] 피해 50% 증가",
+                  "display": "점화 상태일 때 화염 피해 50% 증가"
+                }
+              ],
+              "stats_state": "display_strings",
+              "effect_attribution": "same_source_node_stats",
+              "placeholder_observed": false,
+              "official_match_status": "id_and_skill_match",
+              "matched_candidate": {
+                "space": "nodes",
+                "pointer": "/nodes/51868",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/51868",
+                "evidence": [
+                  {
+                    "source_field": "id",
+                    "source_value": "ignite_mitigation4",
+                    "official_field": "id",
+                    "comparison": "identifier_string_match"
+                  },
+                  {
+                    "source_field": "skill",
+                    "source_value": 51868,
+                    "official_field": "skill",
+                    "comparison": "identifier_string_match"
+                  }
+                ],
+                "effect_version_identity": "unconfirmed",
+                "in_game_validation": "unverified"
+              },
+              "all_official_candidates": [
+                {
+                  "space": "nodes",
+                  "pointer": "/nodes/51868",
+                  "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/51868",
+                  "evidence": [
+                    {
+                      "source_field": "id",
+                      "source_value": "ignite_mitigation4",
+                      "official_field": "id",
+                      "comparison": "identifier_string_match"
+                    },
+                    {
+                      "source_field": "skill",
+                      "source_value": 51868,
+                      "official_field": "skill",
+                      "comparison": "identifier_string_match"
+                    }
+                  ],
+                  "effect_version_identity": "unconfirmed",
+                  "in_game_validation": "unverified"
+                }
+              ]
+            }
+          ],
+          "diagnostics": []
+        },
+        "context_exceptions": []
+      }
+    },
+    {
+      "target_key": "64819",
+      "status": "resolved_reference",
+      "relation_occurrences": [
+        1,
+        2
+      ],
+      "record": {
+        "official": {
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/64819",
+          "pointer": "/nodes/64819",
+          "space": "nodes",
+          "source_key": "64819",
+          "raw": {
+            "id": "ignite_mitigation2",
+            "skill": 64819,
+            "name": "Fire Damage and Armour ",
+            "icon": "Art/2DArt/SkillIcons/passives/firedamagestr.png",
+            "stats": [
+              "6% increased [Fire] Damage",
+              "10% increased [Armour]"
+            ],
+            "group": 92,
+            "orbit": 4,
+            "orbitIndex": 48,
+            "x": -11761.6,
+            "y": -1806.8,
+            "out": [
+              "47753"
+            ],
+            "in": [
+              "32845"
+            ],
+            "edges": [
+              248,
+              252
+            ]
+          },
+          "stats_state": "display_strings"
+        },
+        "korean": {
+          "status": "identifier_candidate",
+          "total": 1,
+          "candidates": [
+            {
+              "source_row_id": "ko-tree:20260918:64819",
+              "pointer": "/nodes/64819",
+              "name": "화염 피해 및 방어도",
+              "effects": [
+                {
+                  "index": 0,
+                  "pointer": "/nodes/64819/stats/0",
+                  "raw": "[Fire|화염] 피해 6% 증가",
+                  "display": "화염 피해 6% 증가"
+                },
+                {
+                  "index": 1,
+                  "pointer": "/nodes/64819/stats/1",
+                  "raw": "[Armour|방어도] 10% 증가",
+                  "display": "방어도 10% 증가"
+                }
+              ],
+              "stats_state": "display_strings",
+              "effect_attribution": "same_source_node_stats",
+              "placeholder_observed": false,
+              "official_match_status": "id_and_skill_match",
+              "matched_candidate": {
+                "space": "nodes",
+                "pointer": "/nodes/64819",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/64819",
+                "evidence": [
+                  {
+                    "source_field": "id",
+                    "source_value": "ignite_mitigation2",
+                    "official_field": "id",
+                    "comparison": "identifier_string_match"
+                  },
+                  {
+                    "source_field": "skill",
+                    "source_value": 64819,
+                    "official_field": "skill",
+                    "comparison": "identifier_string_match"
+                  }
+                ],
+                "effect_version_identity": "unconfirmed",
+                "in_game_validation": "unverified"
+              },
+              "all_official_candidates": [
+                {
+                  "space": "nodes",
+                  "pointer": "/nodes/64819",
+                  "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/64819",
+                  "evidence": [
+                    {
+                      "source_field": "id",
+                      "source_value": "ignite_mitigation2",
+                      "official_field": "id",
+                      "comparison": "identifier_string_match"
+                    },
+                    {
+                      "source_field": "skill",
+                      "source_value": 64819,
+                      "official_field": "skill",
+                      "comparison": "identifier_string_match"
+                    }
+                  ],
+                  "effect_version_identity": "unconfirmed",
+                  "in_game_validation": "unverified"
+                }
+              ]
+            }
+          ],
+          "diagnostics": []
+        },
+        "context_exceptions": []
+      }
+    }
+  ],
+  "relations": [
+    {
+      "kind": "out",
+      "pointer": "/nodes/47753/out/0",
+      "reference_value": "51868",
+      "from_key": "47753",
+      "to_key": "51868",
+      "reciprocal_pointers": [
+        "/nodes/51868/in/0"
+      ],
+      "reciprocity": "present",
+      "occurrence_id": 0,
+      "target_key": "51868",
+      "target_space": "nodes",
+      "self_loop": false,
+      "status": "resolved_reference"
+    },
+    {
+      "kind": "in",
+      "pointer": "/nodes/47753/in/0",
+      "reference_value": "64819",
+      "from_key": "64819",
+      "to_key": "47753",
+      "reciprocal_pointers": [
+        "/nodes/64819/out/0"
+      ],
+      "reciprocity": "present",
+      "occurrence_id": 1,
+      "target_key": "64819",
+      "target_space": "nodes",
+      "self_loop": false,
+      "status": "resolved_reference"
+    },
+    {
+      "kind": "edges",
+      "pointer": "/nodes/47753/edges/0",
+      "reference_value": 252,
+      "edge_pointer": "/edges/252",
+      "edge_raw": {
+        "from": 64819,
+        "to": 47753,
+        "orbit": 2,
+        "orbitX": -11615.7,
+        "orbitY": -2107.29
+      },
+      "from_key": "64819",
+      "to_key": "47753",
+      "from_pointer": "/edges/252/from",
+      "to_pointer": "/edges/252/to",
+      "duplicate_index_positions": [
+        "/nodes/47753/edges/0"
+      ],
+      "owner_endpoint": "to",
+      "out_pointer_observed": [
+        "/nodes/64819/out/0"
+      ],
+      "in_pointer_observed": [
+        "/nodes/47753/in/0"
+      ],
+      "occurrence_id": 2,
+      "target_key": "64819",
+      "target_space": "nodes",
+      "self_loop": false,
+      "status": "resolved_reference"
+    },
+    {
+      "kind": "edges",
+      "pointer": "/nodes/47753/edges/1",
+      "reference_value": 215,
+      "edge_pointer": "/edges/215",
+      "edge_raw": {
+        "from": 47753,
+        "to": 51868,
+        "orbit": 5,
+        "orbitX": -11071.3,
+        "orbitY": -2076.74
+      },
+      "from_key": "47753",
+      "to_key": "51868",
+      "from_pointer": "/edges/215/from",
+      "to_pointer": "/edges/215/to",
+      "duplicate_index_positions": [
+        "/nodes/47753/edges/1"
+      ],
+      "owner_endpoint": "from",
+      "out_pointer_observed": [
+        "/nodes/47753/out/0"
+      ],
+      "in_pointer_observed": [
+        "/nodes/51868/in/0"
+      ],
+      "occurrence_id": 3,
+      "target_key": "51868",
+      "target_space": "nodes",
+      "self_loop": false,
+      "status": "resolved_reference"
+    }
+  ],
+  "diagnostics": [],
+  "counts": {
+    "total_targets": 2,
+    "shown_targets": 2,
+    "omitted_targets": 0,
+    "source_reference_occurrences": 4
+  },
+  "source_field_states": {
+    "out": "present",
+    "in": "present",
+    "edges": "present"
+  }
+}

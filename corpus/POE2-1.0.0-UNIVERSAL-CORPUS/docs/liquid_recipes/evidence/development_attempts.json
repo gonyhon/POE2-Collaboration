@@ -1,0 +1,19 @@
+{
+  "command": "python.exe -X utf8 -B scripts/verify_liquid_recipes.py",
+  "attempts": [
+    {
+      "exit_code": 1,
+      "stage": "source substring equality",
+      "cause": "검사 read_text의 newline 변환; bytes.decode로 수정"
+    },
+    {
+      "exit_code": 1,
+      "stage": "Markdown material URL",
+      "cause": "escape된 URL 그대로 비교; 표시 escape 해제 비교로 수정"
+    },
+    {
+      "exit_code": 0,
+      "result": "892카드 전수 DOM 대조·CLI16회·보호5파일 동일"
+    }
+  ]
+}

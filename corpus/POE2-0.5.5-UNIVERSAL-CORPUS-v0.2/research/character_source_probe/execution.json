@@ -1,0 +1,50 @@
+[
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/analyze_character_sources.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"local\": {\"tree_notables\": {\"rows\": 982, \"non_null_id_rows\": 0, \"distinct_non_null_ids\": 0, \"distinct_names\": 982, \"name_repeated_rows\": 0, \"identical_record_repetitions\": 0}, \"tree_keystones\": {\"rows\": 33, \"non_null_id_rows\": 0, \"distinct_non_null_ids\": 0, \"distinct_names\": 33, \"name_repeated_rows\": 0, \"identical_record_repetitions\": 0}}, \"official\": {\"classes\": 12, \"declared_ascendancy_rows\": 25, \"declared_ascendancy_distinct_ids\": 25, \"named_ascendancies\": 23, \"class_start_nodes\": 6, \"nodes\": {\"rows\": 5153, \"non_null_id_rows\": 4912, \"distinct_non_null_ids\": 4912, \"distinct_names\": 1998, \"name_repeated_rows\": 3154, \"identical_record_repetitions\": 0}, \"root_records\": 1, \"node_keys\": 5153, \"distinct_skill_values\": 5152, \"ascendancy_nodes\": {\"rows\": 669, \"non_null_id_rows\": 429, \"distinct_non_null_ids\": 429, \"distinct_names\": 337, \"name_repeated_rows\": 332, \"identical_record_repetitions\": 0}, \"ascendancy_notables\": {\"rows\": 208, \"non_null_id_rows\": 208, \"distinct_non_null_ids\": 208, \"distinct_names\": 208, \"name_repeated_rows\": 0, \"identical_record_repetitions\": 0}, \"ordinary_nodes\": {\"rows\": 4483, \"non_null_id_rows\": 4483, \"distinct_non_null_ids\": 4483, \"distinct_names\": 1721, \"name_repeated_rows\": 2762, \"identical_record_repetitions\": 0}, \"override_records\": {\"rows\": 80, \"non_null_id_rows\": 80, \"distinct_non_null_ids\": 80, \"distinct_names\": 46, \"name_repeated_rows\": 34, \"identical_record_repetitions\": 0}, \"ascendancy_override_records\": {\"rows\": 4, \"non_null_id_rows\": 4, \"distinct_non_null_ids\": 4, \"distinct_names\": 4, \"name_repeated_rows\": 0, \"identical_record_repetitions\": 0}, \"groups\": 1623, \"edges\": 6076, \"jewelSlots_entries\": 31, \"flags\": {\"isNotable\": 1192, \"isKeystone\": 33, \"isJewelSocket\": 19, \"isMastery\": 368, \"isAscendancyStart\": 36}}, \"edge_checks\": {\"missing_endpoints\": 0, \"duplicate_directed_pairs\": 0, \"reverse_distinct_pairs\": 0, \"self_loops\": 1, \"from_out_mismatches\": 0, \"to_in_mismatches\": 6, \"incident_index_mismatches\": 0}, \"poe2db\": [{\"rows\": 209, \"name_link_rows\": 209, \"distinct_names\": 208, \"all_passive_links_including_effect_references\": 212, \"distinct_page_urls\": 209, \"distinct_hover_urls\": 209, \"explicit_node_ids\": 0, \"duplicate_names\": {\"키타바의 각인\": 2}, \"id_count_limitation\": \"페이지 URL/cache hover는 출처 식별자이며 공식 node ID가 아님. 목록에 명시 ID/hash 표가 없음.\"}]}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/analyze_character_sources.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"local\": {\"tree_notables\": {\"rows\": 982, \"non_null_id_rows\": 0, \"distinct_non_null_ids\": 0, \"distinct_names\": 982, \"name_repeated_rows\": 0, \"blank_name_rows\": 0, \"distinct_nonempty_names\": 982, \"identical_record_repetitions\": 0}, \"tree_keystones\": {\"rows\": 33, \"non_null_id_rows\": 0, \"distinct_non_null_ids\": 0, \"distinct_names\": 33, \"name_repeated_rows\": 0, \"blank_name_rows\": 0, \"distinct_nonempty_names\": 33, \"identical_record_repetitions\": 0}}, \"official\": {\"classes\": 12, \"declared_ascendancy_rows\": 25, \"declared_ascendancy_distinct_ids\": 25, \"named_ascendancies\": 23, \"class_start_nodes\": 6, \"nodes\": {\"rows\": 5153, \"non_null_id_rows\": 4912, \"distinct_non_null_ids\": 4912, \"distinct_names\": 1998, \"name_repeated_rows\": 3154, \"blank_name_rows\": 240, \"distinct_nonempty_names\": 1997, \"identical_record_repetitions\": 0}, \"root_records\": 1, \"node_keys\": 5153, \"distinct_skill_values\": 5152, \"ascendancy_nodes\": {\"rows\": 669, \"non_null_id_rows\": 429, \"distinct_non_null_ids\": 429, \"distinct_names\": 337, \"name_repeated_rows\": 332, \"blank_name_rows\": 240, \"distinct_nonempty_names\": 336, \"identical_record_repetitions\": 0}, \"ascendancy_notables\": {\"rows\": 208, \"non_null_id_rows\": 208, \"distinct_non_null_ids\": 208, \"distinct_names\": 208, \"name_repeated_rows\": 0, \"blank_name_rows\": 0, \"distinct_nonempty_names\": 208, \"identical_record_repetitions\": 0}, \"ordinary_nodes\": {\"rows\": 4483, \"non_null_id_rows\": 4483, \"distinct_non_null_ids\": 4483, \"distinct_names\": 1721, \"name_repeated_rows\": 2762, \"blank_name_rows\": 0, \"distinct_nonempty_names\": 1721, \"identical_record_repetitions\": 0}, \"override_records\": {\"rows\": 80, \"non_null_id_rows\": 80, \"distinct_non_null_ids\": 80, \"distinct_names\": 46, \"name_repeated_rows\": 34, \"blank_name_rows\": 0, \"distinct_nonempty_names\": 46, \"identical_record_repetitions\": 0}, \"ascendancy_override_records\": {\"rows\": 4, \"non_null_id_rows\": 4, \"distinct_non_null_ids\": 4, \"distinct_names\": 4, \"name_repeated_rows\": 0, \"blank_name_rows\": 0, \"distinct_nonempty_names\": 4, \"identical_record_repetitions\": 0}, \"groups\": 1623, \"edges\": 6076, \"jewelSlots_entries\": 31, \"flags\": {\"isNotable\": 1192, \"isKeystone\": 33, \"isJewelSocket\": 19, \"isMastery\": 368, \"isAscendancyStart\": 36}}, \"edge_checks\": {\"missing_endpoints\": 0, \"duplicate_directed_pairs\": 0, \"reverse_distinct_pairs\": 0, \"self_loops\": 1, \"from_out_mismatches\": 0, \"to_in_mismatches\": 6, \"incident_index_mismatches\": 0}, \"poe2db\": [{\"rows\": 209, \"name_link_rows\": 209, \"distinct_names\": 208, \"all_passive_links_including_effect_references\": 212, \"distinct_page_urls\": 209, \"distinct_hover_urls\": 209, \"explicit_node_ids\": 0, \"duplicate_names\": {\"키타바의 각인\": 2}, \"id_count_limitation\": \"페이지 URL/cache hover는 출처 식별자이며 공식 node ID가 아님. 목록에 명시 ID/hash 표가 없음.\"}]}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/verify_character_probe.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"status\": \"PASS\", \"scope\": \"대표 출처 조사/기존 재고\", \"responses\": 14, \"response_statuses\": {\"200\": 14}, \"original_byte_hashes_checked\": true, \"official_commit_and_blob_checked\": true, \"preservation\": [{\"baseline\": \"preservation_before.json\", \"checked\": 4049, \"mismatches\": []}, {\"baseline\": \"additional_preservation_before.json\", \"checked\": 220, \"mismatches\": []}], \"limitations\": [\"전체 한국어 전직 상세 미수집\", \"그래프 게임 규칙 미확정\", \"조회/운영 DB 통합 없음\"]}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/verify_character_probe.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"status\": \"PASS\", \"scope\": \"대표 출처 조사/기존 재고\", \"responses\": 14, \"response_statuses\": {\"200\": 14}, \"original_byte_hashes_checked\": true, \"official_commit_and_blob_checked\": true, \"preservation\": [{\"baseline\": \"preservation_before.json\", \"checked\": 4049, \"mismatches\": []}, {\"baseline\": \"additional_preservation_before.json\", \"checked\": 220, \"mismatches\": []}], \"limitations\": [\"전체 한국어 전직 상세 미수집\", \"그래프 게임 규칙 미확정\", \"조회/운영 DB 통합 없음\"]}\n",
+    "stderr": ""
+  }
+]

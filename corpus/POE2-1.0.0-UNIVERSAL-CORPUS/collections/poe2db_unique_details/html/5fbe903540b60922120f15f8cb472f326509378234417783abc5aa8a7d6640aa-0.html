@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="kr" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <title>해질녘 빙하 요새 - PoE2DB, Path of Exile Wiki kr</title>
+    <meta name="description" content="path of exile is simply a tool to test your path of building creation">
+    <link rel="alternate" hreflang="en" href="https://poe2db.tw/us/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2db.tw/tw/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://poe2db.tw/cn/" />
+        <link href="/favicon2.png" rel="shortcut icon" >
+    
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css" integrity="sha512-aOG0c6nPNzGk+5zjwyJaoRUgCdOrfSDhmMID2u4+OIslr0GjpLKo7Xm0Ao3xmpM4T8AmIouRkqwj1nrdVsLKEQ==" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/datatables/1.10.21/css/jquery.dataTables.min.css" integrity="sha512-1k7mWiTNoyx2XtmI96o+hdjP8nn0f3Z2N4oF/9ZZRgijyV4omsKOXEnqL1gKQNPy2MTSP9rIEWGcH/CInulptA==" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/css/select2.min.css" integrity="sha512-nMNlpuaDPrqlEls3IX/Q56H36qvBASwb3ipuo3MxeWbsQB1881ox0cRv7UPTgBlriqoynt35KjEwgGUeUXIPnw==" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/select2-bootstrap-5-theme/1.3.0/select2-bootstrap-5-theme.min.css" integrity="sha512-z/90a5SWiu4MWVelb5+ny7sAayYUfMmdXKEAbpj27PfdkamNdyI3hcjxPxkOPbrXoKIm7r9V2mElt5f1OtVhqA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tippy.js/6.3.7/tippy.min.css" integrity="sha512-HbPh+j4V7pXprvQMt2dtmK/zCEsUeZWYXRln4sOwmoyHPQAPqy/k9lIquKUyKNpNbDGAY06UdiDHcEkBc72yCQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/11.2.1/sweetalert2.min.css" integrity="sha512-OkYLbkJ4DB7ewvcpNLF9DSFmhdmxFXQ1Cs+XyjMsMMC94LynFJaA9cPXOokugkmZo6O6lwZg+V5dwQMH4S5/3g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/modal-video@2.4.6/css/modal-video.min.css" integrity="sha256-nd8IBqNn9uqwZKfZcLIXQcNxk5TjqrxiLx7PzN5PFW0=" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.10.0/css/lightbox.min.css" integrity="sha256-auPoJwk/+RK6KSkib92Dkq1Y5hEkZvKtvSwucs15Skg=" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/video.js/8.19.1/video-js.min.css" integrity="sha512-J3tx4ssoARFr4U9VmZmQe2q672q0jUeYizJW3vglkOBTlQ/N6kF3eVqZZzaey/TdIXH69s3HYe2nQwyxK/Emzw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+        <link rel="stylesheet" href="https://cdn.poe2db.tw/css/stdtheme.b9911322bcc6417a.css" />
+    
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.3/jquery.min.js" integrity="sha512-STof4xm1wgkfm7heWqFJVn58Hm3EtS31XFaagaa8VMReCXAkQnJZ+jEy8PCC/iT18dFy95WcExNHFTqLyp72eQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js" integrity="sha512-uto9mlQzrs59VwILcLiRYeLKPPbS/bT71da/OEBYEwcdNUk8jYIy+D176RYoop1Da+f9mvkYrmj5MCLZWEtQuA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js" integrity="sha512-HvOjJrdwNpDbkGJIG2ZNqDlVqMo77qbs4Me4cah0HoDrfhrbA+8SBlZn1KrvAQw7cILLPFJvdwIgphzQmMm+Pw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.tablesorter/2.31.3/js/jquery.tablesorter.min.js" integrity="sha512-qzgd5cYSZcosqpzpn7zF2ZId8f/8CHmFKZ8j7mU4OUXTNRd5g+ZHBPsgKEwoqxCtdQvExE5LprwwPAgoicguNg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.countdown/2.2.0/jquery.countdown.min.js" integrity="sha256-Ikk5myJowmDQaYVCUD0Wr+vIDkN8hGI58SGWdE671A8=" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/datatables/1.10.21/js/jquery.dataTables.min.js" integrity="sha512-BkpSL20WETFylMrcirBahHfSnY++H2O1W+UnEEO4yNIl+jI2+zowyoGJpbtk6bx97fBXf++WJHSSK2MV4ghPcg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/js/select2.full.min.js" integrity="sha512-RtZU3AyMVArmHLiW0suEZ9McadTdegwbgtiQl5Qqo9kunkVg1ofwueXD8/8wv3Af8jkME3DDe3yLfR8HSJfT2g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.6.0/umd/popper.min.js" integrity="sha512-BmM0/BQlqh02wuK5Gz9yrbe7VyIVwOzD1o40yi1IsTjriX/NGF37NyXHfmFzIlMmoSIBXgqDiG1VNU6kB5dBbA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/tippy.js/6.3.7/tippy-bundle.umd.min.js" integrity="sha512-gbruucq/Opx9jlHfqqZeAg2LNK3Y4BbpXHKDhRC88/tARL/izPOE4Zt2w6X9Sn1UeWaGbL38zW7nkL2jdn5JIw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/3.0.1/marked.min.js" integrity="sha512-VUuO/d6MS7hXmiFGEj7HtUa2FCI6Ll+xPvX9yX3bxn7ZqDWwleqXa8dtW13brbZ1ld2jiTrv8hWbpfp4B5mi4Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/11.2.1/sweetalert2.all.js" integrity="sha512-A7LzqKE/pm9ofgS0Lxu7qroQS5SkKJQaYJkJ/66nQiWZfEdeGlBq5zEXQ63VRmXZK8zPpCgFf2WQJIAljI0Vdw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdn.jsdelivr.net/npm/modal-video@2.4.6/js/modal-video.min.js" integrity="sha256-VqINwNxkS4VEDMq5O52YTckX+Mx84X6bafO8NxF21Xw=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.10.0/js/lightbox.min.js" integrity="sha256-DiHJ7hbvMejsMyP76bpVWacb5HSHQ2sQlrJV8n7KEvA=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/6.0.0/echarts.min.js" integrity="sha512-4/g9GAdOdTpUP2mKClpKsEzaK7FQNgMjq+No0rX8XZlfrCGtbi4r+T/p5fnacsEC3zIAmHKLJUL7sh3/yVA4OQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/6.0.0/theme/dark.min.js" integrity="sha512-3Zm64ayK7DflnnyO2pKkLJX3v9Sb90mvahbwPUuMzEf42HI6k8tquIx5VsNBjEWAcYJWzvimbqnTkLl2QdCUmw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/video.js/8.19.1/video.min.js" integrity="sha512-48NkCweTzA9u2sP4GgKcEDm6IScPIMga142ipKFNcHfz7feUJXDJxO1jwc2l+5MvWfwMj4BDfQv8WIMhrPxZLQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mustache.js/3.2.1/mustache.min.js" integrity="sha512-Qjrukx28QnvFWISw9y4wCB0kTB/ISnWXPz5/RME5o8OlZqllWygc1AB64dOBlngeTeStmYmNTNcM6kfEjUdnnQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.11/clipboard.min.js" integrity="sha512-7O5pXpc0oCRrxk8RUfDYFgn0nO1t+jLuIOQdOMRp4APB7uZ4vSjspzp5y6YDtDs4VzUSTbWzBFZ/LKJhnyFOKw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/masonry/4.2.2/masonry.pkgd.min.js" integrity="sha512-JRlcvSZAXT8+5SQQAvklXGJuxXTouyq8oIMaYERZQasB8SBDHZaUbeASsJWpk0UUrf89DP3/aefPPrlMR1h1yQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/pako/2.1.0/pako.min.js" integrity="sha512-g2TeAWw5GPnX7z0Kn8nFbYfeHcvAu/tx6d6mrLe/90mkCxO+RcptyYpksUz35EO337F83bZwcmUyHiHamspkfg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+        <script src="https://cdn.poe2db.tw/js/ModsView.f39fca410dd746d3.js"></script>
+        <script src="https://cdn.poe2db.tw/js/poedb_header.75a2113f9593718c.js"></script>
+    
+    <script data-cfasync="false">window.nitroAds=window.nitroAds||{createAd:function(){return new Promise(e=>{window.nitroAds.queue.push(["createAd",arguments,e])})},addUserToken:function(){window.nitroAds.queue.push(["addUserToken",arguments])},queue:[]};</script>
+    <script data-cfasync="false" async src="https://s.nitropay.com/ads-2013.js"></script>
+
+    <meta property="og:site_name" content="poe2db.tw">
+<meta property="og:title" content="해질녘 빙하 요새" />
+<meta property="og:description" content="힘 요구사항 +150
+막기 확률 (10—20)% 증가
+방어도 (350—450)% 증가
+냉기 저항 +(30—40)%
+화염 피해의 (10—20)%를 냉기 피해로 받음
+번개 피해의 (10—20)%를 냉기 피해로 받음" />
+<meta property="og:image" content="https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/TulShield.webp" />
+
+  </head>
+
+  <body>
+
+    <div id="consent-box" style="display:none">
+      <button onclick="window.__cmp('showModal');">
+        Update cookie preferences
+      </button>
+    </div>
+    
+    <script>
+      if (window["nitroAds"] && window["nitroAds"].loaded) {
+        document.getElementById("consent-box").style.display = window["__tcfapi"]
+          ? ""
+          : "none";
+      } else {
+        document.addEventListener(
+          "nitroAds.loaded",
+          () =>
+            (document.getElementById("consent-box").style.display = window["__tcfapi"]
+              ? ""
+              : "none")
+        );
+      }
+    </script>
+
+
+    <div class="background-image item-popup--poe2"></div>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6598Z863E2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-6598Z863E2');
+</script>
+
+
+    <header>
+        <!-- Fixed navbar -->
+        <nav class="navbar navbar-expand-lg navbar-dark">
+          <div class="container">
+            <a class="navbar-brand fw-bold" href="/kr/">PoE2<span class='brand-suffix'>DB</span><sub></sub></a>
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target=".navbar-collapse"  aria-controls="navbarsExample07" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse">
+              <ul class="navbar-nav me-auto">
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span data-i18n="ClientStrings|UIOptionsSectionTitleItems|Name">아이템</span> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu" aria-labelledby="themes">
+                    <li><a class="dropdown-item" href="/kr/Items" data-i18n="ClientStrings|UIOptionsSectionTitleItems|Name">아이템</a></li>
+                    <li><a class="dropdown-item" href="/kr/Unique_item" data-i18n="ClientStrings|ItemDisplayStringUnique|Name"></a></li>
+                    <li><a class="dropdown-item" href="/kr/Reforging_Bench" data-i18n="ClientStrings|RecipeBenchTitle|Name"></a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="/kr/Gem" data-i18n="ClientStrings|ItemDisplayStringGem|Name">젬</a></li>
+                    <li><a class="dropdown-item" href="/kr/Skill_Gems" data-i18n="ItemClasses|Active Skill Gem|Name">스킬 젬</a></li>
+                    <li><a class="dropdown-item" href="/kr/Support_Gems" data-i18n="ItemClasses|Support Skill Gem|Name">보조 젬</a></li>
+                    <li><a class="dropdown-item" href="/kr/Spirit_Gems" data-i18n-tw="精神寶石">Spirit Gems</a></li>
+                    <li><a class="dropdown-item" href="/kr/Lineage_Supports" data-i18n="KeywordPopups|LineageSupports|Name">Lineage Supports</a></li>
+                  </ul>
+                </li>
+    
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span data-i18n="ClientStrings|ExpeditionModsTitle|Name">속성 부여</span> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu" aria-labelledby="themes">
+                    <li><a class="dropdown-item" href="/kr/Modifiers" data-i18n="ClientStrings|ExpeditionModsTitle|Name">속성 부여</a></li>
+                    <li><a class="dropdown-item" href="/kr/Keywords" data-i18n-tw="提示字">Keywords</a></li>
+                    <li><a class="dropdown-item" href="/kr/Desecrated_Modifiers" data-i18n="KeywordPopups|Abyssalify|Name">훼손된 속성</a></li>
+                    <li><a class="dropdown-item" href="/kr/Crafting" data-i18n="ClientStrings|CraftingWindowTitle|Name">제작</a></li>
+                    <li><a class="dropdown-item" href="/kr/Liquid_Emotions" data-i18n="KeywordPopups|DistilledEmotion|Name"></a></li>
+                  </ul>
+                </li>
+    
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span data-i18n="ClientStrings|ItemDisplayStringQuest|Name">퀘스트</span> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu">
+                    <li><a class="dropdown-item" href="/kr/Quest" data-i18n="ClientStrings|ItemDisplayStringQuest|Name">퀘스트</a></li>
+                    <li><a class="dropdown-item" href="/kr/Ascendancy_class" data-i18n="ClientStrings|TutorialPanelAscendancies|Name">전직 클래스</a></li>
+                    <li><a class="dropdown-item" href="/kr/passive-skill-tree/" data-i18n="ClientStrings|ActionOpenPassivePanel|Name">패시브 스킬 트리</a></li>
+                    <li><a class="dropdown-item" href="/kr/Act" data-i18n-tw="章節">Act</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="/kr/Waystones" data-i18n="ItemClasses|Map|Name">경로석</a></li>
+                    <li><a class="dropdown-item" href="/kr/EndGame" data-i18n="Acts|Endgame|Name"></a></li>
+                    <li><a class="dropdown-item" href="/kr/atlas-skill-tree/" data-i18n="ClientStrings|ActionOpenAtlasPassivesScreen|Name"></a></li>
+                  </ul>
+                </li>
+    
+                <li class="nav-item"><a class="nav-link" href="Economy" data-i18n-tw="經濟" data-i18n-cn="经济">Economy</a></li>
+    
+                <li class="nav-item"><a class="ms-4 nav-link  bg-warning rounded-circle" style="color: white" href="/kr/patreon">Patreon</a></li>
+              </ul>
+    
+    
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link fw-bold" aria-current="page" href="https://poedb.tw/kr/">PoE<span class="brand-suffix">DB</span></a>
+                </li>
+    
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> <i class="fas fa-language fa-lg"></i> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu">
+                    <li><a class="dropdown-item" href="/tw/Nightfall">TW 繁體中文</a></li>
+                    <li><a class="dropdown-item" href="/cn/Nightfall">CN 简体中文</a></li>
+                    <li><a class="dropdown-item" href="/us/Nightfall">US English</a></li>
+                    <li><a class="dropdown-item" href="/kr/Nightfall">KR 한국어</a></li>
+                    <li><a class="dropdown-item" href="/ru/Nightfall">RU Русский</a></li>
+                    <li><a class="dropdown-item" href="/jp/Nightfall">JP Japanese</a></li>
+                    <li><a class="dropdown-item" href="/fr/Nightfall">FR Français</a></li>
+                    <li><a class="dropdown-item" href="/de/Nightfall">DE Deutsch</a></li>
+                    <li><a class="dropdown-item" href="/th/Nightfall">TH ภาษาไทย</a></li>
+                    <li><a class="dropdown-item" href="/pt/Nightfall">PO Português</a></li>
+                    <li><a class="dropdown-item" href="/sp/Nightfall">ES Spanish</a></li>
+                  </ul>
+                </li>
+              </ul>
+    
+            <form class="form-inline my-2 my-lg-0" role="search" action="search">
+              <input type="hidden" name="token" value="987f488f22ac9f898e590dc7e265338dba07019a8192354cac659a1fc67c19de7002a0">
+              <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search" name="q" id="navautosearch">
+            </form>
+    
+            </div><!--/.nav-collapse -->
+          </div><!--/.container-fluid -->
+        </nav>
+    </header>
+
+<script>sidebar160("leftside_banner", "left");</script>
+<script>sidebar160("rightside_banner", "right");</script>
+
+
+
+    <div class="page poe2">
+    <div class="page-content theme-showcase container" role="main">
+
+
+<div class="card mb-2" id="head_toolbar">
+  <div class="card-body p-1">
+    <div class="league_bar text-center">
+      <a href="Runes_of_Aldur_league" data-bs-toggle="tooltip" title="Runes of Aldur v0.5" ><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Expedition2RemnantActive.webp" alt="Expedition2RemnantActive" class="league_minimap" /></span></a><a href="Atziris_Temple" data-bs-toggle="tooltip" title="앗지리 v0.4" ><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/IncursionAtziriActive.webp" alt="IncursionAtziriActive" class="league_minimap" /></span></a><a href="Waystones" data-bs-toggle="tooltip" title="경로석" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c3d402b1eb6b0e25a05d03747bc154609ebc8c12a729deb245dad3cb127cb7b3"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2ditems/maps/endgamemaps/endgamemap1.webp" class="league_minimap"/></a><a href="Shrine" data-bs-toggle="tooltip" title="성소" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/404eefa3d14c0ee93bb17d0145ac496da504cc88fbaba669c3be2d0700379f84"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/ShrineActive.webp" alt="ShrineActive" class="league_minimap" /></span></a><a href="Strongbox" data-bs-toggle="tooltip" title="금고" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/9037539b2259a47ae93bec940c5fb9daf12228f50dde9e391ba3f98712fa068c"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Strongbox.webp" alt="Strongbox" class="league_minimap" /></span></a><a href="Essence" data-bs-toggle="tooltip" title="에센스" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/52fb2e24341a11dd096464b875bb903c72fb294528e9e3e5ae7b0c30c5f493c5"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp" alt="Essence" class="league_minimap" /></span></a><a href="Archnemesis" data-bs-toggle="tooltip" title="강적" ><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/RareMonsterAlive.webp" alt="RareMonsterAlive" class="league_minimap" /></span></a><a href="Azmeri_Spirit" data-bs-toggle="tooltip" title="아즈메리 혼백 v0.2" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/7dda450f3f9a919a04ed37767e5dcf1dd57757741ebc86f59d565ee098e0b30a"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/SpiritActivated.webp" alt="SpiritActivated" class="league_minimap" /></span></a><a href="Rogue_Exile" data-bs-toggle="tooltip" title="탈주 유배자" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/01651ae49daa99eb9a56e07017497cee76958e1159f5e138d40b8cd0dc57aab5"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/RogueExile.webp" alt="RogueExile" class="league_minimap" /></span></a><a href="Abyss" data-bs-toggle="tooltip" title="심연 v0.3" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/17a7a115bdbb83d37679761048b6e0dd51397e210afd87fe8c29205a219e7f69"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/textures/interface/2d/2dart/uiimages/ingame/worldmap/mapbuttonabysshub.webp" class="league_minimap"/></a><a href="Breach" data-bs-toggle="tooltip" title="균열" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/77b477e94889e02bdd2964f9412290d09cdadd424a4e99183f552ca13f2b2298"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentbreach.webp" class="league_minimap"/></a><a href="Ritual" data-bs-toggle="tooltip" title="의식" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/12c60c0c91fcaee44b185bf57a5ce2b9fe98bedfa600c5ca75566f5606d014d3"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentritual.webp" class="league_minimap"/></a><a href="Delirium" data-bs-toggle="tooltip" title="환영" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4ccbc34b5173089a3d246250e4d7d6cccbf20912404c0b8954065cad10528ae5"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentdelirium.webp" class="league_minimap"/></a><a href="Expedition" data-bs-toggle="tooltip" title="탐험" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/28dd20c201447a027221962af8f8394ab079753438b06e0aa544ce3a35374a12"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentexpedition.webp" class="league_minimap"/></a><a href="The_Burning_Monolith" data-bs-toggle="tooltip" title="불타는 거석" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/74846547ac28970ad2b8e9cc8e6d7fb68cdb9a309976306703b4f5a81134260e"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/maplegend/monolith.webp" class="league_minimap"/></a><a href="Trial_of_the_Sekhemas" data-bs-toggle="tooltip" title="세케마의 시련" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/170c67b6c7149dce21fc87bcf561191729e2fc47cd5ec081468b0f61e39940e3"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/WorldMap/MapButtonSanctum.webp" class="league_minimap"/></a><a href="The_Trial_of_Chaos" data-bs-toggle="tooltip" title="혼돈의 시련" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/170c67b6c7149dce21fc87bcf561191729e2fc47cd5ec081468b0f61e39940e3"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/WorldMap/MapButtonUltimatum.webp" class="league_minimap"/></a>
+    </div>
+  </div>
+</div>
+
+
+
+<div id="topbanner970"></div><script>topbanner970("topbanner970");</script>
+
+<span data-tabname="해질녘 <small>고유</small>"></span><h3 style='display: none'>해질녘</h3><div class="my-2"><div class="d-flex flex-wrap">
+
+<div class="newItemPopup UniquePopup item-popup--poe2 "
+>
+    <div class="itemHeader doubleLine">
+
+        <div class="itemName">
+            <span class="lc">해질녘</span>
+        </div>
+        <div class="itemName typeLine">
+            <span class="lc">빙하 요새</span>
+        </div>
+    </div>
+    <div class="content">
+        <div class="Stats">
+            <div class="property">방패</div><div class="property"><a data-keyword="Block" href="Block" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f51a7363cc61186a17fc0b041876e852096afa5a0f32df72dda15aadb08a016e">막기</a> 확률: <span class='colourDefault'>26%</span></div><div class="property"><a data-keyword="Armour" href="Armour" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d819a650ab65114850089c55d36532e3cafb0903e79146fd086d6b92e66d21ad">방어도</a>: <span class='colourAugmented'>(1003-1226)</span></div><div class="property">Base Movement Speed: <span class='colourDefault'>-0.03</span></div><div class="separator"></div><div class="requirements">요구 사항:  <span class="colourDefault">레벨 70</span>, <span class="colourAugmented">249 힘</span></div><div class="separator"></div><div class="implicitMod"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteShieldBlock.webp" class="grantsSkill"> 스킬 부여: <a class="gemitem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/9dbf25b8868abd3363e5415071812ed33c7339890424aa4db7e0d5f8ca7480d7" href="/kr/Raise_Shield">방패 들기</a></div><div class="implicitMod"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ShieldNightfall1.webp" class="grantsSkill"> 스킬 부여: 레벨 16 <a class="gemitem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/4eb52df3f6c3244db6862bf7f667cad22d75063820f78cb9ff81e686522d9b24" href="/kr/Soaring_Midnight">솟구치는 심야</a></div><div class="separator"></div><div class="explicitMod"><a data-keyword="Strength" href="Strength" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d574fadc69f0a59c8560d422700546779e363144018cf499851a79ce0599e93e">힘</a> 요구사항 <span class='mod-value'>+150</span></div><div class="explicitMod"><a data-keyword="Block" href="Block" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f51a7363cc61186a17fc0b041876e852096afa5a0f32df72dda15aadb08a016e">막기</a> 확률 <span class='mod-value'>(10<span class="ndash">—</span>20)</span>% 증가</div><div class="explicitMod"><a data-keyword="Armour" href="Armour" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d819a650ab65114850089c55d36532e3cafb0903e79146fd086d6b92e66d21ad">방어도</a> <span class='mod-value'>(350<span class="ndash">—</span>450)</span>% 증가</div><div class="explicitMod"><a data-keyword="Resistances" href="Resistances" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62afbf295e5c688776e7f75994b4366d90867195644ccfb049bb6ca38aaaf8ae">냉기</a> 저항 <span class='mod-value'>+(30<span class="ndash">—</span>40)</span>%</div><div class="explicitMod"><a data-keyword="Fire" href="Fire_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/41a69671bf524a83ac09dddc3ff7df2fa17d0157f6c37d26ae2e22218525371f">화염</a> 피해의 <span class='mod-value'>(10<span class="ndash">—</span>20)</span>%를 <a data-keyword="Cold" href="Cold_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/dcfdc43c44a9780863159db034853e1843fad3edc114ce79e5fc90b6f2ddb0a3">냉기</a> 피해로 받음</div><div class="explicitMod"><a data-keyword="Lightning" href="Lightning_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/0c5f28a74613d003aeea1f3d83a55f493d163356f0763bdd6bdd63fc5a2c7e11">번개</a> 피해의 <span class='mod-value'>(10<span class="ndash">—</span>20)</span>%를 <a data-keyword="Cold" href="Cold_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/dcfdc43c44a9780863159db034853e1843fad3edc114ce79e5fc90b6f2ddb0a3">냉기</a> 피해로 받음</div>
+        </div>
+
+        <div class="separator"></div>
+        <div class="FlavourText">
+            "끝없는 한기가 내린 평원 위에서,<br/>결코 지치지 않는 그들이... 지배한다.<br/>결코 항복하지 않는 그들이... 공포를 조장한다.<br/>그리고 아래 누워 있는 그들은... 해질녘을 기다린다."<br/>- 침묵하게 하는 자, 툴
+        </div>
+
+
+        <div>
+            Nightfall
+        </div>
+    </div>
+</div>
+
+
+        <div class="itemboximage">
+
+                <img loading="lazy" class="" src="https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/TulShield.webp"/>
+
+        </div>
+
+
+
+</div>
+</div><div   class="card mb-2 ">
+   <h5 class="card-header">Unique 룬벼림 /1 </h5>   <div class="row row-cols-1 row-cols-lg-2 g-2 bg-dark"><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"></div><div class="flex-grow-1 ms-2"><a class="whiteitem Shield" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/1de3889fdee38d9e59ec1a5d589a2c7044d0d3795ca752ba7c2449736b3872be" href="Runemastered_Glacial_Fortress">룬숙련 빙하 요새</a><div><div class="property"><a data-keyword="Block" href="Block" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f51a7363cc61186a17fc0b041876e852096afa5a0f32df72dda15aadb08a016e">막기</a> 확률: <span class='colourDefault'>26%</span></div><div class="property"><a data-keyword="Armour" href="Armour" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d819a650ab65114850089c55d36532e3cafb0903e79146fd086d6b92e66d21ad">방어도</a>: <span class='colourDefault'>203</span></div><div class="property">Base Movement Speed: <span class='colourDefault'>-0.03</span></div><div class="property"><a data-keyword="Ward" href="Runic_Ward" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/0a60396f0975fd715cd6897cf5cc4719dc23ffd0b0842a0c006907649bd845b5">룬 수호</a>: <span class='colourDefault'>53</span></div><div class="separator"></div><div class="requirements">요구 사항:  <span class="colourDefault">레벨 70</span>, <span class="colourDefault">99 힘</span></div><div class="separator"></div><div class="implicitMod"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteShieldBlock.webp" class="grantsSkill"> 스킬 부여: <a class="gemitem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/9dbf25b8868abd3363e5415071812ed33c7339890424aa4db7e0d5f8ca7480d7" href="/kr/Raise_Shield">방패 들기</a></div></div><div class="mt-2">Cost: <a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/2042ffb2634bd3e26efabf02e6ddef4e1b7b9c81e41caffa94d1143280103469" href="Nightfall">해질녘</a> <a class="whiteitem Shield" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2bd63f2c19a8dd329dc697c9e38d8cc9a01777e8c95f9c93f5e4c95c9e9e08c4" href="Glacial_Fortress">빙하 요새</a>, <span><a class="item_currency StackableCurrency" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/fdd3322758fa45bcfdcf316e4552e0a246d22471eee95542a8ac69d6cf23846b" href="Verisium"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RefinedVerisium.webp" alt="RefinedVerisium" height="16" />베리시움</a> x5500</span>, <span><a class="item_currency StackableCurrency" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2870aebc99b8c38b9f5582beecbe84b6582dd2ccb70e5215425d4e92f9990bc2" href="Exceptional_Verisium"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/PerfectVerisium.webp" alt="PerfectVerisium" height="16" />특출난 베리시움</a> x2</span>, <span><a class="item_currency StackableCurrency" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/1596571d4dcda5cc33cbc11a535d4340e03d0dba9e6edc46cc30b14f36b0606f" href="Uhtreds_Crest_of_the_Chalice"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/MedvedCrest.webp" alt="MedvedCrest" height="16" />우트레드의 성배 문양</a> x1</span></div></div></div></div></div>  </div><div   class="card mb-2 ">
+   <h5 class="card-header">해질녘 Attr /7 </h5>   <div class='table-responsive'><table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>
+<tr><td>Limit</td><td>「균열」Dropped by</td></tr>
+<tr><td>시장</td><td><a target="_blank" href="https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur?q=%7B%22query%22%3A%7B%22name%22%3A%22Nightfall%22%7D%7D">시장</a></td></tr>
+<tr><td>Acronym</td><td><a href='/kr/Armour'><a data-keyword="Armour" href="Armour" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d819a650ab65114850089c55d36532e3cafb0903e79146fd086d6b92e66d21ad">방어도</a></a>, <a href='/kr/Block'>막기</a>, <a href='/kr/Resistance'>저항</a></td></tr>
+<tr><td>Icon</td><td>Art/2DItems/Offhand/Shields/Uniques/TulShield</td></tr>
+<tr><td>Release Version</td><td><a href='Runes_of_Aldur_league'>Runes of Aldur</a></td></tr>
+<tr><td>BaseType</td><td><a class="whiteitem Shield" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/2bd63f2c19a8dd329dc697c9e38d8cc9a01777e8c95f9c93f5e4c95c9e9e08c4" href="Glacial_Fortress">빙하 요새</a></td></tr>
+<tr><td>Skill</td><td><a class="gemitem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/4eb52df3f6c3244db6862bf7f667cad22d75063820f78cb9ff81e686522d9b24" href="/kr/Soaring_Midnight">솟구치는 심야</a><br></td></tr></tbody></table></div>  </div><div class="clearfix row"><div class='col-lg-6'><div   class="card mb-2 ">
+   <h5 class="card-header"><span class='item_magic'></span></h5>   <table class='table table-hover table-striped mb-0'>
+<tr><th>Family<td>GrantedSkill
+<tr><th>Domains<td>아이템 (1)
+<tr><th>GenerationType<td>고유 (3)
+<tr><th>Req. level<td>1
+<tr><th>Craft Tags<td><span class='badge bg-primary'><i>skill</i></span> </table>  </div></div><div class='col-lg-6'><div   class="card mb-2 ">
+   <h5 class="card-header"><span class='item_magic'><a data-keyword="Strength" href="Strength" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d574fadc69f0a59c8560d422700546779e363144018cf499851a79ce0599e93e">힘</a> 요구사항 <span class='mod-value'>+150</span></span></h5>   <table class='table table-hover table-striped mb-0'>
+<tr><th>Family<td>StrengthRequirements
+<tr><th>Domains<td>아이템 (1)
+<tr><th>GenerationType<td>고유 (3)
+<tr><th>Req. level<td>1
+<tr><th>Stats<td><li>local strength requirement + <span class="badge bg-primary">150 <span class="ndash">—</span> 150</span> <span class="badge bg-secondary">지역</span></li></table>  </div></div><div class='col-lg-6'><div   class="card mb-2 ">
+   <h5 class="card-header"><span class='item_magic'><a data-keyword="Block" href="Block" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f51a7363cc61186a17fc0b041876e852096afa5a0f32df72dda15aadb08a016e">막기</a> 확률 <span class='mod-value'>(10<span class="ndash">—</span>20)</span>% 증가</span></h5>   <table class='table table-hover table-striped mb-0'>
+<tr><th>Family<td>IncreasedShieldBlockPercentage
+<tr><th>Domains<td>아이템 (1)
+<tr><th>GenerationType<td>고유 (3)
+<tr><th>Req. level<td>1
+<tr><th>Stats<td><li>local block chance +% <span class="badge bg-primary">10 <span class="ndash">—</span> 20</span> <span class="badge bg-secondary">지역</span></li>
+<tr><th>Craft Tags<td><span class='badge bg-primary'><i>block</i></span> </table>  </div></div><div class='col-lg-6'><div   class="card mb-2 ">
+   <h5 class="card-header"><span class='item_magic'><a data-keyword="Armour" href="Armour" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d819a650ab65114850089c55d36532e3cafb0903e79146fd086d6b92e66d21ad">방어도</a> <span class='mod-value'>(350<span class="ndash">—</span>450)</span>% 증가</span></h5>   <table class='table table-hover table-striped mb-0'>
+<tr><th>Family<td>DefencesPercent
+<tr><th>Domains<td>아이템 (1)
+<tr><th>GenerationType<td>고유 (3)
+<tr><th>Req. level<td>1
+<tr><th>Stats<td><li>local physical damage reduction rating +% <span class="badge bg-primary">350 <span class="ndash">—</span> 450</span> <span class="badge bg-secondary">지역</span></li>
+<tr><th>Craft Tags<td><span class='badge bg-primary'><i>defences</i></span> <span class='badge bg-primary'>방어도</span> </table>  </div></div><div class='col-lg-6'><div   class="card mb-2 ">
+   <h5 class="card-header"><span class='item_magic'><a data-keyword="Resistances" href="Resistances" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62afbf295e5c688776e7f75994b4366d90867195644ccfb049bb6ca38aaaf8ae">냉기</a> 저항 <span class='mod-value'>+(30<span class="ndash">—</span>40)</span>%</span></h5>   <table class='table table-hover table-striped mb-0'>
+<tr><th>Family<td>ColdResistance
+<tr><th>Domains<td>아이템 (1)
+<tr><th>GenerationType<td>고유 (3)
+<tr><th>Req. level<td>1
+<tr><th>Stats<td><li>base cold damage resistance % <span class="badge bg-primary">30 <span class="ndash">—</span> 40</span> <span class="badge bg-secondary">Global</span></li>
+<tr><th>Craft Tags<td><span class='badge bg-primary'><i>cold_resistance</i></span> <span class='badge bg-primary'><i>elemental_resistance</i></span> <span class='badge bg-primary'>원소</span> <span class='badge bg-primary'>냉기</span> <span class='badge bg-primary'>저항</span> </table>  </div></div><div class='col-lg-6'><div   class="card mb-2 ">
+   <h5 class="card-header"><span class='item_magic'><a data-keyword="Fire" href="Fire_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/41a69671bf524a83ac09dddc3ff7df2fa17d0157f6c37d26ae2e22218525371f">화염</a> 피해의 <span class='mod-value'>(10<span class="ndash">—</span>20)</span>%를 <a data-keyword="Cold" href="Cold_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/dcfdc43c44a9780863159db034853e1843fad3edc114ce79e5fc90b6f2ddb0a3">냉기</a> 피해로 받음</span></h5>   <table class='table table-hover table-striped mb-0'>
+<tr><th>Family<td>ElementalDamageTakenAsAnotherElement
+<tr><th>Domains<td>아이템 (1)
+<tr><th>GenerationType<td>고유 (3)
+<tr><th>Req. level<td>1
+<tr><th>Stats<td><li>fire hit and dot damage % taken as cold <span class="badge bg-primary">10 <span class="ndash">—</span> 20</span> <span class="badge bg-secondary">Global</span></li></table>  </div></div><div class='col-lg-6'><div   class="card mb-2 ">
+   <h5 class="card-header"><span class='item_magic'><a data-keyword="Lightning" href="Lightning_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/0c5f28a74613d003aeea1f3d83a55f493d163356f0763bdd6bdd63fc5a2c7e11">번개</a> 피해의 <span class='mod-value'>(10<span class="ndash">—</span>20)</span>%를 <a data-keyword="Cold" href="Cold_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/dcfdc43c44a9780863159db034853e1843fad3edc114ce79e5fc90b6f2ddb0a3">냉기</a> 피해로 받음</span></h5>   <table class='table table-hover table-striped mb-0'>
+<tr><th>Family<td>ElementalDamageTakenAsAnotherElement
+<tr><th>Domains<td>아이템 (1)
+<tr><th>GenerationType<td>고유 (3)
+<tr><th>Req. level<td>1
+<tr><th>Stats<td><li>lightning hit and dot damage % taken as cold <span class="badge bg-primary">10 <span class="ndash">—</span> 20</span> <span class="badge bg-secondary">Global</span></li></table>  </div></div></div><div   class="card mb-2 ">
+     <div class="card-body"><div style="white-space-collapse: preserve; text-wrap: nowrap; font-family: monospace; overflow-x: auto;">{
+    "realm": "poe2",
+    "w": 2,
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvVHVsU2hpZWxkIiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/7e5689a37a/TulShield.png",
+    "league": "Runes of Aldur",
+    "name": "Nightfall",
+    "typeLine": "Glacial Fortress",
+    "baseType": "Glacial Fortress",
+    "rarity": "Unique",
+    "ilvl": 81,
+    "properties": [
+        {
+            "name": "[Shield]",
+            "values": [],
+            "displayMode": 0,
+            "type": 109
+        },
+        {
+            "name": "[Quality]",
+            "values": [
+                [
+                    "+8%",
+                    1
+                ]
+            ],
+            "displayMode": 0,
+            "type": 6
+        },
+        {
+            "name": "[Block] chance",
+            "values": [
+                [
+                    "29%",
+                    1
+                ]
+            ],
+            "displayMode": 0,
+            "type": 15
+        },
+        {
+            "name": "[Armour]",
+            "values": [
+                [
+                    "1238",
+                    1
+                ]
+            ],
+            "displayMode": 0,
+            "type": 16
+        }
+    ],
+    "requirements": [
+        {
+            "name": "Level",
+            "values": [
+                [
+                    "70",
+                    0
+                ]
+            ],
+            "displayMode": 0,
+            "type": 62
+        },
+        {
+            "name": "[Strength|Str]",
+            "values": [
+                [
+                    "249",
+                    1
+                ]
+            ],
+            "displayMode": 1,
+            "type": 63
+        }
+    ],
+    "grantedSkills": [
+        {
+            "name": "Grants Skill",
+            "values": [
+                [
+                    "Raise Shield",
+                    25
+                ]
+            ],
+            "displayMode": 0,
+            "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvQnJ1dGVTaGllbGRCbG9jayIsInJlYWxtIjoicG9lMiJ9XQ/117cb43abb/BruteShieldBlock.png"
+        },
+        {
+            "name": "Grants Skill",
+            "values": [
+                [
+                    "Level 18 Soaring Midnight",
+                    25
+                ]
+            ],
+            "displayMode": 0,
+            "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU2hpZWxkTmlnaHRmYWxsMSIsInJlYWxtIjoicG9lMiJ9XQ/84beab8b34/ShieldNightfall1.png"
+        }
+    ],
+    "explicitMods": [
+        "+150 [Strength] Requirement",
+        "12% increased [Block] chance",
+        "414% increased [Armour|Armour]",
+        "+40% to [Resistances|Cold Resistance]",
+        "11% of [Fire] damage taken as [Cold] damage",
+        "11% of [Lightning] damage taken as [Cold] damage"
+    ],
+    "flavourText": [
+        "\"Upon plains of endless chill,\r",
+        "They Who Never Tire... dominate.\r",
+        "They Who Never Surrender... terrify.\r",
+        " And They Who Lay Beneath... wait for Nightfall.\"\r",
+        "- Tul, She That Silences"
+    ],
+    "frameType": 3,
+    "frameTypeId": "Unique"
+}</div></div>   </div><div class="card mb-1">
+    <div class="card-body markdown-body">
+        <a class="btn btn-primary float-end" href='/kr/marked?id=Nightfall' data-i18n="ClientStrings|HideoutEditControlEdit|Name">Edit</a>
+        
+        <div><hr style='border-top: 1px solid white'>Wikis Content is available under <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/" target="_blank">CC BY-NC-SA 3.0</a> unless otherwise noted.</div>
+    </div>
+</div>
+
+
+<footer class="ccontainer text-center text-lg-left">
+  <div class="card p-4">
+    <div class="row">
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">Sites</h5>
+        <ul class="list-unstyled mb-0">
+          <li> <a target="_blank" href="https://poedb.tw/">poedb.tw</a> </li>
+          <li> <a target="_blank" href="https://tlidb.com/">tlidb.com</a> </li>
+          <!--<li> <a target="_blank" href="https://diablo4.cc/">diablo4.cc</a> </li>-->
+          <li> <a target="_blank" href="https://poe2db.tw/">poe2db.tw</a> </li>
+              <li> <a target="_blank" href="https://paldb.cc/">paldb.cc</a> </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">News</h5>
+        <ul class="list-unstyled mb-0">
+          <li> <a href="news">GGG Tracker</a> </li>
+          <li> <a href="League#ConcurrentPlayers">Concurrent Players</a> </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">About Site</h5>
+        <ul class="list-unstyled mb-0">
+          <li> <a href="privacy">Privacy</a> </li>
+          <li> <a href="patreon">Patreon</a> </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">Community</h5>
+        <ul class="list-unstyled mb-0">
+
+
+
+          <li><a target="_blank" href="https://www.reddit.com/user/chuanhsing">/u/chuanhsing</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+    Copyright &copy; 2014-2026 PoE2DB.
+  </div>
+</footer>
+
+<div style=""></div>
+<div class="clearfix"></div><div id="bottom_banner"></div><script>topbanner970("bottom_banner");</script>
+    </div>
+    </div>
+
+    <a href="#top" id="toTop"><span class="fas fa-arrow-circle-up fa-3x"></span></a>
+<script>
+ $(document).ready(function()
+ {
+    if (window.location.hostname != "poedb.tw" && window.location.hostname != "poe2db.tw") {
+        window.location.href="https://poedb.tw/";
+    }
+ });
+</script>
+    <script src="https://cdn.poe2db.tw/js/poedb_footer.4e9aa29eb48d77c7.js"></script>
+
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495" integrity="sha512-iIg7k2xntmwu6/uSb5tpc/hySgZc4eoL31yB29W6tJFo2akwjPWcEqnCEdJvGexCL0KEQwVYv5BlowfhVz26hg==" data-cf-beacon='{"version":"2024.11.0","token":"369404df4026486bb42f428b903a2162","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,844 @@
+{
+  "headings": [
+    {
+      "tag": "h4",
+      "text": "Import Item",
+      "line": 377
+    },
+    {
+      "tag": "h5",
+      "text": "Vaal Orb Corrupted Enchantment /11",
+      "line": 401
+    },
+    {
+      "tag": "h5",
+      "text": "Ruby JewelStr /7",
+      "line": 604
+    },
+    {
+      "tag": "h5",
+      "text": "Unique /2",
+      "line": 613
+    },
+    {
+      "tag": "h5",
+      "text": "Forge recipe",
+      "line": 614
+    },
+    {
+      "tag": "h5",
+      "text": "Equip Recipe /1",
+      "line": 615
+    },
+    {
+      "tag": "h5",
+      "text": "Sites",
+      "line": 630
+    },
+    {
+      "tag": "h5",
+      "text": "News",
+      "line": 641
+    },
+    {
+      "tag": "h5",
+      "text": "About Site",
+      "line": 649
+    },
+    {
+      "tag": "h5",
+      "text": "Community",
+      "line": 658
+    }
+  ],
+  "table_pairs": [
+    {
+      "key": "Name",
+      "value": "Show Full Descriptions",
+      "line": 604,
+      "links": []
+    },
+    {
+      "key": "DropLevel",
+      "value": "20",
+      "line": 605,
+      "links": []
+    },
+    {
+      "key": "BaseType",
+      "value": "Ruby",
+      "line": 606,
+      "links": []
+    },
+    {
+      "key": "Class",
+      "value": "Jewels",
+      "line": 607,
+      "links": [
+        {
+          "class": "ItemClasses  KeywordPopups",
+          "href": "Jewels",
+          "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/b169cac9b762f1e4a18d857c3d5bdd473ce1b97620851fd145b21abf35dd7410"
+        }
+      ]
+    },
+    {
+      "key": "Flags",
+      "value": "AlwaysAllocate , CanHaveInfluence , CanBeCorrupted",
+      "line": 608,
+      "links": []
+    },
+    {
+      "key": "Type",
+      "value": "Metadata/Items/Jewels/JewelStr",
+      "line": 609,
+      "links": []
+    },
+    {
+      "key": "Tags",
+      "value": "jewel, strjewel",
+      "line": 610,
+      "links": []
+    },
+    {
+      "key": "Icon",
+      "value": "Art/2DItems/Jewels/RubyJewel",
+      "line": 611,
+      "links": []
+    },
+    {
+      "key": "key",
+      "value": "val",
+      "line": 612,
+      "links": []
+    },
+    {
+      "key": "Base.base_level",
+      "value": "1",
+      "line": 612,
+      "links": []
+    },
+    {
+      "key": "Base.tag",
+      "value": "default",
+      "line": 612,
+      "links": []
+    },
+    {
+      "key": "Base.x_size",
+      "value": "1",
+      "line": 612,
+      "links": []
+    },
+    {
+      "key": "Base.y_size",
+      "value": "1",
+      "line": 612,
+      "links": []
+    },
+    {
+      "key": "Base.description_text",
+      "value": "ItemDescriptionPassiveJewel",
+      "line": 612,
+      "links": []
+    },
+    {
+      "key": "Mods.stat_description_list",
+      "value": "Data/StatDescriptions/stat_descriptions.csd",
+      "line": 612,
+      "links": []
+    },
+    {
+      "key": "Mods.mod_stat_description_list",
+      "value": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+      "line": 612,
+      "links": []
+    },
+    {
+      "key": "Mods.enable_rarity",
+      "value": "magic, rare, unique",
+      "line": 612,
+      "links": []
+    },
+    {
+      "key": "Mods.inventory_type",
+      "value": "passivejewels",
+      "line": 612,
+      "links": []
+    }
+  ],
+  "popups": [
+    {
+      "id": "craftPopup",
+      "class": "newItemPopup normalPopup item-popup--poe2 ",
+      "line": 338,
+      "text": "Crafting Project Item Level :",
+      "blocks": [
+        {
+          "class": "itemName typeLine",
+          "text": "Crafting Project",
+          "line": 340
+        },
+        {
+          "class": "property",
+          "text": "Item Level :",
+          "line": 345
+        }
+      ],
+      "ordinal": 0
+    },
+    {
+      "id": null,
+      "class": "newItemPopup NormalPopup item-popup--poe2 ",
+      "line": 568,
+      "text": "Ruby Jewels Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+      "blocks": [
+        {
+          "class": "itemName typeLine",
+          "text": "Ruby",
+          "line": 572
+        },
+        {
+          "class": "property",
+          "text": "Jewels",
+          "line": 578
+        }
+      ],
+      "ordinal": 1
+    }
+  ],
+  "ids": [
+    {
+      "tag": "div",
+      "id": "consent-box",
+      "style": "display:none",
+      "line": 64
+    },
+    {
+      "tag": "input",
+      "class": "form-control mr-sm-2",
+      "type": "search",
+      "placeholder": "Search",
+      "aria-label": "Search",
+      "name": "q",
+      "id": "navautosearch",
+      "line": 181
+    },
+    {
+      "tag": "div",
+      "class": "card mb-2",
+      "id": "head_toolbar",
+      "line": 198
+    },
+    {
+      "tag": "div",
+      "id": "topbanner970",
+      "line": 208
+    },
+    {
+      "tag": "div",
+      "id": "ModifiersCalc",
+      "class": "tab-pane fade show active",
+      "line": 210
+    },
+    {
+      "tag": "script",
+      "id": "clickable_div_modal",
+      "type": "x-tmpl-mustache",
+      "line": 216
+    },
+    {
+      "tag": "script",
+      "id": "display_div_modal",
+      "type": "x-tmpl-mustache",
+      "line": 222
+    },
+    {
+      "tag": "script",
+      "id": "tbl_modal",
+      "type": "x-tmpl-mustache",
+      "line": 237
+    },
+    {
+      "tag": "script",
+      "id": "modgroup",
+      "type": "x-tmpl-mustache",
+      "line": 281
+    },
+    {
+      "tag": "div",
+      "class": "checkboxes",
+      "id": "checkboxes",
+      "line": 295
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingulaman_mod",
+      "id": "harvest-ulaman_mod",
+      "data-harvest": "ulaman_mod",
+      "line": 297
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingamanamu_mod",
+      "id": "harvest-amanamu_mod",
+      "data-harvest": "amanamu_mod",
+      "line": 298
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingkurgal_mod",
+      "id": "harvest-kurgal_mod",
+      "data-harvest": "kurgal_mod",
+      "line": 299
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingarmour",
+      "id": "harvest-armour",
+      "data-harvest": "armour",
+      "line": 301
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftinggem",
+      "id": "harvest-gem",
+      "data-harvest": "gem",
+      "line": 302
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingcaster",
+      "id": "harvest-caster",
+      "data-harvest": "caster",
+      "line": 303
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingfire",
+      "id": "harvest-fire",
+      "data-harvest": "fire",
+      "line": 304
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingcold",
+      "id": "harvest-cold",
+      "data-harvest": "cold",
+      "line": 305
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftinglightning",
+      "id": "harvest-lightning",
+      "data-harvest": "lightning",
+      "line": 306
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingchaos",
+      "id": "harvest-chaos",
+      "data-harvest": "chaos",
+      "line": 307
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingphysical",
+      "id": "harvest-physical",
+      "data-harvest": "physical",
+      "line": 308
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftinglife",
+      "id": "harvest-life",
+      "data-harvest": "life",
+      "line": 309
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingelemental",
+      "id": "harvest-elemental",
+      "data-harvest": "elemental",
+      "line": 310
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingattack",
+      "id": "harvest-attack",
+      "data-harvest": "attack",
+      "line": 311
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingminion",
+      "id": "harvest-minion",
+      "data-harvest": "minion",
+      "line": 312
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingaura",
+      "id": "harvest-aura",
+      "data-harvest": "aura",
+      "line": 313
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingmana",
+      "id": "harvest-mana",
+      "data-harvest": "mana",
+      "line": 314
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingspeed",
+      "id": "harvest-speed",
+      "data-harvest": "speed",
+      "line": 315
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingcritical",
+      "id": "harvest-critical",
+      "data-harvest": "critical",
+      "line": 316
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingevasion",
+      "id": "harvest-evasion",
+      "data-harvest": "evasion",
+      "line": 317
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingenergy_shield",
+      "id": "harvest-energy_shield",
+      "data-harvest": "energy_shield",
+      "line": 318
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingdamage",
+      "id": "harvest-damage",
+      "data-harvest": "damage",
+      "line": 319
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingresistance",
+      "id": "harvest-resistance",
+      "data-harvest": "resistance",
+      "line": 320
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingattribute",
+      "id": "harvest-attribute",
+      "data-harvest": "attribute",
+      "line": 321
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingailment",
+      "id": "harvest-ailment",
+      "data-harvest": "ailment",
+      "line": 322
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingcurse",
+      "id": "harvest-curse",
+      "data-harvest": "curse",
+      "line": 323
+    },
+    {
+      "tag": "div",
+      "class": "harvest-tag d-inline-block p-1 whatever mr-1 craftingcharm",
+      "id": "harvest-charm",
+      "data-harvest": "charm",
+      "line": 324
+    },
+    {
+      "tag": "input",
+      "type": "input",
+      "class": "form-control input-sm",
+      "id": "min_mod_ilvl",
+      "placeholder": "Min iLvL:",
+      "line": 330
+    },
+    {
+      "tag": "input",
+      "type": "input",
+      "class": "form-control input-sm",
+      "id": "max_mod_ilvl",
+      "placeholder": "Max iLvL:",
+      "line": 331
+    },
+    {
+      "tag": "button",
+      "class": "btn btn-primary modHide",
+      "id": "toggleModHide",
+      "data-i18n-tw": "切換隱藏",
+      "line": 333
+    },
+    {
+      "tag": "div",
+      "id": "craftPopup",
+      "class": "newItemPopup normalPopup item-popup--poe2 ",
+      "line": 338
+    },
+    {
+      "tag": "div",
+      "class": "Stats",
+      "id": "crafted",
+      "line": 346
+    },
+    {
+      "tag": "button",
+      "class": "btn btn-warning",
+      "id": "resetCraft",
+      "data-i18n": "ClientStrings|ConsoleReset|Name",
+      "line": 350
+    },
+    {
+      "tag": "button",
+      "class": "btn btn-primary",
+      "id": "manualCraft",
+      "data-i18n": "ClientStrings|CraftingWindowCraftButton|Name",
+      "line": 352
+    },
+    {
+      "tag": "div",
+      "class": "d-flex flex-wrap",
+      "id": "crafting",
+      "line": 356
+    },
+    {
+      "tag": "div",
+      "class": "d-flex flex-wrap",
+      "id": "omenCurrencies",
+      "line": 357
+    },
+    {
+      "tag": "div",
+      "class": "checkboxes",
+      "style": "display: none;",
+      "id": "fossilGroup",
+      "line": 358
+    },
+    {
+      "tag": "div",
+      "class": "modal fade",
+      "id": "myModal",
+      "tabindex": "-1",
+      "role": "dialog",
+      "aria-labelledby": "myModalLabel",
+      "line": 372
+    },
+    {
+      "tag": "h4",
+      "class": "modal-title",
+      "id": "myModalLabel",
+      "line": 377
+    },
+    {
+      "tag": "textarea",
+      "id": "myTextarea",
+      "class": "form-control",
+      "rows": "15",
+      "style": "min-width: 100%",
+      "data-bs-tooltip": "",
+      "placeholder": "Ctrl-C on Item and Ctrl-V to here",
+      "line": 380
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "class": "btn btn-warning",
+      "id": "CleanPaste",
+      "line": 384
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "class": "btn btn-primary",
+      "id": "ImportPaste",
+      "line": 385
+    },
+    {
+      "tag": "div",
+      "id": "canvasHeader",
+      "line": 391
+    },
+    {
+      "tag": "div",
+      "id": "canvas",
+      "line": 392
+    },
+    {
+      "tag": "div",
+      "id": "VaalOrbCorruptedEnchantment",
+      "class": "tab-pane fade",
+      "line": 400
+    },
+    {
+      "tag": "div",
+      "class": "mod-title  ",
+      "id": "accordionKn5AOQzGRm",
+      "data-fossil": "attribute vaal",
+      "data-bs-toggle": "modal",
+      "data-bs-target": "#collapseOneKn5AOQzGRm",
+      "line": 401
+    },
+    {
+      "tag": "div",
+      "class": "modal fade",
+      "id": "collapseOneKn5AOQzGRm",
+      "tabindex": "-1",
+      "role": "dialog",
+      "line": 404
+    },
+    {
+      "tag": "div",
+      "class": "mod-title  ",
+      "id": "accordionYsFSQlo6nU",
+      "data-fossil": "attribute vaal",
+      "data-bs-toggle": "modal",
+      "data-bs-target": "#collapseOneYsFSQlo6nU",
+      "line": 416
+    },
+    {
+      "tag": "div",
+      "class": "modal fade",
+      "id": "collapseOneYsFSQlo6nU",
+      "tabindex": "-1",
+      "role": "dialog",
+      "line": 419
+    },
+    {
+      "tag": "div",
+      "class": "mod-title  ",
+      "id": "accordionKPPKUTFnC4",
+      "data-fossil": "attribute vaal",
+      "data-bs-toggle": "modal",
+      "data-bs-target": "#collapseOneKPPKUTFnC4",
+      "line": 431
+    },
+    {
+      "tag": "div",
+      "class": "modal fade",
+      "id": "collapseOneKPPKUTFnC4",
+      "tabindex": "-1",
+      "role": "dialog",
+      "line": 434
+    },
+    {
+      "tag": "div",
+      "class": "mod-title  ",
+      "id": "accordionxB4fXHEBxq",
+      "data-fossil": "elemental_resistance fire_resistance elemental fire resistance vaal",
+      "data-bs-toggle": "modal",
+      "data-bs-target": "#collapseOnexB4fXHEBxq",
+      "line": 446
+    },
+    {
+      "tag": "div",
+      "class": "modal fade",
+      "id": "collapseOnexB4fXHEBxq",
+      "tabindex": "-1",
+      "role": "dialog",
+      "line": 449
+    },
+    {
+      "tag": "div",
+      "class": "mod-title  ",
+      "id": "accordionjDo515pdmp",
+      "data-fossil": "cold_resistance elemental_resistance elemental cold resistance vaal",
+      "data-bs-toggle": "modal",
+      "data-bs-target": "#collapseOnejDo515pdmp",
+      "line": 461
+    },
+    {
+      "tag": "div",
+      "class": "modal fade",
+      "id": "collapseOnejDo515pdmp",
+      "tabindex": "-1",
+      "role": "dialog",
+      "line": 464
+    },
+    {
+      "tag": "div",
+      "class": "mod-title  ",
+      "id": "accordionRiStCL5vO5",
+      "data-fossil": "elemental_resistance lightning_resistance elemental lightning resistance vaal",
+      "data-bs-toggle": "modal",
+      "data-bs-target": "#collapseOneRiStCL5vO5",
+      "line": 476
+    },
+    {
+      "tag": "div",
+      "class": "modal fade",
+      "id": "collapseOneRiStCL5vO5",
+      "tabindex": "-1",
+      "role": "dialog",
+      "line": 479
+    },
+    {
+      "tag": "div",
+      "class": "mod-title  ",
+      "id": "accordionNKW3mWzR6p",
+      "data-fossil": "chaos_resistance chaos resistance vaal",
+      "data-bs-toggle": "modal",
+      "data-bs-target": "#collapseOneNKW3mWzR6p",
+      "line": 491
+    },
+    {
+      "tag": "div",
+      "class": "modal fade",
+      "id": "collapseOneNKW3mWzR6p",
+      "tabindex": "-1",
+      "role": "dialog",
+      "line": 494
+    },
+    {
+      "tag": "div",
+      "class": "mod-title  ",
+      "id": "accordionEroQvltmnM",
+      "data-fossil": "vaal",
+      "data-bs-toggle": "modal",
+      "data-bs-target": "#collapseOneEroQvltmnM",
+      "line": 506
+    },
+    {
+      "tag": "div",
+      "class": "modal fade",
+      "id": "collapseOneEroQvltmnM",
+      "tabindex": "-1",
+      "role": "dialog",
+      "line": 509
+    },
+    {
+      "tag": "div",
+      "class": "mod-title  ",
+      "id": "accordionPV2q5qtNg9",
+      "data-fossil": "blue_herring vaal",
+      "data-bs-toggle": "modal",
+      "data-bs-target": "#collapseOnePV2q5qtNg9",
+      "line": 521
+    },
+    {
+      "tag": "div",
+      "class": "modal fade",
+      "id": "collapseOnePV2q5qtNg9",
+      "tabindex": "-1",
+      "role": "dialog",
+      "line": 524
+    },
+    {
+      "tag": "div",
+      "class": "mod-title  ",
+      "id": "accordionXMDehNjNiW",
+      "data-fossil": "bleed physical ailment vaal",
+      "data-bs-toggle": "modal",
+      "data-bs-target": "#collapseOneXMDehNjNiW",
+      "line": 536
+    },
+    {
+      "tag": "div",
+      "class": "modal fade",
+      "id": "collapseOneXMDehNjNiW",
+      "tabindex": "-1",
+      "role": "dialog",
+      "line": 539
+    },
+    {
+      "tag": "div",
+      "class": "mod-title  ",
+      "id": "accordionkKvuEofvHr",
+      "data-fossil": "vaal",
+      "data-bs-toggle": "modal",
+      "data-bs-target": "#collapseOnekKvuEofvHr",
+      "line": 551
+    },
+    {
+      "tag": "div",
+      "class": "modal fade",
+      "id": "collapseOnekKvuEofvHr",
+      "tabindex": "-1",
+      "role": "dialog",
+      "line": 554
+    },
+    {
+      "tag": "div",
+      "id": "RubyJewelStr",
+      "class": "tab-pane fade",
+      "line": 566
+    },
+    {
+      "tag": "tbody",
+      "id": "Uy4sxKUDxd",
+      "line": 612
+    },
+    {
+      "tag": "div",
+      "id": "Unique",
+      "class": "tab-pane fade",
+      "line": 612
+    },
+    {
+      "tag": "div",
+      "id": "Forgerecipe",
+      "class": "tab-pane fade",
+      "line": 613
+    },
+    {
+      "tag": "div",
+      "id": "bottom_banner",
+      "line": 676
+    },
+    {
+      "tag": "a",
+      "href": "#top",
+      "id": "toTop",
+      "line": 680
+    }
+  ],
+  "source": {
+    "requested_url": "https://poe2db.tw/us/Ruby",
+    "final_url": "https://poe2db.tw/us/Ruby",
+    "collected_at": "2026-09-09T11:24:04.127063+00:00",
+    "response_status": 200,
+    "version": "version_unconfirmed",
+    "headers": {
+      "Date": "Wed, 09 Sep 2026 11:24:05 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Server": "cloudflare",
+      "Expires": "Thu, 10 Sep 2026 11:24:05 GMT",
+      "Pragma": "cache",
+      "Cache-Control": "max-age=86400",
+      "Set-Cookie": "PHPSESSID=m2hc5d94mnebqma8e5sbn90qkg; path=/",
+      "Vary": "Accept-Encoding",
+      "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=mJLY8tQbx%2BNdMPC9cHuNLW1qE0qouPcU6LE0Fnm6AWe6dVmyJQqJTBJhbpL3OhlxANYVSEosmAOA5c5p%2BT9L6DPbYxfBFXhx0lb5fzmbrdwidLtMWykwvxnQx4c%3D\"}]}",
+      "cf-cache-status": "DYNAMIC",
+      "CF-RAY": "a385d315cafa78c1-NRT",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "path": "research/unique_detail_probe/html/a8a3a12c97d91edf669b8b9752e278e11a94fde1e14d9aa340d740fce93ab13f.html",
+    "sha256": "d1055b4a7f60928b3151bba68f4b8e3ec96552d75f7948dd4db70443fc9d5356",
+    "bytes": 192175
+  },
+  "embedded_item_examples": [],
+  "base_metadata_local_exact_match": [
+    {
+      "type": "Metadata/Items/Jewels/JewelStr",
+      "found_in_local_repoe_keys": true
+    }
+  ]
+}

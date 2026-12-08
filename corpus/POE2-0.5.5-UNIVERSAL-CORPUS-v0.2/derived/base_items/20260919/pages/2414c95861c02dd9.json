@@ -1,0 +1,917 @@
+{
+  "record_id": "2414c95861c02dd9:page",
+  "url": "https://poe2db.tw/kr/Runic_Fork",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Runic_Fork",
+    "origin": "new",
+    "collected_at": "2026-09-19T03:07:28.548670+00:00",
+    "version_status": "version_unconfirmed",
+    "final_url": "https://poe2db.tw/kr/Runic_Fork",
+    "http_status": 200,
+    "bytes": 46191,
+    "sha256": "97e1306ffb3549c91f791a400eb6630548a8cbcc6c3c778fca6748320504fe7c",
+    "local_path": "collections/poe2db_base_items/20260919/html/2414c95861c02dd9.html",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:00a30700fdac9bf1:card:14",
+      "ordinal": 14,
+      "category": "Wands",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Wands",
+        "final_url": "https://poe2db.tw/kr/Wands",
+        "http_status": 200,
+        "collected_at": "2026-09-14T12:21:35.526859+00:00",
+        "bytes": 596006,
+        "sha256": "889a883a0bd509da4b6e8305cd1a3a79d1956877c5b4c8c7dcbd65d323113d65",
+        "local_path": "collections/poe2db_modifier_pages/html/00a30700fdac9bf1.html",
+        "origin": "reused",
+        "original_manifest": "collections/poe2db_modifier_pages/manifest.json",
+        "version_status": "version_unconfirmed",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 48134,
+        "character_end": 68668
+      },
+      "links": [
+        {
+          "name": "룬 쇠스랑",
+          "href": "Runic_Fork",
+          "url": "https://poe2db.tw/kr/Runic_Fork",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/84a22fd5af47e4be1c39dddf2c1cc7eb3439b5ba2f6c29105c6f235154c0266e",
+          "location": {
+            "character_start": 64836,
+            "character_end": 65028
+          },
+          "classes": [
+            "whiteitem",
+            "Wand"
+          ]
+        }
+      ],
+      "text": "룬 쇠스랑\n\n요구 사항:  레벨 65, 114 지능",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem Wand\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/84a22fd5af47e4be1c39dddf2c1cc7eb3439b5ba2f6c29105c6f235154c0266e\" href=\"Runic_Fork\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand01.webp\" alt=\"Wand01\" class=\"w2\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem Wand\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/84a22fd5af47e4be1c39dddf2c1cc7eb3439b5ba2f6c29105c6f235154c0266e\" href=\"Runic_Fork\">룬 쇠스랑</a><div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 65</span>, <span class=\"colourDefault\">114 지능</span></div></div></div></div></div>",
+      "location": {
+        "character_start": 64387,
+        "character_end": 65180
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 65, 114 지능",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 65</span>, <span class=\"colourDefault\">114 지능</span></div>",
+            "location": {
+              "character_start": 65033,
+              "character_end": 65156
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "마법봉아이템",
+        "location": {
+          "character_start": 46378,
+          "character_end": 68682
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "2414c95861c02dd9:popup:0",
+      "role": "base_expression",
+      "names": [
+        "룬 쇠스랑"
+      ],
+      "tab_context": {
+        "id": "룬쇠스랑FourWandUnique2",
+        "location": {
+          "character_start": 24365,
+          "character_end": 33737
+        }
+      },
+      "text": "룬 쇠스랑\n        \n\n    \n\n    \n\n        \n\n            \n마법봉\n\n\n\n요구 사항:  레벨 65, 114 지능\n\n        \n\n\n\n\n        \n\n            Runic Fork",
+      "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">룬 쇠스랑</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">마법봉</div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 65</span>, <span class=\"colourDefault\">114 지능</span></div>\n        </div>\n\n\n\n        <div>\n            Runic Fork\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 24544,
+        "character_end": 25088
+      },
+      "attributes": {
+        "class": "newItemPopup NormalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "마법봉",
+            "raw_html": "<div class=\"property\">마법봉</div>",
+            "location": {
+              "character_start": 24817,
+              "character_end": 24848
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 65, 114 지능",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 65</span>, <span class=\"colourDefault\">114 지능</span></div>",
+            "location": {
+              "character_start": 24877,
+              "character_end": 25000
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "2414c95861c02dd9:table:0",
+      "role": "identity_table",
+      "tab_context": {
+        "id": "룬쇠스랑FourWandUnique2",
+        "location": {
+          "character_start": 24365,
+          "character_end": 33737
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 31685,
+                "character_end": 31696
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 31696,
+                "character_end": 31713
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 31681,
+            "character_end": 31718
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "65"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 31738,
+                "character_end": 31842
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "65",
+              "raw_html": "<td>65</td>",
+              "location": {
+                "character_start": 31842,
+                "character_end": 31853
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 65",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>65</td></tr>",
+          "location": {
+            "character_start": 31734,
+            "character_end": 31858
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Runic Fork"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 31863,
+                "character_end": 31966
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Runic Fork",
+              "raw_html": "<td>Runic Fork</td>",
+              "location": {
+                "character_start": 31966,
+                "character_end": 31985
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Runic Fork",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Runic Fork</td></tr>",
+          "location": {
+            "character_start": 31859,
+            "character_end": 31990
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "룬 쇠스랑"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 31995,
+                "character_end": 32098
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "룬 쇠스랑",
+              "raw_html": "<td>룬 쇠스랑</td>",
+              "location": {
+                "character_start": 32098,
+                "character_end": 32112
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 룬 쇠스랑",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>룬 쇠스랑</td></tr>",
+          "location": {
+            "character_start": 31991,
+            "character_end": 32117
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "마법봉"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 32122,
+                "character_end": 32222
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "마법봉",
+              "raw_html": "<td><a class=\"ItemClasses  KeywordPopups\" href=\"Wands\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/cd5ff723d6947e7981f9c14e9635741a1cac6798ddc4f6ff1f83a38debf89035\">마법봉</a></td>",
+              "location": {
+                "character_start": 32222,
+                "character_end": 32428
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 마법봉",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"Wands\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/cd5ff723d6947e7981f9c14e9635741a1cac6798ddc4f6ff1f83a38debf89035\">마법봉</a></td></tr>",
+          "location": {
+            "character_start": 32118,
+            "character_end": 32433
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 32438,
+                "character_end": 32452
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+              "raw_html": "<td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td>",
+              "location": {
+                "character_start": 32452,
+                "character_end": 32672
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+          "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>",
+          "location": {
+            "character_start": 32434,
+            "character_end": 32677
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 32682,
+                "character_end": 32695
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2",
+              "raw_html": "<td>Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2</td>",
+              "location": {
+                "character_start": 32695,
+                "character_end": 32763
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2</td></tr>",
+          "location": {
+            "character_start": 32678,
+            "character_end": 32768
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "wand, onehand"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 32773,
+                "character_end": 32786
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "wand, onehand",
+              "raw_html": "<td>wand, onehand</td>",
+              "location": {
+                "character_start": 32786,
+                "character_end": 32808
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagswand, onehand",
+          "raw_html": "<tr><td>Tags</td><td>wand, onehand</td></tr>",
+          "location": {
+            "character_start": 32769,
+            "character_end": 32813
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand01"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 32818,
+                "character_end": 32831
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand01",
+              "raw_html": "<td>Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand01</td>",
+              "location": {
+                "character_start": 32831,
+                "character_end": 32897
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand01",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand01</td></tr>",
+          "location": {
+            "character_start": 32814,
+            "character_end": 32902
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 65\n\n\nBaseType Runic Fork\n\n\nBaseType 룬 쇠스랑\n\n\nClass 마법봉\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge\n\n\nTypeMetadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2\n\n\nTagswand, onehand\n\n\nIconArt/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand01",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>65</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Runic Fork</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>룬 쇠스랑</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"Wands\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/cd5ff723d6947e7981f9c14e9635741a1cac6798ddc4f6ff1f83a38debf89035\">마법봉</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2</td></tr>\n<tr><td>Tags</td><td>wand, onehand</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand01</td></tr></tbody></table>",
+      "location": {
+        "character_start": 31605,
+        "character_end": 32918
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "2414c95861c02dd9:table:1",
+      "role": "inheritance_parameters",
+      "tab_context": {
+        "id": "룬쇠스랑FourWandUnique2",
+        "location": {
+          "character_start": 24365,
+          "character_end": 33737
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 33107,
+                "character_end": 33119
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 33119,
+                "character_end": 33131
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 33103,
+            "character_end": 33136
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 33171,
+                "character_end": 33195
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 33195,
+                "character_end": 33205
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 33167,
+            "character_end": 33210
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default, wand, onehand"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 33214,
+                "character_end": 33231
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default, wand, onehand",
+              "raw_html": "<td>default, wand, onehand</td>",
+              "location": {
+                "character_start": 33231,
+                "character_end": 33262
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault, wand, onehand",
+          "raw_html": "<tr><td>Base.tag</td><td>default, wand, onehand</td></tr>",
+          "location": {
+            "character_start": 33210,
+            "character_end": 33267
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 33271,
+                "character_end": 33306
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 33306,
+                "character_end": 33358
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 33267,
+            "character_end": 33363
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Mods.mod_stat_description_list",
+            "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.mod_stat_description_list",
+              "raw_html": "<td>Mods.mod_stat_description_list</td>",
+              "location": {
+                "character_start": 33367,
+                "character_end": 33406
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 33406,
+                "character_end": 33471
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 33363,
+            "character_end": 33476
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Mods.enable_rarity",
+            "normal, magic, rare, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 33480,
+                "character_end": 33507
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "normal, magic, rare, unique",
+              "raw_html": "<td>normal, magic, rare, unique</td>",
+              "location": {
+                "character_start": 33507,
+                "character_end": 33543
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritynormal, magic, rare, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+          "location": {
+            "character_start": 33476,
+            "character_end": 33548
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Mods.inventory_type",
+            "Weapon"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.inventory_type",
+              "raw_html": "<td>Mods.inventory_type</td>",
+              "location": {
+                "character_start": 33552,
+                "character_end": 33580
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Weapon",
+              "raw_html": "<td>Weapon</td>",
+              "location": {
+                "character_start": 33580,
+                "character_end": 33595
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.inventory_typeWeapon",
+          "raw_html": "<tr><td>Mods.inventory_type</td><td>Weapon</td></tr>",
+          "location": {
+            "character_start": 33548,
+            "character_end": 33600
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Quality.max_quality",
+            "20"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Quality.max_quality",
+              "raw_html": "<td>Quality.max_quality</td>",
+              "location": {
+                "character_start": 33604,
+                "character_end": 33632
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "20",
+              "raw_html": "<td>20</td>",
+              "location": {
+                "character_start": 33632,
+                "character_end": 33643
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Quality.max_quality20",
+          "raw_html": "<tr><td>Quality.max_quality</td><td>20</td></tr>",
+          "location": {
+            "character_start": 33600,
+            "character_end": 33648
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Sockets.socket_info",
+            "1:5:100"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Sockets.socket_info",
+              "raw_html": "<td>Sockets.socket_info</td>",
+              "location": {
+                "character_start": 33652,
+                "character_end": 33680
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1:5:100",
+              "raw_html": "<td>1:5:100</td>",
+              "location": {
+                "character_start": 33680,
+                "character_end": 33696
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Sockets.socket_info1:5:100",
+          "raw_html": "<tr><td>Sockets.socket_info</td><td>1:5:100</td></tr>",
+          "location": {
+            "character_start": 33648,
+            "character_end": 33701
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, wand, onehand\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeWeapon\n\nQuality.max_quality20\n\nSockets.socket_info1:5:100",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"ZXOjI2yZc4\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, wand, onehand</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Weapon</td></tr><tr><td>Quality.max_quality</td><td>20</td></tr><tr><td>Sockets.socket_info</td><td>1:5:100</td></tr></tbody></table>",
+      "location": {
+        "character_start": 33027,
+        "character_end": 33717
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2",
+      "table_id": "2414c95861c02dd9:table:0",
+      "row_index": 6,
+      "location": {
+        "character_start": 32678,
+        "character_end": 32768
+      },
+      "tab_context": {
+        "id": "룬쇠스랑FourWandUnique2",
+        "location": {
+          "character_start": 24365,
+          "character_end": 33737
+        }
+      },
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1Weapons~1OneHandWeapons~1Wands~1FourWandUnique2",
+      "raw_value": {
+        "domain": "item",
+        "drop_level": 65,
+        "implicits": [],
+        "inventory_height": 3,
+        "inventory_width": 2,
+        "inherits_from": "Metadata/Items/Wands/AbstractWand",
+        "item_class": "Wand",
+        "name": "Runic Fork",
+        "properties": {},
+        "release_state": "released",
+        "tags": [
+          "wand",
+          "onehand",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand01.dds",
+          "id": "FourWand1"
+        },
+        "requirements": {
+          "dexterity": 0,
+          "intelligence": 114,
+          "level": 65,
+          "strength": 0
+        }
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "룬 쇠스랑 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

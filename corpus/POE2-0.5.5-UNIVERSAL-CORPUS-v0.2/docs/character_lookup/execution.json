@@ -1,0 +1,446 @@
+[
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/test_character_lookup.py"
+    ],
+    "exit_code": 0,
+    "stderr": "test_broken_link_filter_and_limit (__main__.LookupTests.test_broken_link_filter_and_limit) ... ok\ntest_duplicate_spaces_and_multiple_candidates (__main__.LookupTests.test_duplicate_spaces_and_multiple_candidates) ... ok\ntest_filters_and_no_result (__main__.LookupTests.test_filters_and_no_result) ... ok\ntest_main_additional_not_mixed (__main__.LookupTests.test_main_additional_not_mixed) ... ok\ntest_missing_expression_and_broken_row_not_hidden (__main__.LookupTests.test_missing_expression_and_broken_row_not_hidden) ... ok\ntest_representatives (__main__.LookupTests.test_representatives) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 13.956s\n\nOK\n",
+    "stdout": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Warrior",
+      "--character",
+      "--character-extra-limit",
+      "1",
+      "--character-kind",
+      "classes"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "class.md",
+    "stdout_sha256": "9da29e4cc852ec088039605d62118ae224b6b4af7bdc075cc242131cb9f43db6"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Warrior",
+      "--character",
+      "--character-extra-limit",
+      "1",
+      "--character-kind",
+      "classes",
+      "--json"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "class.json",
+    "stdout_sha256": "5f9bf90b5eb6924ca0c9a88add4e3abc091fe488e7910bf2fff7af6ad089978d"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Titan",
+      "--character",
+      "--character-extra-limit",
+      "1"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "titan.md",
+    "stdout_sha256": "64db427074aba82d90874c06bcf16eb4fb4c2538833e17ee89d5c9ea5c107843"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Titan",
+      "--character",
+      "--character-extra-limit",
+      "1",
+      "--json"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "titan.json",
+    "stdout_sha256": "14137ba5da79a3b859315097f9797017a50518c47ab4d4a25288db84d6a056ca"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "엄청난 역량",
+      "--character",
+      "--character-extra-limit",
+      "1"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "colossal.md",
+    "stdout_sha256": "aefba0dcbf93229523641abf53ae9b6aaf5b321bec95bb85e2ec89e92f5070ff"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "엄청난 역량",
+      "--character",
+      "--character-extra-limit",
+      "1",
+      "--json"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "colossal.json",
+    "stdout_sha256": "81f81db60179f990ca57d5c04d3c58f3705e3370d612d0fb2f30599f07cfc17a"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "키타바의 각인",
+      "--character",
+      "--character-extra-limit",
+      "1"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "kitava.md",
+    "stdout_sha256": "41adbe72e2ff60eec0811a6283ad33b8fde7e3728f22961d58b38a8d2927d176"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "키타바의 각인",
+      "--character",
+      "--character-extra-limit",
+      "1",
+      "--json"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "kitava.json",
+    "stdout_sha256": "304d11fce0f63d23e5f191533f08ed34307d03a1a67d9c3cb5d9d6b61e096d3e"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "/skillOverrides/390",
+      "--character",
+      "--character-extra-limit",
+      "1"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "rupture.md",
+    "stdout_sha256": "e3a7d3acdf22282997a2a9f57a8c0ab0587d23ff75c4d413ca0f129b5648d935"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "/skillOverrides/390",
+      "--character",
+      "--character-extra-limit",
+      "1",
+      "--json"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "rupture.json",
+    "stdout_sha256": "115c7493438166d314425e0b9002908930ee3a7f95030fb31e31b3c44c06202a"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "38813",
+      "--character",
+      "--character-extra-limit",
+      "1"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "devotion.md",
+    "stdout_sha256": "ad6b65c1cbbc7977360637f5d690ad2c63fe7140a53f617ee219c695bd2e8d22"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "38813",
+      "--character",
+      "--character-extra-limit",
+      "1",
+      "--json"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "devotion.json",
+    "stdout_sha256": "7922f4782ee92cbaf16116dddad1b9b84547687063e595300d0c9a2d3dd9165b"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "https://poe2db.tw/kr/Abyssal_Lich",
+      "--character",
+      "--character-extra-limit",
+      "1"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "abyssal_context.md",
+    "stdout_sha256": "011e85cc8cb412fef57f3695ca77456d3663e9d43c0c11cb2920767602f4faea"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "https://poe2db.tw/kr/Abyssal_Lich",
+      "--character",
+      "--character-extra-limit",
+      "1",
+      "--json"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "abyssal_context.json",
+    "stdout_sha256": "e11c2636aa0769345f1de987c24c92d238b15c4153d2e8e5dedcd20600acb190"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Heat of the Forge",
+      "--character",
+      "--character-extra-limit",
+      "1"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "heat.md",
+    "stdout_sha256": "f32effefdcec36b3feaae96072916b767f4e1e112db3fb8d0891da6aaf959dad"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Heat of the Forge",
+      "--character",
+      "--character-extra-limit",
+      "1",
+      "--json"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "heat.json",
+    "stdout_sha256": "cfa0ae4c3f27cee2ad122c12840d54ff782df449852284aff361c9efc046d6e3"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "/nodes/58058",
+      "--character",
+      "--character-extra-limit",
+      "1"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "official_only.md",
+    "stdout_sha256": "9357b45d1a3336c5a5971e5972b68b7a2abdf5f7554b19263f00d0b238453bc5"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "/nodes/58058",
+      "--character",
+      "--character-extra-limit",
+      "1",
+      "--json"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "official_only.json",
+    "stdout_sha256": "24479257f3364880aa9fa618606491a446dfa330931e7c003eb83205712d1857"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Colossal Capacity",
+      "--character",
+      "--character-extra-limit",
+      "1",
+      "--character-class",
+      "Monk"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "filtered.md",
+    "stdout_sha256": "c94016adcecfd15175e3c0354af9f2d979e47ff0bc616df563031f1a5b0b5a29"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Colossal Capacity",
+      "--character",
+      "--character-extra-limit",
+      "1",
+      "--character-class",
+      "Monk",
+      "--json"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "filtered.json",
+    "stdout_sha256": "db221915697b8e0a48d8095ba447272b75593cbccaee2bd153b896b20153659a"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Titan",
+      "--character",
+      "--character-extra-limit",
+      "1",
+      "--character-class",
+      "Fabricated"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "invalid.md",
+    "stdout_sha256": "3459faebab65dc1d12c9469993f0a7981e764abd24c6878dff049a118e2e2ef2"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Titan",
+      "--character",
+      "--character-extra-limit",
+      "1",
+      "--character-class",
+      "Fabricated",
+      "--json"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "invalid.json",
+    "stdout_sha256": "e76044cf6693fc602227a85bd999fa270e734c699e9b6a30e5cf0bb39cecf953"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Fabricated query",
+      "--character",
+      "--character-extra-limit",
+      "1"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "missing.md",
+    "stdout_sha256": "cff3e8eb0e6dbd9b2c53b918a5a8d960c246aa9f02fb00745740c4995dd3fa93"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Fabricated query",
+      "--character",
+      "--character-extra-limit",
+      "1",
+      "--json"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout_file": "missing.json",
+    "stdout_sha256": "dad824ffce08c94d9588e464ecb725673077904d3ad93b78f939a4ce655f2fc3"
+  }
+]

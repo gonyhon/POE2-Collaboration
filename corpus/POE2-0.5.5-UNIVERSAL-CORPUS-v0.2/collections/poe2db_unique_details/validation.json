@@ -1,0 +1,83 @@
+{
+  "candidate_urls": 445,
+  "source_rows": 493,
+  "collection_outcomes": {
+    "success": 445
+  },
+  "saved_response_records": 459,
+  "reused_records": 15,
+  "candidate_unique_popups": 498,
+  "candidate_cultivated_rows": 48,
+  "candidate_embedded_examples": 444,
+  "field_coverage_pages": {
+    "itemName": {
+      "pages": 445,
+      "denominator": 445,
+      "percent": 100.0
+    },
+    "typeLine": {
+      "pages": 445,
+      "denominator": 445,
+      "percent": 100.0
+    },
+    "property": {
+      "pages": 445,
+      "denominator": 445,
+      "percent": 100.0
+    },
+    "requirements": {
+      "pages": 445,
+      "denominator": 445,
+      "percent": 100.0
+    },
+    "implicitMod": {
+      "pages": 255,
+      "denominator": 445,
+      "percent": 57.3
+    },
+    "explicitMod": {
+      "pages": 445,
+      "denominator": 445,
+      "percent": 100.0
+    },
+    "base_metadata": {
+      "pages": 0,
+      "denominator": 445,
+      "percent": 0.0
+    },
+    "embedded_item_examples": {
+      "pages": 444,
+      "denominator": 445,
+      "percent": 99.78
+    },
+    "cultivated_rows": {
+      "pages": 48,
+      "denominator": 445,
+      "percent": 10.79
+    },
+    "unique_internal_id_verified": {
+      "pages": 0,
+      "denominator": 445,
+      "percent": 0.0
+    },
+    "calculation_fully_verified": {
+      "pages": 0,
+      "denominator": 445,
+      "percent": 0.0
+    },
+    "official_english_verified": {
+      "pages": 0,
+      "denominator": 445,
+      "percent": 0.0
+    }
+  },
+  "protected_files": 3432,
+  "protected_unchanged": true,
+  "all_evidence_checks_pass": true,
+  "deterministic_repeat": true,
+  "python": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+  "command": [
+    "scripts/normalize_unique_details.py"
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,1018 @@
+{
+  "record_id": "c38f4792c8c4a644:page",
+  "url": "https://poe2db.tw/kr/Kamasan_Tiara",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Kamasan_Tiara",
+    "origin": "new",
+    "collected_at": "2026-09-19T03:28:52.880708+00:00",
+    "version_status": "version_unconfirmed",
+    "final_url": "https://poe2db.tw/kr/Kamasan_Tiara",
+    "http_status": 200,
+    "bytes": 35073,
+    "sha256": "339bfa4ca79e3745a452d8ec6e9c7a2ccfc8dc8a1bf8f8bdb57afead526cb72a",
+    "local_path": "collections/poe2db_base_items/20260919/html/c38f4792c8c4a644.html",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:dac20f083e31bfaa:card:18",
+      "ordinal": 18,
+      "category": "Helmets",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Helmets_int",
+        "final_url": "https://poe2db.tw/kr/Helmets_int",
+        "http_status": 200,
+        "collected_at": "2026-09-14T12:20:39.952988+00:00",
+        "bytes": 511998,
+        "sha256": "e173540bc20fb36211be86ca7bb1397113dcdca99d91a827fcba1fbb209e8a7e",
+        "local_path": "collections/poe2db_modifier_pages/html/dac20f083e31bfaa.html",
+        "origin": "reused",
+        "original_manifest": "collections/poe2db_modifier_pages/manifest.json",
+        "version_status": "version_unconfirmed",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 434385,
+        "character_end": 490475
+      },
+      "links": [
+        {
+          "name": "카마사의 티아라",
+          "href": "Kamasan_Tiara",
+          "url": "https://poe2db.tw/kr/Kamasan_Tiara",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ee314f233c81f80331ae8e0dee2b1cf92a0b718437f889229b6b65d88a3cd5bd",
+          "location": {
+            "character_start": 454899,
+            "character_end": 455099
+          },
+          "classes": [
+            "whiteitem",
+            "Helmet"
+          ]
+        }
+      ],
+      "text": "카마사의 티아라\n\n에너지 보호막: 103\n\n\n\n요구 사항:  레벨 75, 107 지능",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem Helmet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ee314f233c81f80331ae8e0dee2b1cf92a0b718437f889229b6b65d88a3cd5bd\" href=\"Kamasan_Tiara\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05.webp\" alt=\"HelmetInt05\" class=\"w2\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem Helmet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ee314f233c81f80331ae8e0dee2b1cf92a0b718437f889229b6b65d88a3cd5bd\" href=\"Kamasan_Tiara\">카마사의 티아라</a><div><div class=\"property\"><a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/feed60494eddf21ded67a2ed1caefad5dd0f7bd9bbc19ddebca74ff491144a52\">에너지 보호막</a>: <span class='colourDefault'>103</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 75</span>, <span class=\"colourDefault\">107 지능</span></div></div></div></div></div>",
+      "location": {
+        "character_start": 454448,
+        "character_end": 455572
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "에너지 보호막: 103",
+            "raw_html": "<div class=\"property\"><a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/feed60494eddf21ded67a2ed1caefad5dd0f7bd9bbc19ddebca74ff491144a52\">에너지 보호막</a>: <span class='colourDefault'>103</span></div>",
+            "location": {
+              "character_start": 455104,
+              "character_end": 455396
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 75, 107 지능",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 75</span>, <span class=\"colourDefault\">107 지능</span></div>",
+            "location": {
+              "character_start": 455425,
+              "character_end": 455548
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "HelmetBaseItem",
+        "location": {
+          "character_start": 433910,
+          "character_end": 490489
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "c38f4792c8c4a644:popup:0",
+      "role": "base_expression",
+      "names": [
+        "카마사의 티아라"
+      ],
+      "tab_context": {
+        "id": "카마사의티아라FourHelmetInt5Endgame",
+        "location": {
+          "character_start": 24292,
+          "character_end": 29545
+        }
+      },
+      "text": "카마사의 티아라\n        \n\n    \n\n    \n\n        \n\n            \n투구\n\n에너지 보호막: 103\n\n\n\n요구 사항:  레벨 75, 107 지능\n\n        \n\n\n\n\n        \n\n            Kamasan Tiara",
+      "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">카마사의 티아라</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">투구</div><div class=\"property\"><a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/feed60494eddf21ded67a2ed1caefad5dd0f7bd9bbc19ddebca74ff491144a52\">에너지 보호막</a>: <span class='colourDefault'>103</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 75</span>, <span class=\"colourDefault\">107 지능</span></div>\n        </div>\n\n\n\n        <div>\n            Kamasan Tiara\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 24489,
+        "character_end": 25330
+      },
+      "attributes": {
+        "class": "newItemPopup NormalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "투구",
+            "raw_html": "<div class=\"property\">투구</div>",
+            "location": {
+              "character_start": 24765,
+              "character_end": 24795
+            },
+            "attributes": {
+              "class": "property"
+            }
+          },
+          {
+            "text": "에너지 보호막: 103",
+            "raw_html": "<div class=\"property\"><a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/feed60494eddf21ded67a2ed1caefad5dd0f7bd9bbc19ddebca74ff491144a52\">에너지 보호막</a>: <span class='colourDefault'>103</span></div>",
+            "location": {
+              "character_start": 24795,
+              "character_end": 25087
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 75, 107 지능",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 75</span>, <span class=\"colourDefault\">107 지능</span></div>",
+            "location": {
+              "character_start": 25116,
+              "character_end": 25239
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "c38f4792c8c4a644:table:0",
+      "role": "identity_table",
+      "tab_context": {
+        "id": "카마사의티아라FourHelmetInt5Endgame",
+        "location": {
+          "character_start": 24292,
+          "character_end": 29545
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 27564,
+                "character_end": 27575
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 27575,
+                "character_end": 27592
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 27560,
+            "character_end": 27597
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "75"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 27617,
+                "character_end": 27721
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "75",
+              "raw_html": "<td>75</td>",
+              "location": {
+                "character_start": 27721,
+                "character_end": 27732
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 75",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>75</td></tr>",
+          "location": {
+            "character_start": 27613,
+            "character_end": 27737
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Kamasan Tiara"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 27742,
+                "character_end": 27845
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Kamasan Tiara",
+              "raw_html": "<td>Kamasan Tiara</td>",
+              "location": {
+                "character_start": 27845,
+                "character_end": 27867
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Kamasan Tiara",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Kamasan Tiara</td></tr>",
+          "location": {
+            "character_start": 27738,
+            "character_end": 27872
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "카마사의 티아라"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 27877,
+                "character_end": 27980
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "카마사의 티아라",
+              "raw_html": "<td>카마사의 티아라</td>",
+              "location": {
+                "character_start": 27980,
+                "character_end": 27997
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 카마사의 티아라",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>카마사의 티아라</td></tr>",
+          "location": {
+            "character_start": 27873,
+            "character_end": 28002
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "투구"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 28007,
+                "character_end": 28107
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "투구",
+              "raw_html": "<td><a class=\"ItemClasses \" href=\"Helmets\">투구</a></td>",
+              "location": {
+                "character_start": 28107,
+                "character_end": 28161
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 투구",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Helmets\">투구</a></td></tr>",
+          "location": {
+            "character_start": 28003,
+            "character_end": 28166
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 28171,
+                "character_end": 28185
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+              "raw_html": "<td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td>",
+              "location": {
+                "character_start": 28185,
+                "character_end": 28405
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+          "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>",
+          "location": {
+            "character_start": 28167,
+            "character_end": 28410
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/Armours/Helmets/FourHelmetInt5Endgame"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 28415,
+                "character_end": 28428
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/Armours/Helmets/FourHelmetInt5Endgame",
+              "raw_html": "<td>Metadata/Items/Armours/Helmets/FourHelmetInt5Endgame</td>",
+              "location": {
+                "character_start": 28428,
+                "character_end": 28489
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/Armours/Helmets/FourHelmetInt5Endgame",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/Armours/Helmets/FourHelmetInt5Endgame</td></tr>",
+          "location": {
+            "character_start": 28411,
+            "character_end": 28494
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "int_armour, helmet, armour"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 28499,
+                "character_end": 28512
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "int_armour, helmet, armour",
+              "raw_html": "<td>int_armour, helmet, armour</td>",
+              "location": {
+                "character_start": 28512,
+                "character_end": 28547
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagsint_armour, helmet, armour",
+          "raw_html": "<tr><td>Tags</td><td>int_armour, helmet, armour</td></tr>",
+          "location": {
+            "character_start": 28495,
+            "character_end": 28552
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 28557,
+                "character_end": 28570
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05",
+              "raw_html": "<td>Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05</td>",
+              "location": {
+                "character_start": 28570,
+                "character_end": 28628
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Armours/Helmets/Basetypes/HelmetInt05",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05</td></tr>",
+          "location": {
+            "character_start": 28553,
+            "character_end": 28633
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 75\n\n\nBaseType Kamasan Tiara\n\n\nBaseType 카마사의 티아라\n\n\nClass 투구\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge\n\n\nTypeMetadata/Items/Armours/Helmets/FourHelmetInt5Endgame\n\n\nTagsint_armour, helmet, armour\n\n\nIconArt/2DItems/Armours/Helmets/Basetypes/HelmetInt05",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>75</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Kamasan Tiara</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>카마사의 티아라</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Helmets\">투구</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Armours/Helmets/FourHelmetInt5Endgame</td></tr>\n<tr><td>Tags</td><td>int_armour, helmet, armour</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05</td></tr></tbody></table>",
+      "location": {
+        "character_start": 27484,
+        "character_end": 28649
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "c38f4792c8c4a644:table:1",
+      "role": "inheritance_parameters",
+      "tab_context": {
+        "id": "카마사의티아라FourHelmetInt5Endgame",
+        "location": {
+          "character_start": 24292,
+          "character_end": 29545
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 28838,
+                "character_end": 28850
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 28850,
+                "character_end": 28862
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 28834,
+            "character_end": 28867
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 28902,
+                "character_end": 28926
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 28926,
+                "character_end": 28936
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 28898,
+            "character_end": 28941
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default, armour, helmet"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 28945,
+                "character_end": 28962
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default, armour, helmet",
+              "raw_html": "<td>default, armour, helmet</td>",
+              "location": {
+                "character_start": 28962,
+                "character_end": 28994
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault, armour, helmet",
+          "raw_html": "<tr><td>Base.tag</td><td>default, armour, helmet</td></tr>",
+          "location": {
+            "character_start": 28941,
+            "character_end": 28999
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Base.x_size",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.x_size",
+              "raw_html": "<td>Base.x_size</td>",
+              "location": {
+                "character_start": 29003,
+                "character_end": 29023
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 29023,
+                "character_end": 29033
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.x_size2",
+          "raw_html": "<tr><td>Base.x_size</td><td>2</td></tr>",
+          "location": {
+            "character_start": 28999,
+            "character_end": 29038
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Base.y_size",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.y_size",
+              "raw_html": "<td>Base.y_size</td>",
+              "location": {
+                "character_start": 29042,
+                "character_end": 29062
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 29062,
+                "character_end": 29072
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.y_size2",
+          "raw_html": "<tr><td>Base.y_size</td><td>2</td></tr>",
+          "location": {
+            "character_start": 29038,
+            "character_end": 29077
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 29081,
+                "character_end": 29116
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 29116,
+                "character_end": 29168
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 29077,
+            "character_end": 29173
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Mods.mod_stat_description_list",
+            "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.mod_stat_description_list",
+              "raw_html": "<td>Mods.mod_stat_description_list</td>",
+              "location": {
+                "character_start": 29177,
+                "character_end": 29216
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 29216,
+                "character_end": 29281
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 29173,
+            "character_end": 29286
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Mods.enable_rarity",
+            "normal, magic, rare, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 29290,
+                "character_end": 29317
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "normal, magic, rare, unique",
+              "raw_html": "<td>normal, magic, rare, unique</td>",
+              "location": {
+                "character_start": 29317,
+                "character_end": 29353
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritynormal, magic, rare, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+          "location": {
+            "character_start": 29286,
+            "character_end": 29358
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Mods.inventory_type",
+            "Helm"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.inventory_type",
+              "raw_html": "<td>Mods.inventory_type</td>",
+              "location": {
+                "character_start": 29362,
+                "character_end": 29390
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Helm",
+              "raw_html": "<td>Helm</td>",
+              "location": {
+                "character_start": 29390,
+                "character_end": 29403
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.inventory_typeHelm",
+          "raw_html": "<tr><td>Mods.inventory_type</td><td>Helm</td></tr>",
+          "location": {
+            "character_start": 29358,
+            "character_end": 29408
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 9,
+          "cells": [
+            "Quality.max_quality",
+            "20"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Quality.max_quality",
+              "raw_html": "<td>Quality.max_quality</td>",
+              "location": {
+                "character_start": 29412,
+                "character_end": 29440
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "20",
+              "raw_html": "<td>20</td>",
+              "location": {
+                "character_start": 29440,
+                "character_end": 29451
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Quality.max_quality20",
+          "raw_html": "<tr><td>Quality.max_quality</td><td>20</td></tr>",
+          "location": {
+            "character_start": 29408,
+            "character_end": 29456
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 10,
+          "cells": [
+            "Sockets.socket_info",
+            "1:5:100"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Sockets.socket_info",
+              "raw_html": "<td>Sockets.socket_info</td>",
+              "location": {
+                "character_start": 29460,
+                "character_end": 29488
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1:5:100",
+              "raw_html": "<td>1:5:100</td>",
+              "location": {
+                "character_start": 29488,
+                "character_end": 29504
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Sockets.socket_info1:5:100",
+          "raw_html": "<tr><td>Sockets.socket_info</td><td>1:5:100</td></tr>",
+          "location": {
+            "character_start": 29456,
+            "character_end": 29509
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, armour, helmet\n\nBase.x_size2\n\nBase.y_size2\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeHelm\n\nQuality.max_quality20\n\nSockets.socket_info1:5:100",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"HY719rBwcp\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, armour, helmet</td></tr><tr><td>Base.x_size</td><td>2</td></tr><tr><td>Base.y_size</td><td>2</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Helm</td></tr><tr><td>Quality.max_quality</td><td>20</td></tr><tr><td>Sockets.socket_info</td><td>1:5:100</td></tr></tbody></table>",
+      "location": {
+        "character_start": 28758,
+        "character_end": 29525
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/Armours/Helmets/FourHelmetInt5Endgame",
+      "table_id": "c38f4792c8c4a644:table:0",
+      "row_index": 6,
+      "location": {
+        "character_start": 28411,
+        "character_end": 28494
+      },
+      "tab_context": {
+        "id": "카마사의티아라FourHelmetInt5Endgame",
+        "location": {
+          "character_start": 24292,
+          "character_end": 29545
+        }
+      },
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/Armours/Helmets/FourHelmetInt5Endgame",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1Armours~1Helmets~1FourHelmetInt5Endgame",
+      "raw_value": {
+        "domain": "item",
+        "drop_level": 75,
+        "implicits": [],
+        "inventory_height": 2,
+        "inventory_width": 2,
+        "inherits_from": "Metadata/Items/Armours/Helmets/AbstractHelmet",
+        "item_class": "Helmet",
+        "name": "Kamasan Tiara",
+        "properties": {
+          "energy_shield": {
+            "max": 103,
+            "min": 103
+          }
+        },
+        "release_state": "released",
+        "tags": [
+          "int_armour",
+          "helmet",
+          "armour",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05.dds",
+          "id": "FourHelmetInt5"
+        },
+        "requirements": {
+          "dexterity": 0,
+          "intelligence": 107,
+          "level": 75,
+          "strength": 0
+        }
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "카마사의 티아라 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

@@ -1,0 +1,192 @@
+{
+  "query": "",
+  "status": "AUDITED_PARTIAL",
+  "search_status": "linked",
+  "notice_ko": "저장 자료 기반 조회 · AUDITED_PARTIAL. required_level 의미·수치 단위 해석 미확정. spawn weight는 제작 확률이 아님. 관계 미관측은 적용 불가가 아님. 한국어 대응 미확보: 원문 영어/내부 ID 유지.",
+  "counts": {
+    "mods": 16784,
+    "bases": 5496,
+    "relations": 345389,
+    "related_mods": 3520,
+    "related_bases": 2068,
+    "corruption_source_rows": 200,
+    "corruption_distinct_ids": 127
+  },
+  "sources": {
+    "mods": {
+      "ok": true,
+      "url": "https://repoe-fork.github.io/poe2/mods.min.json",
+      "path": "raw/repoe/mods.min.json",
+      "bytes": 8704555,
+      "sha256": "63c0e720daddeb8bfc679e676333287e79006f914ac76ee43ad0ba6277856e30",
+      "fetched_at": "2026-09-08T04:55:05.239483+00:00",
+      "version": "version_unconfirmed"
+    },
+    "bases": {
+      "ok": true,
+      "url": "https://repoe-fork.github.io/poe2/base_items.min.json",
+      "path": "raw/repoe/base_items.min.json",
+      "bytes": 3097514,
+      "sha256": "c95315f5198e37c162b154c167a4c2c7deed98d751c628e7fd4327286e430a9f",
+      "fetched_at": "2026-09-08T04:55:06.386702+00:00",
+      "version": "version_unconfirmed"
+    },
+    "relations": {
+      "ok": true,
+      "url": "https://repoe-fork.github.io/poe2/mods_by_base.min.json",
+      "path": "raw/repoe/mods_by_base.min.json",
+      "bytes": 3652143,
+      "sha256": "f7b36482847fad7ab3c518b5e641b64422716968aa737ced9c61e0fafe0f374c",
+      "fetched_at": "2026-09-08T04:55:05.829142+00:00",
+      "version": "version_unconfirmed"
+    },
+    "classes": {
+      "ok": true,
+      "url": "https://repoe-fork.github.io/poe2/item_classes.min.json",
+      "path": "raw/repoe/item_classes.min.json",
+      "bytes": 8763,
+      "sha256": "34971a7a2453d2ebcd77f4fd3a7b9251cab17534d8c215742101cb2437fbd380",
+      "fetched_at": "2026-09-08T04:55:19.387223+00:00",
+      "version": "version_unconfirmed"
+    },
+    "corruptions": {
+      "ok": true,
+      "url": "https://raw.githubusercontent.com/spik3erickson/Gemling_Table/main/data/corruptions.json",
+      "path": "raw/gemling_table/corruptions.json",
+      "bytes": 48779,
+      "sha256": "746bc7cfd700ffde66cddc2beecdfe0f7233c22791c125692f5cd87a7eccd313",
+      "fetched_at": "2026-09-08T04:55:02.151548+00:00",
+      "version": "0.5"
+    }
+  },
+  "filters": {
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1",
+    "item_class": null,
+    "generation_type": null,
+    "domain": null,
+    "matched_mods_before_filters": 16784,
+    "policy": "필터 밖 mod 관계 오류 제외. 필터 안 진단은 --limit과 무관하게 전부 표시."
+  },
+  "total": 183,
+  "returned": 1,
+  "omitted": 182,
+  "results": [
+    {
+      "mod_id": "Strength1",
+      "source": "mods",
+      "source_pointer": "/Strength1",
+      "value": {
+        "adds_tags": [],
+        "domain": "item",
+        "generation_type": "suffix",
+        "generation_weights": [],
+        "grants_effects": [],
+        "groups": [
+          "Strength"
+        ],
+        "implicit_tags": [
+          "attribute"
+        ],
+        "is_essence_only": false,
+        "name": "of the Brute",
+        "required_level": 1,
+        "spawn_weights": [
+          {
+            "tag": "ring",
+            "weight": 1
+          },
+          {
+            "tag": "amulet",
+            "weight": 1
+          },
+          {
+            "tag": "belt",
+            "weight": 1
+          },
+          {
+            "tag": "str_armour",
+            "weight": 1
+          },
+          {
+            "tag": "str_dex_armour",
+            "weight": 1
+          },
+          {
+            "tag": "str_int_armour",
+            "weight": 1
+          },
+          {
+            "tag": "str_dex_int_armour",
+            "weight": 1
+          },
+          {
+            "tag": "mace",
+            "weight": 1
+          },
+          {
+            "tag": "axe",
+            "weight": 1
+          },
+          {
+            "tag": "sword",
+            "weight": 1
+          },
+          {
+            "tag": "spear",
+            "weight": 1
+          },
+          {
+            "tag": "flail",
+            "weight": 1
+          },
+          {
+            "tag": "crossbow",
+            "weight": 1
+          },
+          {
+            "tag": "sceptre",
+            "weight": 1
+          },
+          {
+            "tag": "talisman",
+            "weight": 1
+          },
+          {
+            "tag": "default",
+            "weight": 0
+          }
+        ],
+        "stats": [
+          {
+            "id": "additional_strength",
+            "max": 8,
+            "min": 5
+          }
+        ],
+        "text": "+(5-8) to [Strength|Strength]",
+        "type": "Strength"
+      },
+      "text_status": "available",
+      "korean_status": "not_available",
+      "interpretation_status": "required_level/단위/계산 조건 미확정",
+      "relations": [
+        {
+          "relation_index": 254768,
+          "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1",
+          "item_class": "One Hand Maces",
+          "tag_group": "ezomyte_basetype,mace,one_hand_weapon,onehand,weapon,default",
+          "generation_type": "suffix",
+          "family": "Strength",
+          "required_level": 1,
+          "status": "source_export_listed",
+          "source": "relations",
+          "source_pointer": "/One Hand Maces/ezomyte_basetype,mace,one_hand_weapon,onehand,weapon,default/mods/suffix/Strength/Strength1",
+          "base_pointer": "/One Hand Maces/ezomyte_basetype,mace,one_hand_weapon,onehand,weapon,default/bases/0"
+        }
+      ],
+      "relation_status": "source_export_listed"
+    }
+  ],
+  "diagnostics": [],
+  "diagnostics_omitted": 0
+}

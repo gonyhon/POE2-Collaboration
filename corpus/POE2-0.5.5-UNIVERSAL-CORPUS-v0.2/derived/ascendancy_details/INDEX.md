@@ -1,0 +1,236 @@
+# 저장 한국어 전직 상세 정규화
+
+AUDITED_PARTIAL · PoE2DB version_unconfirmed · 공식 commit_labeled_0.5.5
+
+출처 레코드 수이며 게임 노드 수가 아니다. 한국어 원문·본 전직 팝업·추가 팝업을 분리한다.
+
+- source_rows: 209
+- pages: 212
+- expressions: 211
+- popups: 273
+- effects: 1,123
+- other_effect_blocks: 691
+- hover_links: 15,643
+- language_links: 424
+- svg_elements: 21,422
+- official_links: 211
+
+## 분류와 상태
+
+{'main_ascendancy_popup': 211, 'embedded_additional_popup': 62}
+{'id_hash_match': 210, 'hash_only_match': 1}
+
+영어 후보는 not_collected. 기존 영어 원문은 previous_local_source만 참조한다. Abyssal Lich는 structure_unconfirmed, 38813은 hash_only_match다.
+본 표현과 추가 팝업의 관계는 HTML 포함 위치와 명시 popup class에 근거한 문서 관계이며 게임 동일성 판정이 아니다.
+
+## 인덱스 제목 행
+
+- 0: 대지 분쇄자 · https://poe2db.tw/kr/Earthbreaker · `e8dc977a9b26fb9e:card:0`
+- 1: 선대의 강화 · https://poe2db.tw/kr/Ancestral_Empowerment · `e8dc977a9b26fb9e:card:1`
+- 2: 산을 가르는 자 · https://poe2db.tw/kr/Mountain_Splitter · `e8dc977a9b26fb9e:card:2`
+- 3: 타쇄하는 충격 · https://poe2db.tw/kr/Crushing_Impacts · `e8dc977a9b26fb9e:card:3`
+- 4: 육중한 형체 · https://poe2db.tw/kr/Hulking_Form · `e8dc977a9b26fb9e:card:4`
+- 5: 엄청난 역량 · https://poe2db.tw/kr/Colossal_Capacity · `e8dc977a9b26fb9e:card:5`
+- 6: 수수께끼의 혈통 · https://poe2db.tw/kr/Mysterious_Lineage · `e8dc977a9b26fb9e:card:6`
+- 7: 돌 가죽 · https://poe2db.tw/kr/Stone_Skin · `e8dc977a9b26fb9e:card:7`
+- 8: 모루의 무게 · https://poe2db.tw/kr/Anvils_Weight · `e8dc977a9b26fb9e:card:8`
+- 9: 내파하는 충격 · https://poe2db.tw/kr/Imploding_Impacts · `e8dc977a9b26fb9e:card:9`
+- 10: 비취의 전승 · https://poe2db.tw/kr/Jade_Heritage · `e8dc977a9b26fb9e:card:10`
+- 11: 전쟁 소집자의 고함 · https://poe2db.tw/kr/Warcallers_Bellow · `e8dc977a9b26fb9e:card:11`
+- 12: 응답받은 부름 · https://poe2db.tw/kr/Answered_Call · `e8dc977a9b26fb9e:card:12`
+- 13: 나무 벽 · https://poe2db.tw/kr/Wooden_Wall · `e8dc977a9b26fb9e:card:13`
+- 14: 렌리의 훈련 · https://poe2db.tw/kr/Renlys_Training · `e8dc977a9b26fb9e:card:14`
+- 15: 거북이 호신부 · https://poe2db.tw/kr/Turtle_Charm · `e8dc977a9b26fb9e:card:15`
+- 16: 대장간의 열기 · https://poe2db.tw/kr/Heat_of_the_Forge · `e8dc977a9b26fb9e:card:16`
+- 17: 살아있는 무기 · https://poe2db.tw/kr/Living_Weapon · `e8dc977a9b26fb9e:card:17`
+- 18: 모루와의 싸움 · https://poe2db.tw/kr/Against_the_Anvil · `e8dc977a9b26fb9e:card:18`
+- 19: 석탄 때기 · https://poe2db.tw/kr/Coal_Stoker · `e8dc977a9b26fb9e:card:19`
+- 20: 불길 벼림 · https://poe2db.tw/kr/Forged_in_Flame · `e8dc977a9b26fb9e:card:20`
+- 21: 대장장이의 걸작 · https://poe2db.tw/kr/Smiths_Masterwork · `e8dc977a9b26fb9e:card:21`
+- 22: 탄탈룸 합금 · https://poe2db.tw/kr/Tantalum_Alloy · `e8dc977a9b26fb9e:card:22`
+- 23: 키타바의 각인 · https://poe2db.tw/kr/Kitavan_Imprint · `e8dc977a9b26fb9e:card:23`
+- 24: 가시 박힌 판금 갑옷 · https://poe2db.tw/kr/Spiked_Plates · `e8dc977a9b26fb9e:card:24`
+- 25: 고정 끈 · https://poe2db.tw/kr/Support_Straps · `e8dc977a9b26fb9e:card:25`
+- 26: 키타바의 각인 · https://poe2db.tw/kr/Kitavan_Engraving · `e8dc977a9b26fb9e:card:26`
+- 27: 우툴라에게 바치는 공물 · https://poe2db.tw/kr/Tribute_to_Utula · `e8dc977a9b26fb9e:card:27`
+- 28: 가죽 군장 · https://poe2db.tw/kr/Leather_Bindings · `e8dc977a9b26fb9e:card:28`
+- 29: 흐르는 금속 · https://poe2db.tw/kr/Flowing_Metal · `e8dc977a9b26fb9e:card:29`
+- 30: 녹아내린 상징 · https://poe2db.tw/kr/Molten_Symbol · `e8dc977a9b26fb9e:card:30`
+- 31: 내부 층 · https://poe2db.tw/kr/Internal_Layer · `e8dc977a9b26fb9e:card:31`
+- 32: 키타바에 대한 헌신 · https://poe2db.tw/kr/Dedication_to_Kitava · `e8dc977a9b26fb9e:card:32`
+- 33: 내열 처리 · https://poe2db.tw/kr/Heatproofing · `e8dc977a9b26fb9e:card:33`
+- 34: 끝없는 탄약 · https://poe2db.tw/kr/Endless_Munitions · `e8dc977a9b26fb9e:card:34`
+- 35: 투사체 근접성 전문화 · https://poe2db.tw/kr/Projectile_Proximity_Specialisation · `e8dc977a9b26fb9e:card:35`
+- 36: 몰려드는 바람 · https://poe2db.tw/kr/Gathering_Winds · `e8dc977a9b26fb9e:card:36`
+- 37: 신기루 명사수 · https://poe2db.tw/kr/Mirage_Deadeye · `e8dc977a9b26fb9e:card:37`
+- 38: 야욕 · https://poe2db.tw/kr/Avidity · `e8dc977a9b26fb9e:card:38`
+- 39: 짜릿한 추격 · https://poe2db.tw/kr/Thrilling_Chase · `e8dc977a9b26fb9e:card:39`
+- 40: 지정 사격 · https://poe2db.tw/kr/Called_Shots · `e8dc977a9b26fb9e:card:40`
+- 41: 일발필중 · https://poe2db.tw/kr/Bullseye · `e8dc977a9b26fb9e:card:41`
+- 42: 질주 공격 · https://poe2db.tw/kr/Running_Assault · `e8dc977a9b26fb9e:card:42`
+- 43: 집요한 추적 · https://poe2db.tw/kr/Relentless_Pursuit · `e8dc977a9b26fb9e:card:43`
+- 44: 압도적인 맹독성 · https://poe2db.tw/kr/Overwhelming_Toxicity · `e8dc977a9b26fb9e:card:44`
+- 45: 지속 가능 영업 · https://poe2db.tw/kr/Sustainable_Practices · `e8dc977a9b26fb9e:card:45`
+- 46: 지속되는 영액 · https://poe2db.tw/kr/Enduring_Elixirs · `e8dc977a9b26fb9e:card:46`
+- 47: 혼합물 조제 · https://poe2db.tw/kr/Brew_Concoction · `e8dc977a9b26fb9e:card:47`
+- 48: 길의 탐색자 · https://poe2db.tw/kr/Path_Seeker · `e8dc977a9b26fb9e:card:48`
+- 49: 여행자의 지혜 · https://poe2db.tw/kr/Travellers_Wisdom · `e8dc977a9b26fb9e:card:49`
+- 50: 치명타 · https://poe2db.tw/kr/Critical_Strike · `e8dc977a9b26fb9e:card:50`
+- 51: 관통 · https://poe2db.tw/kr/Penetrate · `e8dc977a9b26fb9e:card:51`
+- 52: 포식 본능 · https://poe2db.tw/kr/Predatory_Instinct · `e8dc977a9b26fb9e:card:52`
+- 53: 살의 · https://poe2db.tw/kr/In_for_the_Kill · `e8dc977a9b26fb9e:card:53`
+- 54: 쇄도하는 화신 · https://poe2db.tw/kr/Surging_Avatar · `e8dc977a9b26fb9e:card:54`
+- 55: 원소 쇄도 · https://poe2db.tw/kr/Elemental_Surge · `e8dc977a9b26fb9e:card:55`
+- 56: 아즈메리 혼합물 · https://poe2db.tw/kr/Azmeri_Brew · `e8dc977a9b26fb9e:card:56`
+- 57: 뒤를 쫓는 흑표 · https://poe2db.tw/kr/Stalking_Panther · `e8dc977a9b26fb9e:card:57`
+- 58: 신비한 수확 · https://poe2db.tw/kr/Mystic_Harvest · `e8dc977a9b26fb9e:card:58`
+- 59: 혈기 쇄도 · https://poe2db.tw/kr/Vivid_Stampede · `e8dc977a9b26fb9e:card:59`
+- 60: 모리건의 인도 · https://poe2db.tw/kr/The_M%C3%B3rrigans_Guidance · `e8dc977a9b26fb9e:card:60`
+- 61: 야생 보호자 · https://poe2db.tw/kr/Wild_Protector · `e8dc977a9b26fb9e:card:61`
+- 62: 캐사의 균형 · https://poe2db.tw/kr/The_Cathas_Balance · `e8dc977a9b26fb9e:card:62`
+- 63: 원시 하사품 · https://poe2db.tw/kr/Primal_Bounty · `e8dc977a9b26fb9e:card:63`
+- 64: 마하의 선물 · https://poe2db.tw/kr/The_Mhachas_Gift · `e8dc977a9b26fb9e:card:64`
+- 65: 자연의 질서 · https://poe2db.tw/kr/The_Natural_Order · `e8dc977a9b26fb9e:card:65`
+- 66: 우상 숭배 · https://poe2db.tw/kr/Idolatry · `e8dc977a9b26fb9e:card:66`
+- 67: 신성한 합일 · https://poe2db.tw/kr/Sacred_Unity · `e8dc977a9b26fb9e:card:67`
+- 68: 신비한 조율 · https://poe2db.tw/kr/Mystic_Attunement · `e8dc977a9b26fb9e:card:68`
+- 69: 펼쳐진 손가락 · https://poe2db.tw/kr/Unfurled_Finger · `e8dc977a9b26fb9e:card:69`
+- 70: 정교한 인장 · https://poe2db.tw/kr/Intricate_Sigils · `e8dc977a9b26fb9e:card:70`
+- 71: 정신 성구함 · https://poe2db.tw/kr/Mind_Phylacteries · `e8dc977a9b26fb9e:card:71`
+- 72: 야생림 지속성 · https://poe2db.tw/kr/Wildwood_Persistence · `e8dc977a9b26fb9e:card:72`
+- 73: 타락한 생기 · https://poe2db.tw/kr/Corrupted_Lifeforce · `e8dc977a9b26fb9e:card:73`
+- 74: 속삭임의 요구에 따라 · https://poe2db.tw/kr/As_the_Whispers_Demand · `e8dc977a9b26fb9e:card:74`
+- 75: 왕에 대한 헌신 · https://poe2db.tw/kr/Devotion_to_the_King · `e8dc977a9b26fb9e:card:75`
+- 76: 베이다트의 눈길 · https://poe2db.tw/kr/Beidats_Gaze · `e8dc977a9b26fb9e:card:76`
+- 77: 베이다트의 손 · https://poe2db.tw/kr/Beidats_Hand · `e8dc977a9b26fb9e:card:77`
+- 78: 베이다트의 의지 · https://poe2db.tw/kr/Beidats_Will · `e8dc977a9b26fb9e:card:78`
+- 79: 뒤바뀐 육체 · https://poe2db.tw/kr/Altered_Flesh · `e8dc977a9b26fb9e:card:79`
+- 80: 악마 빙의 · https://poe2db.tw/kr/Demonic_Possession · `e8dc977a9b26fb9e:card:80`
+- 81: 통달한 어둠 · https://poe2db.tw/kr/Mastered_Darkness · `e8dc977a9b26fb9e:card:81`
+- 82: 화염술의 맹약 · https://poe2db.tw/kr/Pyromantic_Pact · `e8dc977a9b26fb9e:card:82`
+- 83: 화염의 인도자 · https://poe2db.tw/kr/Bringer_of_Flame · `e8dc977a9b26fb9e:card:83`
+- 84: 웃는 번제 · https://poe2db.tw/kr/Grinning_Immolation · `e8dc977a9b26fb9e:card:84`
+- 85: 충성스러운 지옥사냥개 · https://poe2db.tw/kr/Loyal_Hellhound · `e8dc977a9b26fb9e:card:85`
+- 86: 끓어오르는 육신 · https://poe2db.tw/kr/Seething_Body · `e8dc977a9b26fb9e:card:86`
+- 87: 선혈 가시 · https://poe2db.tw/kr/Gore_Spike · `e8dc977a9b26fb9e:card:87`
+- 88: 살점 가르기 · https://poe2db.tw/kr/Sunder_the_Flesh · `e8dc977a9b26fb9e:card:88`
+- 89: 혈액술 · https://poe2db.tw/kr/Sanguimancy · `e8dc977a9b26fb9e:card:89`
+- 90: 피 가시 · https://poe2db.tw/kr/Blood_Barbs · `e8dc977a9b26fb9e:card:90`
+- 91: 살점의 속삭임 · https://poe2db.tw/kr/Whispers_of_the_Flesh · `e8dc977a9b26fb9e:card:91`
+- 92: 활력 착취 · https://poe2db.tw/kr/Vitality_Siphon · `e8dc977a9b26fb9e:card:92`
+- 93: 탐욕스러운 상처 · https://poe2db.tw/kr/Grasping_Wounds · `e8dc977a9b26fb9e:card:93`
+- 94: 진홍색 힘 · https://poe2db.tw/kr/Crimson_Power · `e8dc977a9b26fb9e:card:94`
+- 95: 핏빛 물결 · https://poe2db.tw/kr/Sanguine_Tides · `e8dc977a9b26fb9e:card:95`
+- 96: 결정화된 성구함 · https://poe2db.tw/kr/Crystalline_Phylactery · `e8dc977a9b26fb9e:card:96`
+- 97: 영혼 파열 · https://poe2db.tw/kr/Rupture_the_Soul · `e8dc977a9b26fb9e:card:97`
+- 98: 강령술 도관 · https://poe2db.tw/kr/Necromantic_Conduit · `e8dc977a9b26fb9e:card:98`
+- 99: 검게 변한 심장 · https://poe2db.tw/kr/Blackened_Heart · `e8dc977a9b26fb9e:card:99`
+- 100: 영혼 없는 형상 · https://poe2db.tw/kr/Soulless_Form · `e8dc977a9b26fb9e:card:100`
+- 101: 영원한 생 · https://poe2db.tw/kr/Eternal_Life · `e8dc977a9b26fb9e:card:101`
+- 102: 권능의 대가 · https://poe2db.tw/kr/Price_of_Power · `e8dc977a9b26fb9e:card:102`
+- 103: 섬뜩한 강화 · https://poe2db.tw/kr/Eldritch_Empowerment · `e8dc977a9b26fb9e:card:103`
+- 104: 끊이지 않는 불협화음 · https://poe2db.tw/kr/Incessant_Cacophony · `e8dc977a9b26fb9e:card:104`
+- 105: 지속적인 강풍 · https://poe2db.tw/kr/Constant_Gale · `e8dc977a9b26fb9e:card:105`
+- 106: 의지의 힘 · https://poe2db.tw/kr/Force_of_Will · `e8dc977a9b26fb9e:card:106`
+- 107: 격풍 소환사 · https://poe2db.tw/kr/Tempest_Caller · `e8dc977a9b26fb9e:card:107`
+- 108: 배가되는 돌풍 · https://poe2db.tw/kr/Multiplying_Squalls · `e8dc977a9b26fb9e:card:108`
+- 109: 쌍타격 · https://poe2db.tw/kr/Strike_Twice · `e8dc977a9b26fb9e:card:109`
+- 110: 폭풍의 형성자 · https://poe2db.tw/kr/Shaper_of_Storms · `e8dc977a9b26fb9e:card:110`
+- 111: 무거운 눈 · https://poe2db.tw/kr/Heavy_Snows · `e8dc977a9b26fb9e:card:111`
+- 112: 겨울의 형성자 · https://poe2db.tw/kr/Shaper_of_Winter · `e8dc977a9b26fb9e:card:112`
+- 113: 폭풍의 회상 · https://poe2db.tw/kr/Storms_Recollection · `e8dc977a9b26fb9e:card:113`
+- 114: 주입 굴절 · https://poe2db.tw/kr/Refracted_Infusion · `e8dc977a9b26fb9e:card:114`
+- 115: 모래 속의 발자국 · https://poe2db.tw/kr/Footprints_in_the_Sand · `e8dc977a9b26fb9e:card:115`
+- 116: 궁극의 명령 · https://poe2db.tw/kr/Ultimate_Command · `e8dc977a9b26fb9e:card:116`
+- 117: 필연 · https://poe2db.tw/kr/Inevitability · `e8dc977a9b26fb9e:card:117`
+- 118: 위상 형상 · https://poe2db.tw/kr/Phased_Form · `e8dc977a9b26fb9e:card:118`
+- 119: 지금 또 다시 · https://poe2db.tw/kr/Now_and_Again · `e8dc977a9b26fb9e:card:119`
+- 120: 족쇄 풀린 앙코르 · https://poe2db.tw/kr/Unbound_Encore · `e8dc977a9b26fb9e:card:120`
+- 121: 순간의 정점 · https://poe2db.tw/kr/Apex_of_the_Moment · `e8dc977a9b26fb9e:card:121`
+- 122: 유사 모래시계 · https://poe2db.tw/kr/Quicksand_Hourglass · `e8dc977a9b26fb9e:card:122`
+- 123: 성스러운 의식 · https://poe2db.tw/kr/Sacred_Rituals · `e8dc977a9b26fb9e:card:123`
+- 124: 네 번째 가르침 · https://poe2db.tw/kr/The_Fourth_Teaching · `e8dc977a9b26fb9e:card:124`
+- 125: 바라시타의 직관 · https://poe2db.tw/kr/Varashtas_Intuition · `e8dc977a9b26fb9e:card:125`
+- 126: 힘의 도구 · https://poe2db.tw/kr/Instruments_of_Power · `e8dc977a9b26fb9e:card:126`
+- 127: 바리야 지맥 · https://poe2db.tw/kr/Baryanic_Leylines · `e8dc977a9b26fb9e:card:127`
+- 128: 나비라의 바리야 · https://poe2db.tw/kr/Barya_of_Navira · `e8dc977a9b26fb9e:card:128`
+- 129: 켈라리의 바리야 · https://poe2db.tw/kr/Barya_of_Kelari · `e8dc977a9b26fb9e:card:129`
+- 130: 루잔의 바리야 · https://poe2db.tw/kr/Barya_of_Ruzhan · `e8dc977a9b26fb9e:card:130`
+- 131: 나비라의 파열 · https://poe2db.tw/kr/Naviras_Fracturing · `e8dc977a9b26fb9e:card:131`
+- 132: 나비라의 우물 · https://poe2db.tw/kr/Naviras_Well · `e8dc977a9b26fb9e:card:132`
+- 133: 나비라의 오아시스 · https://poe2db.tw/kr/Naviras_Oasis · `e8dc977a9b26fb9e:card:133`
+- 134: 켈라리의 기만 · https://poe2db.tw/kr/Kelaris_Deception · `e8dc977a9b26fb9e:card:134`
+- 135: 켈라리의 심판 · https://poe2db.tw/kr/Kelaris_Judgment · `e8dc977a9b26fb9e:card:135`
+- 136: 켈라리의 악담 · https://poe2db.tw/kr/Kelaris_Malediction · `e8dc977a9b26fb9e:card:136`
+- 137: 루잔의 덫 · https://poe2db.tw/kr/Ruzhans_Trap · `e8dc977a9b26fb9e:card:137`
+- 138: 루잔의 선고 · https://poe2db.tw/kr/Ruzhans_Reckoning · `e8dc977a9b26fb9e:card:138`
+- 139: 루잔의 광분 · https://poe2db.tw/kr/Ruzhans_Fury · `e8dc977a9b26fb9e:card:139`
+- 140: 탄탄한 계획 · https://poe2db.tw/kr/A_Solid_Plan · `e8dc977a9b26fb9e:card:140`
+- 141: 내가 어떻게 하는지 잘 봐 · https://poe2db.tw/kr/Watch_How_I_Do_It · `e8dc977a9b26fb9e:card:141`
+- 142: 가장 높은 값을 부르는 자 · https://poe2db.tw/kr/Whoever_Pays_Best · `e8dc977a9b26fb9e:card:142`
+- 143: 제압 사격 · https://poe2db.tw/kr/Suppressing_Fire · `e8dc977a9b26fb9e:card:143`
+- 144: 우리가 원하는 그 위치 · https://poe2db.tw/kr/Right_Where_We_Want_Them · `e8dc977a9b26fb9e:card:144`
+- 145: 장비를 연마해라 · https://poe2db.tw/kr/Polish_That_Gear · `e8dc977a9b26fb9e:card:145`
+- 146: 몸은 가볍게, 엄폐물을 써라 · https://poe2db.tw/kr/Stay_Light%2C_Use_Cover · `e8dc977a9b26fb9e:card:146`
+- 147: 포격 준비! · https://poe2db.tw/kr/Cannons%2C_Ready · `e8dc977a9b26fb9e:card:147`
+- 148: 지옥 맛을 보여 줘라! · https://poe2db.tw/kr/Unleash_Hell · `e8dc977a9b26fb9e:card:148`
+- 149: 전략적 제방 · https://poe2db.tw/kr/Strategic_Embankments · `e8dc977a9b26fb9e:card:149`
+- 150: 인정사정없는 살해자 · https://poe2db.tw/kr/Pitiless_Killer · `e8dc977a9b26fb9e:card:150`
+- 151: 판사, 배심원, 사형 집행자 · https://poe2db.tw/kr/Judge%2C_Jury%2C_and_Executioner · `e8dc977a9b26fb9e:card:151`
+- 152: 마녀의 파멸 · https://poe2db.tw/kr/Witchbane · `e8dc977a9b26fb9e:card:152`
+- 153: 무자비 · https://poe2db.tw/kr/No_Mercy · `e8dc977a9b26fb9e:card:153`
+- 154: 집요한 의식 · https://poe2db.tw/kr/Obsessive_Rituals · `e8dc977a9b26fb9e:card:154`
+- 155: 목욕재계 · https://poe2db.tw/kr/Ceremonial_Ablution · `e8dc977a9b26fb9e:card:155`
+- 156: 열띤 이단 심문 · https://poe2db.tw/kr/Zealous_Inquisition · `e8dc977a9b26fb9e:card:156`
+- 157: 무기의 대가 · https://poe2db.tw/kr/Weapon_Master · `e8dc977a9b26fb9e:card:157`
+- 158: 미덕의 정수 · https://poe2db.tw/kr/Essence_of_Virtue · `e8dc977a9b26fb9e:card:158`
+- 159: 마석 이식 · https://poe2db.tw/kr/Implanted_Gems · `e8dc977a9b26fb9e:card:159`
+- 160: 마석 징 · https://poe2db.tw/kr/Gem_Studded · `e8dc977a9b26fb9e:card:160`
+- 161: 고급 마석학 · https://poe2db.tw/kr/Advanced_Thaumaturgy · `e8dc977a9b26fb9e:card:161`
+- 162: 효율 향상 · https://poe2db.tw/kr/Enhanced_Effectiveness · `e8dc977a9b26fb9e:card:162`
+- 163: 적응형 역량 · https://poe2db.tw/kr/Adaptive_Capability · `e8dc977a9b26fb9e:card:163`
+- 164: 통합된 효율 · https://poe2db.tw/kr/Integrated_Efficiency · `e8dc977a9b26fb9e:card:164`
+- 165: 마석학 주입 · https://poe2db.tw/kr/Thaumaturgical_Infusion · `e8dc977a9b26fb9e:card:165`
+- 166: 뒤얽힌 현실 · https://poe2db.tw/kr/Entwined_Realities · `e8dc977a9b26fb9e:card:166`
+- 167: 보이지 않는 길 · https://poe2db.tw/kr/The_Unseen_Path · `e8dc977a9b26fb9e:card:167`
+- 168: 내면의 조화 · https://poe2db.tw/kr/Harmony_Within · `e8dc977a9b26fb9e:card:168`
+- 169: 하나로 모이는 길 · https://poe2db.tw/kr/Converging_Paths · `e8dc977a9b26fb9e:card:169`
+- 170: 운명적인 환영 · https://poe2db.tw/kr/Fateful_Vision · `e8dc977a9b26fb9e:card:170`
+- 171: 이름 없는 심목 · https://poe2db.tw/kr/Unnamed_Heartwood · `e8dc977a9b26fb9e:card:171`
+- 172: 급이 낮은 위해 · https://poe2db.tw/kr/The_Lesser_Harm · `e8dc977a9b26fb9e:card:172`
+- 173: 강제적인 결과 · https://poe2db.tw/kr/Forced_Outcome · `e8dc977a9b26fb9e:card:173`
+- 174: 계절의 순환 · https://poe2db.tw/kr/Turning_of_the_Seasons · `e8dc977a9b26fb9e:card:174`
+- 175: 종말의 인도자 · https://poe2db.tw/kr/Bringer_of_the_Apocalypse · `e8dc977a9b26fb9e:card:175`
+- 176: 드루이드 용사 · https://poe2db.tw/kr/Druidic_Champion · `e8dc977a9b26fb9e:card:176`
+- 177: 반응성 성장 · https://poe2db.tw/kr/Reactive_Growth · `e8dc977a9b26fb9e:card:177`
+- 178: 진화의 화신 · https://poe2db.tw/kr/Avatar_of_Evolution · `e8dc977a9b26fb9e:card:178`
+- 179: 분개한 원천 · https://poe2db.tw/kr/Furious_Wellspring · `e8dc977a9b26fb9e:card:179`
+- 180: 성스러운 흐름 · https://poe2db.tw/kr/Sacred_Flow · `e8dc977a9b26fb9e:card:180`
+- 181: 마지의 지혜 · https://poe2db.tw/kr/Wisdom_of_the_Maji · `e8dc977a9b26fb9e:card:181`
+- 182: 무예 숙련자 · https://poe2db.tw/kr/Martial_Adept · `e8dc977a9b26fb9e:card:182`
+- 183: 무예 달인 · https://poe2db.tw/kr/Martial_Master · `e8dc977a9b26fb9e:card:183`
+- 184: 공허의 집중 기술 · https://poe2db.tw/kr/Hollow_Focus_Technique · `e8dc977a9b26fb9e:card:184`
+- 185: 공허의 공명 기공 · https://poe2db.tw/kr/Hollow_Resonance_Technique · `e8dc977a9b26fb9e:card:185`
+- 186: 룬 기혈 · https://poe2db.tw/kr/Runic_Meridians · `e8dc977a9b26fb9e:card:186`
+- 187: 산의 도 · https://poe2db.tw/kr/Way_of_the_Mountain · `e8dc977a9b26fb9e:card:187`
+- 188: 공허의 형상 기술 · https://poe2db.tw/kr/Hollow_Form_Technique · `e8dc977a9b26fb9e:card:188`
+- 189: 돌주먹의 도 · https://poe2db.tw/kr/Way_of_the_Stonefist · `e8dc977a9b26fb9e:card:189`
+- 190: 은총으로써 저를 이끄시옵고... · https://poe2db.tw/kr/Lead_me_through_Grace... · `e8dc977a9b26fb9e:card:190`
+- 191: ...해로움으부터 지켜 주시옵소서 · https://poe2db.tw/kr/...and_Protect_me_from_Harm · `e8dc977a9b26fb9e:card:191`
+- 192: 나는 곧 천둥이고... · https://poe2db.tw/kr/I_am_the_Thunder... · `e8dc977a9b26fb9e:card:192`
+- 193: 나는 곧 눈보라이며... · https://poe2db.tw/kr/I_am_the_Blizzard... · `e8dc977a9b26fb9e:card:193`
+- 194: ...나는 격노하여 · https://poe2db.tw/kr/...and_I_Shall_Rage · `e8dc977a9b26fb9e:card:194`
+- 195: 적을 베고... · https://poe2db.tw/kr/Sunder_my_Enemies... · `e8dc977a9b26fb9e:card:195`
+- 196: ...바람에 흩어 버리리라 · https://poe2db.tw/kr/...and_Scatter_Them_to_the_Winds · `e8dc977a9b26fb9e:card:196`
+- 197: 신념은 선택이다 · https://poe2db.tw/kr/Faith_is_a_Choice · `e8dc977a9b26fb9e:card:197`
+- 198: 영혼은 영원히 솟아나리 · https://poe2db.tw/kr/The_Soul_Springs_Eternal · `e8dc977a9b26fb9e:card:198`
+- 199: 내면의 소란 · https://poe2db.tw/kr/Inner_Turmoil · `e8dc977a9b26fb9e:card:199`
+- 200: 흐트러짐 · https://poe2db.tw/kr/Unravelling · `e8dc977a9b26fb9e:card:200`
+- 201: 악몽의 진액 · https://poe2db.tw/kr/Sap_of_Nightmares · `e8dc977a9b26fb9e:card:201`
+- 202: 차율라의 선물 · https://poe2db.tw/kr/Chayulas_Gift · `e8dc977a9b26fb9e:card:202`
+- 203: 백일몽 · https://poe2db.tw/kr/Waking_Dream · `e8dc977a9b26fb9e:card:203`
+- 204: 어둠의 체화 · https://poe2db.tw/kr/Embrace_the_Darkness · `e8dc977a9b26fb9e:card:204`
+- 205: 공허의 손아귀 · https://poe2db.tw/kr/Grasp_of_the_Void · `e8dc977a9b26fb9e:card:205`
+- 206: 깊어지는 그림자 · https://poe2db.tw/kr/Deepening_Shadows · `e8dc977a9b26fb9e:card:206`
+- 207: 아콘 오브 차율라 · https://poe2db.tw/kr/Archon_of_Chayula · `e8dc977a9b26fb9e:card:207`
+- 208: 자각몽 · https://poe2db.tw/kr/Lucid_Dreaming · `e8dc977a9b26fb9e:card:208`

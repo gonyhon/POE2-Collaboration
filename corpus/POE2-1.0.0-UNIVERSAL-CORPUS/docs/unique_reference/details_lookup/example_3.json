@@ -1,0 +1,2008 @@
+{
+  "query": "Astramentis",
+  "status": "AUDITED_PARTIAL",
+  "version": "version_unconfirmed",
+  "total_matches": 1,
+  "returned": 1,
+  "count_notice_ko": "조회 그룹·표현 변형·문서 수는 고유 게임 아이템 수가 아닙니다.",
+  "results": [
+    {
+      "current_snapshot": {
+        "group_id": "8010a3ae8057bba9c28d",
+        "page_url": "https://poe2db.tw/kr/Astramentis",
+        "slug": "Astramentis",
+        "names_ko": [
+          "별의 보석"
+        ],
+        "english_name_candidates": [
+          {
+            "name": "Astramentis",
+            "source_path": "raw/gemling_table/uniques.json",
+            "pointer": "/items/14",
+            "version": "0.5",
+            "status": "link_unconfirmed",
+            "basis_ko": "영문명과 페이지 slug 정규화 일치; 검색 후보이며 효과/변형 동일성 미확정"
+          }
+        ],
+        "categories": [
+          "other"
+        ],
+        "variant_ids": [
+          "other:42"
+        ],
+        "source_row_ids": [
+          "other:42"
+        ],
+        "identity_scope": "source_page",
+        "game_item_link": "link_unconfirmed"
+      },
+      "variants": [
+        {
+          "variant_id": "other:42",
+          "representation": "standard_listing",
+          "game_variant_status": "link_unconfirmed",
+          "source_row_id": "other:42",
+          "source": {
+            "path": "raw/poe2db_kr/unique_items.html",
+            "url": "https://poe2db.tw/kr/Unique_item",
+            "collected_at": "2026-09-08T04:55:28.942837+00:00",
+            "sha256": "ce1a85fe1d2097dac7549958cf4c9c090eab722fd73a391b7823d59c5263e35f",
+            "version": "version_unconfirmed",
+            "snapshot_target": "0.5.5"
+          },
+          "line": 244,
+          "page_url": "https://poe2db.tw/kr/Astramentis",
+          "hover_url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/ae8b1b7c900fb7a2ebf34a8dce658d901a1db4ed07714c352d26c5e1b3f08f83",
+          "fields": {
+            "name": [
+              {
+                "order": 0,
+                "field": "name",
+                "text": "별의 보석",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[0]",
+                "classes": "uniqueName",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "base": [
+              {
+                "order": 1,
+                "field": "base",
+                "text": "별의 목걸이",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[2]",
+                "classes": "uniqueTypeLine",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "requirements": [
+              {
+                "order": 2,
+                "field": "requirements",
+                "text": "요구 사항: 레벨 24",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[1]",
+                "classes": "requirements",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "implicit": [
+              {
+                "order": 3,
+                "field": "implicit",
+                "text": "모든 능력치 +(5 — 7)",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[2]",
+                "classes": "implicitMod",
+                "numeric_tokens": [
+                  "+(5 — 7)"
+                ],
+                "range_tokens": [
+                  "(5 — 7)"
+                ],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "능력치",
+                    "href": "Attributes",
+                    "keyword": "Attributes"
+                  }
+                ]
+              }
+            ],
+            "explicit": [
+              {
+                "order": 4,
+                "field": "explicit",
+                "text": "모든 능력치 +(50 — 100)",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[4]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "+(50 — 100)"
+                ],
+                "range_tokens": [
+                  "(50 — 100)"
+                ],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "능력치",
+                    "href": "Attributes",
+                    "keyword": "Attributes"
+                  }
+                ]
+              },
+              {
+                "order": 5,
+                "field": "explicit",
+                "text": "공격 명중 시 받는 물리 피해 -4",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[5]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "-4"
+                ],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "공격",
+                    "href": "Attacks",
+                    "keyword": "Attack"
+                  },
+                  {
+                    "text": "물리",
+                    "href": "Physical_Damage",
+                    "keyword": "Physical"
+                  }
+                ]
+              }
+            ],
+            "cultivated_options": [],
+            "base_stats": [],
+            "corruption": [],
+            "unclassified": []
+          },
+          "field_status": {
+            "name": "available",
+            "base": "available",
+            "requirements": "available",
+            "implicit": "available",
+            "explicit": "available",
+            "cultivated_options": "not_stated",
+            "base_stats": "not_stated",
+            "corruption": "not_stated",
+            "unclassified": "not_stated"
+          },
+          "ordered_blocks": [
+            {
+              "order": 0,
+              "field": "name",
+              "text": "별의 보석",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[0]",
+              "classes": "uniqueName",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 1,
+              "field": "base",
+              "text": "별의 목걸이",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[2]",
+              "classes": "uniqueTypeLine",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 2,
+              "field": "requirements",
+              "text": "요구 사항: 레벨 24",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[1]",
+              "classes": "requirements",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 3,
+              "field": "implicit",
+              "text": "모든 능력치 +(5 — 7)",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[2]",
+              "classes": "implicitMod",
+              "numeric_tokens": [
+                "+(5 — 7)"
+              ],
+              "range_tokens": [
+                "(5 — 7)"
+              ],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "능력치",
+                  "href": "Attributes",
+                  "keyword": "Attributes"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "field": "explicit",
+              "text": "모든 능력치 +(50 — 100)",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[4]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "+(50 — 100)"
+              ],
+              "range_tokens": [
+                "(50 — 100)"
+              ],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "능력치",
+                  "href": "Attributes",
+                  "keyword": "Attributes"
+                }
+              ]
+            },
+            {
+              "order": 5,
+              "field": "explicit",
+              "text": "공격 명중 시 받는 물리 피해 -4",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[5]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "-4"
+              ],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "공격",
+                  "href": "Attacks",
+                  "keyword": "Attack"
+                },
+                {
+                  "text": "물리",
+                  "href": "Physical_Damage",
+                  "keyword": "Physical"
+                }
+              ]
+            }
+          ],
+          "requirements": {
+            "raw": "요구 사항: 레벨 24",
+            "level": 24,
+            "attributes": {},
+            "status": "available",
+            "level_status": "available",
+            "attribute_status": "not_stated",
+            "notice_ko": "원문 숫자만 보존합니다. 표기 없음은 요구치 0이 아니며 소수값의 인게임 반올림 규칙은 미검증입니다.",
+            "unparsed": ""
+          },
+          "internal_id": {
+            "status": "not_stated",
+            "value": null
+          },
+          "baseline_link_status": "link_unconfirmed"
+        }
+      ],
+      "additional_live_details": {
+        "version": "version_unconfirmed",
+        "status": "AUDITED_PARTIAL",
+        "notice_ko": "저장된 PoE2DB 추가 live 상세 자료. 출처 행과 URL의 페이지 수준 연결이며 표현 동일성·고유 내부 ID·계산 조건·공식 영문명 대조는 미확정입니다. 표기 없음은 게임상 0이 아닙니다.",
+        "page_link_status": "page_source_only",
+        "page_link_evidence": {
+          "candidate": {
+            "page_url": "https://poe2db.tw/kr/Astramentis",
+            "slug": "Astramentis",
+            "group_id": "8010a3ae8057bba9c28d",
+            "source_rows": [
+              "other:42"
+            ],
+            "hover_urls": [
+              "https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/ae8b1b7c900fb7a2ebf34a8dce658d901a1db4ed07714c352d26c5e1b3f08f83"
+            ],
+            "representations": [
+              {
+                "row_id": "other:42",
+                "representation": "standard_listing"
+              }
+            ],
+            "status": "candidate_not_collected_by_this_probe"
+          },
+          "collection_status": "success",
+          "response": {
+            "requested_url": "https://poe2db.tw/kr/Astramentis",
+            "final_url": "https://poe2db.tw/kr/Astramentis",
+            "response_status": 200,
+            "collected_at": "2026-09-10T11:43:50.505758+00:00",
+            "version": "version_unconfirmed",
+            "role": "candidate",
+            "content_type": "text/html; charset=utf-8",
+            "path": "collections/poe2db_unique_details/html/8010a3ae8057bba9c28df0cf7cbc99a41a09263d24999570d0aed505e7df5526-0.html",
+            "bytes": 38491,
+            "sha256": "f0ccdbbb75917470fe5d62e9957fb4631d0cde507bd8ea319e7a090fa643f410",
+            "attempts": [
+              {
+                "requested_url": "https://poe2db.tw/kr/Astramentis",
+                "final_url": "https://poe2db.tw/kr/Astramentis",
+                "response_status": 200,
+                "collected_at": "2026-09-10T11:43:50.505758+00:00",
+                "version": "version_unconfirmed",
+                "role": "candidate",
+                "content_type": "text/html; charset=utf-8",
+                "path": "collections/poe2db_unique_details/html/8010a3ae8057bba9c28df0cf7cbc99a41a09263d24999570d0aed505e7df5526-0.html",
+                "bytes": 38491,
+                "sha256": "f0ccdbbb75917470fe5d62e9957fb4631d0cde507bd8ea319e7a090fa643f410"
+              }
+            ]
+          },
+          "representation_linkage": "연결 미확정",
+          "normalized_page_url": "https://poe2db.tw/kr/Astramentis",
+          "source_row_links": [
+            {
+              "source_row": {
+                "row_id": "other:42",
+                "representation": "standard_listing"
+              },
+              "linkage": "page_source_only",
+              "candidate_popup_ids": [
+                "8010a3ae8057bba9:popup:0"
+              ],
+              "observed_cultivated_row_lines": [],
+              "limit": "이전 snapshot 행에서 상세 URL로의 연결만 확정. 현재 팝업/일반/Cultivated의 게임 동일성 미확정."
+            }
+          ]
+        },
+        "link_error": null,
+        "representation_link_status": "link_unconfirmed",
+        "unique_internal_id_status": "link_unconfirmed",
+        "calculation_status": "interpretation_unconfirmed",
+        "official_english_status": "link_unconfirmed",
+        "primary_page": {
+          "status": "success",
+          "cultivated_rows": [],
+          "embedded_item_examples": [
+            {
+              "line": 283,
+              "value": {
+                "realm": "poe2",
+                "w": 1,
+                "h": 1,
+                "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL0FzdHJhbWVudGlzIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/541d1c98f9/Astramentis.png",
+                "league": "Runes of Aldur",
+                "name": "Astramentis",
+                "typeLine": "Stellar Amulet",
+                "baseType": "Stellar Amulet",
+                "rarity": "Unique",
+                "ilvl": 67,
+                "corrupted": true,
+                "properties": [
+                  {
+                    "name": "Amulet",
+                    "values": [],
+                    "displayMode": 0,
+                    "type": 109
+                  }
+                ],
+                "requirements": [
+                  {
+                    "name": "Level",
+                    "values": [
+                      [
+                        "24",
+                        0
+                      ]
+                    ],
+                    "displayMode": 0,
+                    "type": 62
+                  }
+                ],
+                "implicitMods": [
+                  "+6 to all [Attributes|Attributes]"
+                ],
+                "explicitMods": [
+                  "+68 to all [Attributes|Attributes]",
+                  "-4 [Physical] Damage taken from [Attack] Hits"
+                ],
+                "flavourText": [
+                  "Mindless rage will shake the world,\r",
+                  "Cunning lies will bend it.\r",
+                  "Reckless haste will break the world,\r",
+                  "And into darkness send it."
+                ],
+                "frameType": 3,
+                "frameTypeId": "Unique"
+              },
+              "role": "embedded_item_example",
+              "limit": "개별 품질/ilvl/roll 예시. 일반 고유 또는 베이스 수치에 합치지 않음."
+            }
+          ],
+          "table_rows": [
+            {
+              "line": 253,
+              "class": "",
+              "text": "이름 상세 설명 표시",
+              "links": [],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "이름",
+              "value": "상세 설명 표시"
+            },
+            {
+              "line": 254,
+              "class": "",
+              "text": "시장 시장",
+              "links": [
+                {
+                  "target": "_blank",
+                  "href": "https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur?q=%7B%22query%22%3A%7B%22name%22%3A%22Astramentis%22%7D%7D"
+                }
+              ],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "시장",
+              "value": "시장"
+            },
+            {
+              "line": 255,
+              "class": "",
+              "text": "Acronym Hit , Damage taken , Attribute , Hits",
+              "links": [
+                {
+                  "href": "/kr/Hit"
+                },
+                {
+                  "href": "/kr/Damage_taken"
+                },
+                {
+                  "href": "/kr/Attribute"
+                },
+                {
+                  "href": "/kr/Hits"
+                }
+              ],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "Acronym",
+              "value": "Hit , Damage taken , Attribute , Hits"
+            },
+            {
+              "line": 256,
+              "class": "",
+              "text": "Icon Art/2DItems/Amulets/Uniques/Astramentis",
+              "links": [],
+              "numeric_tokens": [
+                "2"
+              ],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "Icon",
+              "value": "Art/2DItems/Amulets/Uniques/Astramentis"
+            },
+            {
+              "line": 257,
+              "class": "",
+              "text": "Release Version Version 0.1.0",
+              "links": [
+                {
+                  "href": "Version_0.1.0_league"
+                }
+              ],
+              "numeric_tokens": [
+                "0.1",
+                "0"
+              ],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "Release Version",
+              "value": "Version 0.1.0"
+            },
+            {
+              "line": 258,
+              "class": "",
+              "text": "BaseType 별의 목걸이",
+              "links": [
+                {
+                  "class": "whiteitem Amulet",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/bcc35b56191ef9560beed2cd7e47e3a05ac04384d61bfacc2faf8179a6a94c83",
+                  "href": "Stellar_Amulet"
+                }
+              ],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "BaseType",
+              "value": "별의 목걸이"
+            }
+          ],
+          "mutation_comparison_rows": [],
+          "base_metadata": [],
+          "identity_rows_unscoped": [],
+          "unique_internal_id": {
+            "status": "정상 페이지에 명시 ID 행 없음",
+            "value": null
+          },
+          "base_links": [
+            {
+              "line": 258,
+              "class": "",
+              "text": "BaseType 별의 목걸이",
+              "links": [
+                {
+                  "class": "whiteitem Amulet",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/bcc35b56191ef9560beed2cd7e47e3a05ac04384d61bfacc2faf8179a6a94c83",
+                  "href": "Stellar_Amulet"
+                }
+              ],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "BaseType",
+              "value": "별의 목걸이"
+            }
+          ],
+          "version_mentions": [
+            {
+              "line": 257,
+              "class": "",
+              "text": "Release Version Version 0.1.0",
+              "links": [
+                {
+                  "href": "Version_0.1.0_league"
+                }
+              ],
+              "numeric_tokens": [
+                "0.1",
+                "0"
+              ],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "Release Version",
+              "value": "Version 0.1.0"
+            }
+          ],
+          "english_name": {
+            "status": "PoE2DB 팝업 하단 영문 후보: 무표제 원문, 공식 대조 별도",
+            "values": [
+              {
+                "representation_id": "8010a3ae8057bba9:popup:0",
+                "evidence": [
+                  {
+                    "line": 236,
+                    "class": "",
+                    "text": "Astramentis",
+                    "links": [],
+                    "numeric_tokens": [],
+                    "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함."
+                  }
+                ]
+              }
+            ],
+            "official_status": "공식 출처 대조 미완료"
+          },
+          "errors": [],
+          "version": "version_unconfirmed",
+          "unclassified_mutated_blocks": [],
+          "source": {
+            "requested_url": "https://poe2db.tw/kr/Astramentis",
+            "final_url": "https://poe2db.tw/kr/Astramentis",
+            "response_status": 200,
+            "collected_at": "2026-09-10T11:43:50.505758+00:00",
+            "version": "version_unconfirmed",
+            "role": "candidate",
+            "content_type": "text/html; charset=utf-8",
+            "path": "collections/poe2db_unique_details/html/8010a3ae8057bba9c28df0cf7cbc99a41a09263d24999570d0aed505e7df5526-0.html",
+            "bytes": 38491,
+            "sha256": "f0ccdbbb75917470fe5d62e9957fb4631d0cde507bd8ea319e7a090fa643f410",
+            "attempts": [
+              {
+                "requested_url": "https://poe2db.tw/kr/Astramentis",
+                "final_url": "https://poe2db.tw/kr/Astramentis",
+                "response_status": 200,
+                "collected_at": "2026-09-10T11:43:50.505758+00:00",
+                "version": "version_unconfirmed",
+                "role": "candidate",
+                "content_type": "text/html; charset=utf-8",
+                "path": "collections/poe2db_unique_details/html/8010a3ae8057bba9c28df0cf7cbc99a41a09263d24999570d0aed505e7df5526-0.html",
+                "bytes": 38491,
+                "sha256": "f0ccdbbb75917470fe5d62e9957fb4631d0cde507bd8ea319e7a090fa643f410"
+              }
+            ]
+          },
+          "source_row_linkage": "페이지 수준 출처 연결. 팝업별 게임 표현 확정 연결 아님.",
+          "all_popup_source_text_preserved": true,
+          "field_status": {
+            "itemName": "원문 확보",
+            "typeLine": "원문 확보",
+            "property": "원문 확보",
+            "requirements": "원문 확보",
+            "implicitMod": "원문 확보",
+            "explicitMod": "원문 확보",
+            "base_metadata": "베이스 상세 추가 확인 필요",
+            "unique_internal_id": "정상 페이지에 명시 ID 행 없음",
+            "calculation_context": "추출/해석 미확정",
+            "game_representation": "연결 미확정",
+            "official_english": "공식 대조 미완료",
+            "embedded_example": "원문 확보"
+          },
+          "unique_displays": [
+            {
+              "line": 214,
+              "class": "newItemPopup UniquePopup item-popup--poe2 ",
+              "text": "별의 보석 별의 목걸이 목걸이 요구 사항: 레벨 24 모든 능력치 +(5 — 7) 모든 능력치 +(50 — 100) 공격 명중 시 받는 물리 피해 -4 생각 없는 분노는 세상을 뒤흔들고, 교활한 거짓말은 세상을 어지럽힌다. 앞뒤 없는 성급함 역시 세상을 파괴하고 어둠 속으로 보낼 수 있는 것이다. Astramentis",
+              "links": [
+                {
+                  "data-keyword": "Attributes",
+                  "href": "Attributes",
+                  "class": "KeywordPopups",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c79e8467705ae3c47022496bc5d39eba6c3994ea3eae8818a4f48ee00b78e483"
+                },
+                {
+                  "data-keyword": "Attributes",
+                  "href": "Attributes",
+                  "class": "KeywordPopups",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c79e8467705ae3c47022496bc5d39eba6c3994ea3eae8818a4f48ee00b78e483"
+                },
+                {
+                  "data-keyword": "Attack",
+                  "href": "Attacks",
+                  "class": "KeywordPopups",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f0417cc1244986b8ff045d649792b8afbc512893e892d0c0baad82ceb3d54f31"
+                },
+                {
+                  "data-keyword": "Physical",
+                  "href": "Physical_Damage",
+                  "class": "KeywordPopups",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d25f7df2ee8b7becfbff177402e14a4121b97bba3bb7215099c04f58588080bf"
+                }
+              ],
+              "numeric_tokens": [
+                "24",
+                "5",
+                "7",
+                "50",
+                "100",
+                "-4"
+              ],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "source_representation_id": "8010a3ae8057bba9:popup:0",
+              "role": "unique_display",
+              "unlabelled_footer_text": [
+                {
+                  "line": 236,
+                  "class": "",
+                  "text": "Astramentis",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함."
+                }
+              ],
+              "fields": [
+                {
+                  "line": 218,
+                  "class": "itemName",
+                  "text": "별의 보석",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "itemName",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 221,
+                  "class": "itemName typeLine",
+                  "text": "별의 목걸이",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "typeLine",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 227,
+                  "class": "property",
+                  "text": "목걸이",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "property",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                  "display_kind": "context_unconfirmed"
+                },
+                {
+                  "line": 227,
+                  "class": "requirements",
+                  "text": "요구 사항: 레벨 24",
+                  "links": [],
+                  "numeric_tokens": [
+                    "24"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "requirements",
+                  "colour_markers": [
+                    "colourDefault"
+                  ],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 227,
+                  "class": "implicitMod",
+                  "text": "모든 능력치 +(5 — 7)",
+                  "links": [
+                    {
+                      "data-keyword": "Attributes",
+                      "href": "Attributes",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c79e8467705ae3c47022496bc5d39eba6c3994ea3eae8818a4f48ee00b78e483"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "5",
+                    "7"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "implicitMod",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 227,
+                  "class": "explicitMod",
+                  "text": "모든 능력치 +(50 — 100)",
+                  "links": [
+                    {
+                      "data-keyword": "Attributes",
+                      "href": "Attributes",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c79e8467705ae3c47022496bc5d39eba6c3994ea3eae8818a4f48ee00b78e483"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "50",
+                    "100"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "explicitMod",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 227,
+                  "class": "explicitMod",
+                  "text": "공격 명중 시 받는 물리 피해 -4",
+                  "links": [
+                    {
+                      "data-keyword": "Attack",
+                      "href": "Attacks",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f0417cc1244986b8ff045d649792b8afbc512893e892d0c0baad82ceb3d54f31"
+                    },
+                    {
+                      "data-keyword": "Physical",
+                      "href": "Physical_Damage",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d25f7df2ee8b7becfbff177402e14a4121b97bba3bb7215099c04f58588080bf"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "-4"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "explicitMod",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                }
+              ],
+              "container_path": [
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "d-flex flex-wrap"
+                },
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "my-2"
+                },
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "page-content theme-showcase container"
+                },
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "page poe2"
+                },
+                {
+                  "tag": "body",
+                  "id": null,
+                  "class": null
+                }
+              ],
+              "game_identity_status": "연결 미확정",
+              "calculation_status": "기본값/옵션 반영 범위 미확정. colourAugmented는 사이트 표시 근거이며 전체 계산 검증이 아님.",
+              "quality_context": "표기된 원문/개별 예시 외 미확정",
+              "unclassified_blocks": [
+                {
+                  "line": 227,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 227,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 227,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 230,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 231,
+                  "class": "FlavourText",
+                  "text": "생각 없는 분노는 세상을 뒤흔들고, 교활한 거짓말은 세상을 어지럽힌다. 앞뒤 없는 성급함 역시 세상을 파괴하고 어둠 속으로 보낼 수 있는 것이다."
+                }
+              ]
+            }
+          ],
+          "base_displays": [],
+          "related_source_popups": [],
+          "shown_popup_count": 1,
+          "total_popup_count": 1,
+          "notice_ko": "저장된 PoE2DB 추가 live 상세 자료. 출처 행과 URL의 페이지 수준 연결이며 표현 동일성·고유 내부 ID·계산 조건·공식 영문명 대조는 미확정입니다. 표기 없음은 게임상 0이 아닙니다."
+        },
+        "historical_official_english_evidence": {
+          "path": "research/unique_detail_probe/official_english_note.md",
+          "names": [
+            "Brynhand's Mark",
+            "Bramblejack"
+          ],
+          "scope": "과거 공식 패치노트 영문 사용 확인. 현행 레코드/표현 확정 연결 아님."
+        },
+        "related_language_pages": [
+          {
+            "link_evidence": {
+              "href": "/us/Astramentis",
+              "line": 168,
+              "from_source": {
+                "requested_url": "https://poe2db.tw/kr/Astramentis",
+                "final_url": "https://poe2db.tw/kr/Astramentis",
+                "response_status": 200,
+                "collected_at": "2026-09-10T11:43:50.505758+00:00",
+                "version": "version_unconfirmed",
+                "role": "candidate",
+                "content_type": "text/html; charset=utf-8",
+                "path": "collections/poe2db_unique_details/html/8010a3ae8057bba9c28df0cf7cbc99a41a09263d24999570d0aed505e7df5526-0.html",
+                "bytes": 38491,
+                "sha256": "f0ccdbbb75917470fe5d62e9957fb4631d0cde507bd8ea319e7a090fa643f410",
+                "attempts": [
+                  {
+                    "requested_url": "https://poe2db.tw/kr/Astramentis",
+                    "final_url": "https://poe2db.tw/kr/Astramentis",
+                    "response_status": 200,
+                    "collected_at": "2026-09-10T11:43:50.505758+00:00",
+                    "version": "version_unconfirmed",
+                    "role": "candidate",
+                    "content_type": "text/html; charset=utf-8",
+                    "path": "collections/poe2db_unique_details/html/8010a3ae8057bba9c28df0cf7cbc99a41a09263d24999570d0aed505e7df5526-0.html",
+                    "bytes": 38491,
+                    "sha256": "f0ccdbbb75917470fe5d62e9957fb4631d0cde507bd8ea319e7a090fa643f410"
+                  }
+                ]
+              },
+              "scope": "실제 저장 페이지 탐색 링크. 언어/표현 동일성 미확정"
+            },
+            "page": {
+              "status": "success",
+              "cultivated_rows": [],
+              "embedded_item_examples": [
+                {
+                  "line": 284,
+                  "value": {
+                    "realm": "poe2",
+                    "w": 1,
+                    "h": 1,
+                    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmlxdWVzL0FzdHJhbWVudGlzIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/541d1c98f9/Astramentis.png",
+                    "league": "Runes of Aldur",
+                    "name": "Astramentis",
+                    "typeLine": "Stellar Amulet",
+                    "baseType": "Stellar Amulet",
+                    "rarity": "Unique",
+                    "ilvl": 67,
+                    "corrupted": true,
+                    "properties": [
+                      {
+                        "name": "Amulet",
+                        "values": [],
+                        "displayMode": 0,
+                        "type": 109
+                      }
+                    ],
+                    "requirements": [
+                      {
+                        "name": "Level",
+                        "values": [
+                          [
+                            "24",
+                            0
+                          ]
+                        ],
+                        "displayMode": 0,
+                        "type": 62
+                      }
+                    ],
+                    "implicitMods": [
+                      "+6 to all [Attributes|Attributes]"
+                    ],
+                    "explicitMods": [
+                      "+68 to all [Attributes|Attributes]",
+                      "-4 [Physical] Damage taken from [Attack] Hits"
+                    ],
+                    "flavourText": [
+                      "Mindless rage will shake the world,\r",
+                      "Cunning lies will bend it.\r",
+                      "Reckless haste will break the world,\r",
+                      "And into darkness send it."
+                    ],
+                    "frameType": 3,
+                    "frameTypeId": "Unique"
+                  },
+                  "role": "embedded_item_example",
+                  "limit": "개별 품질/ilvl/roll 예시. 일반 고유 또는 베이스 수치에 합치지 않음."
+                }
+              ],
+              "table_rows": [
+                {
+                  "line": 253,
+                  "class": "",
+                  "text": "Name Show Full Descriptions",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Name",
+                  "value": "Show Full Descriptions"
+                },
+                {
+                  "line": 254,
+                  "class": "",
+                  "text": "The Market The Market",
+                  "links": [
+                    {
+                      "target": "_blank",
+                      "href": "https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur?q=%7B%22query%22%3A%7B%22name%22%3A%22Astramentis%22%7D%7D"
+                    }
+                  ],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "The Market",
+                  "value": "The Market"
+                },
+                {
+                  "line": 255,
+                  "class": "",
+                  "text": "Acronym Hit , Damage taken , Attribute , Hits",
+                  "links": [
+                    {
+                      "href": "/us/Hit"
+                    },
+                    {
+                      "href": "/us/Damage_taken"
+                    },
+                    {
+                      "href": "/us/Attribute"
+                    },
+                    {
+                      "href": "/us/Hits"
+                    }
+                  ],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Acronym",
+                  "value": "Hit , Damage taken , Attribute , Hits"
+                },
+                {
+                  "line": 256,
+                  "class": "",
+                  "text": "Icon Art/2DItems/Amulets/Uniques/Astramentis",
+                  "links": [],
+                  "numeric_tokens": [
+                    "2"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Icon",
+                  "value": "Art/2DItems/Amulets/Uniques/Astramentis"
+                },
+                {
+                  "line": 257,
+                  "class": "",
+                  "text": "Release Version Version 0.1.0",
+                  "links": [
+                    {
+                      "href": "Version_0.1.0_league"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "0.1",
+                    "0"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Release Version",
+                  "value": "Version 0.1.0"
+                },
+                {
+                  "line": 258,
+                  "class": "",
+                  "text": "BaseType Stellar Amulet",
+                  "links": [
+                    {
+                      "class": "whiteitem Amulet",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/1f1ebf74f0db175a0e699c7090de620996596c3578c45a8986e6c11f72c8c635",
+                      "href": "Stellar_Amulet"
+                    }
+                  ],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "BaseType",
+                  "value": "Stellar Amulet"
+                },
+                {
+                  "line": 259,
+                  "class": "",
+                  "text": "Version Changes",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Version",
+                  "value": "Changes"
+                },
+                {
+                  "line": 259,
+                  "class": "",
+                  "text": "0.3.0 Enabled the Microtransaction variants of the following race rewards for use in Path of Exile 2: Alternate Art Winterheart, Alternate Art Warped Timepiece, Alternate Art Volls Devotion, Alternate Art Victarios Acuity, Alternate Art Ungils Harmony, Alternate Art The Ignomon, Alternate Art Tear Of Purity, Alternate Art Taste Of Hate, Alternate Art Soulthirst, Alternate Art Pyre, Alternate Art Ngamahu Tiki, Alternate Art Natural Hierarchy, Alternate Art Meginords Girdle, Alternate Art Eye Of Chayula, Alternate Art Emberwake, Alternate Art Call Of The Brotherhood, Alternate Art Bloodgrip, Alternate Art Blackheart, Alternate Art Astramentis, Alternate Art Andvarius, Alternate Art Two Stone Ring, Alternate Art Sidhebreath, Alternate Art Sapphire Ring, Alternate Art Rustic Sash, Alternate Art Ring Of The Victor, Alternate Art Immortal Flesh, Alternate Art Asphyxias Wrath, Alternate Art The Searing Touch, Alternate Art Demigod's Stride, Alternate Art Wurm's Molt, Alternate Art Rumis Concoction, Alternate Art Malachais Artifice, Alternate Art Doedres Damning, Alternate Art Prismatic Ring, Alternate Art Perandus Signet, Alternate Art Kaoms Sign, Alternate Art Headhunter, Alternate Art Dream Fragments, Alternate Art Bereks Pass, Alternate Art Bereks Grip, Alternate Art Aurumvorax, Alternate Art Demigod's Beacon, Alternate Art Crest Of Perandus, Alternate Art Bereks Respite, Alternate Art Kikazaru, Alternate Art Divination Distillate, Alternate Art Unset Ring, Alternate Art Nights Hold, Alternate Art Laviangas Spirit, Alternate Art Karui Ward, Alternate Art Dyadian Dawn, Alternate Art Death Rush, Alternate Art Carnage Heart, Alternate Art Blood Of Corruption, Alternate Art Atziris Foible, Alternate Art Topaz Ring, Alternate Art Thief's Torment, Alternate Art The Taming, Alternate Art The Anvil, Alternate Art Talisman Of The Victor, Alternate Art Ruby Ring, Alternate Art Coral Ring, Alternate Art Perandus Blazon, Alternate Art Moonstone Ring, Alternate Art Mings Heart, Alternate Art Le Heup Of All, Alternate Art Leather Belt, Alternate Art Crimson Jewel, Alternate Art Gifts From Above, Alternate Art Daressos Salute, Alternate Art Auxium, Alternate Art Onyx Amulet, Alternate Art Amethyst Ring, Alternate Art Saffells Frame, Alternate Art Blackgleam, Alternate Art Cybils Paw, Alternate Art Divinarius, Alternate Art Ungils Gauche, Alternate Art Lifesprig, Alternate Art Pillar Of The Caged God, Alternate Art Quill Rain, Alternate Art Demigod's Immortality, Alternate Art Stone Of Lazhwar and Alternate Art Rashkaldors Patience.",
+                  "links": [
+                    {
+                      "href": "Version_0.3.0"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "0.3",
+                    "0",
+                    "2"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "0.3.0",
+                  "value": "Enabled the Microtransaction variants of the following race rewards for use in Path of Exile 2: Alternate Art Winterheart, Alternate Art Warped Timepiece, Alternate Art Volls Devotion, Alternate Art Victarios Acuity, Alternate Art Ungils Harmony, Alternate Art The Ignomon, Alternate Art Tear Of Purity, Alternate Art Taste Of Hate, Alternate Art Soulthirst, Alternate Art Pyre, Alternate Art Ngamahu Tiki, Alternate Art Natural Hierarchy, Alternate Art Meginords Girdle, Alternate Art Eye Of Chayula, Alternate Art Emberwake, Alternate Art Call Of The Brotherhood, Alternate Art Bloodgrip, Alternate Art Blackheart, Alternate Art Astramentis, Alternate Art Andvarius, Alternate Art Two Stone Ring, Alternate Art Sidhebreath, Alternate Art Sapphire Ring, Alternate Art Rustic Sash, Alternate Art Ring Of The Victor, Alternate Art Immortal Flesh, Alternate Art Asphyxias Wrath, Alternate Art The Searing Touch, Alternate Art Demigod's Stride, Alternate Art Wurm's Molt, Alternate Art Rumis Concoction, Alternate Art Malachais Artifice, Alternate Art Doedres Damning, Alternate Art Prismatic Ring, Alternate Art Perandus Signet, Alternate Art Kaoms Sign, Alternate Art Headhunter, Alternate Art Dream Fragments, Alternate Art Bereks Pass, Alternate Art Bereks Grip, Alternate Art Aurumvorax, Alternate Art Demigod's Beacon, Alternate Art Crest Of Perandus, Alternate Art Bereks Respite, Alternate Art Kikazaru, Alternate Art Divination Distillate, Alternate Art Unset Ring, Alternate Art Nights Hold, Alternate Art Laviangas Spirit, Alternate Art Karui Ward, Alternate Art Dyadian Dawn, Alternate Art Death Rush, Alternate Art Carnage Heart, Alternate Art Blood Of Corruption, Alternate Art Atziris Foible, Alternate Art Topaz Ring, Alternate Art Thief's Torment, Alternate Art The Taming, Alternate Art The Anvil, Alternate Art Talisman Of The Victor, Alternate Art Ruby Ring, Alternate Art Coral Ring, Alternate Art Perandus Blazon, Alternate Art Moonstone Ring, Alternate Art Mings Heart, Alternate Art Le Heup Of All, Alternate Art Leather Belt, Alternate Art Crimson Jewel, Alternate Art Gifts From Above, Alternate Art Daressos Salute, Alternate Art Auxium, Alternate Art Onyx Amulet, Alternate Art Amethyst Ring, Alternate Art Saffells Frame, Alternate Art Blackgleam, Alternate Art Cybils Paw, Alternate Art Divinarius, Alternate Art Ungils Gauche, Alternate Art Lifesprig, Alternate Art Pillar Of The Caged God, Alternate Art Quill Rain, Alternate Art Demigod's Immortality, Alternate Art Stone Of Lazhwar and Alternate Art Rashkaldors Patience."
+                },
+                {
+                  "line": 259,
+                  "class": "",
+                  "text": "0.2.0 The Astramentis Unique Amulet now has +50-100 to all Attributes (previously +80-100). Existing versions of this Unique can be made worse with a Divine Orb.",
+                  "links": [
+                    {
+                      "href": "Version_0.2.0"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "0.2",
+                    "0",
+                    "+50",
+                    "-100",
+                    "+80",
+                    "-100"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "0.2.0",
+                  "value": "The Astramentis Unique Amulet now has +50-100 to all Attributes (previously +80-100). Existing versions of this Unique can be made worse with a Divine Orb."
+                }
+              ],
+              "mutation_comparison_rows": [],
+              "base_metadata": [],
+              "identity_rows_unscoped": [],
+              "unique_internal_id": {
+                "status": "정상 페이지에 명시 ID 행 없음",
+                "value": null
+              },
+              "base_links": [
+                {
+                  "line": 258,
+                  "class": "",
+                  "text": "BaseType Stellar Amulet",
+                  "links": [
+                    {
+                      "class": "whiteitem Amulet",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/1f1ebf74f0db175a0e699c7090de620996596c3578c45a8986e6c11f72c8c635",
+                      "href": "Stellar_Amulet"
+                    }
+                  ],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "BaseType",
+                  "value": "Stellar Amulet"
+                }
+              ],
+              "version_mentions": [
+                {
+                  "line": 257,
+                  "class": "",
+                  "text": "Release Version Version 0.1.0",
+                  "links": [
+                    {
+                      "href": "Version_0.1.0_league"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "0.1",
+                    "0"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Release Version",
+                  "value": "Version 0.1.0"
+                }
+              ],
+              "english_name": {
+                "status": "PoE2DB 영문 페이지 원문",
+                "values": [],
+                "official_status": "공식 출처 대조 미완료"
+              },
+              "errors": [],
+              "version": "version_unconfirmed",
+              "unclassified_mutated_blocks": [],
+              "source": {
+                "requested_url": "https://poe2db.tw/us/Astramentis",
+                "final_url": "https://poe2db.tw/us/Astramentis",
+                "collected_at": "2026-09-09T11:22:46.159139+00:00",
+                "response_status": 200,
+                "version": "version_unconfirmed",
+                "headers": {
+                  "Date": "Wed, 09 Sep 2026 11:22:47 GMT",
+                  "Content-Type": "text/html; charset=utf-8",
+                  "Transfer-Encoding": "chunked",
+                  "Connection": "close",
+                  "Server": "cloudflare",
+                  "Expires": "Thu, 10 Sep 2026 11:22:47 GMT",
+                  "Pragma": "cache",
+                  "Cache-Control": "max-age=86400",
+                  "Set-Cookie": "PHPSESSID=je7kbi8vehkj3eie79n0hmhmog; path=/",
+                  "Vary": "Accept-Encoding",
+                  "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+                  "X-Frame-Options": "SAMEORIGIN",
+                  "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+                  "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wzpSzFLf3ofm7LjS%2BIs75Xp6r5Y0b11TC6fTm6Rbf%2BSAnY3VrvSQUzW0kighH6mqMaF6IUe1d53AhO3CpXI%2BUKdBuN9Knji%2F2KmyY4CfHVRzXhRmItonIrpOwe0%3D\"}]}",
+                  "cf-cache-status": "DYNAMIC",
+                  "CF-RAY": "a385d12f1b732114-HKG",
+                  "alt-svc": "h3=\":443\"; ma=86400"
+                },
+                "path": "collections/poe2db_unique_details/html/aa02370c8fb3d235023f9fb6989e7782431db14ae0d74b6572df61b725f4bd16.html",
+                "sha256": "7c87c41ab74617e8a2d814ed1c1ad251e33c88776ed0a3d31ccd682ae6022b84",
+                "bytes": 41559,
+                "reused_from": "research/unique_detail_probe/html/aa02370c8fb3d235023f9fb6989e7782431db14ae0d74b6572df61b725f4bd16.html",
+                "role": "representative_reused"
+              },
+              "source_row_linkage": "페이지 수준 출처 연결. 팝업별 게임 표현 확정 연결 아님.",
+              "all_popup_source_text_preserved": true,
+              "field_status": {
+                "itemName": "원문 확보",
+                "typeLine": "원문 확보",
+                "property": "원문 확보",
+                "requirements": "원문 확보",
+                "implicitMod": "원문 확보",
+                "explicitMod": "원문 확보",
+                "base_metadata": "베이스 상세 추가 확인 필요",
+                "unique_internal_id": "정상 페이지에 명시 ID 행 없음",
+                "calculation_context": "추출/해석 미확정",
+                "game_representation": "연결 미확정",
+                "official_english": "공식 대조 미완료",
+                "embedded_example": "원문 확보"
+              },
+              "unique_displays": [
+                {
+                  "line": 214,
+                  "class": "newItemPopup UniquePopup item-popup--poe2 ",
+                  "text": "Astramentis Stellar Amulet Amulets Requires: Level 24 +(5 — 7) to all Attributes +(50 — 100) to all Attributes -4 Physical Damage taken from Attack Hits Mindless rage will shake the world, Cunning lies will bend it. Reckless haste will break the world, And into darkness send it.",
+                  "links": [
+                    {
+                      "data-keyword": "Attributes",
+                      "href": "Attributes",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/a6f6a0f82c449e0ba1131901454bb89e680e14457cbae3c6c0b24b126a93f8dc"
+                    },
+                    {
+                      "data-keyword": "Attributes",
+                      "href": "Attributes",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/a6f6a0f82c449e0ba1131901454bb89e680e14457cbae3c6c0b24b126a93f8dc"
+                    },
+                    {
+                      "data-keyword": "Physical",
+                      "href": "Physical_Damage",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/2a4a05bef20150254be47d9bbdb10386255ebd697bc52e4bd6f14e88741dde97"
+                    },
+                    {
+                      "data-keyword": "Attack",
+                      "href": "Attacks",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/af1756bd72029e762b08553b43e11351a3437177ef893c936fea7972fc4d8714"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "24",
+                    "5",
+                    "7",
+                    "50",
+                    "100",
+                    "-4"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "source_representation_id": "aa02370c8fb3d235:popup:0",
+                  "role": "unique_display",
+                  "unlabelled_footer_text": [],
+                  "fields": [
+                    {
+                      "line": 218,
+                      "class": "itemName",
+                      "text": "Astramentis",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "itemName",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 221,
+                      "class": "itemName typeLine",
+                      "text": "Stellar Amulet",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "typeLine",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 227,
+                      "class": "property",
+                      "text": "Amulets",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "property",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                      "display_kind": "context_unconfirmed"
+                    },
+                    {
+                      "line": 227,
+                      "class": "requirements",
+                      "text": "Requires: Level 24",
+                      "links": [],
+                      "numeric_tokens": [
+                        "24"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "requirements",
+                      "colour_markers": [
+                        "colourDefault"
+                      ],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 227,
+                      "class": "implicitMod",
+                      "text": "+(5 — 7) to all Attributes",
+                      "links": [
+                        {
+                          "data-keyword": "Attributes",
+                          "href": "Attributes",
+                          "class": "KeywordPopups",
+                          "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/a6f6a0f82c449e0ba1131901454bb89e680e14457cbae3c6c0b24b126a93f8dc"
+                        }
+                      ],
+                      "numeric_tokens": [
+                        "5",
+                        "7"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "implicitMod",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 227,
+                      "class": "explicitMod",
+                      "text": "+(50 — 100) to all Attributes",
+                      "links": [
+                        {
+                          "data-keyword": "Attributes",
+                          "href": "Attributes",
+                          "class": "KeywordPopups",
+                          "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/a6f6a0f82c449e0ba1131901454bb89e680e14457cbae3c6c0b24b126a93f8dc"
+                        }
+                      ],
+                      "numeric_tokens": [
+                        "50",
+                        "100"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "explicitMod",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 227,
+                      "class": "explicitMod",
+                      "text": "-4 Physical Damage taken from Attack Hits",
+                      "links": [
+                        {
+                          "data-keyword": "Physical",
+                          "href": "Physical_Damage",
+                          "class": "KeywordPopups",
+                          "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/2a4a05bef20150254be47d9bbdb10386255ebd697bc52e4bd6f14e88741dde97"
+                        },
+                        {
+                          "data-keyword": "Attack",
+                          "href": "Attacks",
+                          "class": "KeywordPopups",
+                          "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/af1756bd72029e762b08553b43e11351a3437177ef893c936fea7972fc4d8714"
+                        }
+                      ],
+                      "numeric_tokens": [
+                        "-4"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "explicitMod",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    }
+                  ],
+                  "container_path": [
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "d-flex flex-wrap"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "my-2"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "page-content theme-showcase container"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "page poe2"
+                    },
+                    {
+                      "tag": "body",
+                      "id": null,
+                      "class": null
+                    }
+                  ],
+                  "game_identity_status": "연결 미확정",
+                  "calculation_status": "기본값/옵션 반영 범위 미확정. colourAugmented는 사이트 표시 근거이며 전체 계산 검증이 아님.",
+                  "quality_context": "표기된 원문/개별 예시 외 미확정",
+                  "unclassified_blocks": [
+                    {
+                      "line": 227,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 227,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 227,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 230,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 231,
+                      "class": "FlavourText",
+                      "text": "Mindless rage will shake the world, Cunning lies will bend it. Reckless haste will break the world, And into darkness send it."
+                    }
+                  ]
+                }
+              ],
+              "base_displays": [],
+              "related_source_popups": [],
+              "shown_popup_count": 1,
+              "total_popup_count": 1,
+              "notice_ko": "저장된 PoE2DB 추가 live 상세 자료. 출처 행과 URL의 페이지 수준 연결이며 표현 동일성·고유 내부 ID·계산 조건·공식 영문명 대조는 미확정입니다. 표기 없음은 게임상 0이 아닙니다."
+            }
+          }
+        ],
+        "base_source_pages": [
+          {
+            "page": {
+              "status": "success",
+              "cultivated_rows": [],
+              "embedded_item_examples": [],
+              "table_rows": [
+                {
+                  "line": 244,
+                  "class": "",
+                  "text": "Name Show Full Descriptions",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Name",
+                  "value": "Show Full Descriptions"
+                },
+                {
+                  "line": 245,
+                  "class": "",
+                  "text": "DropLevel 25",
+                  "links": [],
+                  "numeric_tokens": [
+                    "25"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "DropLevel",
+                  "value": "25"
+                },
+                {
+                  "line": 246,
+                  "class": "",
+                  "text": "BaseType Stellar Amulet",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "BaseType",
+                  "value": "Stellar Amulet"
+                },
+                {
+                  "line": 247,
+                  "class": "",
+                  "text": "Class Amulets",
+                  "links": [
+                    {
+                      "class": "ItemClasses ",
+                      "href": "Amulets"
+                    }
+                  ],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Class",
+                  "value": "Amulets"
+                },
+                {
+                  "line": 248,
+                  "class": "",
+                  "text": "Flags CanHaveInfluence , CanBeCorrupted , CanBeDoubleCorrupted , CanHaveIncubators , CanHaveAspects , CanHaveVeiledMods , CanScourge",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Flags",
+                  "value": "CanHaveInfluence , CanBeCorrupted , CanBeDoubleCorrupted , CanHaveIncubators , CanHaveAspects , CanHaveVeiledMods , CanScourge"
+                },
+                {
+                  "line": 249,
+                  "class": "",
+                  "text": "Type Metadata/Items/Amulets/FourAmulet8",
+                  "links": [],
+                  "numeric_tokens": [
+                    "8"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Type",
+                  "value": "Metadata/Items/Amulets/FourAmulet8"
+                },
+                {
+                  "line": 250,
+                  "class": "",
+                  "text": "Tags amulet",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Tags",
+                  "value": "amulet"
+                },
+                {
+                  "line": 251,
+                  "class": "",
+                  "text": "Icon Art/2DItems/Amulets/Basetypes/StellarAmulet",
+                  "links": [],
+                  "numeric_tokens": [
+                    "2"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Icon",
+                  "value": "Art/2DItems/Amulets/Basetypes/StellarAmulet"
+                },
+                {
+                  "line": 259,
+                  "class": "",
+                  "text": "key val",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "key",
+                  "value": "val"
+                },
+                {
+                  "line": 259,
+                  "class": "",
+                  "text": "Base.base_level 1",
+                  "links": [],
+                  "numeric_tokens": [
+                    "1"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Base.base_level",
+                  "value": "1"
+                },
+                {
+                  "line": 259,
+                  "class": "",
+                  "text": "Base.tag default, amulet",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Base.tag",
+                  "value": "default, amulet"
+                },
+                {
+                  "line": 259,
+                  "class": "",
+                  "text": "Base.x_size 1",
+                  "links": [],
+                  "numeric_tokens": [
+                    "1"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Base.x_size",
+                  "value": "1"
+                },
+                {
+                  "line": 259,
+                  "class": "",
+                  "text": "Base.y_size 1",
+                  "links": [],
+                  "numeric_tokens": [
+                    "1"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Base.y_size",
+                  "value": "1"
+                },
+                {
+                  "line": 259,
+                  "class": "",
+                  "text": "Mods.stat_description_list Data/StatDescriptions/stat_descriptions.csd",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Mods.stat_description_list",
+                  "value": "Data/StatDescriptions/stat_descriptions.csd"
+                },
+                {
+                  "line": 259,
+                  "class": "",
+                  "text": "Mods.mod_stat_description_list Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Mods.mod_stat_description_list",
+                  "value": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+                },
+                {
+                  "line": 259,
+                  "class": "",
+                  "text": "Mods.enable_rarity normal, magic, rare, unique",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Mods.enable_rarity",
+                  "value": "normal, magic, rare, unique"
+                },
+                {
+                  "line": 259,
+                  "class": "",
+                  "text": "Mods.inventory_type Amulet",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Mods.inventory_type",
+                  "value": "Amulet"
+                },
+                {
+                  "line": 259,
+                  "class": "",
+                  "text": "Sockets.socket_info 0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5",
+                  "links": [],
+                  "numeric_tokens": [
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "9999",
+                    "100",
+                    "2",
+                    "9999",
+                    "90",
+                    "3",
+                    "9999",
+                    "80",
+                    "4",
+                    "9999",
+                    "30",
+                    "5",
+                    "9999",
+                    "20",
+                    "6",
+                    "9999",
+                    "5"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Sockets.socket_info",
+                  "value": "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5"
+                }
+              ],
+              "mutation_comparison_rows": [],
+              "base_metadata": [
+                {
+                  "line": 249,
+                  "class": "",
+                  "text": "Type Metadata/Items/Amulets/FourAmulet8",
+                  "links": [],
+                  "numeric_tokens": [
+                    "8"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "Type",
+                  "value": "Metadata/Items/Amulets/FourAmulet8"
+                }
+              ],
+              "identity_rows_unscoped": [],
+              "unique_internal_id": {
+                "status": "정상 페이지에 명시 ID 행 없음",
+                "value": null
+              },
+              "base_links": [
+                {
+                  "line": 246,
+                  "class": "",
+                  "text": "BaseType Stellar Amulet",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "BaseType",
+                  "value": "Stellar Amulet"
+                }
+              ],
+              "version_mentions": [],
+              "english_name": {
+                "status": "PoE2DB 영문 페이지 원문",
+                "values": [],
+                "official_status": "공식 출처 대조 미완료"
+              },
+              "errors": [],
+              "version": "version_unconfirmed",
+              "unclassified_mutated_blocks": [],
+              "source": {
+                "requested_url": "https://poe2db.tw/us/Stellar_Amulet",
+                "final_url": "https://poe2db.tw/us/Stellar_Amulet",
+                "collected_at": "2026-09-09T11:24:01.999077+00:00",
+                "response_status": 200,
+                "version": "version_unconfirmed",
+                "headers": {
+                  "Date": "Wed, 09 Sep 2026 11:24:03 GMT",
+                  "Content-Type": "text/html; charset=utf-8",
+                  "Transfer-Encoding": "chunked",
+                  "Connection": "close",
+                  "Server": "cloudflare",
+                  "Expires": "Thu, 10 Sep 2026 11:24:03 GMT",
+                  "Pragma": "cache",
+                  "Cache-Control": "max-age=86400",
+                  "Set-Cookie": "PHPSESSID=vnf1ip8qj8i7nearlgjqvtrk0e; path=/",
+                  "Vary": "Accept-Encoding",
+                  "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+                  "X-Frame-Options": "SAMEORIGIN",
+                  "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+                  "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=AgR%2FNO6cDAZx3tHzfTlIzLhj7j2YCeWeCmK8IMvEgmJM3AIuLVUMYZVvFB0Q0C6WHKFqbQI0SBq88P%2BJsO1o7DNpOI69DawLPDLYYLWFUdvwu3GT9ssZWT6rj%2FI%3D\"}]}",
+                  "cf-cache-status": "DYNAMIC",
+                  "CF-RAY": "a385d3088ad1e2f0-HKG",
+                  "alt-svc": "h3=\":443\"; ma=86400"
+                },
+                "path": "collections/poe2db_unique_details/html/0fb078c8a57c817b9651130ec7456cd7412f8c51eef046dee46549ed6ef8a7c0.html",
+                "sha256": "7bd31d81cd0697897017ece02d9f1a002bcb08c2382ac4b74f4a2e76fed0705e",
+                "bytes": 42580,
+                "reused_from": "research/unique_detail_probe/html/0fb078c8a57c817b9651130ec7456cd7412f8c51eef046dee46549ed6ef8a7c0.html",
+                "role": "representative_reused"
+              },
+              "source_row_linkage": "페이지 수준 출처 연결. 팝업별 게임 표현 확정 연결 아님.",
+              "all_popup_source_text_preserved": true,
+              "field_status": {
+                "itemName": "정상 페이지에 해당 블록 표기 없음",
+                "typeLine": "정상 페이지에 해당 블록 표기 없음",
+                "property": "정상 페이지에 해당 블록 표기 없음",
+                "requirements": "정상 페이지에 해당 블록 표기 없음",
+                "implicitMod": "정상 페이지에 해당 블록 표기 없음",
+                "explicitMod": "정상 페이지에 해당 블록 표기 없음",
+                "base_metadata": "직접 표기 확보",
+                "unique_internal_id": "정상 페이지에 명시 ID 행 없음",
+                "calculation_context": "추출/해석 미확정",
+                "game_representation": "연결 미확정",
+                "official_english": "공식 대조 미완료",
+                "embedded_example": "표기 없음"
+              },
+              "unique_displays": [],
+              "base_displays": [
+                {
+                  "line": 212,
+                  "class": "newItemPopup NormalPopup item-popup--poe2 ",
+                  "text": "Stellar Amulet Amulets Requires: Level 25 +(5 — 7) to all Attributes",
+                  "links": [
+                    {
+                      "data-keyword": "Attributes",
+                      "href": "Attributes",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/a6f6a0f82c449e0ba1131901454bb89e680e14457cbae3c6c0b24b126a93f8dc"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "25",
+                    "5",
+                    "7"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "source_representation_id": "0fb078c8a57c817b:popup:0",
+                  "role": "base_display",
+                  "unlabelled_footer_text": [],
+                  "fields": [
+                    {
+                      "line": 216,
+                      "class": "itemName typeLine",
+                      "text": "Stellar Amulet",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "typeLine",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 222,
+                      "class": "property",
+                      "text": "Amulets",
+                      "links": [],
+                      "numeric_tokens": [],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "property",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                      "display_kind": "base_display"
+                    },
+                    {
+                      "line": 222,
+                      "class": "requirements",
+                      "text": "Requires: Level 25",
+                      "links": [],
+                      "numeric_tokens": [
+                        "25"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "requirements",
+                      "colour_markers": [
+                        "colourDefault"
+                      ],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    },
+                    {
+                      "line": 222,
+                      "class": "implicitMod",
+                      "text": "+(5 — 7) to all Attributes",
+                      "links": [
+                        {
+                          "data-keyword": "Attributes",
+                          "href": "Attributes",
+                          "class": "KeywordPopups",
+                          "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/a6f6a0f82c449e0ba1131901454bb89e680e14457cbae3c6c0b24b126a93f8dc"
+                        }
+                      ],
+                      "numeric_tokens": [
+                        "5",
+                        "7"
+                      ],
+                      "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                      "field": "implicitMod",
+                      "colour_markers": [],
+                      "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                      "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                    }
+                  ],
+                  "container_path": [
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "d-flex flex-wrap"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "py-2"
+                    },
+                    {
+                      "tag": "div",
+                      "id": "StellarAmuletFourAmulet8",
+                      "class": "tab-pane fade show active"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "tab-content"
+                    },
+                    {
+                      "tag": "div",
+                      "id": null,
+                      "class": "page-content theme-showcase container"
+                    }
+                  ],
+                  "game_identity_status": "연결 미확정",
+                  "calculation_status": "기본값/옵션 반영 범위 미확정. colourAugmented는 사이트 표시 근거이며 전체 계산 검증이 아님.",
+                  "quality_context": "표기된 원문/개별 예시 외 미확정",
+                  "unclassified_blocks": [
+                    {
+                      "line": 222,
+                      "class": "separator",
+                      "text": ""
+                    },
+                    {
+                      "line": 222,
+                      "class": "separator",
+                      "text": ""
+                    }
+                  ]
+                }
+              ],
+              "related_source_popups": [],
+              "shown_popup_count": 1,
+              "total_popup_count": 1,
+              "notice_ko": "저장된 PoE2DB 추가 live 상세 자료. 출처 행과 URL의 페이지 수준 연결이며 표현 동일성·고유 내부 ID·계산 조건·공식 영문명 대조는 미확정입니다. 표기 없음은 게임상 0이 아닙니다."
+            },
+            "link_evidence": [
+              {
+                "from_source": {
+                  "requested_url": "https://poe2db.tw/us/Astramentis",
+                  "final_url": "https://poe2db.tw/us/Astramentis",
+                  "collected_at": "2026-09-09T11:22:46.159139+00:00",
+                  "response_status": 200,
+                  "version": "version_unconfirmed",
+                  "headers": {
+                    "Date": "Wed, 09 Sep 2026 11:22:47 GMT",
+                    "Content-Type": "text/html; charset=utf-8",
+                    "Transfer-Encoding": "chunked",
+                    "Connection": "close",
+                    "Server": "cloudflare",
+                    "Expires": "Thu, 10 Sep 2026 11:22:47 GMT",
+                    "Pragma": "cache",
+                    "Cache-Control": "max-age=86400",
+                    "Set-Cookie": "PHPSESSID=je7kbi8vehkj3eie79n0hmhmog; path=/",
+                    "Vary": "Accept-Encoding",
+                    "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+                    "X-Frame-Options": "SAMEORIGIN",
+                    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+                    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wzpSzFLf3ofm7LjS%2BIs75Xp6r5Y0b11TC6fTm6Rbf%2BSAnY3VrvSQUzW0kighH6mqMaF6IUe1d53AhO3CpXI%2BUKdBuN9Knji%2F2KmyY4CfHVRzXhRmItonIrpOwe0%3D\"}]}",
+                    "cf-cache-status": "DYNAMIC",
+                    "CF-RAY": "a385d12f1b732114-HKG",
+                    "alt-svc": "h3=\":443\"; ma=86400"
+                  },
+                  "path": "collections/poe2db_unique_details/html/aa02370c8fb3d235023f9fb6989e7782431db14ae0d74b6572df61b725f4bd16.html",
+                  "sha256": "7c87c41ab74617e8a2d814ed1c1ad251e33c88776ed0a3d31ccd682ae6022b84",
+                  "bytes": 41559,
+                  "reused_from": "research/unique_detail_probe/html/aa02370c8fb3d235023f9fb6989e7782431db14ae0d74b6572df61b725f4bd16.html",
+                  "role": "representative_reused"
+                },
+                "table_row": {
+                  "line": 258,
+                  "class": "",
+                  "text": "BaseType Stellar Amulet",
+                  "links": [
+                    {
+                      "class": "whiteitem Amulet",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_BaseItemTypes_hover/1f1ebf74f0db175a0e699c7090de620996596c3578c45a8986e6c11f72c8c635",
+                      "href": "Stellar_Amulet"
+                    }
+                  ],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "key": "BaseType",
+                  "value": "Stellar Amulet"
+                },
+                "scope": "페이지 BaseType 직접 링크. 모든 고유 팝업에 상속하지 않음."
+              }
+            ],
+            "representation_link_status": "link_unconfirmed"
+          }
+        ],
+        "base_source_status": "직접 링크로 연결된 저장 베이스 자료"
+      }
+    }
+  ],
+  "baseline_0_5": {
+    "version": "0.5",
+    "source": "repoe-fork/pob-data PoB export",
+    "status": "link_unconfirmed",
+    "notice_ko": "0.5 과거 원문 보충. 현재 값으로 채우지 않으며 이름 후보의 동일성·패치 변경을 확정하지 않습니다.",
+    "records": [
+      {
+        "pointer": "/items/14",
+        "path": "raw/gemling_table/uniques.json",
+        "value": {
+          "name": "Astramentis",
+          "slot": "amulet",
+          "baseType": "Stellar Amulet",
+          "requirements": {},
+          "implicits": [
+            "+(5-7) to all Attributes"
+          ],
+          "explicits": [
+            "+(50-100) to all Attributes",
+            "-4 Physical Damage taken from Attack Hits"
+          ],
+          "source": "",
+          "league": "",
+          "tags": []
+        }
+      }
+    ]
+  }
+}

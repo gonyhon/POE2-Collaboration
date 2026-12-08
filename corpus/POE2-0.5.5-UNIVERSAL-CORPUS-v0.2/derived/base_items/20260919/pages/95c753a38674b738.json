@@ -1,0 +1,1068 @@
+{
+  "record_id": "95c753a38674b738:page",
+  "url": "https://poe2db.tw/kr/Breach_Tablet",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Breach_Tablet",
+    "final_url": "https://poe2db.tw/kr/Breach_Tablet",
+    "http_status": 200,
+    "collected_at": "2026-09-14T12:20:08.443254+00:00",
+    "bytes": 95084,
+    "sha256": "628c3e69d6f047d9dfeb31ea0c0686b4ba62e503f8217b8262e1791d0a73e739",
+    "local_path": "collections/poe2db_modifier_pages/html/95c753a38674b738.html",
+    "origin": "reused",
+    "original_manifest": "collections/poe2db_modifier_pages/manifest.json",
+    "version_status": "version_unconfirmed",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:b7cde3775b29773b:card:0",
+      "ordinal": 0,
+      "category": "Tablet",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Tablet",
+        "origin": "new",
+        "collected_at": "2026-09-19T03:33:06.714831+00:00",
+        "version_status": "version_unconfirmed",
+        "final_url": "https://poe2db.tw/kr/Tablet",
+        "http_status": 200,
+        "bytes": 98681,
+        "sha256": "6fa13c2d7a5e65ecc05437495e050ca6e91026730de6c3e2c492eecd894312f1",
+        "local_path": "collections/poe2db_base_items/20260919/html/b7cde3775b29773b.html",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 42099,
+        "character_end": 50415
+      },
+      "links": [
+        {
+          "name": "균열 서판",
+          "href": "Breach_Tablet",
+          "url": "https://poe2db.tw/kr/Breach_Tablet",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/fd883e8b6a8a28b695685e625d577132d56e3c6da1f6077c5119790e00a4646e",
+          "location": {
+            "character_start": 42635,
+            "character_end": 42843
+          },
+          "classes": [
+            "whiteitem",
+            "TowerAugmentation"
+          ]
+        }
+      ],
+      "text": "균열 서판\n\n지도에 저세상 균열 1개 추가\n잔여 사용 횟수 10회",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem TowerAugmentation\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/fd883e8b6a8a28b695685e625d577132d56e3c6da1f6077c5119790e00a4646e\" href=\"Breach_Tablet\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletBreach.webp\" alt=\"PrecursorTabletBreach\" class=\"w1\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem TowerAugmentation\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/fd883e8b6a8a28b695685e625d577132d56e3c6da1f6077c5119790e00a4646e\" href=\"Breach_Tablet\">균열 서판</a><div><div class=\"implicitMod\">지도에 <a data-keyword=\"ContainsBreach\" href=\"Breach\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/77b477e94889e02bdd2964f9412290d09cdadd424a4e99183f552ca13f2b2298\">저세상 균열</a> 1개 추가<br/>잔여 사용 횟수 <span class='mod-value'>10</span>회</div></div></div></div></div>",
+      "location": {
+        "character_start": 42153,
+        "character_end": 43179
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [],
+        "wear_requirements": [],
+        "fixed_effects": [
+          {
+            "text": "지도에 저세상 균열 1개 추가\n잔여 사용 횟수 10회",
+            "raw_html": "<div class=\"implicitMod\">지도에 <a data-keyword=\"ContainsBreach\" href=\"Breach\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/77b477e94889e02bdd2964f9412290d09cdadd424a4e99183f552ca13f2b2298\">저세상 균열</a> 1개 추가<br/>잔여 사용 횟수 <span class='mod-value'>10</span>회</div>",
+            "location": {
+              "character_start": 42848,
+              "character_end": 43155
+            },
+            "attributes": {
+              "class": "implicitMod"
+            }
+          }
+        ],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "not_recorded",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "서판아이템",
+        "location": {
+          "character_start": 41695,
+          "character_end": 50429
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "95c753a38674b738:popup:0",
+      "role": "related_skill_or_passive",
+      "names": [
+        "Crafting Project"
+      ],
+      "tab_context": {
+        "id": "ModifiersCalc",
+        "location": {
+          "character_start": 24412,
+          "character_end": 72444
+        }
+      },
+      "text": "Crafting Project\n                \n\n            \n\n            \n\n                \nItem Level:",
+      "raw_html": "<div id=\"craftPopup\" class=\"newItemPopup normalPopup item-popup--poe2 \">\n            <div class=\"itemHeader singleLine\">\n                <div class=\"itemName typeLine\">\n                    <span class=\"lc\">Crafting Project</span>\n                </div>\n            </div>\n            <div class=\"content\">\n                <div class=\"property\"><span data-i18n=\"ClientStrings|ItemDisplayStringItemLevel|Name\">Item Level</span>: <span class=\"colourDefault\" data-val=\"max_mod_lv\"></span></div>\n                <div class=\"Stats\" id=\"crafted\"></div>\n            </div>\n        </div>",
+      "location": {
+        "character_start": 32122,
+        "character_end": 32701
+      },
+      "attributes": {
+        "id": "craftPopup",
+        "class": "newItemPopup normalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "Item Level:",
+            "raw_html": "<div class=\"property\"><span data-i18n=\"ClientStrings|ItemDisplayStringItemLevel|Name\">Item Level</span>: <span class=\"colourDefault\" data-val=\"max_mod_lv\"></span></div>",
+            "location": {
+              "character_start": 32444,
+              "character_end": 32612
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "not_recorded",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    },
+    {
+      "record_id": "95c753a38674b738:popup:1",
+      "role": "base_expression",
+      "names": [
+        "균열 서판"
+      ],
+      "tab_context": {
+        "id": "균열서판BreachAugment",
+        "location": {
+          "character_start": 72444,
+          "character_end": 76349
+        }
+      },
+      "text": "균열 서판\n        \n\n    \n\n    \n\n        \n\n            \n서판\n\n\n\n지도에 저세상 균열 1개 추가\n잔여 사용 횟수 10회\n\n        \n\n\n\n        \n\n\n        \n\n            전용 지도 장치에서 지도에 속성을 부여할 수 있습니다.\n        \n\n\n        \n\n            Breach Tablet",
+      "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">균열 서판</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">서판</div><div class=\"separator\"></div><div class=\"implicitMod\">지도에 <a data-keyword=\"ContainsBreach\" href=\"Breach\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/77b477e94889e02bdd2964f9412290d09cdadd424a4e99183f552ca13f2b2298\">저세상 균열</a> 1개 추가<br/>잔여 사용 횟수 <span class='mod-value'>10</span>회</div>\n        </div>\n\n\n        <div class=\"separator\"></div>\n        <div class=\"default fst-italic\">\n            전용 지도 장치에서 지도에 속성을 부여할 수 있습니다.\n        </div>\n\n        <div>\n            Breach Tablet\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 72607,
+        "character_end": 73474
+      },
+      "attributes": {
+        "class": "newItemPopup NormalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "서판",
+            "raw_html": "<div class=\"property\">서판</div>",
+            "location": {
+              "character_start": 72880,
+              "character_end": 72910
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [],
+        "fixed_effects": [
+          {
+            "text": "지도에 저세상 균열 1개 추가\n잔여 사용 횟수 10회",
+            "raw_html": "<div class=\"implicitMod\">지도에 <a data-keyword=\"ContainsBreach\" href=\"Breach\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/77b477e94889e02bdd2964f9412290d09cdadd424a4e99183f552ca13f2b2298\">저세상 균열</a> 1개 추가<br/>잔여 사용 횟수 <span class='mod-value'>10</span>회</div>",
+            "location": {
+              "character_start": 72939,
+              "character_end": 73246
+            },
+            "attributes": {
+              "class": "implicitMod"
+            }
+          }
+        ],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "not_recorded",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": [
+          {
+            "text": "전용 지도 장치에서 지도에 속성을 부여할 수 있습니다.",
+            "raw_html": "<div class=\"default fst-italic\">\n            전용 지도 장치에서 지도에 속성을 부여할 수 있습니다.\n        </div>",
+            "location": {
+              "character_start": 73310,
+              "character_end": 73400
+            },
+            "attributes": {
+              "class": "default fst-italic"
+            }
+          }
+        ]
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "95c753a38674b738:table:0",
+      "role": "identity_table",
+      "tab_context": {
+        "id": "균열서판BreachAugment",
+        "location": {
+          "character_start": 72444,
+          "character_end": 76349
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 73886,
+                "character_end": 73897
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 73897,
+                "character_end": 73914
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 73882,
+            "character_end": 73919
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "65"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 73939,
+                "character_end": 74043
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "65",
+              "raw_html": "<td>65</td>",
+              "location": {
+                "character_start": 74043,
+                "character_end": 74054
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 65",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>65</td></tr>",
+          "location": {
+            "character_start": 73935,
+            "character_end": 74059
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Breach Tablet"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 74064,
+                "character_end": 74167
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Breach Tablet",
+              "raw_html": "<td>Breach Tablet</td>",
+              "location": {
+                "character_start": 74167,
+                "character_end": 74189
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Breach Tablet",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Breach Tablet</td></tr>",
+          "location": {
+            "character_start": 74060,
+            "character_end": 74194
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "균열 서판"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 74199,
+                "character_end": 74302
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "균열 서판",
+              "raw_html": "<td>균열 서판</td>",
+              "location": {
+                "character_start": 74302,
+                "character_end": 74316
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 균열 서판",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>균열 서판</td></tr>",
+          "location": {
+            "character_start": 74195,
+            "character_end": 74321
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "서판"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 74326,
+                "character_end": 74426
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "서판",
+              "raw_html": "<td><a class=\"ItemClasses  KeywordPopups\" href=\"Tablet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/8d6a62bd3b6b1372ec195f570277df73edd743312010ccbb293b21d0eca74cd7\">서판</a></td>",
+              "location": {
+                "character_start": 74426,
+                "character_end": 74632
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 서판",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"Tablet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/8d6a62bd3b6b1372ec195f570277df73edd743312010ccbb293b21d0eca74cd7\">서판</a></td></tr>",
+          "location": {
+            "character_start": 74322,
+            "character_end": 74637
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "AlwaysAllocate"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 74642,
+                "character_end": 74656
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "AlwaysAllocate",
+              "raw_html": "<td><span>AlwaysAllocate</span></td>",
+              "location": {
+                "character_start": 74656,
+                "character_end": 74692
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsAlwaysAllocate",
+          "raw_html": "<tr><td>Flags</td><td><span>AlwaysAllocate</span></td></tr>",
+          "location": {
+            "character_start": 74638,
+            "character_end": 74697
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/TowerAugment/BreachAugment"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 74702,
+                "character_end": 74715
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/TowerAugment/BreachAugment",
+              "raw_html": "<td>Metadata/Items/TowerAugment/BreachAugment</td>",
+              "location": {
+                "character_start": 74715,
+                "character_end": 74765
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/TowerAugment/BreachAugment",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/TowerAugment/BreachAugment</td></tr>",
+          "location": {
+            "character_start": 74698,
+            "character_end": 74770
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "tower_augment_breach, tower_augment, tower_augment"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 74775,
+                "character_end": 74788
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "tower_augment_breach, tower_augment, tower_augment",
+              "raw_html": "<td>tower_augment_breach, tower_augment, tower_augment</td>",
+              "location": {
+                "character_start": 74788,
+                "character_end": 74847
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagstower_augment_breach, tower_augment, tower_augment",
+          "raw_html": "<tr><td>Tags</td><td>tower_augment_breach, tower_augment, tower_augment</td></tr>",
+          "location": {
+            "character_start": 74771,
+            "character_end": 74852
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Currency/PrecursorTablets/PrecursorTabletBreach"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 74857,
+                "character_end": 74870
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Currency/PrecursorTablets/PrecursorTabletBreach",
+              "raw_html": "<td>Art/2DItems/Currency/PrecursorTablets/PrecursorTabletBreach</td>",
+              "location": {
+                "character_start": 74870,
+                "character_end": 74938
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Currency/PrecursorTablets/PrecursorTabletBreach",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Currency/PrecursorTablets/PrecursorTabletBreach</td></tr>",
+          "location": {
+            "character_start": 74853,
+            "character_end": 74943
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 65\n\n\nBaseType Breach Tablet\n\n\nBaseType 균열 서판\n\n\nClass 서판\n\n\nFlagsAlwaysAllocate\n\n\nTypeMetadata/Items/TowerAugment/BreachAugment\n\n\nTagstower_augment_breach, tower_augment, tower_augment\n\n\nIconArt/2DItems/Currency/PrecursorTablets/PrecursorTabletBreach",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>65</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Breach Tablet</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>균열 서판</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"Tablet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/8d6a62bd3b6b1372ec195f570277df73edd743312010ccbb293b21d0eca74cd7\">서판</a></td></tr>\n<tr><td>Flags</td><td><span>AlwaysAllocate</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/TowerAugment/BreachAugment</td></tr>\n<tr><td>Tags</td><td>tower_augment_breach, tower_augment, tower_augment</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Currency/PrecursorTablets/PrecursorTabletBreach</td></tr></tbody></table>",
+      "location": {
+        "character_start": 73806,
+        "character_end": 74959
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "95c753a38674b738:table:1",
+      "role": "modifier_or_other_context",
+      "tab_context": {
+        "id": "균열서판BreachAugment",
+        "location": {
+          "character_start": 72444,
+          "character_end": 76349
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "Family",
+            "TowerAddContent"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Family",
+              "raw_html": "<th>Family",
+              "location": {
+                "character_start": 75440,
+                "character_end": 75450
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "TowerAddContent",
+              "raw_html": "<td>TowerAddContent\n",
+              "location": {
+                "character_start": 75450,
+                "character_end": 75470
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FamilyTowerAddContent",
+          "raw_html": "<tr><th>Family<td>TowerAddContent\n",
+          "location": {
+            "character_start": 75436,
+            "character_end": 75470
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Domains",
+            "Tower (34)"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Domains",
+              "raw_html": "<th>Domains",
+              "location": {
+                "character_start": 75474,
+                "character_end": 75485
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Tower (34)",
+              "raw_html": "<td>Tower (34)\n",
+              "location": {
+                "character_start": 75485,
+                "character_end": 75500
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DomainsTower (34)",
+          "raw_html": "<tr><th>Domains<td>Tower (34)\n",
+          "location": {
+            "character_start": 75470,
+            "character_end": 75500
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "GenerationType",
+            "고유 (3)"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "GenerationType",
+              "raw_html": "<th>GenerationType",
+              "location": {
+                "character_start": 75504,
+                "character_end": 75522
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "고유 (3)",
+              "raw_html": "<td>고유 (3)\n",
+              "location": {
+                "character_start": 75522,
+                "character_end": 75533
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "GenerationType고유 (3)",
+          "raw_html": "<tr><th>GenerationType<td>고유 (3)\n",
+          "location": {
+            "character_start": 75500,
+            "character_end": 75533
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Req. level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Req. level",
+              "raw_html": "<th>Req. level",
+              "location": {
+                "character_start": 75537,
+                "character_end": 75551
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1\n",
+              "location": {
+                "character_start": 75551,
+                "character_end": 75557
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Req. level1",
+          "raw_html": "<tr><th>Req. level<td>1\n",
+          "location": {
+            "character_start": 75533,
+            "character_end": 75557
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Stats",
+            "tower add breach to X maps 10 — 10 Global"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Stats",
+              "raw_html": "<th>Stats",
+              "location": {
+                "character_start": 75561,
+                "character_end": 75570
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "tower add breach to X maps 10 — 10 Global",
+              "raw_html": "<td><li>tower add breach to X maps <span class=\"badge bg-primary\">10 <span class=\"ndash\">—</span> 10</span> <span class=\"badge bg-secondary\">Global</span></li>",
+              "location": {
+                "character_start": 75570,
+                "character_end": 75729
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Stats\ntower add breach to X maps 10 — 10 Global",
+          "raw_html": "<tr><th>Stats<td><li>tower add breach to X maps <span class=\"badge bg-primary\">10 <span class=\"ndash\">—</span> 10</span> <span class=\"badge bg-secondary\">Global</span></li>",
+          "location": {
+            "character_start": 75557,
+            "character_end": 75729
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "FamilyTowerAddContent\n\nDomainsTower (34)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\ntower add breach to X maps 10 — 10 Global",
+      "raw_html": "<table class='table table-hover table-striped mb-0'>\n<tr><th>Family<td>TowerAddContent\n<tr><th>Domains<td>Tower (34)\n<tr><th>GenerationType<td>고유 (3)\n<tr><th>Req. level<td>1\n<tr><th>Stats<td><li>tower add breach to X maps <span class=\"badge bg-primary\">10 <span class=\"ndash\">—</span> 10</span> <span class=\"badge bg-secondary\">Global</span></li></table>",
+      "location": {
+        "character_start": 75383,
+        "character_end": 75737
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0"
+      }
+    },
+    {
+      "record_id": "95c753a38674b738:table:2",
+      "role": "inheritance_parameters",
+      "tab_context": {
+        "id": "균열서판BreachAugment",
+        "location": {
+          "character_start": 72444,
+          "character_end": 76349
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 75900,
+                "character_end": 75912
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 75912,
+                "character_end": 75924
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 75896,
+            "character_end": 75929
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 75964,
+                "character_end": 75988
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 75988,
+                "character_end": 75998
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 75960,
+            "character_end": 76003
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default, tower_augment"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 76007,
+                "character_end": 76024
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default, tower_augment",
+              "raw_html": "<td>default, tower_augment</td>",
+              "location": {
+                "character_start": 76024,
+                "character_end": 76055
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault, tower_augment",
+          "raw_html": "<tr><td>Base.tag</td><td>default, tower_augment</td></tr>",
+          "location": {
+            "character_start": 76003,
+            "character_end": 76060
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Base.description_text",
+            "ItemDescriptionPrecursorTablet"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.description_text",
+              "raw_html": "<td>Base.description_text</td>",
+              "location": {
+                "character_start": 76064,
+                "character_end": 76094
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "ItemDescriptionPrecursorTablet",
+              "raw_html": "<td>ItemDescriptionPrecursorTablet</td>",
+              "location": {
+                "character_start": 76094,
+                "character_end": 76133
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.description_textItemDescriptionPrecursorTablet",
+          "raw_html": "<tr><td>Base.description_text</td><td>ItemDescriptionPrecursorTablet</td></tr>",
+          "location": {
+            "character_start": 76060,
+            "character_end": 76138
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/tablet_stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 76142,
+                "character_end": 76177
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/tablet_stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/tablet_stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 76177,
+                "character_end": 76236
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/tablet_stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/tablet_stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 76138,
+            "character_end": 76241
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Mods.enable_rarity",
+            "normal, magic, rare, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 76245,
+                "character_end": 76272
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "normal, magic, rare, unique",
+              "raw_html": "<td>normal, magic, rare, unique</td>",
+              "location": {
+                "character_start": 76272,
+                "character_end": 76308
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritynormal, magic, rare, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+          "location": {
+            "character_start": 76241,
+            "character_end": 76313
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, tower_augment\n\nBase.description_textItemDescriptionPrecursorTablet\n\nMods.stat_description_listData/StatDescriptions/tablet_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"mcxU439fOP\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, tower_augment</td></tr><tr><td>Base.description_text</td><td>ItemDescriptionPrecursorTablet</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/tablet_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr></tbody></table>",
+      "location": {
+        "character_start": 75820,
+        "character_end": 76329
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/TowerAugment/BreachAugment",
+      "table_id": "95c753a38674b738:table:0",
+      "row_index": 6,
+      "location": {
+        "character_start": 74698,
+        "character_end": 74770
+      },
+      "tab_context": {
+        "id": "균열서판BreachAugment",
+        "location": {
+          "character_start": 72444,
+          "character_end": 76349
+        }
+      },
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/TowerAugment/BreachAugment",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1TowerAugment~1BreachAugment",
+      "raw_value": {
+        "domain": "tablet",
+        "drop_level": 65,
+        "implicits": [
+          "TowerAddBreachToMapsImplicit"
+        ],
+        "inventory_height": 1,
+        "inventory_width": 1,
+        "inherits_from": "Metadata/Items/TowerAugments/TowerAugment",
+        "item_class": "TowerAugmentation",
+        "name": "Breach Tablet",
+        "properties": {},
+        "release_state": "released",
+        "tags": [
+          "tower_augment_breach",
+          "tower_augment",
+          "tower_augment",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Currency/PrecursorTablets/PrecursorTabletBreach.dds",
+          "id": "TowerAugmentBreach_"
+        }
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "균열 서판 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

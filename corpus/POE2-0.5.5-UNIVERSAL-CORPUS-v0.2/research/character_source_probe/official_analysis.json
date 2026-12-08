@@ -1,0 +1,2600 @@
+{
+  "status": "AUDITED_PARTIAL",
+  "source": {
+    "request_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+    "final_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+    "collected_at": "2026-09-16T22:51:32.370314+00:00",
+    "http_status": 200,
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 5140821,
+    "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+    "path": "sources/cb2bea1941d74198815c.bin",
+    "source_kind": "official_repository",
+    "version_status": "commit_labeled_0.5.5"
+  },
+  "commit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+  "commit_metadata": {
+    "sha": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+    "node_id": "C_kwDOSnwB79oAKGJkODdlNjUxMmM5MmI4Njg1NDJlZGRmYjFiYTRlYThiNmRjMmRhMzY",
+    "commit": {
+      "author": {
+        "name": "RoryV",
+        "email": "roryv@grindinggear.com",
+        "date": "2026-09-04T17:12:04Z"
+      },
+      "committer": {
+        "name": "RoryV",
+        "email": "roryv@grindinggear.com",
+        "date": "2026-09-04T17:12:04Z"
+      },
+      "message": "0.5.5",
+      "tree": {
+        "sha": "5dc8539105522c5c5f376a6c583cf670454d0b87",
+        "url": "https://api.github.com/repos/grindinggear/poe2-skilltree-export/git/trees/5dc8539105522c5c5f376a6c583cf670454d0b87"
+      },
+      "url": "https://api.github.com/repos/grindinggear/poe2-skilltree-export/git/commits/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/grindinggear/poe2-skilltree-export/commits/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+    "html_url": "https://github.com/grindinggear/poe2-skilltree-export/commit/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+    "comments_url": "https://api.github.com/repos/grindinggear/poe2-skilltree-export/commits/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/comments",
+    "author": {
+      "login": "Novynn",
+      "id": 1468831,
+      "node_id": "MDQ6VXNlcjE0Njg4MzE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1468831?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Novynn",
+      "html_url": "https://github.com/Novynn",
+      "followers_url": "https://api.github.com/users/Novynn/followers",
+      "following_url": "https://api.github.com/users/Novynn/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Novynn/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Novynn/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Novynn/subscriptions",
+      "organizations_url": "https://api.github.com/users/Novynn/orgs",
+      "repos_url": "https://api.github.com/users/Novynn/repos",
+      "events_url": "https://api.github.com/users/Novynn/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Novynn/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Novynn",
+      "id": 1468831,
+      "node_id": "MDQ6VXNlcjE0Njg4MzE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1468831?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Novynn",
+      "html_url": "https://github.com/Novynn",
+      "followers_url": "https://api.github.com/users/Novynn/followers",
+      "following_url": "https://api.github.com/users/Novynn/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Novynn/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Novynn/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Novynn/subscriptions",
+      "organizations_url": "https://api.github.com/users/Novynn/orgs",
+      "repos_url": "https://api.github.com/users/Novynn/repos",
+      "events_url": "https://api.github.com/users/Novynn/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Novynn/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "e773f6c71ddcee73093edae692754be9a8b5634d",
+        "url": "https://api.github.com/repos/grindinggear/poe2-skilltree-export/commits/e773f6c71ddcee73093edae692754be9a8b5634d",
+        "html_url": "https://github.com/grindinggear/poe2-skilltree-export/commit/e773f6c71ddcee73093edae692754be9a8b5634d"
+      }
+    ],
+    "stats": {
+      "total": 600,
+      "additions": 300,
+      "deletions": 300
+    },
+    "files": [
+      {
+        "sha": "04f67f6704c9076ddd4ae6ca67174224dfb72899",
+        "filename": "data.json",
+        "status": "modified",
+        "additions": 300,
+        "deletions": 300,
+        "changes": 600,
+        "blob_url": "https://github.com/grindinggear/poe2-skilltree-export/blob/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+        "raw_url": "https://github.com/grindinggear/poe2-skilltree-export/raw/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+        "contents_url": "https://api.github.com/repos/grindinggear/poe2-skilltree-export/contents/data.json?ref=bd87e6512c92b868542eddfb1ba4ea8b6dc2da36"
+      }
+    ]
+  },
+  "git_blob_sha1": "04f67f6704c9076ddd4ae6ca67174224dfb72899",
+  "git_blob_matches_contents": true,
+  "counts": {
+    "classes": 12,
+    "declared_ascendancy_rows": 25,
+    "declared_ascendancy_distinct_ids": 25,
+    "named_ascendancies": 23,
+    "class_start_nodes": 6,
+    "nodes": {
+      "rows": 5153,
+      "non_null_id_rows": 4912,
+      "distinct_non_null_ids": 4912,
+      "distinct_names": 1998,
+      "name_repeated_rows": 3154,
+      "blank_name_rows": 240,
+      "distinct_nonempty_names": 1997,
+      "identical_record_repetitions": 0
+    },
+    "root_records": 1,
+    "node_keys": 5153,
+    "distinct_skill_values": 5152,
+    "ascendancy_nodes": {
+      "rows": 669,
+      "non_null_id_rows": 429,
+      "distinct_non_null_ids": 429,
+      "distinct_names": 337,
+      "name_repeated_rows": 332,
+      "blank_name_rows": 240,
+      "distinct_nonempty_names": 336,
+      "identical_record_repetitions": 0
+    },
+    "ascendancy_notables": {
+      "rows": 208,
+      "non_null_id_rows": 208,
+      "distinct_non_null_ids": 208,
+      "distinct_names": 208,
+      "name_repeated_rows": 0,
+      "blank_name_rows": 0,
+      "distinct_nonempty_names": 208,
+      "identical_record_repetitions": 0
+    },
+    "ordinary_nodes": {
+      "rows": 4483,
+      "non_null_id_rows": 4483,
+      "distinct_non_null_ids": 4483,
+      "distinct_names": 1721,
+      "name_repeated_rows": 2762,
+      "blank_name_rows": 0,
+      "distinct_nonempty_names": 1721,
+      "identical_record_repetitions": 0
+    },
+    "override_records": {
+      "rows": 80,
+      "non_null_id_rows": 80,
+      "distinct_non_null_ids": 80,
+      "distinct_names": 46,
+      "name_repeated_rows": 34,
+      "blank_name_rows": 0,
+      "distinct_nonempty_names": 46,
+      "identical_record_repetitions": 0
+    },
+    "ascendancy_override_records": {
+      "rows": 4,
+      "non_null_id_rows": 4,
+      "distinct_non_null_ids": 4,
+      "distinct_names": 4,
+      "name_repeated_rows": 0,
+      "blank_name_rows": 0,
+      "distinct_nonempty_names": 4,
+      "identical_record_repetitions": 0
+    },
+    "groups": 1623,
+    "edges": 6076,
+    "jewelSlots_entries": 31,
+    "flags": {
+      "isNotable": 1192,
+      "isKeystone": 33,
+      "isJewelSocket": 19,
+      "isMastery": 368,
+      "isAscendancyStart": 36
+    }
+  },
+  "classes": [
+    {
+      "pointer": "/classes/0",
+      "name": "Marauder",
+      "start_nodes": [
+        "47175"
+      ],
+      "ascendancies": []
+    },
+    {
+      "pointer": "/classes/1",
+      "name": "Witch",
+      "start_nodes": [
+        "54447"
+      ],
+      "ascendancies": [
+        {
+          "id": "Witch1",
+          "name": "Infernalist",
+          "image": "Art/2DArt/BaseClassIllustrations/InfernalistAscendancy.png",
+          "offsetX": -5.82236e-05,
+          "offsetY": 1332,
+          "flavourText": "You seek power at any cost... and there is no price too high to pay.",
+          "flavourTextColour": "ffa57e",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": 400,
+            "width": 1000,
+            "height": 500
+          },
+          "overridePairs": []
+        },
+        {
+          "id": "Witch2",
+          "name": "Blood Mage",
+          "image": "Art/2DArt/BaseClassIllustrations/BloodMageAscendancy.png",
+          "offsetX": -5.82236e-05,
+          "offsetY": 1332,
+          "flavourText": "Your search for power took you on a journey inwards.",
+          "flavourTextColour": "ead59f",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": 400,
+            "width": 1000,
+            "height": 500
+          },
+          "overridePairs": []
+        },
+        {
+          "id": "Witch3",
+          "name": "Lich",
+          "image": "Art/2DArt/BaseClassIllustrations/LichAscendancy.png",
+          "offsetX": -5.82236e-05,
+          "offsetY": 1332,
+          "flavourText": "Death is your domain, your flesh merely a material to be mastered.",
+          "flavourTextColour": "d6e5fe",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": 400,
+            "width": 1000,
+            "height": 500
+          },
+          "overridePairs": []
+        },
+        {
+          "id": "Witch3b",
+          "name": "Abyssal Lich",
+          "image": "Art/2DArt/BaseClassIllustrations/LichAbyssalAscendancy.png",
+          "offsetX": -5.82236e-05,
+          "offsetY": 1332,
+          "flavourText": "The Well of Souls is yours to command.",
+          "flavourTextColour": "d6e5fe",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": 400,
+            "width": 1000,
+            "height": 500
+          },
+          "overridePairs": {
+            "23352": 390,
+            "26085": 41162,
+            "2877": 36863,
+            "2516": 11705,
+            "8611": 28740,
+            "62797": 11965,
+            "20772": 15028,
+            "51142": 15373,
+            "36696": 31398,
+            "33141": 30732,
+            "39241": 59609,
+            "2995": 12474,
+            "58751": 35941
+          }
+        }
+      ]
+    },
+    {
+      "pointer": "/classes/2",
+      "name": "Ranger",
+      "start_nodes": [
+        "50459"
+      ],
+      "ascendancies": [
+        {
+          "id": "Ranger1",
+          "name": "Deadeye",
+          "image": "Art/2DArt/BaseClassIllustrations/DeadeyeAscendancy.png",
+          "offsetX": -1153.55,
+          "offsetY": -666,
+          "flavourText": "A woman can change the world with a single well-placed arrow.",
+          "flavourTextColour": "cecdff",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": -600,
+            "width": 1000,
+            "height": 500
+          },
+          "overridePairs": []
+        },
+        {
+          "id": "Ranger2",
+          "name": null,
+          "image": null,
+          "offsetX": -1153.55,
+          "offsetY": -666,
+          "overridePairs": []
+        },
+        {
+          "id": "Ranger3",
+          "name": "Pathfinder",
+          "image": "Art/2DArt/BaseClassIllustrations/PathfinderAscendancy.png",
+          "offsetX": -1153.55,
+          "offsetY": -666,
+          "flavourText": "There are venoms and virtues aplenty in the wilds, if you know where to look.",
+          "flavourTextColour": "9feab2",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": -600,
+            "width": 1000,
+            "height": 500
+          },
+          "overridePairs": []
+        }
+      ]
+    },
+    {
+      "pointer": "/classes/3",
+      "name": "Duelist",
+      "start_nodes": [
+        "50986"
+      ],
+      "ascendancies": []
+    },
+    {
+      "pointer": "/classes/4",
+      "name": "Shadow",
+      "start_nodes": [
+        "44683"
+      ],
+      "ascendancies": []
+    },
+    {
+      "pointer": "/classes/5",
+      "name": "Templar",
+      "start_nodes": [
+        "61525"
+      ],
+      "ascendancies": []
+    },
+    {
+      "pointer": "/classes/6",
+      "name": "Warrior",
+      "start_nodes": [
+        "47175"
+      ],
+      "ascendancies": [
+        {
+          "id": "Warrior1",
+          "name": "Titan",
+          "image": "Art/2DArt/BaseClassIllustrations/TitanAscendancy.png",
+          "offsetX": 1153.55,
+          "offsetY": -666,
+          "flavourText": "Incredible might has always laid buried within you. Now is the time to rise.",
+          "flavourTextColour": "f6b88a",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": -600,
+            "width": 1000,
+            "height": 500
+          },
+          "overridePairs": []
+        },
+        {
+          "id": "Warrior2",
+          "name": "Warbringer",
+          "image": "Art/2DArt/BaseClassIllustrations/WarbringerAscendancy.png",
+          "offsetX": 1153.55,
+          "offsetY": -666,
+          "flavourText": "Your home has been threatened. A good man must be roused to war.",
+          "flavourTextColour": "ddc1a3",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": -600,
+            "width": 1000,
+            "height": 500
+          },
+          "overridePairs": []
+        },
+        {
+          "id": "Warrior3",
+          "name": "Smith of Kitava",
+          "image": "Art/2DArt/BaseClassIllustrations/SmithOfKitavaAscendancy.png",
+          "offsetX": 1153.55,
+          "offsetY": -666,
+          "flavourText": "You hunger for power, and by force of arms, you will take it.",
+          "flavourTextColour": "78b3ad",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 150,
+            "y": -550,
+            "width": 700,
+            "height": 500
+          },
+          "overridePairs": []
+        }
+      ]
+    },
+    {
+      "pointer": "/classes/7",
+      "name": "Sorceress",
+      "start_nodes": [
+        "54447"
+      ],
+      "ascendancies": [
+        {
+          "id": "Sorceress1",
+          "name": "Stormweaver",
+          "image": "Art/2DArt/BaseClassIllustrations/StormcallerAscendancy.png",
+          "offsetX": -5.82236e-05,
+          "offsetY": 1332,
+          "flavourText": "The rumble of thunder heralds your approach. Woe to those that draw your ire.",
+          "flavourTextColour": "e3bfff",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": 400,
+            "width": 1000,
+            "height": 500
+          },
+          "overridePairs": []
+        },
+        {
+          "id": "Sorceress2",
+          "name": "Chronomancer",
+          "image": "Art/2DArt/BaseClassIllustrations/ChronomancerAscendancy.png",
+          "offsetX": -5.82236e-05,
+          "offsetY": 1332,
+          "flavourText": "The tapestry of time is yours to weave; an element you alone may master.",
+          "flavourTextColour": "bfd1ff",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": 550,
+            "width": 800,
+            "height": 500
+          },
+          "overridePairs": []
+        },
+        {
+          "id": "Sorceress3",
+          "name": "Disciple of Varashta",
+          "image": "Art/2DArt/BaseClassIllustrations/DiscipleoftheDjinnAscendancy.png",
+          "offsetX": -5.82236e-05,
+          "offsetY": 1332,
+          "flavourText": "By your command, they will earn redemption...one duty at a time.",
+          "flavourTextColour": "9ac3c9",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": 650,
+            "width": 700,
+            "height": 500
+          },
+          "overridePairs": []
+        }
+      ]
+    },
+    {
+      "pointer": "/classes/8",
+      "name": "Huntress",
+      "start_nodes": [
+        "50459"
+      ],
+      "ascendancies": [
+        {
+          "id": "Huntress1",
+          "name": "Amazon",
+          "image": "Art/2DArt/BaseClassIllustrations/AmazonAscendancy.png",
+          "offsetX": -1153.55,
+          "offsetY": -666,
+          "flavourText": "You became a weapon of war so that others could live in peace.",
+          "flavourTextColour": "dcf5cb",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": -550,
+            "width": 1000,
+            "height": 500
+          },
+          "overridePairs": []
+        },
+        {
+          "id": "Huntress2",
+          "name": "Spirit Walker",
+          "image": "Art/2DArt/BaseClassIllustrations/WildspeakerAscendancy.png",
+          "offsetX": -1153.55,
+          "offsetY": -666,
+          "flavourText": "You were chosen by the Sacred Wisps to enact the Spirit's will.",
+          "flavourTextColour": "ee9266",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": -550,
+            "width": 1000,
+            "height": 500
+          },
+          "overridePairs": []
+        },
+        {
+          "id": "Huntress3",
+          "name": "Ritualist",
+          "image": "Art/2DArt/BaseClassIllustrations/PrimalistAscendancy.png",
+          "offsetX": -1153.55,
+          "offsetY": -666,
+          "flavourText": "Corruption cost you your home, but taught you so much more...",
+          "flavourTextColour": "f0e5ff",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": -550,
+            "width": 1000,
+            "height": 500
+          },
+          "overridePairs": []
+        }
+      ]
+    },
+    {
+      "pointer": "/classes/9",
+      "name": "Mercenary",
+      "start_nodes": [
+        "50986"
+      ],
+      "ascendancies": [
+        {
+          "id": "Mercenary1",
+          "name": "Tactician",
+          "image": "Art/2DArt/BaseClassIllustrations/TacticianAscendancy.png",
+          "offsetX": 1.58839e-05,
+          "offsetY": -1332,
+          "flavourText": "Countless wars have left you with skills somewhat resembling a decent officer...",
+          "flavourTextColour": "f0e6ae",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": -600,
+            "width": 1000,
+            "height": 500
+          },
+          "overridePairs": []
+        },
+        {
+          "id": "Mercenary2",
+          "name": "Witchhunter",
+          "image": "Art/2DArt/BaseClassIllustrations/WitchhunterAscendancy.png",
+          "offsetX": 1.58839e-05,
+          "offsetY": -1332,
+          "flavourText": "There's something very wrong with this world... and you're going to fix it.",
+          "flavourTextColour": "bde9e1",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": -600,
+            "width": 1000,
+            "height": 500
+          },
+          "overridePairs": []
+        },
+        {
+          "id": "Mercenary3",
+          "name": "Gemling Legionnaire",
+          "image": "Art/2DArt/BaseClassIllustrations/GemlingAscendancy.png",
+          "offsetX": 1.58839e-05,
+          "offsetY": -1332,
+          "flavourText": "The more you embrace virtue gems, the more power they offer...",
+          "flavourTextColour": "e0ddb3",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": -600,
+            "width": 1000,
+            "height": 500
+          },
+          "overridePairs": []
+        }
+      ]
+    },
+    {
+      "pointer": "/classes/10",
+      "name": "Monk",
+      "start_nodes": [
+        "44683"
+      ],
+      "ascendancies": [
+        {
+          "id": "Monk1",
+          "name": "Martial Artist",
+          "image": "Art/2DArt/BaseClassIllustrations/MartialArtistIllustration.png",
+          "offsetX": -1153.55,
+          "offsetY": 666,
+          "flavourText": "They made you a human weapon... but that strength has set you free.",
+          "flavourTextColour": "73b5f5",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": 600,
+            "width": 1000,
+            "height": 700
+          },
+          "overridePairs": []
+        },
+        {
+          "id": "Monk2",
+          "name": "Invoker",
+          "image": "Art/2DArt/BaseClassIllustrations/InvokerAscendancy.png",
+          "offsetX": -1153.55,
+          "offsetY": 666,
+          "flavourText": "True strength lies within. One must only focus... and believe.",
+          "flavourTextColour": "c7b8ee",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": 400,
+            "width": 1000,
+            "height": 500
+          },
+          "overridePairs": []
+        },
+        {
+          "id": "Monk3",
+          "name": "Acolyte of Chayula",
+          "image": "Art/2DArt/BaseClassIllustrations/AcolyteofChayulaAscendancy.png",
+          "offsetX": -1153.55,
+          "offsetY": 666,
+          "flavourText": "The truth of your faith threatens to break your very soul... but in that struggle lies power beyond belief.",
+          "flavourTextColour": "ffd3dc",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": 400,
+            "width": 1000,
+            "height": 500
+          },
+          "overridePairs": []
+        }
+      ]
+    },
+    {
+      "pointer": "/classes/11",
+      "name": "Druid",
+      "start_nodes": [
+        "61525"
+      ],
+      "ascendancies": [
+        {
+          "id": "Druid1",
+          "name": "Oracle",
+          "image": "Art/2DArt/BaseClassIllustrations/OracleAscendancy.png",
+          "offsetX": 1153.55,
+          "offsetY": 666,
+          "flavourText": "There are many paths to achieve your goals... and you see them all.",
+          "flavourTextColour": "c7d5ff",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": 530,
+            "width": 800,
+            "height": 500
+          },
+          "overridePairs": []
+        },
+        {
+          "id": "Druid2",
+          "name": "Shaman",
+          "image": "Art/2DArt/BaseClassIllustrations/ShamanAscendancy.png",
+          "offsetX": 1153.55,
+          "offsetY": 666,
+          "flavourText": "Wraeclast has suffered for too long.\nYou are vengeance incarnate.",
+          "flavourTextColour": "ffafa8",
+          "flavourTextSize": 135,
+          "flavourTextRect": {
+            "x": 0,
+            "y": -600,
+            "width": 1000,
+            "height": 500
+          },
+          "overridePairs": []
+        },
+        {
+          "id": "Druid3",
+          "name": null,
+          "image": null,
+          "offsetX": 1153.55,
+          "offsetY": 666,
+          "overridePairs": []
+        }
+      ]
+    }
+  ],
+  "node_field_counts": {
+    "group": 5153,
+    "orbit": 5153,
+    "orbitIndex": 5153,
+    "out": 5153,
+    "in": 5153,
+    "edges": 5153,
+    "id": 5152,
+    "skill": 5152,
+    "name": 5152,
+    "icon": 5152,
+    "ascendancyId": 669,
+    "isAscendancyStart": 36,
+    "stats": 5152,
+    "x": 5152,
+    "y": 5152,
+    "grantedPassivePoints": 6,
+    "isNotable": 1192,
+    "grantedSkill": 53,
+    "hideConnection": 12,
+    "isFree": 3,
+    "isMastery": 368,
+    "activeEffectImage": 368,
+    "unlockConstraint": 200,
+    "keystonesInRadius": 1573,
+    "recipe": 875,
+    "isJewelSocket": 19,
+    "isGenericAttribute": 293,
+    "isKeystone": 33,
+    "flavourText": 46,
+    "isBlighted": 22,
+    "grantedStrength": 62,
+    "weaponPassivePointsGranted": 1,
+    "passivePointsGranted": 1,
+    "grantedDexterity": 55,
+    "isMultipleChoiceOption": 15,
+    "multipleChoiceParent": 15,
+    "isMultipleChoice": 5,
+    "grantedIntelligence": 45,
+    "classStartIndex": 6
+  },
+  "edge_field_counts": {
+    "from": 6076,
+    "to": 6076,
+    "orbit": 1878,
+    "orbitX": 1735,
+    "orbitY": 1735
+  },
+  "grantedSkill_rows": 53,
+  "grantedSkill_fields": [
+    "baseType",
+    "descrText",
+    "frameType",
+    "frameTypeId",
+    "gemSkill",
+    "gemTabs",
+    "h",
+    "icon",
+    "identified",
+    "ilvl",
+    "league",
+    "name",
+    "properties",
+    "realm",
+    "secDescrText",
+    "support",
+    "typeLine",
+    "verified",
+    "w",
+    "weaponRequirements"
+  ],
+  "ascendancy_ids_in_nodes": [
+    "Druid1",
+    "Druid2",
+    "Druid3",
+    "Duelist1",
+    "Duelist2",
+    "Duelist3",
+    "Huntress1",
+    "Huntress2",
+    "Huntress3",
+    "Marauder1",
+    "Marauder2",
+    "Marauder3",
+    "Mercenary1",
+    "Mercenary2",
+    "Mercenary3",
+    "Monk1",
+    "Monk2",
+    "Monk3",
+    "Ranger1",
+    "Ranger2",
+    "Ranger3",
+    "Shadow1",
+    "Shadow2",
+    "Shadow3",
+    "Sorceress1",
+    "Sorceress2",
+    "Sorceress3",
+    "Templar1",
+    "Templar2",
+    "Templar3",
+    "Warrior1",
+    "Warrior2",
+    "Warrior3",
+    "Witch1",
+    "Witch2",
+    "Witch3"
+  ],
+  "ascendancy_ids_not_declared": [
+    "Duelist1",
+    "Duelist2",
+    "Duelist3",
+    "Marauder1",
+    "Marauder2",
+    "Marauder3",
+    "Shadow1",
+    "Shadow2",
+    "Shadow3",
+    "Templar1",
+    "Templar2",
+    "Templar3"
+  ],
+  "null_id_ascendancy_rows": [
+    {
+      "pointer": "/nodes/41311",
+      "skill": 41311,
+      "name": "",
+      "ascendancyId": "Templar1"
+    },
+    {
+      "pointer": "/nodes/2275",
+      "skill": 2275,
+      "name": "",
+      "ascendancyId": "Templar1"
+    },
+    {
+      "pointer": "/nodes/63764",
+      "skill": 63764,
+      "name": "",
+      "ascendancyId": "Templar1"
+    },
+    {
+      "pointer": "/nodes/25881",
+      "skill": 25881,
+      "name": "",
+      "ascendancyId": "Templar1"
+    },
+    {
+      "pointer": "/nodes/13663",
+      "skill": 13663,
+      "name": "",
+      "ascendancyId": "Templar1"
+    },
+    {
+      "pointer": "/nodes/4986",
+      "skill": 4986,
+      "name": "",
+      "ascendancyId": "Templar1"
+    },
+    {
+      "pointer": "/nodes/15918",
+      "skill": 15918,
+      "name": "",
+      "ascendancyId": "Templar1"
+    },
+    {
+      "pointer": "/nodes/46103",
+      "skill": 46103,
+      "name": "",
+      "ascendancyId": "Templar1"
+    },
+    {
+      "pointer": "/nodes/44889",
+      "skill": 44889,
+      "name": "",
+      "ascendancyId": "Templar1"
+    },
+    {
+      "pointer": "/nodes/63633",
+      "skill": 63633,
+      "name": "",
+      "ascendancyId": "Templar1"
+    },
+    {
+      "pointer": "/nodes/23443",
+      "skill": 23443,
+      "name": "",
+      "ascendancyId": "Templar1"
+    },
+    {
+      "pointer": "/nodes/33239",
+      "skill": 33239,
+      "name": "",
+      "ascendancyId": "Templar1"
+    },
+    {
+      "pointer": "/nodes/23732",
+      "skill": 23732,
+      "name": "",
+      "ascendancyId": "Templar1"
+    },
+    {
+      "pointer": "/nodes/35998",
+      "skill": 35998,
+      "name": "",
+      "ascendancyId": "Templar1"
+    },
+    {
+      "pointer": "/nodes/21974",
+      "skill": 21974,
+      "name": "",
+      "ascendancyId": "Templar1"
+    },
+    {
+      "pointer": "/nodes/47526",
+      "skill": 47526,
+      "name": "",
+      "ascendancyId": "Templar1"
+    },
+    {
+      "pointer": "/nodes/35715",
+      "skill": 35715,
+      "name": "",
+      "ascendancyId": "Templar1"
+    },
+    {
+      "pointer": "/nodes/47628",
+      "skill": 47628,
+      "name": "",
+      "ascendancyId": "Templar2"
+    },
+    {
+      "pointer": "/nodes/51455",
+      "skill": 51455,
+      "name": "",
+      "ascendancyId": "Templar2"
+    },
+    {
+      "pointer": "/nodes/62882",
+      "skill": 62882,
+      "name": "",
+      "ascendancyId": "Templar2"
+    },
+    {
+      "pointer": "/nodes/28385",
+      "skill": 28385,
+      "name": "",
+      "ascendancyId": "Templar2"
+    },
+    {
+      "pointer": "/nodes/54063",
+      "skill": 54063,
+      "name": "",
+      "ascendancyId": "Templar2"
+    },
+    {
+      "pointer": "/nodes/2187",
+      "skill": 2187,
+      "name": "",
+      "ascendancyId": "Templar2"
+    },
+    {
+      "pointer": "/nodes/18096",
+      "skill": 18096,
+      "name": "",
+      "ascendancyId": "Templar2"
+    },
+    {
+      "pointer": "/nodes/20211",
+      "skill": 20211,
+      "name": "",
+      "ascendancyId": "Templar2"
+    },
+    {
+      "pointer": "/nodes/443",
+      "skill": 443,
+      "name": "",
+      "ascendancyId": "Templar2"
+    },
+    {
+      "pointer": "/nodes/32191",
+      "skill": 32191,
+      "name": "",
+      "ascendancyId": "Templar2"
+    },
+    {
+      "pointer": "/nodes/49398",
+      "skill": 49398,
+      "name": "",
+      "ascendancyId": "Templar2"
+    },
+    {
+      "pointer": "/nodes/15462",
+      "skill": 15462,
+      "name": "",
+      "ascendancyId": "Templar2"
+    },
+    {
+      "pointer": "/nodes/9216",
+      "skill": 9216,
+      "name": "",
+      "ascendancyId": "Templar2"
+    },
+    {
+      "pointer": "/nodes/21676",
+      "skill": 21676,
+      "name": "",
+      "ascendancyId": "Templar2"
+    },
+    {
+      "pointer": "/nodes/45846",
+      "skill": 45846,
+      "name": "",
+      "ascendancyId": "Templar2"
+    },
+    {
+      "pointer": "/nodes/23641",
+      "skill": 23641,
+      "name": "",
+      "ascendancyId": "Templar2"
+    },
+    {
+      "pointer": "/nodes/26353",
+      "skill": 26353,
+      "name": "",
+      "ascendancyId": "Templar2"
+    },
+    {
+      "pointer": "/nodes/10763",
+      "skill": 10763,
+      "name": "",
+      "ascendancyId": "Templar3"
+    },
+    {
+      "pointer": "/nodes/48905",
+      "skill": 48905,
+      "name": "",
+      "ascendancyId": "Templar3"
+    },
+    {
+      "pointer": "/nodes/21448",
+      "skill": 21448,
+      "name": "",
+      "ascendancyId": "Templar3"
+    },
+    {
+      "pointer": "/nodes/56468",
+      "skill": 56468,
+      "name": "",
+      "ascendancyId": "Templar3"
+    },
+    {
+      "pointer": "/nodes/27155",
+      "skill": 27155,
+      "name": "",
+      "ascendancyId": "Templar3"
+    },
+    {
+      "pointer": "/nodes/7659",
+      "skill": 7659,
+      "name": "",
+      "ascendancyId": "Templar3"
+    },
+    {
+      "pointer": "/nodes/59905",
+      "skill": 59905,
+      "name": "",
+      "ascendancyId": "Templar3"
+    },
+    {
+      "pointer": "/nodes/65044",
+      "skill": 65044,
+      "name": "",
+      "ascendancyId": "Templar3"
+    },
+    {
+      "pointer": "/nodes/31686",
+      "skill": 31686,
+      "name": "",
+      "ascendancyId": "Templar3"
+    },
+    {
+      "pointer": "/nodes/51122",
+      "skill": 51122,
+      "name": "",
+      "ascendancyId": "Templar3"
+    },
+    {
+      "pointer": "/nodes/12040",
+      "skill": 12040,
+      "name": "",
+      "ascendancyId": "Templar3"
+    },
+    {
+      "pointer": "/nodes/41624",
+      "skill": 41624,
+      "name": "",
+      "ascendancyId": "Templar3"
+    },
+    {
+      "pointer": "/nodes/55300",
+      "skill": 55300,
+      "name": "",
+      "ascendancyId": "Templar3"
+    },
+    {
+      "pointer": "/nodes/51742",
+      "skill": 51742,
+      "name": "",
+      "ascendancyId": "Templar3"
+    },
+    {
+      "pointer": "/nodes/38100",
+      "skill": 38100,
+      "name": "",
+      "ascendancyId": "Templar3"
+    },
+    {
+      "pointer": "/nodes/48936",
+      "skill": 48936,
+      "name": "",
+      "ascendancyId": "Templar3"
+    },
+    {
+      "pointer": "/nodes/950",
+      "skill": 950,
+      "name": "",
+      "ascendancyId": "Templar3"
+    },
+    {
+      "pointer": "/nodes/20041",
+      "skill": 20041,
+      "name": "",
+      "ascendancyId": "Druid3"
+    },
+    {
+      "pointer": "/nodes/33582",
+      "skill": 33582,
+      "name": "",
+      "ascendancyId": "Druid3"
+    },
+    {
+      "pointer": "/nodes/13752",
+      "skill": 13752,
+      "name": "",
+      "ascendancyId": "Druid3"
+    },
+    {
+      "pointer": "/nodes/31579",
+      "skill": 31579,
+      "name": "",
+      "ascendancyId": "Druid3"
+    },
+    {
+      "pointer": "/nodes/19259",
+      "skill": 19259,
+      "name": "",
+      "ascendancyId": "Druid3"
+    },
+    {
+      "pointer": "/nodes/60599",
+      "skill": 60599,
+      "name": "",
+      "ascendancyId": "Druid3"
+    },
+    {
+      "pointer": "/nodes/35388",
+      "skill": 35388,
+      "name": "",
+      "ascendancyId": "Druid3"
+    },
+    {
+      "pointer": "/nodes/39772",
+      "skill": 39772,
+      "name": "",
+      "ascendancyId": "Druid3"
+    },
+    {
+      "pointer": "/nodes/55382",
+      "skill": 55382,
+      "name": "",
+      "ascendancyId": "Druid3"
+    },
+    {
+      "pointer": "/nodes/44207",
+      "skill": 44207,
+      "name": "",
+      "ascendancyId": "Druid3"
+    },
+    {
+      "pointer": "/nodes/59091",
+      "skill": 59091,
+      "name": "",
+      "ascendancyId": "Druid3"
+    },
+    {
+      "pointer": "/nodes/39614",
+      "skill": 39614,
+      "name": "",
+      "ascendancyId": "Druid3"
+    },
+    {
+      "pointer": "/nodes/12816",
+      "skill": 12816,
+      "name": "",
+      "ascendancyId": "Druid3"
+    },
+    {
+      "pointer": "/nodes/6830",
+      "skill": 6830,
+      "name": "",
+      "ascendancyId": "Druid3"
+    },
+    {
+      "pointer": "/nodes/2573",
+      "skill": 2573,
+      "name": "",
+      "ascendancyId": "Druid3"
+    },
+    {
+      "pointer": "/nodes/35311",
+      "skill": 35311,
+      "name": "",
+      "ascendancyId": "Druid3"
+    },
+    {
+      "pointer": "/nodes/28429",
+      "skill": 28429,
+      "name": "",
+      "ascendancyId": "Druid3"
+    },
+    {
+      "pointer": "/nodes/40246",
+      "skill": 40246,
+      "name": "",
+      "ascendancyId": "Marauder2"
+    },
+    {
+      "pointer": "/nodes/28539",
+      "skill": 28539,
+      "name": "",
+      "ascendancyId": "Marauder2"
+    },
+    {
+      "pointer": "/nodes/31425",
+      "skill": 31425,
+      "name": "",
+      "ascendancyId": "Marauder2"
+    },
+    {
+      "pointer": "/nodes/21343",
+      "skill": 21343,
+      "name": "",
+      "ascendancyId": "Marauder2"
+    },
+    {
+      "pointer": "/nodes/4615",
+      "skill": 4615,
+      "name": "",
+      "ascendancyId": "Marauder2"
+    },
+    {
+      "pointer": "/nodes/65098",
+      "skill": 65098,
+      "name": "",
+      "ascendancyId": "Marauder2"
+    },
+    {
+      "pointer": "/nodes/44561",
+      "skill": 44561,
+      "name": "",
+      "ascendancyId": "Marauder2"
+    },
+    {
+      "pointer": "/nodes/6207",
+      "skill": 6207,
+      "name": "",
+      "ascendancyId": "Marauder2"
+    },
+    {
+      "pointer": "/nodes/14143",
+      "skill": 14143,
+      "name": "",
+      "ascendancyId": "Marauder2"
+    },
+    {
+      "pointer": "/nodes/36598",
+      "skill": 36598,
+      "name": "",
+      "ascendancyId": "Marauder2"
+    },
+    {
+      "pointer": "/nodes/6799",
+      "skill": 6799,
+      "name": "",
+      "ascendancyId": "Marauder2"
+    },
+    {
+      "pointer": "/nodes/40358",
+      "skill": 40358,
+      "name": "",
+      "ascendancyId": "Marauder2"
+    },
+    {
+      "pointer": "/nodes/12261",
+      "skill": 12261,
+      "name": "",
+      "ascendancyId": "Marauder2"
+    },
+    {
+      "pointer": "/nodes/43012",
+      "skill": 43012,
+      "name": "",
+      "ascendancyId": "Marauder2"
+    },
+    {
+      "pointer": "/nodes/21651",
+      "skill": 21651,
+      "name": "",
+      "ascendancyId": "Marauder2"
+    },
+    {
+      "pointer": "/nodes/25495",
+      "skill": 25495,
+      "name": "",
+      "ascendancyId": "Marauder2"
+    },
+    {
+      "pointer": "/nodes/54579",
+      "skill": 54579,
+      "name": "",
+      "ascendancyId": "Marauder2"
+    },
+    {
+      "pointer": "/nodes/34881",
+      "skill": 34881,
+      "name": "",
+      "ascendancyId": "Marauder1"
+    },
+    {
+      "pointer": "/nodes/8532",
+      "skill": 8532,
+      "name": "",
+      "ascendancyId": "Marauder1"
+    },
+    {
+      "pointer": "/nodes/31553",
+      "skill": 31553,
+      "name": "",
+      "ascendancyId": "Marauder1"
+    },
+    {
+      "pointer": "/nodes/12389",
+      "skill": 12389,
+      "name": "",
+      "ascendancyId": "Marauder1"
+    },
+    {
+      "pointer": "/nodes/14199",
+      "skill": 14199,
+      "name": "",
+      "ascendancyId": "Marauder1"
+    },
+    {
+      "pointer": "/nodes/42816",
+      "skill": 42816,
+      "name": "",
+      "ascendancyId": "Marauder1"
+    },
+    {
+      "pointer": "/nodes/62672",
+      "skill": 62672,
+      "name": "",
+      "ascendancyId": "Marauder1"
+    },
+    {
+      "pointer": "/nodes/13434",
+      "skill": 13434,
+      "name": "",
+      "ascendancyId": "Marauder1"
+    },
+    {
+      "pointer": "/nodes/33810",
+      "skill": 33810,
+      "name": "",
+      "ascendancyId": "Marauder1"
+    },
+    {
+      "pointer": "/nodes/12004",
+      "skill": 12004,
+      "name": "",
+      "ascendancyId": "Marauder1"
+    },
+    {
+      "pointer": "/nodes/28460",
+      "skill": 28460,
+      "name": "",
+      "ascendancyId": "Marauder1"
+    },
+    {
+      "pointer": "/nodes/13216",
+      "skill": 13216,
+      "name": "",
+      "ascendancyId": "Marauder1"
+    },
+    {
+      "pointer": "/nodes/28814",
+      "skill": 28814,
+      "name": "",
+      "ascendancyId": "Marauder1"
+    },
+    {
+      "pointer": "/nodes/41136",
+      "skill": 41136,
+      "name": "",
+      "ascendancyId": "Marauder1"
+    },
+    {
+      "pointer": "/nodes/65136",
+      "skill": 65136,
+      "name": "",
+      "ascendancyId": "Marauder1"
+    },
+    {
+      "pointer": "/nodes/9842",
+      "skill": 9842,
+      "name": "",
+      "ascendancyId": "Marauder1"
+    },
+    {
+      "pointer": "/nodes/16732",
+      "skill": 16732,
+      "name": "",
+      "ascendancyId": "Marauder1"
+    },
+    {
+      "pointer": "/nodes/31558",
+      "skill": 31558,
+      "name": "",
+      "ascendancyId": "Marauder3"
+    },
+    {
+      "pointer": "/nodes/18654",
+      "skill": 18654,
+      "name": "",
+      "ascendancyId": "Marauder3"
+    },
+    {
+      "pointer": "/nodes/47952",
+      "skill": 47952,
+      "name": "",
+      "ascendancyId": "Marauder3"
+    },
+    {
+      "pointer": "/nodes/63748",
+      "skill": 63748,
+      "name": "",
+      "ascendancyId": "Marauder3"
+    },
+    {
+      "pointer": "/nodes/12826",
+      "skill": 12826,
+      "name": "",
+      "ascendancyId": "Marauder3"
+    },
+    {
+      "pointer": "/nodes/18068",
+      "skill": 18068,
+      "name": "",
+      "ascendancyId": "Marauder3"
+    },
+    {
+      "pointer": "/nodes/23860",
+      "skill": 23860,
+      "name": "",
+      "ascendancyId": "Marauder3"
+    },
+    {
+      "pointer": "/nodes/23647",
+      "skill": 23647,
+      "name": "",
+      "ascendancyId": "Marauder3"
+    },
+    {
+      "pointer": "/nodes/21773",
+      "skill": 21773,
+      "name": "",
+      "ascendancyId": "Marauder3"
+    },
+    {
+      "pointer": "/nodes/12411",
+      "skill": 12411,
+      "name": "",
+      "ascendancyId": "Marauder3"
+    },
+    {
+      "pointer": "/nodes/30817",
+      "skill": 30817,
+      "name": "",
+      "ascendancyId": "Marauder3"
+    },
+    {
+      "pointer": "/nodes/47642",
+      "skill": 47642,
+      "name": "",
+      "ascendancyId": "Marauder3"
+    },
+    {
+      "pointer": "/nodes/38626",
+      "skill": 38626,
+      "name": "",
+      "ascendancyId": "Marauder3"
+    },
+    {
+      "pointer": "/nodes/11674",
+      "skill": 11674,
+      "name": "",
+      "ascendancyId": "Marauder3"
+    },
+    {
+      "pointer": "/nodes/52088",
+      "skill": 52088,
+      "name": "",
+      "ascendancyId": "Marauder3"
+    },
+    {
+      "pointer": "/nodes/61057",
+      "skill": 61057,
+      "name": "",
+      "ascendancyId": "Marauder3"
+    },
+    {
+      "pointer": "/nodes/51916",
+      "skill": 51916,
+      "name": "",
+      "ascendancyId": "Marauder3"
+    },
+    {
+      "pointer": "/nodes/52006",
+      "skill": 52006,
+      "name": "",
+      "ascendancyId": "Duelist2"
+    },
+    {
+      "pointer": "/nodes/40226",
+      "skill": 40226,
+      "name": "",
+      "ascendancyId": "Duelist2"
+    },
+    {
+      "pointer": "/nodes/40002",
+      "skill": 40002,
+      "name": "",
+      "ascendancyId": "Duelist2"
+    },
+    {
+      "pointer": "/nodes/29718",
+      "skill": 29718,
+      "name": "",
+      "ascendancyId": "Duelist2"
+    },
+    {
+      "pointer": "/nodes/7040",
+      "skill": 7040,
+      "name": "",
+      "ascendancyId": "Duelist2"
+    },
+    {
+      "pointer": "/nodes/36189",
+      "skill": 36189,
+      "name": "",
+      "ascendancyId": "Duelist2"
+    },
+    {
+      "pointer": "/nodes/39210",
+      "skill": 39210,
+      "name": "",
+      "ascendancyId": "Duelist2"
+    },
+    {
+      "pointer": "/nodes/14460",
+      "skill": 14460,
+      "name": "",
+      "ascendancyId": "Duelist2"
+    },
+    {
+      "pointer": "/nodes/30474",
+      "skill": 30474,
+      "name": "",
+      "ascendancyId": "Duelist2"
+    },
+    {
+      "pointer": "/nodes/19198",
+      "skill": 19198,
+      "name": "",
+      "ascendancyId": "Duelist2"
+    },
+    {
+      "pointer": "/nodes/15395",
+      "skill": 15395,
+      "name": "",
+      "ascendancyId": "Duelist2"
+    },
+    {
+      "pointer": "/nodes/62406",
+      "skill": 62406,
+      "name": "",
+      "ascendancyId": "Duelist2"
+    },
+    {
+      "pointer": "/nodes/60949",
+      "skill": 60949,
+      "name": "",
+      "ascendancyId": "Duelist2"
+    },
+    {
+      "pointer": "/nodes/3731",
+      "skill": 3731,
+      "name": "",
+      "ascendancyId": "Duelist2"
+    },
+    {
+      "pointer": "/nodes/55891",
+      "skill": 55891,
+      "name": "",
+      "ascendancyId": "Duelist2"
+    },
+    {
+      "pointer": "/nodes/60122",
+      "skill": 60122,
+      "name": "",
+      "ascendancyId": "Duelist2"
+    },
+    {
+      "pointer": "/nodes/39383",
+      "skill": 39383,
+      "name": "",
+      "ascendancyId": "Duelist2"
+    },
+    {
+      "pointer": "/nodes/12098",
+      "skill": 12098,
+      "name": "",
+      "ascendancyId": "Duelist1"
+    },
+    {
+      "pointer": "/nodes/31717",
+      "skill": 31717,
+      "name": "",
+      "ascendancyId": "Duelist1"
+    },
+    {
+      "pointer": "/nodes/59474",
+      "skill": 59474,
+      "name": "",
+      "ascendancyId": "Duelist1"
+    },
+    {
+      "pointer": "/nodes/61500",
+      "skill": 61500,
+      "name": "",
+      "ascendancyId": "Duelist1"
+    },
+    {
+      "pointer": "/nodes/57973",
+      "skill": 57973,
+      "name": "",
+      "ascendancyId": "Duelist1"
+    },
+    {
+      "pointer": "/nodes/48546",
+      "skill": 48546,
+      "name": "",
+      "ascendancyId": "Duelist1"
+    },
+    {
+      "pointer": "/nodes/23826",
+      "skill": 23826,
+      "name": "",
+      "ascendancyId": "Duelist1"
+    },
+    {
+      "pointer": "/nodes/32222",
+      "skill": 32222,
+      "name": "",
+      "ascendancyId": "Duelist1"
+    },
+    {
+      "pointer": "/nodes/63843",
+      "skill": 63843,
+      "name": "",
+      "ascendancyId": "Duelist1"
+    },
+    {
+      "pointer": "/nodes/25913",
+      "skill": 25913,
+      "name": "",
+      "ascendancyId": "Duelist1"
+    },
+    {
+      "pointer": "/nodes/62674",
+      "skill": 62674,
+      "name": "",
+      "ascendancyId": "Duelist1"
+    },
+    {
+      "pointer": "/nodes/61889",
+      "skill": 61889,
+      "name": "",
+      "ascendancyId": "Duelist1"
+    },
+    {
+      "pointer": "/nodes/7046",
+      "skill": 7046,
+      "name": "",
+      "ascendancyId": "Duelist1"
+    },
+    {
+      "pointer": "/nodes/57256",
+      "skill": 57256,
+      "name": "",
+      "ascendancyId": "Duelist1"
+    },
+    {
+      "pointer": "/nodes/38949",
+      "skill": 38949,
+      "name": "",
+      "ascendancyId": "Duelist1"
+    },
+    {
+      "pointer": "/nodes/40407",
+      "skill": 40407,
+      "name": "",
+      "ascendancyId": "Duelist1"
+    },
+    {
+      "pointer": "/nodes/62386",
+      "skill": 62386,
+      "name": "",
+      "ascendancyId": "Duelist1"
+    },
+    {
+      "pointer": "/nodes/3610",
+      "skill": 3610,
+      "name": "",
+      "ascendancyId": "Duelist3"
+    },
+    {
+      "pointer": "/nodes/27311",
+      "skill": 27311,
+      "name": "",
+      "ascendancyId": "Duelist3"
+    },
+    {
+      "pointer": "/nodes/43326",
+      "skill": 43326,
+      "name": "",
+      "ascendancyId": "Duelist3"
+    },
+    {
+      "pointer": "/nodes/16700",
+      "skill": 16700,
+      "name": "",
+      "ascendancyId": "Duelist3"
+    },
+    {
+      "pointer": "/nodes/429",
+      "skill": 429,
+      "name": "",
+      "ascendancyId": "Duelist3"
+    },
+    {
+      "pointer": "/nodes/48446",
+      "skill": 48446,
+      "name": "",
+      "ascendancyId": "Duelist3"
+    },
+    {
+      "pointer": "/nodes/40548",
+      "skill": 40548,
+      "name": "",
+      "ascendancyId": "Duelist3"
+    },
+    {
+      "pointer": "/nodes/36503",
+      "skill": 36503,
+      "name": "",
+      "ascendancyId": "Duelist3"
+    },
+    {
+      "pointer": "/nodes/467",
+      "skill": 467,
+      "name": "",
+      "ascendancyId": "Duelist3"
+    },
+    {
+      "pointer": "/nodes/42683",
+      "skill": 42683,
+      "name": "",
+      "ascendancyId": "Duelist3"
+    },
+    {
+      "pointer": "/nodes/33436",
+      "skill": 33436,
+      "name": "",
+      "ascendancyId": "Duelist3"
+    },
+    {
+      "pointer": "/nodes/47676",
+      "skill": 47676,
+      "name": "",
+      "ascendancyId": "Duelist3"
+    },
+    {
+      "pointer": "/nodes/2375",
+      "skill": 2375,
+      "name": "",
+      "ascendancyId": "Duelist3"
+    },
+    {
+      "pointer": "/nodes/35088",
+      "skill": 35088,
+      "name": "",
+      "ascendancyId": "Duelist3"
+    },
+    {
+      "pointer": "/nodes/62573",
+      "skill": 62573,
+      "name": "",
+      "ascendancyId": "Duelist3"
+    },
+    {
+      "pointer": "/nodes/3198",
+      "skill": 3198,
+      "name": "",
+      "ascendancyId": "Duelist3"
+    },
+    {
+      "pointer": "/nodes/10889",
+      "skill": 10889,
+      "name": "",
+      "ascendancyId": "Duelist3"
+    },
+    {
+      "pointer": "/nodes/29322",
+      "skill": 29322,
+      "name": "",
+      "ascendancyId": "Shadow2"
+    },
+    {
+      "pointer": "/nodes/38263",
+      "skill": 38263,
+      "name": "",
+      "ascendancyId": "Shadow2"
+    },
+    {
+      "pointer": "/nodes/15622",
+      "skill": 15622,
+      "name": "",
+      "ascendancyId": "Shadow2"
+    },
+    {
+      "pointer": "/nodes/42151",
+      "skill": 42151,
+      "name": "",
+      "ascendancyId": "Shadow2"
+    },
+    {
+      "pointer": "/nodes/27091",
+      "skill": 27091,
+      "name": "",
+      "ascendancyId": "Shadow2"
+    },
+    {
+      "pointer": "/nodes/58418",
+      "skill": 58418,
+      "name": "",
+      "ascendancyId": "Shadow2"
+    },
+    {
+      "pointer": "/nodes/1226",
+      "skill": 1226,
+      "name": "",
+      "ascendancyId": "Shadow2"
+    },
+    {
+      "pointer": "/nodes/52001",
+      "skill": 52001,
+      "name": "",
+      "ascendancyId": "Shadow2"
+    },
+    {
+      "pointer": "/nodes/4991",
+      "skill": 4991,
+      "name": "",
+      "ascendancyId": "Shadow2"
+    },
+    {
+      "pointer": "/nodes/56451",
+      "skill": 56451,
+      "name": "",
+      "ascendancyId": "Shadow2"
+    },
+    {
+      "pointer": "/nodes/13317",
+      "skill": 13317,
+      "name": "",
+      "ascendancyId": "Shadow2"
+    },
+    {
+      "pointer": "/nodes/37563",
+      "skill": 37563,
+      "name": "",
+      "ascendancyId": "Shadow2"
+    },
+    {
+      "pointer": "/nodes/36668",
+      "skill": 36668,
+      "name": "",
+      "ascendancyId": "Shadow2"
+    },
+    {
+      "pointer": "/nodes/1894",
+      "skill": 1894,
+      "name": "",
+      "ascendancyId": "Shadow2"
+    },
+    {
+      "pointer": "/nodes/60377",
+      "skill": 60377,
+      "name": "",
+      "ascendancyId": "Shadow2"
+    },
+    {
+      "pointer": "/nodes/30803",
+      "skill": 30803,
+      "name": "",
+      "ascendancyId": "Shadow2"
+    },
+    {
+      "pointer": "/nodes/45406",
+      "skill": 45406,
+      "name": "",
+      "ascendancyId": "Shadow2"
+    },
+    {
+      "pointer": "/nodes/2373",
+      "skill": 2373,
+      "name": "",
+      "ascendancyId": "Ranger2"
+    },
+    {
+      "pointer": "/nodes/50878",
+      "skill": 50878,
+      "name": "",
+      "ascendancyId": "Ranger2"
+    },
+    {
+      "pointer": "/nodes/30837",
+      "skill": 30837,
+      "name": "",
+      "ascendancyId": "Ranger2"
+    },
+    {
+      "pointer": "/nodes/7336",
+      "skill": 7336,
+      "name": "",
+      "ascendancyId": "Ranger2"
+    },
+    {
+      "pointer": "/nodes/55373",
+      "skill": 55373,
+      "name": "",
+      "ascendancyId": "Ranger2"
+    },
+    {
+      "pointer": "/nodes/11023",
+      "skill": 11023,
+      "name": "",
+      "ascendancyId": "Ranger2"
+    },
+    {
+      "pointer": "/nodes/48655",
+      "skill": 48655,
+      "name": "",
+      "ascendancyId": "Ranger2"
+    },
+    {
+      "pointer": "/nodes/43835",
+      "skill": 43835,
+      "name": "",
+      "ascendancyId": "Ranger2"
+    },
+    {
+      "pointer": "/nodes/42936",
+      "skill": 42936,
+      "name": "",
+      "ascendancyId": "Ranger2"
+    },
+    {
+      "pointer": "/nodes/9529",
+      "skill": 9529,
+      "name": "",
+      "ascendancyId": "Ranger2"
+    },
+    {
+      "pointer": "/nodes/21719",
+      "skill": 21719,
+      "name": "",
+      "ascendancyId": "Ranger2"
+    },
+    {
+      "pointer": "/nodes/33201",
+      "skill": 33201,
+      "name": "",
+      "ascendancyId": "Ranger2"
+    },
+    {
+      "pointer": "/nodes/5363",
+      "skill": 5363,
+      "name": "",
+      "ascendancyId": "Ranger2"
+    },
+    {
+      "pointer": "/nodes/34963",
+      "skill": 34963,
+      "name": "",
+      "ascendancyId": "Ranger2"
+    },
+    {
+      "pointer": "/nodes/14957",
+      "skill": 14957,
+      "name": "",
+      "ascendancyId": "Ranger2"
+    },
+    {
+      "pointer": "/nodes/47937",
+      "skill": 47937,
+      "name": "",
+      "ascendancyId": "Ranger2"
+    },
+    {
+      "pointer": "/nodes/24665",
+      "skill": 24665,
+      "name": "",
+      "ascendancyId": "Ranger2"
+    },
+    {
+      "pointer": "/nodes/12799",
+      "skill": 12799,
+      "name": "",
+      "ascendancyId": "Shadow1"
+    },
+    {
+      "pointer": "/nodes/29307",
+      "skill": 29307,
+      "name": "",
+      "ascendancyId": "Shadow1"
+    },
+    {
+      "pointer": "/nodes/22050",
+      "skill": 22050,
+      "name": "",
+      "ascendancyId": "Shadow1"
+    },
+    {
+      "pointer": "/nodes/20159",
+      "skill": 20159,
+      "name": "",
+      "ascendancyId": "Shadow1"
+    },
+    {
+      "pointer": "/nodes/1053",
+      "skill": 1053,
+      "name": "",
+      "ascendancyId": "Shadow1"
+    },
+    {
+      "pointer": "/nodes/19530",
+      "skill": 19530,
+      "name": "",
+      "ascendancyId": "Shadow1"
+    },
+    {
+      "pointer": "/nodes/11312",
+      "skill": 11312,
+      "name": "",
+      "ascendancyId": "Shadow1"
+    },
+    {
+      "pointer": "/nodes/63282",
+      "skill": 63282,
+      "name": "",
+      "ascendancyId": "Shadow1"
+    },
+    {
+      "pointer": "/nodes/49159",
+      "skill": 49159,
+      "name": "",
+      "ascendancyId": "Shadow1"
+    },
+    {
+      "pointer": "/nodes/36460",
+      "skill": 36460,
+      "name": "",
+      "ascendancyId": "Shadow1"
+    },
+    {
+      "pointer": "/nodes/42596",
+      "skill": 42596,
+      "name": "",
+      "ascendancyId": "Shadow1"
+    },
+    {
+      "pointer": "/nodes/33215",
+      "skill": 33215,
+      "name": "",
+      "ascendancyId": "Shadow1"
+    },
+    {
+      "pointer": "/nodes/30998",
+      "skill": 30998,
+      "name": "",
+      "ascendancyId": "Shadow1"
+    },
+    {
+      "pointer": "/nodes/43404",
+      "skill": 43404,
+      "name": "",
+      "ascendancyId": "Shadow1"
+    },
+    {
+      "pointer": "/nodes/10414",
+      "skill": 10414,
+      "name": "",
+      "ascendancyId": "Shadow1"
+    },
+    {
+      "pointer": "/nodes/25344",
+      "skill": 25344,
+      "name": "",
+      "ascendancyId": "Shadow1"
+    },
+    {
+      "pointer": "/nodes/5162",
+      "skill": 5162,
+      "name": "",
+      "ascendancyId": "Shadow1"
+    },
+    {
+      "pointer": "/nodes/45769",
+      "skill": 45769,
+      "name": "",
+      "ascendancyId": "Shadow3"
+    },
+    {
+      "pointer": "/nodes/9707",
+      "skill": 9707,
+      "name": "",
+      "ascendancyId": "Shadow3"
+    },
+    {
+      "pointer": "/nodes/30145",
+      "skill": 30145,
+      "name": "",
+      "ascendancyId": "Shadow3"
+    },
+    {
+      "pointer": "/nodes/30024",
+      "skill": 30024,
+      "name": "",
+      "ascendancyId": "Shadow3"
+    },
+    {
+      "pointer": "/nodes/64016",
+      "skill": 64016,
+      "name": "",
+      "ascendancyId": "Shadow3"
+    },
+    {
+      "pointer": "/nodes/12504",
+      "skill": 12504,
+      "name": "",
+      "ascendancyId": "Shadow3"
+    },
+    {
+      "pointer": "/nodes/59432",
+      "skill": 59432,
+      "name": "",
+      "ascendancyId": "Shadow3"
+    },
+    {
+      "pointer": "/nodes/28353",
+      "skill": 28353,
+      "name": "",
+      "ascendancyId": "Shadow3"
+    },
+    {
+      "pointer": "/nodes/38102",
+      "skill": 38102,
+      "name": "",
+      "ascendancyId": "Shadow3"
+    },
+    {
+      "pointer": "/nodes/48915",
+      "skill": 48915,
+      "name": "",
+      "ascendancyId": "Shadow3"
+    },
+    {
+      "pointer": "/nodes/37921",
+      "skill": 37921,
+      "name": "",
+      "ascendancyId": "Shadow3"
+    },
+    {
+      "pointer": "/nodes/62818",
+      "skill": 62818,
+      "name": "",
+      "ascendancyId": "Shadow3"
+    },
+    {
+      "pointer": "/nodes/6971",
+      "skill": 6971,
+      "name": "",
+      "ascendancyId": "Shadow3"
+    },
+    {
+      "pointer": "/nodes/2357",
+      "skill": 2357,
+      "name": "",
+      "ascendancyId": "Shadow3"
+    },
+    {
+      "pointer": "/nodes/13794",
+      "skill": 13794,
+      "name": "",
+      "ascendancyId": "Shadow3"
+    },
+    {
+      "pointer": "/nodes/42657",
+      "skill": 42657,
+      "name": "",
+      "ascendancyId": "Shadow3"
+    },
+    {
+      "pointer": "/nodes/50198",
+      "skill": 50198,
+      "name": "",
+      "ascendancyId": "Shadow3"
+    },
+    {
+      "pointer": "/nodes/38813",
+      "skill": 38813,
+      "name": "",
+      "ascendancyId": "Huntress3"
+    },
+    {
+      "pointer": "/nodes/30100",
+      "skill": 30100,
+      "name": "",
+      "ascendancyId": "Huntress3"
+    }
+  ],
+  "duplicate_non_null_ascendancy_ids": {},
+  "edge_checks": {
+    "missing_endpoints": [],
+    "duplicate_directed_pairs": [],
+    "reverse_distinct_pairs": 0,
+    "self_loops": [
+      [
+        3440,
+        "35653",
+        "35653"
+      ]
+    ],
+    "from_out_mismatches": [],
+    "to_in_mismatches": [
+      [
+        0,
+        "root",
+        "50459"
+      ],
+      [
+        1,
+        "root",
+        "47175"
+      ],
+      [
+        2,
+        "root",
+        "50986"
+      ],
+      [
+        3,
+        "root",
+        "61525"
+      ],
+      [
+        4,
+        "root",
+        "54447"
+      ],
+      [
+        5,
+        "root",
+        "44683"
+      ]
+    ],
+    "incident_index_mismatches": []
+  },
+  "jewelSlots_not_flagged": [
+    36634,
+    33989,
+    41263,
+    31683,
+    28475,
+    6230,
+    48768,
+    34483,
+    33631,
+    59740,
+    63132,
+    36044
+  ],
+  "group_missing": [
+    "root"
+  ],
+  "representatives": {
+    "32534": {
+      "pointer": "/nodes/32534",
+      "value": {
+        "id": "AscendancyWarrior1Start",
+        "skill": 32534,
+        "name": "Titan",
+        "icon": "Art/2DArt/SkillIcons/passives/damage.png",
+        "ascendancyId": "Warrior1",
+        "isAscendancyStart": true,
+        "stats": [],
+        "group": 77,
+        "orbit": 9,
+        "orbitIndex": 96,
+        "x": -18967,
+        "y": 4344.19,
+        "out": [
+          "35453",
+          "19424",
+          "13715",
+          "51690",
+          "29323"
+        ],
+        "in": [
+          "47175"
+        ],
+        "edges": [
+          2820,
+          118,
+          119,
+          120,
+          121,
+          122
+        ]
+      }
+    },
+    "60634": {
+      "pointer": "/nodes/60634",
+      "value": {
+        "id": "AscendancyWarrior1Notable6",
+        "skill": 60634,
+        "name": "Colossal Capacity",
+        "icon": "Art/2DArt/SkillIcons/passives/Titan/TitanAdditionalInventory.png",
+        "isNotable": true,
+        "ascendancyId": "Warrior1",
+        "stats": [
+          "Carry a Chest which adds 20 Inventory Slots"
+        ],
+        "group": 77,
+        "orbit": 5,
+        "orbitIndex": 48,
+        "x": -18392.8,
+        "y": 4012.69,
+        "out": [
+          "27418"
+        ],
+        "in": [
+          "19424"
+        ],
+        "edges": [
+          114,
+          111
+        ]
+      }
+    },
+    "47175": {
+      "pointer": "/nodes/47175",
+      "value": {
+        "id": "marauder594",
+        "skill": 47175,
+        "name": "MARAUDER",
+        "icon": "Art/2DArt/SkillIcons/passives/blankStr.png",
+        "stats": [],
+        "classStartIndex": [
+          0,
+          6
+        ],
+        "group": 746,
+        "orbit": 0,
+        "orbitIndex": 0,
+        "x": -1271.19,
+        "y": 733.095,
+        "out": [
+          "16732",
+          "51916",
+          "54579",
+          "5852",
+          "33812",
+          "32534",
+          "3936",
+          "38646"
+        ],
+        "in": [],
+        "edges": [
+          1,
+          2815,
+          2816,
+          2817,
+          2818,
+          2819,
+          2820,
+          2821,
+          2822
+        ]
+      }
+    },
+    "22541": {
+      "pointer": "/nodes/22541",
+      "value": {
+        "id": "AscendancyWarrior3Notable1",
+        "skill": 22541,
+        "name": "Heat of the Forge",
+        "icon": "Art/2DArt/SkillIcons/passives/SmithofKitava/SmithofKitavaTriggerFireSpellsMeleeWeapon.png",
+        "isNotable": true,
+        "ascendancyId": "Warrior3",
+        "grantedSkill": {
+          "realm": "poe2",
+          "verified": false,
+          "w": 1,
+          "h": 1,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvQmxhbmtHZW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/250ec3ed08/BlankGem.png",
+          "support": false,
+          "league": null,
+          "name": "",
+          "typeLine": "Fire Spell on Hit",
+          "baseType": "Fire Spell on Hit",
+          "ilvl": 0,
+          "identified": true,
+          "properties": [
+            {
+              "name": "[Buff], [Persistent], [Trigger], [Fire], [Meta]",
+              "values": [],
+              "displayMode": 0
+            },
+            {
+              "name": "Level",
+              "values": [
+                [
+                  "1",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 5
+            }
+          ],
+          "secDescrText": "While active, gains [Energy|Energy] when you [Hit] enemies with [Melee] [Attack|Attacks] and triggers socketed [Fire] spells on reaching maximum [Energy|Energy].",
+          "gemTabs": [
+            {
+              "name": null,
+              "pages": [
+                {
+                  "stats": [
+                    "Gains 3 [Energy] per [Power] of enemies you [Hit] with [Melee] [Attack|Attacks], modified by the percentage of the enemy's [AilmentThreshold|Ailment Threshold] the [Hit] will deal",
+                    "Can only socket [Fire] [Spell|Spells]\nTriggers all Socketed [Spell|Spells] and loses all [Energy|Energy] on reaching maximum [Energy|Energy]"
+                  ],
+                  "skillName": "Fire Spell on Melee Hit"
+                }
+              ]
+            },
+            {
+              "name": null,
+              "pages": [
+                {
+                  "properties": [],
+                  "stats": [
+                    "Supported Skills Cost nothing",
+                    "Socketed Skills deal 10% increased damage",
+                    "Has 10 maximum Energy per 0.1 seconds of base cast time of Socketed [Spell|Spells]"
+                  ],
+                  "skillName": ""
+                }
+              ]
+            }
+          ],
+          "gemSkill": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU21pdGhPZktpdGF2YVRyaWdnZXJGaXJlYmFsbHNTa2lsbEljb24iLCJyZWFsbSI6InBvZTIifV0/a1ca8da3fd/SmithOfKitavaTriggerFireballsSkillIcon.png",
+          "descrText": "Place one or more Skill Gems into this Meta Gem's sockets in the Skills Panel. The socketed Skills will be incorporated into the Meta Gem's effect.",
+          "frameType": 4,
+          "frameTypeId": "Gem"
+        },
+        "stats": [
+          "Grants Skill: <underline>{Fire Spell on Hit}"
+        ],
+        "group": 5,
+        "orbit": 0,
+        "orbitIndex": 0,
+        "x": -22167.2,
+        "y": 6439.13,
+        "out": [],
+        "in": [
+          "5386"
+        ],
+        "edges": [
+          30
+        ]
+      }
+    }
+  },
+  "override_example": {
+    "pointer": "/classes/1/ascendancies/3",
+    "value": {
+      "id": "Witch3b",
+      "name": "Abyssal Lich",
+      "image": "Art/2DArt/BaseClassIllustrations/LichAbyssalAscendancy.png",
+      "offsetX": -5.82236e-05,
+      "offsetY": 1332,
+      "flavourText": "The Well of Souls is yours to command.",
+      "flavourTextColour": "d6e5fe",
+      "flavourTextSize": 135,
+      "flavourTextRect": {
+        "x": 0,
+        "y": 400,
+        "width": 1000,
+        "height": 500
+      },
+      "overridePairs": {
+        "23352": 390,
+        "26085": 41162,
+        "2877": 36863,
+        "2516": 11705,
+        "8611": 28740,
+        "62797": 11965,
+        "20772": 15028,
+        "51142": 15373,
+        "36696": 31398,
+        "33141": 30732,
+        "39241": 59609,
+        "2995": 12474,
+        "58751": 35941
+      }
+    },
+    "replacement": {
+      "pointer": "/skillOverrides/390",
+      "value": {
+        "id": "AscendancyAltWitch1Notable1",
+        "skill": 390,
+        "name": "Rupture the Flesh",
+        "icon": "Art/2DArt/SkillIcons/passives/Lich/LichCursedEnemiesExplodeChaos.png",
+        "isNotable": true,
+        "ascendancyId": "Witch3b",
+        "stats": [
+          "[Curse|Cursed] Enemies Killed by you, or by [Allies] in your [Presence], have a 33% chance to Explode, dealing a quarter of their maximum Life as [Physical] Damage"
+        ]
+      }
+    }
+  }
+}

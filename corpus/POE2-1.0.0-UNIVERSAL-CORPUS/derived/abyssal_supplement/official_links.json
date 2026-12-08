@@ -1,0 +1,1810 @@
+{
+  "official_source": {
+    "commit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+    "version_status": "commit_labeled_0.5.5",
+    "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+    "git_blob_sha1": "04f67f6704c9076ddd4ae6ca67174224dfb72899",
+    "bytes": 5140821,
+    "local_path": "research/character_source_probe/sources/cb2bea1941d74198815c.bin",
+    "manifest": {
+      "request_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+      "final_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+      "collected_at": "2026-09-16T22:51:32.370314+00:00",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 5140821,
+      "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+      "path": "sources/cb2bea1941d74198815c.bin",
+      "source_kind": "official_repository",
+      "version_status": "commit_labeled_0.5.5"
+    }
+  },
+  "links": [
+    {
+      "expression_id": "1d53c9402972e0b5:table:25291",
+      "ids": [
+        "AscendancyWitch3Start_"
+      ],
+      "hashes": [
+        "23710"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "nodes_candidate",
+      "candidates": [
+        {
+          "area": "nodes",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/23710",
+          "pointer": "/nodes/23710",
+          "object_key": "23710",
+          "internal_id": "AscendancyWitch3Start_",
+          "skill": 23710,
+          "name": "Necromancer",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "1d53c9402972e0b5:table:25291:official",
+      "page_id": "1d53c9402972e0b5:page",
+      "source": {
+        "page_id": "1d53c9402972e0b5:page",
+        "source_url": "https://poe2db.tw/kr/Necromancer",
+        "collected_at": "2026-09-17T18:11:21.444529+00:00",
+        "sha256": "fa4090fbe9756798f2ac4433f5cbf4de4d5e73ce8de9f0839267880691f5be92",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/0",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/1d53c9402972e0b5590b.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:38108"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": []
+    },
+    {
+      "expression_id": "be6b82d429386fce:table:25112",
+      "ids": [
+        "curses7"
+      ],
+      "hashes": [
+        "28229"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "nodes_candidate",
+      "candidates": [
+        {
+          "area": "nodes",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/28229",
+          "pointer": "/nodes/28229",
+          "object_key": "28229",
+          "internal_id": "curses7",
+          "skill": 28229,
+          "name": "Curse Area",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "be6b82d429386fce:table:25112:official",
+      "page_id": "be6b82d429386fce:page",
+      "source": {
+        "page_id": "be6b82d429386fce:page",
+        "source_url": "https://poe2db.tw/kr/Curse_Area",
+        "collected_at": "2026-09-17T18:11:23.251252+00:00",
+        "sha256": "8a46385f9ecec7857b3188f2e4166873aeebc7820e2a261cd2a8aef0f5fa0d21",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/1",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/be6b82d429386fce9bec.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:39345"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": []
+    },
+    {
+      "expression_id": "be6b82d429386fce:table:1164353",
+      "ids": [
+        "curses8"
+      ],
+      "hashes": [
+        "8540"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "nodes_candidate",
+      "candidates": [
+        {
+          "area": "nodes",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/8540",
+          "pointer": "/nodes/8540",
+          "object_key": "8540",
+          "internal_id": "curses8",
+          "skill": 8540,
+          "name": "Curse Area",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "be6b82d429386fce:table:1164353:official",
+      "page_id": "be6b82d429386fce:page",
+      "source": {
+        "page_id": "be6b82d429386fce:page",
+        "source_url": "https://poe2db.tw/kr/Curse_Area",
+        "collected_at": "2026-09-17T18:11:23.251252+00:00",
+        "sha256": "8a46385f9ecec7857b3188f2e4166873aeebc7820e2a261cd2a8aef0f5fa0d21",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/1",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/be6b82d429386fce9bec.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:39345"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": []
+    },
+    {
+      "expression_id": "be6b82d429386fce:table:1166021",
+      "ids": [
+        "curses9"
+      ],
+      "hashes": [
+        "45230"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "nodes_candidate",
+      "candidates": [
+        {
+          "area": "nodes",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/45230",
+          "pointer": "/nodes/45230",
+          "object_key": "45230",
+          "internal_id": "curses9",
+          "skill": 45230,
+          "name": "Curse Area",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "be6b82d429386fce:table:1166021:official",
+      "page_id": "be6b82d429386fce:page",
+      "source": {
+        "page_id": "be6b82d429386fce:page",
+        "source_url": "https://poe2db.tw/kr/Curse_Area",
+        "collected_at": "2026-09-17T18:11:23.251252+00:00",
+        "sha256": "8a46385f9ecec7857b3188f2e4166873aeebc7820e2a261cd2a8aef0f5fa0d21",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/1",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/be6b82d429386fce9bec.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:39345"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": []
+    },
+    {
+      "expression_id": "be6b82d429386fce:table:1168239",
+      "ids": [
+        "AscendancyWitch3Small1"
+      ],
+      "hashes": [
+        "8611"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "nodes_candidate",
+      "candidates": [
+        {
+          "area": "nodes",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/8611",
+          "pointer": "/nodes/8611",
+          "object_key": "8611",
+          "internal_id": "AscendancyWitch3Small1",
+          "skill": 8611,
+          "name": "Curse Area",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "be6b82d429386fce:table:1168239:official",
+      "page_id": "be6b82d429386fce:page",
+      "source": {
+        "page_id": "be6b82d429386fce:page",
+        "source_url": "https://poe2db.tw/kr/Curse_Area",
+        "collected_at": "2026-09-17T18:11:23.251252+00:00",
+        "sha256": "8a46385f9ecec7857b3188f2e4166873aeebc7820e2a261cd2a8aef0f5fa0d21",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/1",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/be6b82d429386fce9bec.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:39345"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": [
+        {
+          "relation_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/1/ascendancies/3/overridePairs/8611:override",
+          "kind": "override",
+          "owner_pointer": "/classes/1/ascendancies/3",
+          "owner_record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/1/ascendancies/3",
+          "pointer": "/classes/1/ascendancies/3/overridePairs/8611",
+          "order": 4,
+          "original": {
+            "reference_value": "8611",
+            "searched_areas": [
+              "nodes",
+              "skillOverrides"
+            ],
+            "candidates": [
+              {
+                "pointer": "/nodes/8611",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/8611",
+                "area": "nodes"
+              }
+            ],
+            "status": "resolved_reference"
+          },
+          "replacement": {
+            "reference_value": 28740,
+            "searched_areas": [
+              "nodes",
+              "skillOverrides"
+            ],
+            "candidates": [
+              {
+                "pointer": "/skillOverrides/28740",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/skillOverrides/28740",
+                "area": "skillOverrides"
+              }
+            ],
+            "status": "resolved_reference"
+          }
+        }
+      ]
+    },
+    {
+      "expression_id": "be6b82d429386fce:table:1170677",
+      "ids": [
+        "AscendancyWitch3Small2"
+      ],
+      "hashes": [
+        "62797"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "nodes_candidate",
+      "candidates": [
+        {
+          "area": "nodes",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/62797",
+          "pointer": "/nodes/62797",
+          "object_key": "62797",
+          "internal_id": "AscendancyWitch3Small2",
+          "skill": 62797,
+          "name": "Curse Area",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "be6b82d429386fce:table:1170677:official",
+      "page_id": "be6b82d429386fce:page",
+      "source": {
+        "page_id": "be6b82d429386fce:page",
+        "source_url": "https://poe2db.tw/kr/Curse_Area",
+        "collected_at": "2026-09-17T18:11:23.251252+00:00",
+        "sha256": "8a46385f9ecec7857b3188f2e4166873aeebc7820e2a261cd2a8aef0f5fa0d21",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/1",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/be6b82d429386fce9bec.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:39345"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": [
+        {
+          "relation_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/1/ascendancies/3/overridePairs/62797:override",
+          "kind": "override",
+          "owner_pointer": "/classes/1/ascendancies/3",
+          "owner_record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/1/ascendancies/3",
+          "pointer": "/classes/1/ascendancies/3/overridePairs/62797",
+          "order": 5,
+          "original": {
+            "reference_value": "62797",
+            "searched_areas": [
+              "nodes",
+              "skillOverrides"
+            ],
+            "candidates": [
+              {
+                "pointer": "/nodes/62797",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/62797",
+                "area": "nodes"
+              }
+            ],
+            "status": "resolved_reference"
+          },
+          "replacement": {
+            "reference_value": 11965,
+            "searched_areas": [
+              "nodes",
+              "skillOverrides"
+            ],
+            "candidates": [
+              {
+                "pointer": "/skillOverrides/11965",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/skillOverrides/11965",
+                "area": "skillOverrides"
+              }
+            ],
+            "status": "resolved_reference"
+          }
+        }
+      ]
+    },
+    {
+      "expression_id": "873a714824dc64c8:table:24995",
+      "ids": [
+        "minion_reservation3_"
+      ],
+      "hashes": [
+        "53444"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "nodes_candidate",
+      "candidates": [
+        {
+          "area": "nodes",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/53444",
+          "pointer": "/nodes/53444",
+          "object_key": "53444",
+          "internal_id": "minion_reservation3_",
+          "skill": 53444,
+          "name": "Minion Duration",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "873a714824dc64c8:table:24995:official",
+      "page_id": "873a714824dc64c8:page",
+      "source": {
+        "page_id": "873a714824dc64c8:page",
+        "source_url": "https://poe2db.tw/kr/Minion_Duration",
+        "collected_at": "2026-09-17T18:11:25.226654+00:00",
+        "sha256": "63acf08a2b58e340f38fdfd6bf07d9e9bee63effcf72a84c0a92b63cdcb1894e",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/2",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/873a714824dc64c83fa1.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:40381"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": []
+    },
+    {
+      "expression_id": "873a714824dc64c8:table:1164039",
+      "ids": [
+        "minion_reservation9"
+      ],
+      "hashes": [
+        "52676"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "nodes_candidate",
+      "candidates": [
+        {
+          "area": "nodes",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/52676",
+          "pointer": "/nodes/52676",
+          "object_key": "52676",
+          "internal_id": "minion_reservation9",
+          "skill": 52676,
+          "name": "Minion Duration",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "873a714824dc64c8:table:1164039:official",
+      "page_id": "873a714824dc64c8:page",
+      "source": {
+        "page_id": "873a714824dc64c8:page",
+        "source_url": "https://poe2db.tw/kr/Minion_Duration",
+        "collected_at": "2026-09-17T18:11:25.226654+00:00",
+        "sha256": "63acf08a2b58e340f38fdfd6bf07d9e9bee63effcf72a84c0a92b63cdcb1894e",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/2",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/873a714824dc64c83fa1.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:40381"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": []
+    },
+    {
+      "expression_id": "873a714824dc64c8:table:1165827",
+      "ids": [
+        "oracle_big_family4_"
+      ],
+      "hashes": [
+        "829"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "nodes_candidate",
+      "candidates": [
+        {
+          "area": "nodes",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/829",
+          "pointer": "/nodes/829",
+          "object_key": "829",
+          "internal_id": "oracle_big_family4_",
+          "skill": 829,
+          "name": "Minion Duration",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "873a714824dc64c8:table:1165827:official",
+      "page_id": "873a714824dc64c8:page",
+      "source": {
+        "page_id": "873a714824dc64c8:page",
+        "source_url": "https://poe2db.tw/kr/Minion_Duration",
+        "collected_at": "2026-09-17T18:11:25.226654+00:00",
+        "sha256": "63acf08a2b58e340f38fdfd6bf07d9e9bee63effcf72a84c0a92b63cdcb1894e",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/2",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/873a714824dc64c83fa1.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:40381"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": []
+    },
+    {
+      "expression_id": "873a714824dc64c8:table:1167608",
+      "ids": [
+        "oracle_big_family5"
+      ],
+      "hashes": [
+        "19966"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "nodes_candidate",
+      "candidates": [
+        {
+          "area": "nodes",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/19966",
+          "pointer": "/nodes/19966",
+          "object_key": "19966",
+          "internal_id": "oracle_big_family5",
+          "skill": 19966,
+          "name": "Minion Duration",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "873a714824dc64c8:table:1167608:official",
+      "page_id": "873a714824dc64c8:page",
+      "source": {
+        "page_id": "873a714824dc64c8:page",
+        "source_url": "https://poe2db.tw/kr/Minion_Duration",
+        "collected_at": "2026-09-17T18:11:25.226654+00:00",
+        "sha256": "63acf08a2b58e340f38fdfd6bf07d9e9bee63effcf72a84c0a92b63cdcb1894e",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/2",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/873a714824dc64c83fa1.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:40381"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": []
+    },
+    {
+      "expression_id": "873a714824dc64c8:table:1169120",
+      "ids": [
+        "AscendancyAltWitch3Small3"
+      ],
+      "hashes": [
+        "15028"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "skillOverrides_candidate",
+      "candidates": [
+        {
+          "area": "skillOverrides",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/skillOverrides/15028",
+          "pointer": "/skillOverrides/15028",
+          "object_key": "15028",
+          "internal_id": "AscendancyAltWitch3Small3",
+          "skill": 15028,
+          "name": "Minion Duration",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "873a714824dc64c8:table:1169120:official",
+      "page_id": "873a714824dc64c8:page",
+      "source": {
+        "page_id": "873a714824dc64c8:page",
+        "source_url": "https://poe2db.tw/kr/Minion_Duration",
+        "collected_at": "2026-09-17T18:11:25.226654+00:00",
+        "sha256": "63acf08a2b58e340f38fdfd6bf07d9e9bee63effcf72a84c0a92b63cdcb1894e",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/2",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/873a714824dc64c83fa1.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:40381"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": [
+        {
+          "relation_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/1/ascendancies/3/overridePairs/20772:override",
+          "kind": "override",
+          "owner_pointer": "/classes/1/ascendancies/3",
+          "owner_record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/1/ascendancies/3",
+          "pointer": "/classes/1/ascendancies/3/overridePairs/20772",
+          "order": 6,
+          "original": {
+            "reference_value": "20772",
+            "searched_areas": [
+              "nodes",
+              "skillOverrides"
+            ],
+            "candidates": [
+              {
+                "pointer": "/nodes/20772",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/20772",
+                "area": "nodes"
+              }
+            ],
+            "status": "resolved_reference"
+          },
+          "replacement": {
+            "reference_value": 15028,
+            "searched_areas": [
+              "nodes",
+              "skillOverrides"
+            ],
+            "candidates": [
+              {
+                "pointer": "/skillOverrides/15028",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/skillOverrides/15028",
+                "area": "skillOverrides"
+              }
+            ],
+            "status": "resolved_reference"
+          }
+        }
+      ]
+    },
+    {
+      "expression_id": "da7c929279df3bcb:table:25813",
+      "ids": [
+        "AscendancyAltWitch3Small4"
+      ],
+      "hashes": [
+        "15373"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "skillOverrides_candidate",
+      "candidates": [
+        {
+          "area": "skillOverrides",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/skillOverrides/15373",
+          "pointer": "/skillOverrides/15373",
+          "object_key": "15373",
+          "internal_id": "AscendancyAltWitch3Small4",
+          "skill": 15373,
+          "name": "Minion Reservation Efficiency",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "da7c929279df3bcb:table:25813:official",
+      "page_id": "da7c929279df3bcb:page",
+      "source": {
+        "page_id": "da7c929279df3bcb:page",
+        "source_url": "https://poe2db.tw/kr/Minion_Reservation_Efficiency",
+        "collected_at": "2026-09-17T18:11:27.306482+00:00",
+        "sha256": "c074b9288c81e9a405db45bf59a9e5df6e7b98d1327d6ffa9417b47306280cd1",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/3",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/da7c929279df3bcb5623.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:41235"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": [
+        {
+          "relation_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/1/ascendancies/3/overridePairs/51142:override",
+          "kind": "override",
+          "owner_pointer": "/classes/1/ascendancies/3",
+          "owner_record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/1/ascendancies/3",
+          "pointer": "/classes/1/ascendancies/3/overridePairs/51142",
+          "order": 7,
+          "original": {
+            "reference_value": "51142",
+            "searched_areas": [
+              "nodes",
+              "skillOverrides"
+            ],
+            "candidates": [
+              {
+                "pointer": "/nodes/51142",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/51142",
+                "area": "nodes"
+              }
+            ],
+            "status": "resolved_reference"
+          },
+          "replacement": {
+            "reference_value": 15373,
+            "searched_areas": [
+              "nodes",
+              "skillOverrides"
+            ],
+            "candidates": [
+              {
+                "pointer": "/skillOverrides/15373",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/skillOverrides/15373",
+                "area": "skillOverrides"
+              }
+            ],
+            "status": "resolved_reference"
+          }
+        }
+      ]
+    },
+    {
+      "expression_id": "601cf18a7d2a612a:table:25970",
+      "ids": [
+        "AscendancyWitch1Small1"
+      ],
+      "hashes": [
+        "19482"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "nodes_candidate",
+      "candidates": [
+        {
+          "area": "nodes",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/19482",
+          "pointer": "/nodes/19482",
+          "object_key": "19482",
+          "internal_id": "AscendancyWitch1Small1",
+          "skill": 19482,
+          "name": "Life",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "601cf18a7d2a612a:table:25970:official",
+      "page_id": "601cf18a7d2a612a:page",
+      "source": {
+        "page_id": "601cf18a7d2a612a:page",
+        "source_url": "https://poe2db.tw/kr/Life",
+        "collected_at": "2026-09-17T18:11:28.783023+00:00",
+        "sha256": "5e9caf570443389bdc6f863573a490d1124d9c69a07e879997acbe4f5757e10a",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/4",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/601cf18a7d2a612a2723.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:42714"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": []
+    },
+    {
+      "expression_id": "601cf18a7d2a612a:table:42462",
+      "ids": [
+        "AscendancyWitch1Small2"
+      ],
+      "hashes": [
+        "46016"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "nodes_candidate",
+      "candidates": [
+        {
+          "area": "nodes",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/46016",
+          "pointer": "/nodes/46016",
+          "object_key": "46016",
+          "internal_id": "AscendancyWitch1Small2",
+          "skill": 46016,
+          "name": "Life",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "601cf18a7d2a612a:table:42462:official",
+      "page_id": "601cf18a7d2a612a:page",
+      "source": {
+        "page_id": "601cf18a7d2a612a:page",
+        "source_url": "https://poe2db.tw/kr/Life",
+        "collected_at": "2026-09-17T18:11:28.783023+00:00",
+        "sha256": "5e9caf570443389bdc6f863573a490d1124d9c69a07e879997acbe4f5757e10a",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/4",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/601cf18a7d2a612a2723.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:42714"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": []
+    },
+    {
+      "expression_id": "601cf18a7d2a612a:table:44741",
+      "ids": [
+        "AscendancyWitch1Small3"
+      ],
+      "hashes": [
+        "8854"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "nodes_candidate",
+      "candidates": [
+        {
+          "area": "nodes",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/8854",
+          "pointer": "/nodes/8854",
+          "object_key": "8854",
+          "internal_id": "AscendancyWitch1Small3",
+          "skill": 8854,
+          "name": "Life",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "601cf18a7d2a612a:table:44741:official",
+      "page_id": "601cf18a7d2a612a:page",
+      "source": {
+        "page_id": "601cf18a7d2a612a:page",
+        "source_url": "https://poe2db.tw/kr/Life",
+        "collected_at": "2026-09-17T18:11:28.783023+00:00",
+        "sha256": "5e9caf570443389bdc6f863573a490d1124d9c69a07e879997acbe4f5757e10a",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/4",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/601cf18a7d2a612a2723.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:42714"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": []
+    },
+    {
+      "expression_id": "601cf18a7d2a612a:table:47019",
+      "ids": [
+        "AscendancyWitch1Small4"
+      ],
+      "hashes": [
+        "7793"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "nodes_candidate",
+      "candidates": [
+        {
+          "area": "nodes",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/7793",
+          "pointer": "/nodes/7793",
+          "object_key": "7793",
+          "internal_id": "AscendancyWitch1Small4",
+          "skill": 7793,
+          "name": "Life",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "601cf18a7d2a612a:table:47019:official",
+      "page_id": "601cf18a7d2a612a:page",
+      "source": {
+        "page_id": "601cf18a7d2a612a:page",
+        "source_url": "https://poe2db.tw/kr/Life",
+        "collected_at": "2026-09-17T18:11:28.783023+00:00",
+        "sha256": "5e9caf570443389bdc6f863573a490d1124d9c69a07e879997acbe4f5757e10a",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/4",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/601cf18a7d2a612a2723.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:42714"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": []
+    },
+    {
+      "expression_id": "601cf18a7d2a612a:table:49293",
+      "ids": [
+        "AscendancyWitch2Small3"
+      ],
+      "hashes": [
+        "7656"
+      ],
+      "status": "official_target_not_found",
+      "candidate_space": "none",
+      "candidates": [],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "601cf18a7d2a612a:table:49293:official",
+      "page_id": "601cf18a7d2a612a:page",
+      "source": {
+        "page_id": "601cf18a7d2a612a:page",
+        "source_url": "https://poe2db.tw/kr/Life",
+        "collected_at": "2026-09-17T18:11:28.783023+00:00",
+        "sha256": "5e9caf570443389bdc6f863573a490d1124d9c69a07e879997acbe4f5757e10a",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/4",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/601cf18a7d2a612a2723.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:42714"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": []
+    },
+    {
+      "expression_id": "f6b6606b6e923a9b:table:25910",
+      "ids": [
+        "energy_shield2_"
+      ],
+      "hashes": [
+        "60013"
+      ],
+      "status": "official_target_not_found",
+      "candidate_space": "none",
+      "candidates": [],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "f6b6606b6e923a9b:table:25910:official",
+      "page_id": "f6b6606b6e923a9b:page",
+      "source": {
+        "page_id": "f6b6606b6e923a9b:page",
+        "source_url": "https://poe2db.tw/kr/Energy_Shield",
+        "collected_at": "2026-09-17T18:11:30.961585+00:00",
+        "sha256": "2da787a751ce162b41066106ad6d2ca7df65d2c7d706fd585ceab8d30cfee3a9",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/5",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/f6b6606b6e923a9bce57.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:43533"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": []
+    },
+    {
+      "expression_id": "f6b6606b6e923a9b:table:27566",
+      "ids": [
+        "energy_shield5"
+      ],
+      "hashes": [
+        "38558"
+      ],
+      "status": "official_target_not_found",
+      "candidate_space": "none",
+      "candidates": [],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "f6b6606b6e923a9b:table:27566:official",
+      "page_id": "f6b6606b6e923a9b:page",
+      "source": {
+        "page_id": "f6b6606b6e923a9b:page",
+        "source_url": "https://poe2db.tw/kr/Energy_Shield",
+        "collected_at": "2026-09-17T18:11:30.961585+00:00",
+        "sha256": "2da787a751ce162b41066106ad6d2ca7df65d2c7d706fd585ceab8d30cfee3a9",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/5",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/f6b6606b6e923a9bce57.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:43533"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": []
+    },
+    {
+      "expression_id": "f6b6606b6e923a9b:table:29185",
+      "ids": [
+        "energy_shield6_"
+      ],
+      "hashes": [
+        "40959"
+      ],
+      "status": "official_target_not_found",
+      "candidate_space": "none",
+      "candidates": [],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "f6b6606b6e923a9b:table:29185:official",
+      "page_id": "f6b6606b6e923a9b:page",
+      "source": {
+        "page_id": "f6b6606b6e923a9b:page",
+        "source_url": "https://poe2db.tw/kr/Energy_Shield",
+        "collected_at": "2026-09-17T18:11:30.961585+00:00",
+        "sha256": "2da787a751ce162b41066106ad6d2ca7df65d2c7d706fd585ceab8d30cfee3a9",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/5",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/f6b6606b6e923a9bce57.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:43533"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": []
+    },
+    {
+      "expression_id": "f6b6606b6e923a9b:table:30804",
+      "ids": [
+        "energy_shield8"
+      ],
+      "hashes": [
+        "18549"
+      ],
+      "status": "official_target_not_found",
+      "candidate_space": "none",
+      "candidates": [],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "f6b6606b6e923a9b:table:30804:official",
+      "page_id": "f6b6606b6e923a9b:page",
+      "source": {
+        "page_id": "f6b6606b6e923a9b:page",
+        "source_url": "https://poe2db.tw/kr/Energy_Shield",
+        "collected_at": "2026-09-17T18:11:30.961585+00:00",
+        "sha256": "2da787a751ce162b41066106ad6d2ca7df65d2c7d706fd585ceab8d30cfee3a9",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/5",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/f6b6606b6e923a9bce57.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:43533"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": []
+    },
+    {
+      "expression_id": "f6b6606b6e923a9b:table:32422",
+      "ids": [
+        "energy_shield9"
+      ],
+      "hashes": [
+        "6006"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "nodes_candidate",
+      "candidates": [
+        {
+          "area": "nodes",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/6006",
+          "pointer": "/nodes/6006",
+          "object_key": "6006",
+          "internal_id": "energy_shield9",
+          "skill": 6006,
+          "name": "Energy Shield",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "f6b6606b6e923a9b:table:32422:official",
+      "page_id": "f6b6606b6e923a9b:page",
+      "source": {
+        "page_id": "f6b6606b6e923a9b:page",
+        "source_url": "https://poe2db.tw/kr/Energy_Shield",
+        "collected_at": "2026-09-17T18:11:30.961585+00:00",
+        "sha256": "2da787a751ce162b41066106ad6d2ca7df65d2c7d706fd585ceab8d30cfee3a9",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/5",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/f6b6606b6e923a9bce57.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:43533"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": []
+    },
+    {
+      "expression_id": "5f02ab71087cc87d:table:25980",
+      "ids": [
+        "power_charges10"
+      ],
+      "hashes": [
+        "46380"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "nodes_candidate",
+      "candidates": [
+        {
+          "area": "nodes",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/46380",
+          "pointer": "/nodes/46380",
+          "object_key": "46380",
+          "internal_id": "power_charges10",
+          "skill": 46380,
+          "name": "Energy Shield if Consumed Power Charge",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "5f02ab71087cc87d:table:25980:official",
+      "page_id": "5f02ab71087cc87d:page",
+      "source": {
+        "page_id": "5f02ab71087cc87d:page",
+        "source_url": "https://poe2db.tw/kr/Energy_Shield_if_Consumed_Power_Charge",
+        "collected_at": "2026-09-17T18:11:33.045049+00:00",
+        "sha256": "630a664632a1b36e590ae345cf9e363ebbb38a06cda88200a9479ef400dd7450",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/6",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/5f02ab71087cc87de135.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:44613"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": []
+    },
+    {
+      "expression_id": "5f02ab71087cc87d:table:1165689",
+      "ids": [
+        "power_charges11"
+      ],
+      "hashes": [
+        "21327"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "nodes_candidate",
+      "candidates": [
+        {
+          "area": "nodes",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/21327",
+          "pointer": "/nodes/21327",
+          "object_key": "21327",
+          "internal_id": "power_charges11",
+          "skill": 21327,
+          "name": "Energy Shield if Consumed Power Charge",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "5f02ab71087cc87d:table:1165689:official",
+      "page_id": "5f02ab71087cc87d:page",
+      "source": {
+        "page_id": "5f02ab71087cc87d:page",
+        "source_url": "https://poe2db.tw/kr/Energy_Shield_if_Consumed_Power_Charge",
+        "collected_at": "2026-09-17T18:11:33.045049+00:00",
+        "sha256": "630a664632a1b36e590ae345cf9e363ebbb38a06cda88200a9479ef400dd7450",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/6",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/5f02ab71087cc87de135.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:44613"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": []
+    },
+    {
+      "expression_id": "5f02ab71087cc87d:table:1167863",
+      "ids": [
+        "power_charges12"
+      ],
+      "hashes": [
+        "56876"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "nodes_candidate",
+      "candidates": [
+        {
+          "area": "nodes",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/56876",
+          "pointer": "/nodes/56876",
+          "object_key": "56876",
+          "internal_id": "power_charges12",
+          "skill": 56876,
+          "name": "Energy Shield if Consumed Power Charge",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "5f02ab71087cc87d:table:1167863:official",
+      "page_id": "5f02ab71087cc87d:page",
+      "source": {
+        "page_id": "5f02ab71087cc87d:page",
+        "source_url": "https://poe2db.tw/kr/Energy_Shield_if_Consumed_Power_Charge",
+        "collected_at": "2026-09-17T18:11:33.045049+00:00",
+        "sha256": "630a664632a1b36e590ae345cf9e363ebbb38a06cda88200a9479ef400dd7450",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/6",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/5f02ab71087cc87de135.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:44613"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": []
+    },
+    {
+      "expression_id": "5f02ab71087cc87d:table:1170584",
+      "ids": [
+        "AscendancyWitch3Small8"
+      ],
+      "hashes": [
+        "2995"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "nodes_candidate",
+      "candidates": [
+        {
+          "area": "nodes",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/2995",
+          "pointer": "/nodes/2995",
+          "object_key": "2995",
+          "internal_id": "AscendancyWitch3Small8",
+          "skill": 2995,
+          "name": "Energy Shield if Consumed Power Charge",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "5f02ab71087cc87d:table:1170584:official",
+      "page_id": "5f02ab71087cc87d:page",
+      "source": {
+        "page_id": "5f02ab71087cc87d:page",
+        "source_url": "https://poe2db.tw/kr/Energy_Shield_if_Consumed_Power_Charge",
+        "collected_at": "2026-09-17T18:11:33.045049+00:00",
+        "sha256": "630a664632a1b36e590ae345cf9e363ebbb38a06cda88200a9479ef400dd7450",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/6",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/5f02ab71087cc87de135.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:44613"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": [
+        {
+          "relation_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/1/ascendancies/3/overridePairs/2995:override",
+          "kind": "override",
+          "owner_pointer": "/classes/1/ascendancies/3",
+          "owner_record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/1/ascendancies/3",
+          "pointer": "/classes/1/ascendancies/3/overridePairs/2995",
+          "order": 11,
+          "original": {
+            "reference_value": "2995",
+            "searched_areas": [
+              "nodes",
+              "skillOverrides"
+            ],
+            "candidates": [
+              {
+                "pointer": "/nodes/2995",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/2995",
+                "area": "nodes"
+              }
+            ],
+            "status": "resolved_reference"
+          },
+          "replacement": {
+            "reference_value": 12474,
+            "searched_areas": [
+              "nodes",
+              "skillOverrides"
+            ],
+            "candidates": [
+              {
+                "pointer": "/skillOverrides/12474",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/skillOverrides/12474",
+                "area": "skillOverrides"
+              }
+            ],
+            "status": "resolved_reference"
+          }
+        }
+      ]
+    },
+    {
+      "expression_id": "5f02ab71087cc87d:table:1173003",
+      "ids": [
+        "AscendancyAltWitch3Small8"
+      ],
+      "hashes": [
+        "12474"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "skillOverrides_candidate",
+      "candidates": [
+        {
+          "area": "skillOverrides",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/skillOverrides/12474",
+          "pointer": "/skillOverrides/12474",
+          "object_key": "12474",
+          "internal_id": "AscendancyAltWitch3Small8",
+          "skill": 12474,
+          "name": "Energy Shield if Consumed Power Charge",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "5f02ab71087cc87d:table:1173003:official",
+      "page_id": "5f02ab71087cc87d:page",
+      "source": {
+        "page_id": "5f02ab71087cc87d:page",
+        "source_url": "https://poe2db.tw/kr/Energy_Shield_if_Consumed_Power_Charge",
+        "collected_at": "2026-09-17T18:11:33.045049+00:00",
+        "sha256": "630a664632a1b36e590ae345cf9e363ebbb38a06cda88200a9479ef400dd7450",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/6",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/5f02ab71087cc87de135.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:44613"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": [
+        {
+          "relation_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/1/ascendancies/3/overridePairs/2995:override",
+          "kind": "override",
+          "owner_pointer": "/classes/1/ascendancies/3",
+          "owner_record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/1/ascendancies/3",
+          "pointer": "/classes/1/ascendancies/3/overridePairs/2995",
+          "order": 11,
+          "original": {
+            "reference_value": "2995",
+            "searched_areas": [
+              "nodes",
+              "skillOverrides"
+            ],
+            "candidates": [
+              {
+                "pointer": "/nodes/2995",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/2995",
+                "area": "nodes"
+              }
+            ],
+            "status": "resolved_reference"
+          },
+          "replacement": {
+            "reference_value": 12474,
+            "searched_areas": [
+              "nodes",
+              "skillOverrides"
+            ],
+            "candidates": [
+              {
+                "pointer": "/skillOverrides/12474",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/skillOverrides/12474",
+                "area": "skillOverrides"
+              }
+            ],
+            "status": "resolved_reference"
+          }
+        }
+      ]
+    },
+    {
+      "expression_id": "ce460491d37e7aac:table:26189",
+      "ids": [
+        "AscendancyAltWitch1Notable2"
+      ],
+      "hashes": [
+        "41162"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "skillOverrides_candidate",
+      "candidates": [
+        {
+          "area": "skillOverrides",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/skillOverrides/41162",
+          "pointer": "/skillOverrides/41162",
+          "object_key": "41162",
+          "internal_id": "AscendancyAltWitch1Notable2",
+          "skill": 41162,
+          "name": "Umbral Well",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "ce460491d37e7aac:table:26189:official",
+      "page_id": "ce460491d37e7aac:page",
+      "source": {
+        "page_id": "ce460491d37e7aac:page",
+        "source_url": "https://poe2db.tw/kr/Umbral_Well",
+        "collected_at": "2026-09-17T18:11:35.106645+00:00",
+        "sha256": "e44c1741da6a40df20b89d35c380810a252b445cb38af906ca260965c59d0892",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/7",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/ce460491d37e7aac7324.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:50805"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": [
+        {
+          "relation_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/1/ascendancies/3/overridePairs/26085:override",
+          "kind": "override",
+          "owner_pointer": "/classes/1/ascendancies/3",
+          "owner_record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/1/ascendancies/3",
+          "pointer": "/classes/1/ascendancies/3/overridePairs/26085",
+          "order": 1,
+          "original": {
+            "reference_value": "26085",
+            "searched_areas": [
+              "nodes",
+              "skillOverrides"
+            ],
+            "candidates": [
+              {
+                "pointer": "/nodes/26085",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/26085",
+                "area": "nodes"
+              }
+            ],
+            "status": "resolved_reference"
+          },
+          "replacement": {
+            "reference_value": 41162,
+            "searched_areas": [
+              "nodes",
+              "skillOverrides"
+            ],
+            "candidates": [
+              {
+                "pointer": "/skillOverrides/41162",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/skillOverrides/41162",
+                "area": "skillOverrides"
+              }
+            ],
+            "status": "resolved_reference"
+          }
+        }
+      ]
+    },
+    {
+      "expression_id": "2e6705e8f21186f8:table:27936",
+      "ids": [
+        "AscendancyAltWitch1Notable3"
+      ],
+      "hashes": [
+        "36863"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "skillOverrides_candidate",
+      "candidates": [
+        {
+          "area": "skillOverrides",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/skillOverrides/36863",
+          "pointer": "/skillOverrides/36863",
+          "object_key": "36863",
+          "internal_id": "AscendancyAltWitch1Notable3",
+          "skill": 36863,
+          "name": "Unwilling Offering",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "2e6705e8f21186f8:table:27936:official",
+      "page_id": "2e6705e8f21186f8:page",
+      "source": {
+        "page_id": "2e6705e8f21186f8:page",
+        "source_url": "https://poe2db.tw/kr/Unwilling_Offering",
+        "collected_at": "2026-09-17T18:11:36.731029+00:00",
+        "sha256": "49625065720a3de4f89ebc093e979bcc9ff709abe98ac4d5218b7cbda189a896",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/8",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/2e6705e8f21186f8a4c6.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:52830"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": [
+        {
+          "relation_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/1/ascendancies/3/overridePairs/2877:override",
+          "kind": "override",
+          "owner_pointer": "/classes/1/ascendancies/3",
+          "owner_record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/1/ascendancies/3",
+          "pointer": "/classes/1/ascendancies/3/overridePairs/2877",
+          "order": 2,
+          "original": {
+            "reference_value": "2877",
+            "searched_areas": [
+              "nodes",
+              "skillOverrides"
+            ],
+            "candidates": [
+              {
+                "pointer": "/nodes/2877",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/2877",
+                "area": "nodes"
+              }
+            ],
+            "status": "resolved_reference"
+          },
+          "replacement": {
+            "reference_value": 36863,
+            "searched_areas": [
+              "nodes",
+              "skillOverrides"
+            ],
+            "candidates": [
+              {
+                "pointer": "/skillOverrides/36863",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/skillOverrides/36863",
+                "area": "skillOverrides"
+              }
+            ],
+            "status": "resolved_reference"
+          }
+        }
+      ]
+    },
+    {
+      "expression_id": "9410468087a0f1f1:table:26915",
+      "ids": [
+        "AscendancyAltWitch1Notable4"
+      ],
+      "hashes": [
+        "11705"
+      ],
+      "status": "id_hash_match",
+      "candidate_space": "skillOverrides_candidate",
+      "candidates": [
+        {
+          "area": "skillOverrides",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/skillOverrides/11705",
+          "pointer": "/skillOverrides/11705",
+          "object_key": "11705",
+          "internal_id": "AscendancyAltWitch1Notable4",
+          "skill": 11705,
+          "name": "Steward of Kulemak",
+          "id_match": true,
+          "hash_match": true,
+          "key_string_also_matches": true
+        }
+      ],
+      "site_listed": true,
+      "identifier_match_only": true,
+      "effect_version_equivalence": "unconfirmed",
+      "in_game_verification": "unverified",
+      "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님",
+      "record_id": "9410468087a0f1f1:table:26915:official",
+      "page_id": "9410468087a0f1f1:page",
+      "source": {
+        "page_id": "9410468087a0f1f1:page",
+        "source_url": "https://poe2db.tw/kr/Steward_of_Kulemak",
+        "collected_at": "2026-09-17T18:11:38.280791+00:00",
+        "sha256": "ae2c3cd24df25117139df4203ad8ff55e418e5cbe1b13ade642c553ece1b8305",
+        "version_status": "version_unconfirmed",
+        "manifest_pointer": "/9",
+        "manifest_path": "collections/poe2db_abyssal_supplement/manifest.json",
+        "local_path": "collections/poe2db_abyssal_supplement/responses/9410468087a0f1f1838e.1.html",
+        "source_row_ids": [
+          "7396f8a0c2afc213:abyssal-link:59728"
+        ],
+        "scope": "representative_extras",
+        "normalized_path": "derived/abyssal_supplement/normalized.json"
+      },
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "override_pairs": [
+        {
+          "relation_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/1/ascendancies/3/overridePairs/2516:override",
+          "kind": "override",
+          "owner_pointer": "/classes/1/ascendancies/3",
+          "owner_record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/classes/1/ascendancies/3",
+          "pointer": "/classes/1/ascendancies/3/overridePairs/2516",
+          "order": 3,
+          "original": {
+            "reference_value": "2516",
+            "searched_areas": [
+              "nodes",
+              "skillOverrides"
+            ],
+            "candidates": [
+              {
+                "pointer": "/nodes/2516",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/2516",
+                "area": "nodes"
+              }
+            ],
+            "status": "resolved_reference"
+          },
+          "replacement": {
+            "reference_value": 11705,
+            "searched_areas": [
+              "nodes",
+              "skillOverrides"
+            ],
+            "candidates": [
+              {
+                "pointer": "/skillOverrides/11705",
+                "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/skillOverrides/11705",
+                "area": "skillOverrides"
+              }
+            ],
+            "status": "resolved_reference"
+          }
+        }
+      ]
+    }
+  ]
+}

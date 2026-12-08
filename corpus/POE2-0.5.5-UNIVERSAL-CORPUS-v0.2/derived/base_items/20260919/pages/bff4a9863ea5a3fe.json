@@ -1,0 +1,1019 @@
+{
+  "record_id": "bff4a9863ea5a3fe:page",
+  "url": "https://poe2db.tw/kr/Leatherbound_Hood",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Leatherbound_Hood",
+    "origin": "new",
+    "collected_at": "2026-09-19T03:27:27.107783+00:00",
+    "version_status": "version_unconfirmed",
+    "final_url": "https://poe2db.tw/kr/Leatherbound_Hood",
+    "http_status": 200,
+    "bytes": 42852,
+    "sha256": "419af665b1b44e4585595fd5360a3927650e3c8ece700025da26c345809d1d7c",
+    "local_path": "collections/poe2db_base_items/20260919/html/bff4a9863ea5a3fe.html",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:8621ce4dcc8150d9:card:7",
+      "ordinal": 7,
+      "category": "Helmets",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Helmets_dex",
+        "final_url": "https://poe2db.tw/kr/Helmets_dex",
+        "http_status": 200,
+        "collected_at": "2026-09-14T12:20:36.938924+00:00",
+        "bytes": 519991,
+        "sha256": "05ba427ace1acd1f6bde6940f84596ff875c7f34dd2a26ee19cb6ccec9349539",
+        "local_path": "collections/poe2db_modifier_pages/html/8621ce4dcc8150d9.html",
+        "origin": "reused",
+        "original_manifest": "collections/poe2db_modifier_pages/manifest.json",
+        "version_status": "version_unconfirmed",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 444368,
+        "character_end": 499044
+      },
+      "links": [
+        {
+          "name": "가죽묶음 두건",
+          "href": "Leatherbound_Hood",
+          "url": "https://poe2db.tw/kr/Leatherbound_Hood",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/7b844ae293e43118443ed2122e53f48bdde06ebb477cc6092b8d6711b65f78b8",
+          "location": {
+            "character_start": 452413,
+            "character_end": 452616
+          },
+          "classes": [
+            "whiteitem",
+            "Helmet"
+          ]
+        }
+      ],
+      "text": "가죽묶음 두건\n\n회피: 231\n\n\n\n요구 사항:  레벨 50, 71 민첩",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem Helmet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/7b844ae293e43118443ed2122e53f48bdde06ebb477cc6092b8d6711b65f78b8\" href=\"Leatherbound_Hood\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex08.webp\" alt=\"HelmetDex08\" class=\"w2\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem Helmet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/7b844ae293e43118443ed2122e53f48bdde06ebb477cc6092b8d6711b65f78b8\" href=\"Leatherbound_Hood\">가죽묶음 두건</a><div><div class=\"property\"><a data-keyword=\"Evasion\" href=\"Evasion\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e85b02599c727d8e1b2b5a0dac11582a68188805e7c4da3e2d9732b0340f8af0\">회피</a>: <span class='colourDefault'>231</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 50</span>, <span class=\"colourDefault\">71 민첩</span></div></div></div></div></div>",
+      "location": {
+        "character_start": 451958,
+        "character_end": 453072
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "회피: 231",
+            "raw_html": "<div class=\"property\"><a data-keyword=\"Evasion\" href=\"Evasion\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e85b02599c727d8e1b2b5a0dac11582a68188805e7c4da3e2d9732b0340f8af0\">회피</a>: <span class='colourDefault'>231</span></div>",
+            "location": {
+              "character_start": 452621,
+              "character_end": 452897
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 50, 71 민첩",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 50</span>, <span class=\"colourDefault\">71 민첩</span></div>",
+            "location": {
+              "character_start": 452926,
+              "character_end": 453048
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "HelmetBaseItem",
+        "location": {
+          "character_start": 443893,
+          "character_end": 499058
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "bff4a9863ea5a3fe:popup:0",
+      "role": "base_expression",
+      "names": [
+        "가죽묶음 두건"
+      ],
+      "tab_context": {
+        "id": "가죽묶음두건FourHelmetDex8",
+        "location": {
+          "character_start": 24440,
+          "character_end": 31927
+        }
+      },
+      "text": "가죽묶음 두건\n        \n\n    \n\n    \n\n        \n\n            \n투구\n\n회피: 231\n\n\n\n요구 사항:  레벨 50, 71 민첩\n\n        \n\n\n\n\n        \n\n            Leatherbound Hood",
+      "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">가죽묶음 두건</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">투구</div><div class=\"property\"><a data-keyword=\"Evasion\" href=\"Evasion\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e85b02599c727d8e1b2b5a0dac11582a68188805e7c4da3e2d9732b0340f8af0\">회피</a>: <span class='colourDefault'>231</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 50</span>, <span class=\"colourDefault\">71 민첩</span></div>\n        </div>\n\n\n\n        <div>\n            Leatherbound Hood\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 24621,
+        "character_end": 25448
+      },
+      "attributes": {
+        "class": "newItemPopup NormalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "투구",
+            "raw_html": "<div class=\"property\">투구</div>",
+            "location": {
+              "character_start": 24896,
+              "character_end": 24926
+            },
+            "attributes": {
+              "class": "property"
+            }
+          },
+          {
+            "text": "회피: 231",
+            "raw_html": "<div class=\"property\"><a data-keyword=\"Evasion\" href=\"Evasion\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e85b02599c727d8e1b2b5a0dac11582a68188805e7c4da3e2d9732b0340f8af0\">회피</a>: <span class='colourDefault'>231</span></div>",
+            "location": {
+              "character_start": 24926,
+              "character_end": 25202
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 50, 71 민첩",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 50</span>, <span class=\"colourDefault\">71 민첩</span></div>",
+            "location": {
+              "character_start": 25231,
+              "character_end": 25353
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "bff4a9863ea5a3fe:table:0",
+      "role": "identity_table",
+      "tab_context": {
+        "id": "가죽묶음두건FourHelmetDex8",
+        "location": {
+          "character_start": 24440,
+          "character_end": 31927
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 29934,
+                "character_end": 29945
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 29945,
+                "character_end": 29962
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 29930,
+            "character_end": 29967
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "50"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 29987,
+                "character_end": 30091
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "50",
+              "raw_html": "<td>50</td>",
+              "location": {
+                "character_start": 30091,
+                "character_end": 30102
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 50",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>50</td></tr>",
+          "location": {
+            "character_start": 29983,
+            "character_end": 30107
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Leatherbound Hood"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 30112,
+                "character_end": 30215
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Leatherbound Hood",
+              "raw_html": "<td>Leatherbound Hood</td>",
+              "location": {
+                "character_start": 30215,
+                "character_end": 30241
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Leatherbound Hood",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Leatherbound Hood</td></tr>",
+          "location": {
+            "character_start": 30108,
+            "character_end": 30246
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "가죽묶음 두건"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 30251,
+                "character_end": 30354
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "가죽묶음 두건",
+              "raw_html": "<td>가죽묶음 두건</td>",
+              "location": {
+                "character_start": 30354,
+                "character_end": 30370
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 가죽묶음 두건",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>가죽묶음 두건</td></tr>",
+          "location": {
+            "character_start": 30247,
+            "character_end": 30375
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "투구"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 30380,
+                "character_end": 30480
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "투구",
+              "raw_html": "<td><a class=\"ItemClasses \" href=\"Helmets\">투구</a></td>",
+              "location": {
+                "character_start": 30480,
+                "character_end": 30534
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 투구",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Helmets\">투구</a></td></tr>",
+          "location": {
+            "character_start": 30376,
+            "character_end": 30539
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 30544,
+                "character_end": 30558
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+              "raw_html": "<td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td>",
+              "location": {
+                "character_start": 30558,
+                "character_end": 30778
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+          "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>",
+          "location": {
+            "character_start": 30540,
+            "character_end": 30783
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/Armours/Helmets/FourHelmetDex8"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 30788,
+                "character_end": 30801
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/Armours/Helmets/FourHelmetDex8",
+              "raw_html": "<td>Metadata/Items/Armours/Helmets/FourHelmetDex8</td>",
+              "location": {
+                "character_start": 30801,
+                "character_end": 30855
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/Armours/Helmets/FourHelmetDex8",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/Armours/Helmets/FourHelmetDex8</td></tr>",
+          "location": {
+            "character_start": 30784,
+            "character_end": 30860
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "dex_armour, karui_basetype, helmet, armour"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 30865,
+                "character_end": 30878
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "dex_armour, karui_basetype, helmet, armour",
+              "raw_html": "<td>dex_armour, karui_basetype, helmet, armour</td>",
+              "location": {
+                "character_start": 30878,
+                "character_end": 30929
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagsdex_armour, karui_basetype, helmet, armour",
+          "raw_html": "<tr><td>Tags</td><td>dex_armour, karui_basetype, helmet, armour</td></tr>",
+          "location": {
+            "character_start": 30861,
+            "character_end": 30934
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex08"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 30939,
+                "character_end": 30952
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex08",
+              "raw_html": "<td>Art/2DItems/Armours/Helmets/Basetypes/HelmetDex08</td>",
+              "location": {
+                "character_start": 30952,
+                "character_end": 31010
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Armours/Helmets/Basetypes/HelmetDex08",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Armours/Helmets/Basetypes/HelmetDex08</td></tr>",
+          "location": {
+            "character_start": 30935,
+            "character_end": 31015
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 50\n\n\nBaseType Leatherbound Hood\n\n\nBaseType 가죽묶음 두건\n\n\nClass 투구\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge\n\n\nTypeMetadata/Items/Armours/Helmets/FourHelmetDex8\n\n\nTagsdex_armour, karui_basetype, helmet, armour\n\n\nIconArt/2DItems/Armours/Helmets/Basetypes/HelmetDex08",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>50</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Leatherbound Hood</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>가죽묶음 두건</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Helmets\">투구</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Armours/Helmets/FourHelmetDex8</td></tr>\n<tr><td>Tags</td><td>dex_armour, karui_basetype, helmet, armour</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Armours/Helmets/Basetypes/HelmetDex08</td></tr></tbody></table>",
+      "location": {
+        "character_start": 29854,
+        "character_end": 31031
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "bff4a9863ea5a3fe:table:1",
+      "role": "inheritance_parameters",
+      "tab_context": {
+        "id": "가죽묶음두건FourHelmetDex8",
+        "location": {
+          "character_start": 24440,
+          "character_end": 31927
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 31220,
+                "character_end": 31232
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 31232,
+                "character_end": 31244
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 31216,
+            "character_end": 31249
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 31284,
+                "character_end": 31308
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 31308,
+                "character_end": 31318
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 31280,
+            "character_end": 31323
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default, armour, helmet"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 31327,
+                "character_end": 31344
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default, armour, helmet",
+              "raw_html": "<td>default, armour, helmet</td>",
+              "location": {
+                "character_start": 31344,
+                "character_end": 31376
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault, armour, helmet",
+          "raw_html": "<tr><td>Base.tag</td><td>default, armour, helmet</td></tr>",
+          "location": {
+            "character_start": 31323,
+            "character_end": 31381
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Base.x_size",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.x_size",
+              "raw_html": "<td>Base.x_size</td>",
+              "location": {
+                "character_start": 31385,
+                "character_end": 31405
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 31405,
+                "character_end": 31415
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.x_size2",
+          "raw_html": "<tr><td>Base.x_size</td><td>2</td></tr>",
+          "location": {
+            "character_start": 31381,
+            "character_end": 31420
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Base.y_size",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.y_size",
+              "raw_html": "<td>Base.y_size</td>",
+              "location": {
+                "character_start": 31424,
+                "character_end": 31444
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 31444,
+                "character_end": 31454
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.y_size2",
+          "raw_html": "<tr><td>Base.y_size</td><td>2</td></tr>",
+          "location": {
+            "character_start": 31420,
+            "character_end": 31459
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 31463,
+                "character_end": 31498
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 31498,
+                "character_end": 31550
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 31459,
+            "character_end": 31555
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Mods.mod_stat_description_list",
+            "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.mod_stat_description_list",
+              "raw_html": "<td>Mods.mod_stat_description_list</td>",
+              "location": {
+                "character_start": 31559,
+                "character_end": 31598
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 31598,
+                "character_end": 31663
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 31555,
+            "character_end": 31668
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Mods.enable_rarity",
+            "normal, magic, rare, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 31672,
+                "character_end": 31699
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "normal, magic, rare, unique",
+              "raw_html": "<td>normal, magic, rare, unique</td>",
+              "location": {
+                "character_start": 31699,
+                "character_end": 31735
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritynormal, magic, rare, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+          "location": {
+            "character_start": 31668,
+            "character_end": 31740
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Mods.inventory_type",
+            "Helm"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.inventory_type",
+              "raw_html": "<td>Mods.inventory_type</td>",
+              "location": {
+                "character_start": 31744,
+                "character_end": 31772
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Helm",
+              "raw_html": "<td>Helm</td>",
+              "location": {
+                "character_start": 31772,
+                "character_end": 31785
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.inventory_typeHelm",
+          "raw_html": "<tr><td>Mods.inventory_type</td><td>Helm</td></tr>",
+          "location": {
+            "character_start": 31740,
+            "character_end": 31790
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 9,
+          "cells": [
+            "Quality.max_quality",
+            "20"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Quality.max_quality",
+              "raw_html": "<td>Quality.max_quality</td>",
+              "location": {
+                "character_start": 31794,
+                "character_end": 31822
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "20",
+              "raw_html": "<td>20</td>",
+              "location": {
+                "character_start": 31822,
+                "character_end": 31833
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Quality.max_quality20",
+          "raw_html": "<tr><td>Quality.max_quality</td><td>20</td></tr>",
+          "location": {
+            "character_start": 31790,
+            "character_end": 31838
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 10,
+          "cells": [
+            "Sockets.socket_info",
+            "1:5:100"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Sockets.socket_info",
+              "raw_html": "<td>Sockets.socket_info</td>",
+              "location": {
+                "character_start": 31842,
+                "character_end": 31870
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1:5:100",
+              "raw_html": "<td>1:5:100</td>",
+              "location": {
+                "character_start": 31870,
+                "character_end": 31886
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Sockets.socket_info1:5:100",
+          "raw_html": "<tr><td>Sockets.socket_info</td><td>1:5:100</td></tr>",
+          "location": {
+            "character_start": 31838,
+            "character_end": 31891
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, armour, helmet\n\nBase.x_size2\n\nBase.y_size2\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeHelm\n\nQuality.max_quality20\n\nSockets.socket_info1:5:100",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"hd3P5eh74p\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, armour, helmet</td></tr><tr><td>Base.x_size</td><td>2</td></tr><tr><td>Base.y_size</td><td>2</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Helm</td></tr><tr><td>Quality.max_quality</td><td>20</td></tr><tr><td>Sockets.socket_info</td><td>1:5:100</td></tr></tbody></table>",
+      "location": {
+        "character_start": 31140,
+        "character_end": 31907
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/Armours/Helmets/FourHelmetDex8",
+      "table_id": "bff4a9863ea5a3fe:table:0",
+      "row_index": 6,
+      "location": {
+        "character_start": 30784,
+        "character_end": 30860
+      },
+      "tab_context": {
+        "id": "가죽묶음두건FourHelmetDex8",
+        "location": {
+          "character_start": 24440,
+          "character_end": 31927
+        }
+      },
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/Armours/Helmets/FourHelmetDex8",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1Armours~1Helmets~1FourHelmetDex8",
+      "raw_value": {
+        "domain": "item",
+        "drop_level": 50,
+        "implicits": [],
+        "inventory_height": 2,
+        "inventory_width": 2,
+        "inherits_from": "Metadata/Items/Armours/Helmets/AbstractHelmet",
+        "item_class": "Helmet",
+        "name": "Leatherbound Hood",
+        "properties": {
+          "evasion": {
+            "max": 231,
+            "min": 231
+          }
+        },
+        "release_state": "released",
+        "tags": [
+          "dex_armour",
+          "karui_basetype",
+          "helmet",
+          "armour",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex08.dds",
+          "id": "FourHelmetDex8"
+        },
+        "requirements": {
+          "dexterity": 71,
+          "intelligence": 0,
+          "level": 50,
+          "strength": 0
+        }
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "가죽묶음 두건 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

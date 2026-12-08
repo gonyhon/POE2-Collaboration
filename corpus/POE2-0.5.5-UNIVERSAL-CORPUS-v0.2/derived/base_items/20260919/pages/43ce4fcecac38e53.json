@@ -1,0 +1,2378 @@
+{
+  "record_id": "43ce4fcecac38e53:page",
+  "url": "https://poe2db.tw/kr/Diamond",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Diamond",
+    "final_url": "https://poe2db.tw/kr/Diamond",
+    "http_status": 200,
+    "collected_at": "2026-09-14T12:20:20.447135+00:00",
+    "bytes": 285047,
+    "sha256": "14f630f6e35491089cf04679b2d0aa7de002ce0db692ea48046e2c0ad4bf7cce",
+    "local_path": "collections/poe2db_modifier_pages/html/43ce4fcecac38e53.html",
+    "origin": "reused",
+    "original_manifest": "collections/poe2db_modifier_pages/manifest.json",
+    "version_status": "version_unconfirmed",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:3ebb32d2d149428e:card:4",
+      "ordinal": 4,
+      "category": "Jewels",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Jewels",
+        "origin": "new",
+        "collected_at": "2026-09-19T03:06:33.215069+00:00",
+        "version_status": "version_unconfirmed",
+        "final_url": "https://poe2db.tw/kr/Jewels",
+        "http_status": 200,
+        "bytes": 271102,
+        "sha256": "ee377780938b2554c60615962512cb29f4d61401e2cf43cf34442b623f740ef2",
+        "local_path": "collections/poe2db_base_items/20260919/html/3ebb32d2d149428e.html",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 49241,
+        "character_end": 55646
+      },
+      "links": [
+        {
+          "name": "다이아몬드",
+          "href": "Diamond",
+          "url": "https://poe2db.tw/kr/Diamond",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/238a14eb561bda3c2a47a67ba02adeb73a1584c0104dea0dd88bc90b6f04eb40",
+          "location": {
+            "character_start": 52300,
+            "character_end": 52490
+          },
+          "classes": [
+            "whiteitem",
+            "Jewel"
+          ]
+        }
+      ],
+      "text": "다이아몬드",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem Jewel\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/238a14eb561bda3c2a47a67ba02adeb73a1584c0104dea0dd88bc90b6f04eb40\" href=\"Diamond\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Jewels/DiamondJewel.webp\" alt=\"DiamondJewel\" class=\"w1\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem Jewel\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/238a14eb561bda3c2a47a67ba02adeb73a1584c0104dea0dd88bc90b6f04eb40\" href=\"Diamond\">다이아몬드</a><div></div></div></div></div>",
+      "location": {
+        "character_start": 51873,
+        "character_end": 52519
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [],
+        "wear_requirements": [],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "not_recorded",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "주얼아이템",
+        "location": {
+          "character_start": 48763,
+          "character_end": 55660
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "43ce4fcecac38e53:popup:0",
+      "role": "related_skill_or_passive",
+      "names": [
+        "Crafting Project"
+      ],
+      "tab_context": {
+        "id": "ModifiersCalc",
+        "location": {
+          "character_start": 24591,
+          "character_end": 235518
+        }
+      },
+      "text": "Crafting Project\n                \n\n            \n\n            \n\n                \nItem Level:",
+      "raw_html": "<div id=\"craftPopup\" class=\"newItemPopup normalPopup item-popup--poe2 \">\n            <div class=\"itemHeader singleLine\">\n                <div class=\"itemName typeLine\">\n                    <span class=\"lc\">Crafting Project</span>\n                </div>\n            </div>\n            <div class=\"content\">\n                <div class=\"property\"><span data-i18n=\"ClientStrings|ItemDisplayStringItemLevel|Name\">Item Level</span>: <span class=\"colourDefault\" data-val=\"max_mod_lv\"></span></div>\n                <div class=\"Stats\" id=\"crafted\"></div>\n            </div>\n        </div>",
+      "location": {
+        "character_start": 32301,
+        "character_end": 32880
+      },
+      "attributes": {
+        "id": "craftPopup",
+        "class": "newItemPopup normalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "Item Level:",
+            "raw_html": "<div class=\"property\"><span data-i18n=\"ClientStrings|ItemDisplayStringItemLevel|Name\">Item Level</span>: <span class=\"colourDefault\" data-val=\"max_mod_lv\"></span></div>",
+            "location": {
+              "character_start": 32623,
+              "character_end": 32791
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "not_recorded",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    },
+    {
+      "record_id": "43ce4fcecac38e53:popup:1",
+      "role": "base_expression",
+      "names": [
+        "다이아몬드"
+      ],
+      "tab_context": {
+        "id": "다이아몬드JewelDiamond",
+        "location": {
+          "character_start": 256930,
+          "character_end": 259969
+        }
+      },
+      "text": "다이아몬드\n        \n\n    \n\n    \n\n        \n\n            \n주얼\n\n        \n\n\n\n        \n\n\n        \n\n            패시브 스킬 트리에서 포인트를 할당한 주얼 슬롯에 장착하십시오. 우클릭하면 슬롯에서 제거됩니다.\n        \n\n\n        \n\n            Diamond",
+      "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">다이아몬드</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">주얼</div>\n        </div>\n\n\n        <div class=\"separator\"></div>\n        <div class=\"default fst-italic\">\n            패시브 스킬 트리에서 포인트를 할당한 주얼 슬롯에 장착하십시오. 우클릭하면 슬롯에서 제거됩니다.\n        </div>\n\n        <div>\n            Diamond\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 257092,
+        "character_end": 257640
+      },
+      "attributes": {
+        "class": "newItemPopup NormalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "주얼",
+            "raw_html": "<div class=\"property\">주얼</div>",
+            "location": {
+              "character_start": 257365,
+              "character_end": 257395
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "not_recorded",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": [
+          {
+            "text": "패시브 스킬 트리에서 포인트를 할당한 주얼 슬롯에 장착하십시오. 우클릭하면 슬롯에서 제거됩니다.",
+            "raw_html": "<div class=\"default fst-italic\">\n            패시브 스킬 트리에서 포인트를 할당한 주얼 슬롯에 장착하십시오. 우클릭하면 슬롯에서 제거됩니다.\n        </div>",
+            "location": {
+              "character_start": 257459,
+              "character_end": 257572
+            },
+            "attributes": {
+              "class": "default fst-italic"
+            }
+          }
+        ]
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "43ce4fcecac38e53:table:0",
+      "role": "modifier_or_other_context",
+      "tab_context": {
+        "id": "바알오브타락인챈트",
+        "location": {
+          "character_start": 235518,
+          "character_end": 256930
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "아이템 레벨",
+            "Global",
+            "Weight"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "아이템 레벨",
+              "raw_html": "<th>아이템 레벨",
+              "location": {
+                "character_start": 236753,
+                "character_end": 236763
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Global",
+              "raw_html": "<th>Global",
+              "location": {
+                "character_start": 236763,
+                "character_end": 236773
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Weight",
+              "raw_html": "<th>Weight",
+              "location": {
+                "character_start": 236773,
+                "character_end": 236783
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "아이템 레벨GlobalWeight",
+          "raw_html": "<tr><th>아이템 레벨<th>Global<th>Weight",
+          "location": {
+            "character_start": 236749,
+            "character_end": 236783
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "1",
+            "힘 +(4—6) 능력치",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1",
+              "location": {
+                "character_start": 236794,
+                "character_end": 236799
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "힘 +(4—6) 능력치",
+              "raw_html": "<td><a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d574fadc69f0a59c8560d422700546779e363144018cf499851a79ce0599e93e\">힘</a> <span class='mod-value'>+(4<span class=\"ndash\">—</span>6)</span> <span class=\"float-end\"><span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">능력치</span></span> <span data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/0c1af08f4a0f783f98c511630f56455d7841fa3fea42f0fc00b8f29241dbd89e\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span>",
+              "location": {
+                "character_start": 236799,
+                "character_end": 237380
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td><span class='badge rounded-pill bg-danger'>1</span>",
+              "location": {
+                "character_start": 237380,
+                "character_end": 237435
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "1힘 +(4—6) 능력치 1",
+          "raw_html": "<tr><td>1<td><a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d574fadc69f0a59c8560d422700546779e363144018cf499851a79ce0599e93e\">힘</a> <span class='mod-value'>+(4<span class=\"ndash\">—</span>6)</span> <span class=\"float-end\"><span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">능력치</span></span> <span data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/0c1af08f4a0f783f98c511630f56455d7841fa3fea42f0fc00b8f29241dbd89e\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span>",
+          "location": {
+            "character_start": 236790,
+            "character_end": 237435
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "아이템 레벨GlobalWeight\n1힘 +(4—6) 능력치 1",
+      "raw_html": "<table class='table table-hover table-striped orig table-dark'><thead><tr><th>아이템 레벨<th>Global<th>Weight<tbody><tr><td>1<td><a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d574fadc69f0a59c8560d422700546779e363144018cf499851a79ce0599e93e\">힘</a> <span class='mod-value'>+(4<span class=\"ndash\">—</span>6)</span> <span class=\"float-end\"><span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">능력치</span></span> <span data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/0c1af08f4a0f783f98c511630f56455d7841fa3fea42f0fc00b8f29241dbd89e\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span></table>",
+      "location": {
+        "character_start": 236679,
+        "character_end": 237443
+      },
+      "attributes": {
+        "class": "table table-hover table-striped orig table-dark"
+      }
+    },
+    {
+      "record_id": "43ce4fcecac38e53:table:1",
+      "role": "modifier_or_other_context",
+      "tab_context": {
+        "id": "바알오브타락인챈트",
+        "location": {
+          "character_start": 235518,
+          "character_end": 256930
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "아이템 레벨",
+            "Global",
+            "Weight"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "아이템 레벨",
+              "raw_html": "<th>아이템 레벨",
+              "location": {
+                "character_start": 238698,
+                "character_end": 238708
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Global",
+              "raw_html": "<th>Global",
+              "location": {
+                "character_start": 238708,
+                "character_end": 238718
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Weight",
+              "raw_html": "<th>Weight",
+              "location": {
+                "character_start": 238718,
+                "character_end": 238728
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "아이템 레벨GlobalWeight",
+          "raw_html": "<tr><th>아이템 레벨<th>Global<th>Weight",
+          "location": {
+            "character_start": 238694,
+            "character_end": 238728
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "1",
+            "민첩 +(4—6) 능력치",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1",
+              "location": {
+                "character_start": 238739,
+                "character_end": 238744
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "민첩 +(4—6) 능력치",
+              "raw_html": "<td><a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f5656fbf935f739ecb11a07744fa09d7bf0e954e2d6809c4a24476f0c00ea270\">민첩</a> <span class='mod-value'>+(4<span class=\"ndash\">—</span>6)</span> <span class=\"float-end\"><span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">능력치</span></span> <span data-hover=\"?s=Data%5CMods%2FCorruptionJewelDexterity1\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span>",
+              "location": {
+                "character_start": 238744,
+                "character_end": 239254
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td><span class='badge rounded-pill bg-danger'>1</span>",
+              "location": {
+                "character_start": 239254,
+                "character_end": 239309
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "1민첩 +(4—6) 능력치 1",
+          "raw_html": "<tr><td>1<td><a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f5656fbf935f739ecb11a07744fa09d7bf0e954e2d6809c4a24476f0c00ea270\">민첩</a> <span class='mod-value'>+(4<span class=\"ndash\">—</span>6)</span> <span class=\"float-end\"><span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">능력치</span></span> <span data-hover=\"?s=Data%5CMods%2FCorruptionJewelDexterity1\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span>",
+          "location": {
+            "character_start": 238735,
+            "character_end": 239309
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "아이템 레벨GlobalWeight\n1민첩 +(4—6) 능력치 1",
+      "raw_html": "<table class='table table-hover table-striped orig table-dark'><thead><tr><th>아이템 레벨<th>Global<th>Weight<tbody><tr><td>1<td><a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f5656fbf935f739ecb11a07744fa09d7bf0e954e2d6809c4a24476f0c00ea270\">민첩</a> <span class='mod-value'>+(4<span class=\"ndash\">—</span>6)</span> <span class=\"float-end\"><span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">능력치</span></span> <span data-hover=\"?s=Data%5CMods%2FCorruptionJewelDexterity1\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span></table>",
+      "location": {
+        "character_start": 238624,
+        "character_end": 239317
+      },
+      "attributes": {
+        "class": "table table-hover table-striped orig table-dark"
+      }
+    },
+    {
+      "record_id": "43ce4fcecac38e53:table:2",
+      "role": "modifier_or_other_context",
+      "tab_context": {
+        "id": "바알오브타락인챈트",
+        "location": {
+          "character_start": 235518,
+          "character_end": 256930
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "아이템 레벨",
+            "Global",
+            "Weight"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "아이템 레벨",
+              "raw_html": "<th>아이템 레벨",
+              "location": {
+                "character_start": 240577,
+                "character_end": 240587
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Global",
+              "raw_html": "<th>Global",
+              "location": {
+                "character_start": 240587,
+                "character_end": 240597
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Weight",
+              "raw_html": "<th>Weight",
+              "location": {
+                "character_start": 240597,
+                "character_end": 240607
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "아이템 레벨GlobalWeight",
+          "raw_html": "<tr><th>아이템 레벨<th>Global<th>Weight",
+          "location": {
+            "character_start": 240573,
+            "character_end": 240607
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "1",
+            "지능 +(4—6) 능력치",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1",
+              "location": {
+                "character_start": 240618,
+                "character_end": 240623
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "지능 +(4—6) 능력치",
+              "raw_html": "<td><a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/8edc007123e3d8558df4d8b41bd853e3ca794ca60ae886f800626e057599a4a2\">지능</a> <span class='mod-value'>+(4<span class=\"ndash\">—</span>6)</span> <span class=\"float-end\"><span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">능력치</span></span> <span data-hover=\"?s=Data%5CMods%2FCorruptionJewelIntelligence1\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span>",
+              "location": {
+                "character_start": 240623,
+                "character_end": 241142
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td><span class='badge rounded-pill bg-danger'>1</span>",
+              "location": {
+                "character_start": 241142,
+                "character_end": 241197
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "1지능 +(4—6) 능력치 1",
+          "raw_html": "<tr><td>1<td><a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/8edc007123e3d8558df4d8b41bd853e3ca794ca60ae886f800626e057599a4a2\">지능</a> <span class='mod-value'>+(4<span class=\"ndash\">—</span>6)</span> <span class=\"float-end\"><span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">능력치</span></span> <span data-hover=\"?s=Data%5CMods%2FCorruptionJewelIntelligence1\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span>",
+          "location": {
+            "character_start": 240614,
+            "character_end": 241197
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "아이템 레벨GlobalWeight\n1지능 +(4—6) 능력치 1",
+      "raw_html": "<table class='table table-hover table-striped orig table-dark'><thead><tr><th>아이템 레벨<th>Global<th>Weight<tbody><tr><td>1<td><a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/8edc007123e3d8558df4d8b41bd853e3ca794ca60ae886f800626e057599a4a2\">지능</a> <span class='mod-value'>+(4<span class=\"ndash\">—</span>6)</span> <span class=\"float-end\"><span class=\"badge bg-primary craftingattribute\" data-tag=\"attribute\">능력치</span></span> <span data-hover=\"?s=Data%5CMods%2FCorruptionJewelIntelligence1\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span></table>",
+      "location": {
+        "character_start": 240503,
+        "character_end": 241205
+      },
+      "attributes": {
+        "class": "table table-hover table-striped orig table-dark"
+      }
+    },
+    {
+      "record_id": "43ce4fcecac38e53:table:3",
+      "role": "modifier_or_other_context",
+      "tab_context": {
+        "id": "바알오브타락인챈트",
+        "location": {
+          "character_start": 235518,
+          "character_end": 256930
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "아이템 레벨",
+            "Global",
+            "Weight"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "아이템 레벨",
+              "raw_html": "<th>아이템 레벨",
+              "location": {
+                "character_start": 242669,
+                "character_end": 242679
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Global",
+              "raw_html": "<th>Global",
+              "location": {
+                "character_start": 242679,
+                "character_end": 242689
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Weight",
+              "raw_html": "<th>Weight",
+              "location": {
+                "character_start": 242689,
+                "character_end": 242699
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "아이템 레벨GlobalWeight",
+          "raw_html": "<tr><th>아이템 레벨<th>Global<th>Weight",
+          "location": {
+            "character_start": 242665,
+            "character_end": 242699
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "1",
+            "화염 저항 +(5—10)% 원소 화염 저항",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1",
+              "location": {
+                "character_start": 242710,
+                "character_end": 242715
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "화염 저항 +(5—10)% 원소 화염 저항",
+              "raw_html": "<td><a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62afbf295e5c688776e7f75994b4366d90867195644ccfb049bb6ca38aaaf8ae\">화염</a> 저항 <span class='mod-value'>+(5<span class=\"ndash\">—</span>10)</span>% <span class=\"float-end\"><span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">원소</span> <span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">화염</span> <span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">저항</span></span> <span data-hover=\"?s=Data%5CMods%2FCorruptionJewelFireResist1\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span>",
+              "location": {
+                "character_start": 242715,
+                "character_end": 243386
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td><span class='badge rounded-pill bg-danger'>1</span>",
+              "location": {
+                "character_start": 243386,
+                "character_end": 243441
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "1화염 저항 +(5—10)% 원소 화염 저항 1",
+          "raw_html": "<tr><td>1<td><a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62afbf295e5c688776e7f75994b4366d90867195644ccfb049bb6ca38aaaf8ae\">화염</a> 저항 <span class='mod-value'>+(5<span class=\"ndash\">—</span>10)</span>% <span class=\"float-end\"><span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">원소</span> <span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">화염</span> <span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">저항</span></span> <span data-hover=\"?s=Data%5CMods%2FCorruptionJewelFireResist1\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span>",
+          "location": {
+            "character_start": 242706,
+            "character_end": 243441
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "아이템 레벨GlobalWeight\n1화염 저항 +(5—10)% 원소 화염 저항 1",
+      "raw_html": "<table class='table table-hover table-striped orig table-dark'><thead><tr><th>아이템 레벨<th>Global<th>Weight<tbody><tr><td>1<td><a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62afbf295e5c688776e7f75994b4366d90867195644ccfb049bb6ca38aaaf8ae\">화염</a> 저항 <span class='mod-value'>+(5<span class=\"ndash\">—</span>10)</span>% <span class=\"float-end\"><span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">원소</span> <span class=\"badge bg-primary craftingfire\" data-tag=\"fire\">화염</span> <span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">저항</span></span> <span data-hover=\"?s=Data%5CMods%2FCorruptionJewelFireResist1\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span></table>",
+      "location": {
+        "character_start": 242595,
+        "character_end": 243449
+      },
+      "attributes": {
+        "class": "table table-hover table-striped orig table-dark"
+      }
+    },
+    {
+      "record_id": "43ce4fcecac38e53:table:4",
+      "role": "modifier_or_other_context",
+      "tab_context": {
+        "id": "바알오브타락인챈트",
+        "location": {
+          "character_start": 235518,
+          "character_end": 256930
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "아이템 레벨",
+            "Global",
+            "Weight"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "아이템 레벨",
+              "raw_html": "<th>아이템 레벨",
+              "location": {
+                "character_start": 244913,
+                "character_end": 244923
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Global",
+              "raw_html": "<th>Global",
+              "location": {
+                "character_start": 244923,
+                "character_end": 244933
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Weight",
+              "raw_html": "<th>Weight",
+              "location": {
+                "character_start": 244933,
+                "character_end": 244943
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "아이템 레벨GlobalWeight",
+          "raw_html": "<tr><th>아이템 레벨<th>Global<th>Weight",
+          "location": {
+            "character_start": 244909,
+            "character_end": 244943
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "1",
+            "냉기 저항 +(5—10)% 원소 냉기 저항",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1",
+              "location": {
+                "character_start": 244954,
+                "character_end": 244959
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "냉기 저항 +(5—10)% 원소 냉기 저항",
+              "raw_html": "<td><a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62afbf295e5c688776e7f75994b4366d90867195644ccfb049bb6ca38aaaf8ae\">냉기</a> 저항 <span class='mod-value'>+(5<span class=\"ndash\">—</span>10)</span>% <span class=\"float-end\"><span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">원소</span> <span class=\"badge bg-primary craftingcold\" data-tag=\"cold\">냉기</span> <span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">저항</span></span> <span data-hover=\"?s=Data%5CMods%2FCorruptionJewelColdResist1\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span>",
+              "location": {
+                "character_start": 244959,
+                "character_end": 245630
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td><span class='badge rounded-pill bg-danger'>1</span>",
+              "location": {
+                "character_start": 245630,
+                "character_end": 245685
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "1냉기 저항 +(5—10)% 원소 냉기 저항 1",
+          "raw_html": "<tr><td>1<td><a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62afbf295e5c688776e7f75994b4366d90867195644ccfb049bb6ca38aaaf8ae\">냉기</a> 저항 <span class='mod-value'>+(5<span class=\"ndash\">—</span>10)</span>% <span class=\"float-end\"><span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">원소</span> <span class=\"badge bg-primary craftingcold\" data-tag=\"cold\">냉기</span> <span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">저항</span></span> <span data-hover=\"?s=Data%5CMods%2FCorruptionJewelColdResist1\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span>",
+          "location": {
+            "character_start": 244950,
+            "character_end": 245685
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "아이템 레벨GlobalWeight\n1냉기 저항 +(5—10)% 원소 냉기 저항 1",
+      "raw_html": "<table class='table table-hover table-striped orig table-dark'><thead><tr><th>아이템 레벨<th>Global<th>Weight<tbody><tr><td>1<td><a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62afbf295e5c688776e7f75994b4366d90867195644ccfb049bb6ca38aaaf8ae\">냉기</a> 저항 <span class='mod-value'>+(5<span class=\"ndash\">—</span>10)</span>% <span class=\"float-end\"><span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">원소</span> <span class=\"badge bg-primary craftingcold\" data-tag=\"cold\">냉기</span> <span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">저항</span></span> <span data-hover=\"?s=Data%5CMods%2FCorruptionJewelColdResist1\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span></table>",
+      "location": {
+        "character_start": 244839,
+        "character_end": 245693
+      },
+      "attributes": {
+        "class": "table table-hover table-striped orig table-dark"
+      }
+    },
+    {
+      "record_id": "43ce4fcecac38e53:table:5",
+      "role": "modifier_or_other_context",
+      "tab_context": {
+        "id": "바알오브타락인챈트",
+        "location": {
+          "character_start": 235518,
+          "character_end": 256930
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "아이템 레벨",
+            "Global",
+            "Weight"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "아이템 레벨",
+              "raw_html": "<th>아이템 레벨",
+              "location": {
+                "character_start": 247177,
+                "character_end": 247187
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Global",
+              "raw_html": "<th>Global",
+              "location": {
+                "character_start": 247187,
+                "character_end": 247197
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Weight",
+              "raw_html": "<th>Weight",
+              "location": {
+                "character_start": 247197,
+                "character_end": 247207
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "아이템 레벨GlobalWeight",
+          "raw_html": "<tr><th>아이템 레벨<th>Global<th>Weight",
+          "location": {
+            "character_start": 247173,
+            "character_end": 247207
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "1",
+            "번개 저항 +(5—10)% 원소 번개 저항",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1",
+              "location": {
+                "character_start": 247218,
+                "character_end": 247223
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "번개 저항 +(5—10)% 원소 번개 저항",
+              "raw_html": "<td><a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62afbf295e5c688776e7f75994b4366d90867195644ccfb049bb6ca38aaaf8ae\">번개</a> 저항 <span class='mod-value'>+(5<span class=\"ndash\">—</span>10)</span>% <span class=\"float-end\"><span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">원소</span> <span class=\"badge bg-primary craftinglightning\" data-tag=\"lightning\">번개</span> <span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">저항</span></span> <span data-hover=\"?s=Data%5CMods%2FCorruptionJewelLightningResist1\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span>",
+              "location": {
+                "character_start": 247223,
+                "character_end": 247909
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td><span class='badge rounded-pill bg-danger'>1</span>",
+              "location": {
+                "character_start": 247909,
+                "character_end": 247964
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "1번개 저항 +(5—10)% 원소 번개 저항 1",
+          "raw_html": "<tr><td>1<td><a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62afbf295e5c688776e7f75994b4366d90867195644ccfb049bb6ca38aaaf8ae\">번개</a> 저항 <span class='mod-value'>+(5<span class=\"ndash\">—</span>10)</span>% <span class=\"float-end\"><span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">원소</span> <span class=\"badge bg-primary craftinglightning\" data-tag=\"lightning\">번개</span> <span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">저항</span></span> <span data-hover=\"?s=Data%5CMods%2FCorruptionJewelLightningResist1\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span>",
+          "location": {
+            "character_start": 247214,
+            "character_end": 247964
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "아이템 레벨GlobalWeight\n1번개 저항 +(5—10)% 원소 번개 저항 1",
+      "raw_html": "<table class='table table-hover table-striped orig table-dark'><thead><tr><th>아이템 레벨<th>Global<th>Weight<tbody><tr><td>1<td><a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62afbf295e5c688776e7f75994b4366d90867195644ccfb049bb6ca38aaaf8ae\">번개</a> 저항 <span class='mod-value'>+(5<span class=\"ndash\">—</span>10)</span>% <span class=\"float-end\"><span class=\"badge bg-primary craftingelemental\" data-tag=\"elemental\">원소</span> <span class=\"badge bg-primary craftinglightning\" data-tag=\"lightning\">번개</span> <span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">저항</span></span> <span data-hover=\"?s=Data%5CMods%2FCorruptionJewelLightningResist1\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span></table>",
+      "location": {
+        "character_start": 247103,
+        "character_end": 247972
+      },
+      "attributes": {
+        "class": "table table-hover table-striped orig table-dark"
+      }
+    },
+    {
+      "record_id": "43ce4fcecac38e53:table:6",
+      "role": "modifier_or_other_context",
+      "tab_context": {
+        "id": "바알오브타락인챈트",
+        "location": {
+          "character_start": 235518,
+          "character_end": 256930
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "아이템 레벨",
+            "Global",
+            "Weight"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "아이템 레벨",
+              "raw_html": "<th>아이템 레벨",
+              "location": {
+                "character_start": 249331,
+                "character_end": 249341
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Global",
+              "raw_html": "<th>Global",
+              "location": {
+                "character_start": 249341,
+                "character_end": 249351
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Weight",
+              "raw_html": "<th>Weight",
+              "location": {
+                "character_start": 249351,
+                "character_end": 249361
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "아이템 레벨GlobalWeight",
+          "raw_html": "<tr><th>아이템 레벨<th>Global<th>Weight",
+          "location": {
+            "character_start": 249327,
+            "character_end": 249361
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "1",
+            "카오스 저항 +(3—7)% 카오스 저항",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1",
+              "location": {
+                "character_start": 249372,
+                "character_end": 249377
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "카오스 저항 +(3—7)% 카오스 저항",
+              "raw_html": "<td><a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62afbf295e5c688776e7f75994b4366d90867195644ccfb049bb6ca38aaaf8ae\">카오스</a> 저항 <span class='mod-value'>+(3<span class=\"ndash\">—</span>7)</span>% <span class=\"float-end\"><span class=\"badge bg-primary craftingchaos\" data-tag=\"chaos\">카오스</span> <span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">저항</span></span> <span data-hover=\"?s=Data%5CMods%2FCorruptionJewelChaosResist1\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span>",
+              "location": {
+                "character_start": 249377,
+                "character_end": 249972
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td><span class='badge rounded-pill bg-danger'>1</span>",
+              "location": {
+                "character_start": 249972,
+                "character_end": 250027
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "1카오스 저항 +(3—7)% 카오스 저항 1",
+          "raw_html": "<tr><td>1<td><a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62afbf295e5c688776e7f75994b4366d90867195644ccfb049bb6ca38aaaf8ae\">카오스</a> 저항 <span class='mod-value'>+(3<span class=\"ndash\">—</span>7)</span>% <span class=\"float-end\"><span class=\"badge bg-primary craftingchaos\" data-tag=\"chaos\">카오스</span> <span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">저항</span></span> <span data-hover=\"?s=Data%5CMods%2FCorruptionJewelChaosResist1\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span>",
+          "location": {
+            "character_start": 249368,
+            "character_end": 250027
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "아이템 레벨GlobalWeight\n1카오스 저항 +(3—7)% 카오스 저항 1",
+      "raw_html": "<table class='table table-hover table-striped orig table-dark'><thead><tr><th>아이템 레벨<th>Global<th>Weight<tbody><tr><td>1<td><a data-keyword=\"Resistances\" href=\"Resistances\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62afbf295e5c688776e7f75994b4366d90867195644ccfb049bb6ca38aaaf8ae\">카오스</a> 저항 <span class='mod-value'>+(3<span class=\"ndash\">—</span>7)</span>% <span class=\"float-end\"><span class=\"badge bg-primary craftingchaos\" data-tag=\"chaos\">카오스</span> <span class=\"badge bg-primary craftingresistance\" data-tag=\"resistance\">저항</span></span> <span data-hover=\"?s=Data%5CMods%2FCorruptionJewelChaosResist1\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span></table>",
+      "location": {
+        "character_start": 249257,
+        "character_end": 250035
+      },
+      "attributes": {
+        "class": "table table-hover table-striped orig table-dark"
+      }
+    },
+    {
+      "record_id": "43ce4fcecac38e53:table:7",
+      "role": "modifier_or_other_context",
+      "tab_context": {
+        "id": "바알오브타락인챈트",
+        "location": {
+          "character_start": 235518,
+          "character_end": 256930
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "아이템 레벨",
+            "Global",
+            "Weight"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "아이템 레벨",
+              "raw_html": "<th>아이템 레벨",
+              "location": {
+                "character_start": 251130,
+                "character_end": 251140
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Global",
+              "raw_html": "<th>Global",
+              "location": {
+                "character_start": 251140,
+                "character_end": 251150
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Weight",
+              "raw_html": "<th>Weight",
+              "location": {
+                "character_start": 251150,
+                "character_end": 251160
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "아이템 레벨GlobalWeight",
+          "raw_html": "<tr><th>아이템 레벨<th>Global<th>Weight",
+          "location": {
+            "character_start": 251126,
+            "character_end": 251160
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "1",
+            "힘줄 절단 면역",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1",
+              "location": {
+                "character_start": 251171,
+                "character_end": 251176
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "힘줄 절단 면역",
+              "raw_html": "<td><a data-keyword=\"Maim\" href=\"Maim\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62ba87c1135c7aaa69fe58cb239720bb8b593ee9e3a4b984f486c83f96a2112c\">힘줄 절단</a> 면역 <span data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/772b0423c17917fae23733b428583b2124bb97d787327a4222a9db1f785cdfb8\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span>",
+              "location": {
+                "character_start": 251176,
+                "character_end": 251579
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td><span class='badge rounded-pill bg-danger'>1</span>",
+              "location": {
+                "character_start": 251579,
+                "character_end": 251634
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "1힘줄 절단 면역 1",
+          "raw_html": "<tr><td>1<td><a data-keyword=\"Maim\" href=\"Maim\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62ba87c1135c7aaa69fe58cb239720bb8b593ee9e3a4b984f486c83f96a2112c\">힘줄 절단</a> 면역 <span data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/772b0423c17917fae23733b428583b2124bb97d787327a4222a9db1f785cdfb8\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span>",
+          "location": {
+            "character_start": 251167,
+            "character_end": 251634
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "아이템 레벨GlobalWeight\n1힘줄 절단 면역 1",
+      "raw_html": "<table class='table table-hover table-striped orig table-dark'><thead><tr><th>아이템 레벨<th>Global<th>Weight<tbody><tr><td>1<td><a data-keyword=\"Maim\" href=\"Maim\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/62ba87c1135c7aaa69fe58cb239720bb8b593ee9e3a4b984f486c83f96a2112c\">힘줄 절단</a> 면역 <span data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/772b0423c17917fae23733b428583b2124bb97d787327a4222a9db1f785cdfb8\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span></table>",
+      "location": {
+        "character_start": 251056,
+        "character_end": 251642
+      },
+      "attributes": {
+        "class": "table table-hover table-striped orig table-dark"
+      }
+    },
+    {
+      "record_id": "43ce4fcecac38e53:table:8",
+      "role": "modifier_or_other_context",
+      "tab_context": {
+        "id": "바알오브타락인챈트",
+        "location": {
+          "character_start": 235518,
+          "character_end": 256930
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "아이템 레벨",
+            "Global",
+            "Weight"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "아이템 레벨",
+              "raw_html": "<th>아이템 레벨",
+              "location": {
+                "character_start": 252573,
+                "character_end": 252583
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Global",
+              "raw_html": "<th>Global",
+              "location": {
+                "character_start": 252583,
+                "character_end": 252593
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Weight",
+              "raw_html": "<th>Weight",
+              "location": {
+                "character_start": 252593,
+                "character_end": 252603
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "아이템 레벨GlobalWeight",
+          "raw_html": "<tr><th>아이템 레벨<th>Global<th>Weight",
+          "location": {
+            "character_start": 252569,
+            "character_end": 252603
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "1",
+            "이동 방해 면역",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1",
+              "location": {
+                "character_start": 252614,
+                "character_end": 252619
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "이동 방해 면역",
+              "raw_html": "<td>이동 방해 면역 <span data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/16a23b8ca39ae7cd99e9d77fb93e42772adea0285ae58d1d7b2b5681d9668999\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span>",
+              "location": {
+                "character_start": 252619,
+                "character_end": 252822
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td><span class='badge rounded-pill bg-danger'>1</span>",
+              "location": {
+                "character_start": 252822,
+                "character_end": 252877
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "1이동 방해 면역 1",
+          "raw_html": "<tr><td>1<td>이동 방해 면역 <span data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/16a23b8ca39ae7cd99e9d77fb93e42772adea0285ae58d1d7b2b5681d9668999\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span>",
+          "location": {
+            "character_start": 252610,
+            "character_end": 252877
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "아이템 레벨GlobalWeight\n1이동 방해 면역 1",
+      "raw_html": "<table class='table table-hover table-striped orig table-dark'><thead><tr><th>아이템 레벨<th>Global<th>Weight<tbody><tr><td>1<td>이동 방해 면역 <span data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/16a23b8ca39ae7cd99e9d77fb93e42772adea0285ae58d1d7b2b5681d9668999\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span></table>",
+      "location": {
+        "character_start": 252499,
+        "character_end": 252885
+      },
+      "attributes": {
+        "class": "table table-hover table-striped orig table-dark"
+      }
+    },
+    {
+      "record_id": "43ce4fcecac38e53:table:9",
+      "role": "modifier_or_other_context",
+      "tab_context": {
+        "id": "바알오브타락인챈트",
+        "location": {
+          "character_start": 235518,
+          "character_end": 256930
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "아이템 레벨",
+            "Global",
+            "Weight"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "아이템 레벨",
+              "raw_html": "<th>아이템 레벨",
+              "location": {
+                "character_start": 254226,
+                "character_end": 254236
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Global",
+              "raw_html": "<th>Global",
+              "location": {
+                "character_start": 254236,
+                "character_end": 254246
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Weight",
+              "raw_html": "<th>Weight",
+              "location": {
+                "character_start": 254246,
+                "character_end": 254256
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "아이템 레벨GlobalWeight",
+          "raw_html": "<tr><th>아이템 레벨<th>Global<th>Weight",
+          "location": {
+            "character_start": 254222,
+            "character_end": 254256
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "1",
+            "타락한 피가 플레이어에게 유발될 수 없음 물리 상태 이상",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1",
+              "location": {
+                "character_start": 254267,
+                "character_end": 254272
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "타락한 피가 플레이어에게 유발될 수 없음 물리 상태 이상",
+              "raw_html": "<td><a data-keyword=\"CorruptedBlood\" href=\"Corrupted_Blood\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/527c8ef9d43e9e933e391b9c718adef0bf7474fed236bc493316e617c48320a7\">타락한 피</a>가 플레이어에게 유발될 수 없음 <span class=\"float-end\"><span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">물리</span> <span class=\"badge bg-primary craftingailment\" data-tag=\"ailment\">상태 이상</span></span> <span data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/5cd7c1441ac48b6f513ba7d5138e0cbe829c935d3425af91630383ba5280f0e6\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span>",
+              "location": {
+                "character_start": 254272,
+                "character_end": 254898
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td><span class='badge rounded-pill bg-danger'>1</span>",
+              "location": {
+                "character_start": 254898,
+                "character_end": 254953
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "1타락한 피가 플레이어에게 유발될 수 없음 물리 상태 이상 1",
+          "raw_html": "<tr><td>1<td><a data-keyword=\"CorruptedBlood\" href=\"Corrupted_Blood\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/527c8ef9d43e9e933e391b9c718adef0bf7474fed236bc493316e617c48320a7\">타락한 피</a>가 플레이어에게 유발될 수 없음 <span class=\"float-end\"><span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">물리</span> <span class=\"badge bg-primary craftingailment\" data-tag=\"ailment\">상태 이상</span></span> <span data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/5cd7c1441ac48b6f513ba7d5138e0cbe829c935d3425af91630383ba5280f0e6\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span>",
+          "location": {
+            "character_start": 254263,
+            "character_end": 254953
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "아이템 레벨GlobalWeight\n1타락한 피가 플레이어에게 유발될 수 없음 물리 상태 이상 1",
+      "raw_html": "<table class='table table-hover table-striped orig table-dark'><thead><tr><th>아이템 레벨<th>Global<th>Weight<tbody><tr><td>1<td><a data-keyword=\"CorruptedBlood\" href=\"Corrupted_Blood\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/527c8ef9d43e9e933e391b9c718adef0bf7474fed236bc493316e617c48320a7\">타락한 피</a>가 플레이어에게 유발될 수 없음 <span class=\"float-end\"><span class=\"badge bg-primary craftingphysical\" data-tag=\"physical\">물리</span> <span class=\"badge bg-primary craftingailment\" data-tag=\"ailment\">상태 이상</span></span> <span data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_Mods_hover/5cd7c1441ac48b6f513ba7d5138e0cbe829c935d3425af91630383ba5280f0e6\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span></table>",
+      "location": {
+        "character_start": 254152,
+        "character_end": 254961
+      },
+      "attributes": {
+        "class": "table table-hover table-striped orig table-dark"
+      }
+    },
+    {
+      "record_id": "43ce4fcecac38e53:table:10",
+      "role": "modifier_or_other_context",
+      "tab_context": {
+        "id": "바알오브타락인챈트",
+        "location": {
+          "character_start": 235518,
+          "character_end": 256930
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "아이템 레벨",
+            "Global",
+            "Weight"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "아이템 레벨",
+              "raw_html": "<th>아이템 레벨",
+              "location": {
+                "character_start": 256057,
+                "character_end": 256067
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Global",
+              "raw_html": "<th>Global",
+              "location": {
+                "character_start": 256067,
+                "character_end": 256077
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Weight",
+              "raw_html": "<th>Weight",
+              "location": {
+                "character_start": 256077,
+                "character_end": 256087
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "아이템 레벨GlobalWeight",
+          "raw_html": "<tr><th>아이템 레벨<th>Global<th>Weight",
+          "location": {
+            "character_start": 256053,
+            "character_end": 256087
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "1",
+            "실명될 수 없음",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1",
+              "location": {
+                "character_start": 256098,
+                "character_end": 256103
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "실명될 수 없음",
+              "raw_html": "<td><a data-keyword=\"Blind\" href=\"Blind\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4fd5a76f020f33b80ca336754903640beeabbd3fc136b7ee1ee02265f1be441a\">실명</a>될 수 없음 <span data-hover=\"?s=Data%5CMods%2FCorruptionJewelBlindImmunity1\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span>",
+              "location": {
+                "character_start": 256103,
+                "character_end": 256438
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td><span class='badge rounded-pill bg-danger'>1</span>",
+              "location": {
+                "character_start": 256438,
+                "character_end": 256493
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "1실명될 수 없음 1",
+          "raw_html": "<tr><td>1<td><a data-keyword=\"Blind\" href=\"Blind\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4fd5a76f020f33b80ca336754903640beeabbd3fc136b7ee1ee02265f1be441a\">실명</a>될 수 없음 <span data-hover=\"?s=Data%5CMods%2FCorruptionJewelBlindImmunity1\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span>",
+          "location": {
+            "character_start": 256094,
+            "character_end": 256493
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "아이템 레벨GlobalWeight\n1실명될 수 없음 1",
+      "raw_html": "<table class='table table-hover table-striped orig table-dark'><thead><tr><th>아이템 레벨<th>Global<th>Weight<tbody><tr><td>1<td><a data-keyword=\"Blind\" href=\"Blind\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4fd5a76f020f33b80ca336754903640beeabbd3fc136b7ee1ee02265f1be441a\">실명</a>될 수 없음 <span data-hover=\"?s=Data%5CMods%2FCorruptionJewelBlindImmunity1\" class=\"fas fa-info-circle\" data-bs-html=\"true\"></span><td><span class='badge rounded-pill bg-danger'>1</span></table>",
+      "location": {
+        "character_start": 255983,
+        "character_end": 256501
+      },
+      "attributes": {
+        "class": "table table-hover table-striped orig table-dark"
+      }
+    },
+    {
+      "record_id": "43ce4fcecac38e53:table:11",
+      "role": "identity_table",
+      "tab_context": {
+        "id": "다이아몬드JewelDiamond",
+        "location": {
+          "character_start": 256930,
+          "character_end": 259969
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 258023,
+                "character_end": 258034
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 258034,
+                "character_end": 258051
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 258019,
+            "character_end": 258056
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "20"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 258076,
+                "character_end": 258180
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "20",
+              "raw_html": "<td>20</td>",
+              "location": {
+                "character_start": 258180,
+                "character_end": 258191
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 20",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>20</td></tr>",
+          "location": {
+            "character_start": 258072,
+            "character_end": 258196
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Diamond"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 258201,
+                "character_end": 258304
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Diamond",
+              "raw_html": "<td>Diamond</td>",
+              "location": {
+                "character_start": 258304,
+                "character_end": 258320
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Diamond",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Diamond</td></tr>",
+          "location": {
+            "character_start": 258197,
+            "character_end": 258325
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "다이아몬드"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 258330,
+                "character_end": 258433
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "다이아몬드",
+              "raw_html": "<td>다이아몬드</td>",
+              "location": {
+                "character_start": 258433,
+                "character_end": 258447
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 다이아몬드",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>다이아몬드</td></tr>",
+          "location": {
+            "character_start": 258326,
+            "character_end": 258452
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "주얼"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 258457,
+                "character_end": 258557
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "주얼",
+              "raw_html": "<td><a class=\"ItemClasses  KeywordPopups\" href=\"Jewels\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/bfd003248689ee5fda498ded1650b8312a36cdba2e3d8528b1bc207b8e0de71b\">주얼</a></td>",
+              "location": {
+                "character_start": 258557,
+                "character_end": 258763
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 주얼",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"Jewels\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/bfd003248689ee5fda498ded1650b8312a36cdba2e3d8528b1bc207b8e0de71b\">주얼</a></td></tr>",
+          "location": {
+            "character_start": 258453,
+            "character_end": 258768
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "AlwaysAllocate, CanHaveInfluence, CanBeCorrupted"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 258773,
+                "character_end": 258787
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "AlwaysAllocate, CanHaveInfluence, CanBeCorrupted",
+              "raw_html": "<td><span>AlwaysAllocate</span>, <span>CanHaveInfluence</span>, <span>CanBeCorrupted</span></td>",
+              "location": {
+                "character_start": 258787,
+                "character_end": 258883
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsAlwaysAllocate, CanHaveInfluence, CanBeCorrupted",
+          "raw_html": "<tr><td>Flags</td><td><span>AlwaysAllocate</span>, <span>CanHaveInfluence</span>, <span>CanBeCorrupted</span></td></tr>",
+          "location": {
+            "character_start": 258769,
+            "character_end": 258888
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/Jewels/JewelDiamond"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 258893,
+                "character_end": 258906
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/Jewels/JewelDiamond",
+              "raw_html": "<td>Metadata/Items/Jewels/JewelDiamond</td>",
+              "location": {
+                "character_start": 258906,
+                "character_end": 258949
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/Jewels/JewelDiamond",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/Jewels/JewelDiamond</td></tr>",
+          "location": {
+            "character_start": 258889,
+            "character_end": 258954
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "jewel, not_for_sale, strjewel, dexjewel, intjewel"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 258959,
+                "character_end": 258972
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "jewel, not_for_sale, strjewel, dexjewel, intjewel",
+              "raw_html": "<td>jewel, not_for_sale, strjewel, dexjewel, intjewel</td>",
+              "location": {
+                "character_start": 258972,
+                "character_end": 259030
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagsjewel, not_for_sale, strjewel, dexjewel, intjewel",
+          "raw_html": "<tr><td>Tags</td><td>jewel, not_for_sale, strjewel, dexjewel, intjewel</td></tr>",
+          "location": {
+            "character_start": 258955,
+            "character_end": 259035
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Jewels/DiamondJewel"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 259040,
+                "character_end": 259053
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Jewels/DiamondJewel",
+              "raw_html": "<td>Art/2DItems/Jewels/DiamondJewel</td>",
+              "location": {
+                "character_start": 259053,
+                "character_end": 259093
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Jewels/DiamondJewel",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Jewels/DiamondJewel</td></tr>",
+          "location": {
+            "character_start": 259036,
+            "character_end": 259098
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 20\n\n\nBaseType Diamond\n\n\nBaseType 다이아몬드\n\n\nClass 주얼\n\n\nFlagsAlwaysAllocate, CanHaveInfluence, CanBeCorrupted\n\n\nTypeMetadata/Items/Jewels/JewelDiamond\n\n\nTagsjewel, not_for_sale, strjewel, dexjewel, intjewel\n\n\nIconArt/2DItems/Jewels/DiamondJewel",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>20</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Diamond</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>다이아몬드</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"Jewels\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/bfd003248689ee5fda498ded1650b8312a36cdba2e3d8528b1bc207b8e0de71b\">주얼</a></td></tr>\n<tr><td>Flags</td><td><span>AlwaysAllocate</span>, <span>CanHaveInfluence</span>, <span>CanBeCorrupted</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Jewels/JewelDiamond</td></tr>\n<tr><td>Tags</td><td>jewel, not_for_sale, strjewel, dexjewel, intjewel</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Jewels/DiamondJewel</td></tr></tbody></table>",
+      "location": {
+        "character_start": 257943,
+        "character_end": 259114
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "43ce4fcecac38e53:table:12",
+      "role": "inheritance_parameters",
+      "tab_context": {
+        "id": "다이아몬드JewelDiamond",
+        "location": {
+          "character_start": 256930,
+          "character_end": 259969
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 259303,
+                "character_end": 259315
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 259315,
+                "character_end": 259327
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 259299,
+            "character_end": 259332
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 259367,
+                "character_end": 259391
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 259391,
+                "character_end": 259401
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 259363,
+            "character_end": 259406
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 259410,
+                "character_end": 259427
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default",
+              "raw_html": "<td>default</td>",
+              "location": {
+                "character_start": 259427,
+                "character_end": 259443
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault",
+          "raw_html": "<tr><td>Base.tag</td><td>default</td></tr>",
+          "location": {
+            "character_start": 259406,
+            "character_end": 259448
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Base.x_size",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.x_size",
+              "raw_html": "<td>Base.x_size</td>",
+              "location": {
+                "character_start": 259452,
+                "character_end": 259472
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 259472,
+                "character_end": 259482
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.x_size1",
+          "raw_html": "<tr><td>Base.x_size</td><td>1</td></tr>",
+          "location": {
+            "character_start": 259448,
+            "character_end": 259487
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Base.y_size",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.y_size",
+              "raw_html": "<td>Base.y_size</td>",
+              "location": {
+                "character_start": 259491,
+                "character_end": 259511
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 259511,
+                "character_end": 259521
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.y_size1",
+          "raw_html": "<tr><td>Base.y_size</td><td>1</td></tr>",
+          "location": {
+            "character_start": 259487,
+            "character_end": 259526
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Base.description_text",
+            "ItemDescriptionPassiveJewel"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.description_text",
+              "raw_html": "<td>Base.description_text</td>",
+              "location": {
+                "character_start": 259530,
+                "character_end": 259560
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "ItemDescriptionPassiveJewel",
+              "raw_html": "<td>ItemDescriptionPassiveJewel</td>",
+              "location": {
+                "character_start": 259560,
+                "character_end": 259596
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.description_textItemDescriptionPassiveJewel",
+          "raw_html": "<tr><td>Base.description_text</td><td>ItemDescriptionPassiveJewel</td></tr>",
+          "location": {
+            "character_start": 259526,
+            "character_end": 259601
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 259605,
+                "character_end": 259640
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 259640,
+                "character_end": 259692
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 259601,
+            "character_end": 259697
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Mods.mod_stat_description_list",
+            "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.mod_stat_description_list",
+              "raw_html": "<td>Mods.mod_stat_description_list</td>",
+              "location": {
+                "character_start": 259701,
+                "character_end": 259740
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 259740,
+                "character_end": 259805
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 259697,
+            "character_end": 259810
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Mods.enable_rarity",
+            "magic, rare, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 259814,
+                "character_end": 259841
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "magic, rare, unique",
+              "raw_html": "<td>magic, rare, unique</td>",
+              "location": {
+                "character_start": 259841,
+                "character_end": 259869
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritymagic, rare, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>magic, rare, unique</td></tr>",
+          "location": {
+            "character_start": 259810,
+            "character_end": 259874
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 9,
+          "cells": [
+            "Mods.inventory_type",
+            "passivejewels"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.inventory_type",
+              "raw_html": "<td>Mods.inventory_type</td>",
+              "location": {
+                "character_start": 259878,
+                "character_end": 259906
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "passivejewels",
+              "raw_html": "<td>passivejewels</td>",
+              "location": {
+                "character_start": 259906,
+                "character_end": 259928
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.inventory_typepassivejewels",
+          "raw_html": "<tr><td>Mods.inventory_type</td><td>passivejewels</td></tr>",
+          "location": {
+            "character_start": 259874,
+            "character_end": 259933
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault\n\nBase.x_size1\n\nBase.y_size1\n\nBase.description_textItemDescriptionPassiveJewel\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritymagic, rare, unique\n\nMods.inventory_typepassivejewels",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"xqeHBgMIfz\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default</td></tr><tr><td>Base.x_size</td><td>1</td></tr><tr><td>Base.y_size</td><td>1</td></tr><tr><td>Base.description_text</td><td>ItemDescriptionPassiveJewel</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>passivejewels</td></tr></tbody></table>",
+      "location": {
+        "character_start": 259223,
+        "character_end": 259949
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "43ce4fcecac38e53:table:13",
+      "role": "modifier_or_other_context",
+      "tab_context": {
+        "id": "Forgerecipe",
+        "location": {
+          "character_start": 270666,
+          "character_end": 271920
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "제안",
+            "당신의 제안",
+            "Note"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "제안",
+              "raw_html": "<th>제안</th>",
+              "location": {
+                "character_start": 270991,
+                "character_end": 271002
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "당신의 제안",
+              "raw_html": "<th>당신의 제안</th>",
+              "location": {
+                "character_start": 271002,
+                "character_end": 271017
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Note",
+              "raw_html": "<th>Note</th>",
+              "location": {
+                "character_start": 271017,
+                "character_end": 271030
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "제안당신의 제안Note",
+          "raw_html": "<tr><th>제안</th><th>당신의 제안</th><th>Note</th></tr>",
+          "location": {
+            "character_start": 270987,
+            "character_end": 271035
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "다이아몬드",
+            "1x 루비 \n1x 에메랄드 \n1x 사파이어",
+            ""
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "다이아몬드",
+              "raw_html": "<td><a class=\"whiteitem Jewel\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/238a14eb561bda3c2a47a67ba02adeb73a1584c0104dea0dd88bc90b6f04eb40\" href=\"Diamond\">다이아몬드</a> <br></td>",
+              "location": {
+                "character_start": 271055,
+                "character_end": 271259
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1x 루비 \n1x 에메랄드 \n1x 사파이어",
+              "raw_html": "<td>1x <a class=\"whiteitem Jewel\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/3361d5bdbe330c3354cfd6c1fdf822b9fa5cf14fd67593357367b2de97e846d3\" href=\"Ruby\">루비</a> <br>1x <a class=\"whiteitem Jewel\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/be70904149563e846612dc933e2cd66a2f777cb26e079640747309da5a4bc4ca\" href=\"Emerald\">에메랄드</a> <br>1x <a class=\"whiteitem Jewel\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/d6d8900023473b7285aa4b620f1fb555b68483d563ada5ebd293fa1462c6f293\" href=\"Sapphire\">사파이어</a> <br></td>",
+              "location": {
+                "character_start": 271259,
+                "character_end": 271855
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "",
+              "raw_html": "<td></td>",
+              "location": {
+                "character_start": 271855,
+                "character_end": 271864
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "다이아몬드 \n1x 루비 \n1x 에메랄드 \n1x 사파이어",
+          "raw_html": "<tr><td><a class=\"whiteitem Jewel\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/238a14eb561bda3c2a47a67ba02adeb73a1584c0104dea0dd88bc90b6f04eb40\" href=\"Diamond\">다이아몬드</a> <br></td><td>1x <a class=\"whiteitem Jewel\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/3361d5bdbe330c3354cfd6c1fdf822b9fa5cf14fd67593357367b2de97e846d3\" href=\"Ruby\">루비</a> <br>1x <a class=\"whiteitem Jewel\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/be70904149563e846612dc933e2cd66a2f777cb26e079640747309da5a4bc4ca\" href=\"Emerald\">에메랄드</a> <br>1x <a class=\"whiteitem Jewel\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/d6d8900023473b7285aa4b620f1fb555b68483d563ada5ebd293fa1462c6f293\" href=\"Sapphire\">사파이어</a> <br></td><td></td></tr>",
+          "location": {
+            "character_start": 271051,
+            "character_end": 271869
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "제안당신의 제안Note\n\n\n다이아몬드 \n1x 루비 \n1x 에메랄드 \n1x 사파이어",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>제안</th><th>당신의 제안</th><th>Note</th></tr></thead><tbody>\n<tr><td><a class=\"whiteitem Jewel\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/238a14eb561bda3c2a47a67ba02adeb73a1584c0104dea0dd88bc90b6f04eb40\" href=\"Diamond\">다이아몬드</a> <br></td><td>1x <a class=\"whiteitem Jewel\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/3361d5bdbe330c3354cfd6c1fdf822b9fa5cf14fd67593357367b2de97e846d3\" href=\"Ruby\">루비</a> <br>1x <a class=\"whiteitem Jewel\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/be70904149563e846612dc933e2cd66a2f777cb26e079640747309da5a4bc4ca\" href=\"Emerald\">에메랄드</a> <br>1x <a class=\"whiteitem Jewel\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/d6d8900023473b7285aa4b620f1fb555b68483d563ada5ebd293fa1462c6f293\" href=\"Sapphire\">사파이어</a> <br></td><td></td></tr></tbody></table>",
+      "location": {
+        "character_start": 270911,
+        "character_end": 271885
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/Jewels/JewelDiamond",
+      "table_id": "43ce4fcecac38e53:table:11",
+      "row_index": 6,
+      "location": {
+        "character_start": 258889,
+        "character_end": 258954
+      },
+      "tab_context": {
+        "id": "다이아몬드JewelDiamond",
+        "location": {
+          "character_start": 256930,
+          "character_end": 259969
+        }
+      },
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/Jewels/JewelDiamond",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1Jewels~1JewelDiamond",
+      "raw_value": {
+        "domain": "misc",
+        "drop_level": 20,
+        "implicits": [],
+        "inventory_height": 1,
+        "inventory_width": 1,
+        "inherits_from": "Metadata/Items/Jewels/AbstractJewel",
+        "item_class": "Jewel",
+        "name": "Diamond",
+        "properties": {},
+        "release_state": "released",
+        "tags": [
+          "jewel",
+          "not_for_sale",
+          "strjewel",
+          "dexjewel",
+          "intjewel",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Jewels/DiamondJewel.dds",
+          "id": "JewelDiamond"
+        }
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "다이아몬드 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

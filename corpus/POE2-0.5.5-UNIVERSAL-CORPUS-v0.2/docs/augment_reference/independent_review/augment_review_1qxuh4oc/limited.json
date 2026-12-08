@@ -1,0 +1,390 @@
+{
+  "status": "found",
+  "notice": "AUDITED_PARTIAL · version_unconfirmed. 기재 대상은 실제 장착 가능성이 아닙니다. Metadata 문자열 일치는 효과·버전 동일성 인증이 아닙니다. 한국어 문장별 stat 대응·인게임 검증 미확정. baseline 0.5 보충·수치 역산 없음.",
+  "query": "Rune",
+  "search_mode": "substring_name_casefold",
+  "total": 141,
+  "shown": 1,
+  "omitted": 140,
+  "sources": {
+    "augment": {
+      "url": "https://repoe-fork.github.io/poe2/augments.min.json",
+      "final_url": "https://repoe-fork.github.io/poe2/augments.min.json",
+      "local_path": "research/modifier_source_probe/sources/a17f3a4f283e71aa.bin",
+      "collected_at": "2026-09-12T13:17:07.951952+00:00",
+      "collection_time_status": "recorded",
+      "version_status": "version_unconfirmed",
+      "sha256": "8f39db1eec0f927c30bd944a3a5bf62d6ce74d9d4a655161a91fce3e85d76977",
+      "http_status": 200,
+      "bytes": 206170,
+      "recording_status": {
+        "url": "recorded",
+        "final_url": "recorded",
+        "local_path": "recorded",
+        "collected_at": "recorded",
+        "sha256": "recorded",
+        "http_status": "recorded",
+        "bytes": "recorded"
+      },
+      "version_basis": "source_manifest"
+    },
+    "base": {
+      "url": "https://repoe-fork.github.io/poe2/base_items.min.json",
+      "final_url": null,
+      "local_path": "raw/repoe/base_items.min.json",
+      "collected_at": "2026-09-08T04:55:06.386702+00:00",
+      "collection_time_status": "recorded",
+      "version_status": "version_unconfirmed",
+      "sha256": "c95315f5198e37c162b154c167a4c2c7deed98d751c628e7fd4327286e430a9f",
+      "http_status": null,
+      "bytes": 3097514,
+      "recording_status": {
+        "url": "recorded",
+        "final_url": "not_recorded",
+        "local_path": "recorded",
+        "collected_at": "recorded",
+        "sha256": "recorded",
+        "http_status": "not_recorded",
+        "bytes": "recorded"
+      },
+      "version_basis": "버전 인증 근거 미기록; version_unconfirmed로 분리"
+    }
+  },
+  "results": [
+    {
+      "record_id": "8f39db1eec0f927c:/Metadata~1Items~1SoulCores~1RuneAccuracy",
+      "metadata": "Metadata/Items/SoulCores/RuneAccuracy",
+      "source": {
+        "source_id": "augment",
+        "json_pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy"
+      },
+      "raw_value": {
+        "categories": {
+          "Armour": {
+            "bonded_stat_text": [
+              "+20 to maximum Life",
+              "+20 to maximum Mana"
+            ],
+            "bonded_stats": [
+              {
+                "id": "base_maximum_life",
+                "local": false
+              },
+              {
+                "id": "base_maximum_mana",
+                "local": false
+              }
+            ],
+            "stat_text": [
+              "12% increased Life and Mana Recovery from [Flask|Flasks]"
+            ],
+            "stats": [
+              {
+                "id": "flask_life_and_mana_to_recover_+%",
+                "local": false
+              }
+            ],
+            "target": "Armour"
+          },
+          "Martial Weapon": {
+            "bonded_stat_text": [
+              "[Attack|Attacks] have +1% to [Critical|Critical Hit Chance]"
+            ],
+            "bonded_stats": [
+              {
+                "id": "attack_additional_critical_strike_chance_permyriad",
+                "local": false
+              }
+            ],
+            "stat_text": [
+              "+90 to [Accuracy|Accuracy] Rating"
+            ],
+            "stats": [
+              {
+                "id": "local_accuracy_rating",
+                "local": true
+              }
+            ],
+            "target": "[MartialWeapon|Martial Weapon]"
+          },
+          "Wand or Staff": {
+            "bonded_stat_text": [
+              "25% increased [CriticalDamageBonus|Critical Damage Bonus]"
+            ],
+            "bonded_stats": [
+              {
+                "id": "base_critical_strike_multiplier_+",
+                "local": false
+              }
+            ],
+            "stat_text": [
+              "20% increased [Critical|Critical Hit Chance] for [Spell|Spells]"
+            ],
+            "stats": [
+              {
+                "id": "spell_critical_strike_chance_+%",
+                "local": false
+              }
+            ],
+            "target": "Wand or Staff"
+          }
+        },
+        "required_level": 15,
+        "type_id": "Rune",
+        "type_name": "[Rune|Rune]"
+      },
+      "categories": [
+        {
+          "category": "Armour",
+          "pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/categories/Armour",
+          "target": "Armour",
+          "target_state": "source_present",
+          "channels": [
+            {
+              "channel": "ordinary",
+              "pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/categories/Armour",
+              "stats": [
+                {
+                  "id": "flask_life_and_mana_to_recover_+%",
+                  "local": false
+                }
+              ],
+              "stats_state": "source_present",
+              "stats_pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/categories/Armour/stats",
+              "stat_text": [
+                "12% increased Life and Mana Recovery from [Flask|Flasks]"
+              ],
+              "stat_text_state": "source_present",
+              "stat_text_pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/categories/Armour/stat_text",
+              "sentence_stat_mapping": "unconfirmed",
+              "raw_numeric_values_status": "field_absent",
+              "interpretation": "source_display_uninterpreted"
+            },
+            {
+              "channel": "bonded",
+              "pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/categories/Armour",
+              "stats": [
+                {
+                  "id": "base_maximum_life",
+                  "local": false
+                },
+                {
+                  "id": "base_maximum_mana",
+                  "local": false
+                }
+              ],
+              "stats_state": "source_present",
+              "stats_pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/categories/Armour/bonded_stats",
+              "stat_text": [
+                "+20 to maximum Life",
+                "+20 to maximum Mana"
+              ],
+              "stat_text_state": "source_present",
+              "stat_text_pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/categories/Armour/bonded_stat_text",
+              "sentence_stat_mapping": "unconfirmed",
+              "raw_numeric_values_status": "field_absent",
+              "interpretation": "source_display_uninterpreted"
+            }
+          ],
+          "uninterpreted_fields": {},
+          "raw_value": {
+            "bonded_stat_text": [
+              "+20 to maximum Life",
+              "+20 to maximum Mana"
+            ],
+            "bonded_stats": [
+              {
+                "id": "base_maximum_life",
+                "local": false
+              },
+              {
+                "id": "base_maximum_mana",
+                "local": false
+              }
+            ],
+            "stat_text": [
+              "12% increased Life and Mana Recovery from [Flask|Flasks]"
+            ],
+            "stats": [
+              {
+                "id": "flask_life_and_mana_to_recover_+%",
+                "local": false
+              }
+            ],
+            "target": "Armour"
+          }
+        },
+        {
+          "category": "Martial Weapon",
+          "pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/categories/Martial Weapon",
+          "target": "[MartialWeapon|Martial Weapon]",
+          "target_state": "source_present",
+          "channels": [
+            {
+              "channel": "ordinary",
+              "pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/categories/Martial Weapon",
+              "stats": [
+                {
+                  "id": "local_accuracy_rating",
+                  "local": true
+                }
+              ],
+              "stats_state": "source_present",
+              "stats_pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/categories/Martial Weapon/stats",
+              "stat_text": [
+                "+90 to [Accuracy|Accuracy] Rating"
+              ],
+              "stat_text_state": "source_present",
+              "stat_text_pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/categories/Martial Weapon/stat_text",
+              "sentence_stat_mapping": "unconfirmed",
+              "raw_numeric_values_status": "field_absent",
+              "interpretation": "source_display_uninterpreted"
+            },
+            {
+              "channel": "bonded",
+              "pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/categories/Martial Weapon",
+              "stats": [
+                {
+                  "id": "attack_additional_critical_strike_chance_permyriad",
+                  "local": false
+                }
+              ],
+              "stats_state": "source_present",
+              "stats_pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/categories/Martial Weapon/bonded_stats",
+              "stat_text": [
+                "[Attack|Attacks] have +1% to [Critical|Critical Hit Chance]"
+              ],
+              "stat_text_state": "source_present",
+              "stat_text_pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/categories/Martial Weapon/bonded_stat_text",
+              "sentence_stat_mapping": "unconfirmed",
+              "raw_numeric_values_status": "field_absent",
+              "interpretation": "source_display_uninterpreted"
+            }
+          ],
+          "uninterpreted_fields": {},
+          "raw_value": {
+            "bonded_stat_text": [
+              "[Attack|Attacks] have +1% to [Critical|Critical Hit Chance]"
+            ],
+            "bonded_stats": [
+              {
+                "id": "attack_additional_critical_strike_chance_permyriad",
+                "local": false
+              }
+            ],
+            "stat_text": [
+              "+90 to [Accuracy|Accuracy] Rating"
+            ],
+            "stats": [
+              {
+                "id": "local_accuracy_rating",
+                "local": true
+              }
+            ],
+            "target": "[MartialWeapon|Martial Weapon]"
+          }
+        },
+        {
+          "category": "Wand or Staff",
+          "pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/categories/Wand or Staff",
+          "target": "Wand or Staff",
+          "target_state": "source_present",
+          "channels": [
+            {
+              "channel": "ordinary",
+              "pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/categories/Wand or Staff",
+              "stats": [
+                {
+                  "id": "spell_critical_strike_chance_+%",
+                  "local": false
+                }
+              ],
+              "stats_state": "source_present",
+              "stats_pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/categories/Wand or Staff/stats",
+              "stat_text": [
+                "20% increased [Critical|Critical Hit Chance] for [Spell|Spells]"
+              ],
+              "stat_text_state": "source_present",
+              "stat_text_pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/categories/Wand or Staff/stat_text",
+              "sentence_stat_mapping": "unconfirmed",
+              "raw_numeric_values_status": "field_absent",
+              "interpretation": "source_display_uninterpreted"
+            },
+            {
+              "channel": "bonded",
+              "pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/categories/Wand or Staff",
+              "stats": [
+                {
+                  "id": "base_critical_strike_multiplier_+",
+                  "local": false
+                }
+              ],
+              "stats_state": "source_present",
+              "stats_pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/categories/Wand or Staff/bonded_stats",
+              "stat_text": [
+                "25% increased [CriticalDamageBonus|Critical Damage Bonus]"
+              ],
+              "stat_text_state": "source_present",
+              "stat_text_pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/categories/Wand or Staff/bonded_stat_text",
+              "sentence_stat_mapping": "unconfirmed",
+              "raw_numeric_values_status": "field_absent",
+              "interpretation": "source_display_uninterpreted"
+            }
+          ],
+          "uninterpreted_fields": {},
+          "raw_value": {
+            "bonded_stat_text": [
+              "25% increased [CriticalDamageBonus|Critical Damage Bonus]"
+            ],
+            "bonded_stats": [
+              {
+                "id": "base_critical_strike_multiplier_+",
+                "local": false
+              }
+            ],
+            "stat_text": [
+              "20% increased [Critical|Critical Hit Chance] for [Spell|Spells]"
+            ],
+            "stats": [
+              {
+                "id": "spell_critical_strike_chance_+%",
+                "local": false
+              }
+            ],
+            "target": "Wand or Staff"
+          }
+        }
+      ],
+      "names": [
+        {
+          "value": "Vision Rune",
+          "language": "en",
+          "source_id": "base",
+          "pointer": "/Metadata~1Items~1SoulCores~1RuneAccuracy/name",
+          "status": "metadata_string_match",
+          "evidence": {
+            "augment_metadata": "Metadata/Items/SoulCores/RuneAccuracy",
+            "base_metadata": "Metadata/Items/SoulCores/RuneAccuracy"
+          },
+          "effect_version_equivalence": "unconfirmed"
+        }
+      ],
+      "name_status": "source_names",
+      "required_level_state": "source_present",
+      "limit_state": "field_absent",
+      "uninterpreted_fields": {},
+      "korean": {
+        "status": "no_confirmed_identity_bridge",
+        "rows": []
+      },
+      "diagnostics": [
+        {
+          "status": "no_confirmed_identity_bridge",
+          "note": "한국어 class 행이 없다는 뜻이 아니라 Metadata 연결 근거 미확보"
+        }
+      ],
+      "raw_numeric_values_status": "field_absent",
+      "in_game_validation": "unverified"
+    }
+  ]
+}

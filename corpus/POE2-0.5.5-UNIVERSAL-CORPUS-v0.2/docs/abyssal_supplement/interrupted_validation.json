@@ -1,0 +1,6 @@
+{
+  "command": ["python.exe", "-X", "utf8", "-B", "scripts/audit_abyssal_supplement.py"],
+  "status": "interrupted_by_agent",
+  "reason": "보강 대용량 페이지에서 검색어 중복 확인과 원문 위치 조회가 반복 선형 탐색으로 누적됨. 실행 중인 자체 감사만 중단하고 동일 판정의 set/위치 색인으로 최적화 후 재검증.",
+  "data_changes": "없음; 원본 및 정규화 수정 없이 조회 코드의 탐색 방식만 변경"
+}

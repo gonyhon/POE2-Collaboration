@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="kr" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <title>흐트러짐 - PoE2DB, Path of Exile Wiki kr</title>
+    <meta name="description" content="path of exile is simply a tool to test your path of building creation">
+    <link rel="alternate" hreflang="en" href="https://poe2db.tw/us/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2db.tw/tw/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://poe2db.tw/cn/" />
+        <link href="/favicon2.png" rel="shortcut icon" >
+    
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css" integrity="sha512-aOG0c6nPNzGk+5zjwyJaoRUgCdOrfSDhmMID2u4+OIslr0GjpLKo7Xm0Ao3xmpM4T8AmIouRkqwj1nrdVsLKEQ==" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/datatables/1.10.21/css/jquery.dataTables.min.css" integrity="sha512-1k7mWiTNoyx2XtmI96o+hdjP8nn0f3Z2N4oF/9ZZRgijyV4omsKOXEnqL1gKQNPy2MTSP9rIEWGcH/CInulptA==" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/css/select2.min.css" integrity="sha512-nMNlpuaDPrqlEls3IX/Q56H36qvBASwb3ipuo3MxeWbsQB1881ox0cRv7UPTgBlriqoynt35KjEwgGUeUXIPnw==" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/select2-bootstrap-5-theme/1.3.0/select2-bootstrap-5-theme.min.css" integrity="sha512-z/90a5SWiu4MWVelb5+ny7sAayYUfMmdXKEAbpj27PfdkamNdyI3hcjxPxkOPbrXoKIm7r9V2mElt5f1OtVhqA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tippy.js/6.3.7/tippy.min.css" integrity="sha512-HbPh+j4V7pXprvQMt2dtmK/zCEsUeZWYXRln4sOwmoyHPQAPqy/k9lIquKUyKNpNbDGAY06UdiDHcEkBc72yCQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/11.2.1/sweetalert2.min.css" integrity="sha512-OkYLbkJ4DB7ewvcpNLF9DSFmhdmxFXQ1Cs+XyjMsMMC94LynFJaA9cPXOokugkmZo6O6lwZg+V5dwQMH4S5/3g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/modal-video@2.4.6/css/modal-video.min.css" integrity="sha256-nd8IBqNn9uqwZKfZcLIXQcNxk5TjqrxiLx7PzN5PFW0=" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.10.0/css/lightbox.min.css" integrity="sha256-auPoJwk/+RK6KSkib92Dkq1Y5hEkZvKtvSwucs15Skg=" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/video.js/8.19.1/video-js.min.css" integrity="sha512-J3tx4ssoARFr4U9VmZmQe2q672q0jUeYizJW3vglkOBTlQ/N6kF3eVqZZzaey/TdIXH69s3HYe2nQwyxK/Emzw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+        <link rel="stylesheet" href="https://cdn.poe2db.tw/css/stdtheme.c95173162973c580.css" />
+    
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.3/jquery.min.js" integrity="sha512-STof4xm1wgkfm7heWqFJVn58Hm3EtS31XFaagaa8VMReCXAkQnJZ+jEy8PCC/iT18dFy95WcExNHFTqLyp72eQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js" integrity="sha512-uto9mlQzrs59VwILcLiRYeLKPPbS/bT71da/OEBYEwcdNUk8jYIy+D176RYoop1Da+f9mvkYrmj5MCLZWEtQuA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js" integrity="sha512-HvOjJrdwNpDbkGJIG2ZNqDlVqMo77qbs4Me4cah0HoDrfhrbA+8SBlZn1KrvAQw7cILLPFJvdwIgphzQmMm+Pw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.tablesorter/2.31.3/js/jquery.tablesorter.min.js" integrity="sha512-qzgd5cYSZcosqpzpn7zF2ZId8f/8CHmFKZ8j7mU4OUXTNRd5g+ZHBPsgKEwoqxCtdQvExE5LprwwPAgoicguNg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.countdown/2.2.0/jquery.countdown.min.js" integrity="sha256-Ikk5myJowmDQaYVCUD0Wr+vIDkN8hGI58SGWdE671A8=" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/datatables/1.10.21/js/jquery.dataTables.min.js" integrity="sha512-BkpSL20WETFylMrcirBahHfSnY++H2O1W+UnEEO4yNIl+jI2+zowyoGJpbtk6bx97fBXf++WJHSSK2MV4ghPcg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/js/select2.full.min.js" integrity="sha512-RtZU3AyMVArmHLiW0suEZ9McadTdegwbgtiQl5Qqo9kunkVg1ofwueXD8/8wv3Af8jkME3DDe3yLfR8HSJfT2g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.6.0/umd/popper.min.js" integrity="sha512-BmM0/BQlqh02wuK5Gz9yrbe7VyIVwOzD1o40yi1IsTjriX/NGF37NyXHfmFzIlMmoSIBXgqDiG1VNU6kB5dBbA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/tippy.js/6.3.7/tippy-bundle.umd.min.js" integrity="sha512-gbruucq/Opx9jlHfqqZeAg2LNK3Y4BbpXHKDhRC88/tARL/izPOE4Zt2w6X9Sn1UeWaGbL38zW7nkL2jdn5JIw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/3.0.1/marked.min.js" integrity="sha512-VUuO/d6MS7hXmiFGEj7HtUa2FCI6Ll+xPvX9yX3bxn7ZqDWwleqXa8dtW13brbZ1ld2jiTrv8hWbpfp4B5mi4Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/11.2.1/sweetalert2.all.js" integrity="sha512-A7LzqKE/pm9ofgS0Lxu7qroQS5SkKJQaYJkJ/66nQiWZfEdeGlBq5zEXQ63VRmXZK8zPpCgFf2WQJIAljI0Vdw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdn.jsdelivr.net/npm/modal-video@2.4.6/js/modal-video.min.js" integrity="sha256-VqINwNxkS4VEDMq5O52YTckX+Mx84X6bafO8NxF21Xw=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.10.0/js/lightbox.min.js" integrity="sha256-DiHJ7hbvMejsMyP76bpVWacb5HSHQ2sQlrJV8n7KEvA=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/6.0.0/echarts.min.js" integrity="sha512-4/g9GAdOdTpUP2mKClpKsEzaK7FQNgMjq+No0rX8XZlfrCGtbi4r+T/p5fnacsEC3zIAmHKLJUL7sh3/yVA4OQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/6.0.0/theme/dark.min.js" integrity="sha512-3Zm64ayK7DflnnyO2pKkLJX3v9Sb90mvahbwPUuMzEf42HI6k8tquIx5VsNBjEWAcYJWzvimbqnTkLl2QdCUmw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/video.js/8.19.1/video.min.js" integrity="sha512-48NkCweTzA9u2sP4GgKcEDm6IScPIMga142ipKFNcHfz7feUJXDJxO1jwc2l+5MvWfwMj4BDfQv8WIMhrPxZLQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mustache.js/3.2.1/mustache.min.js" integrity="sha512-Qjrukx28QnvFWISw9y4wCB0kTB/ISnWXPz5/RME5o8OlZqllWygc1AB64dOBlngeTeStmYmNTNcM6kfEjUdnnQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.11/clipboard.min.js" integrity="sha512-7O5pXpc0oCRrxk8RUfDYFgn0nO1t+jLuIOQdOMRp4APB7uZ4vSjspzp5y6YDtDs4VzUSTbWzBFZ/LKJhnyFOKw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/masonry/4.2.2/masonry.pkgd.min.js" integrity="sha512-JRlcvSZAXT8+5SQQAvklXGJuxXTouyq8oIMaYERZQasB8SBDHZaUbeASsJWpk0UUrf89DP3/aefPPrlMR1h1yQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/pako/2.1.0/pako.min.js" integrity="sha512-g2TeAWw5GPnX7z0Kn8nFbYfeHcvAu/tx6d6mrLe/90mkCxO+RcptyYpksUz35EO337F83bZwcmUyHiHamspkfg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+        <script src="https://cdn.poe2db.tw/js/ModsView.f39fca410dd746d3.js"></script>
+        <script src="https://cdn.poe2db.tw/js/poedb_header.29bf8e795e0a583f.js"></script>
+    
+    <script data-cfasync="false">window.nitroAds=window.nitroAds||{createAd:function(){return new Promise(e=>{window.nitroAds.queue.push(["createAd",arguments,e])})},addUserToken:function(){window.nitroAds.queue.push(["addUserToken",arguments])},queue:[]};</script>
+    <script data-cfasync="false" async src="https://s.nitropay.com/ads-2013.js"></script>
+
+    <meta property="og:site_name" content="poe2db.tw">
+<meta property="og:title" content="흐트러짐" />
+<meta property="og:description" content="흐트러짐의 영향을 받는 동안, 카오스 피해가 동결 축적, 인화성 및 점화 강도 또는 감전 확률에 무작위로 반영됩니다. 2초마다 반영되는 곳이 바뀝니다." />
+<meta property="og:image" content="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaUnravelling.webp" />
+
+  </head>
+
+  <body>
+
+    <div id="consent-box" style="display:none">
+      <button onclick="window.__cmp('showModal');">
+        Update cookie preferences
+      </button>
+    </div>
+    
+    <script>
+      if (window["nitroAds"] && window["nitroAds"].loaded) {
+        document.getElementById("consent-box").style.display = window["__tcfapi"]
+          ? ""
+          : "none";
+      } else {
+        document.addEventListener(
+          "nitroAds.loaded",
+          () =>
+            (document.getElementById("consent-box").style.display = window["__tcfapi"]
+              ? ""
+              : "none")
+        );
+      }
+    </script>
+
+
+    <div class="background-image item-popup--poe2"></div>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6598Z863E2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-6598Z863E2');
+</script>
+
+
+    <header>
+        <!-- Fixed navbar -->
+        <nav class="navbar navbar-expand-lg navbar-dark">
+          <div class="container">
+            <a class="navbar-brand fw-bold" href="/kr/">PoE2<span class='brand-suffix'>DB</span><sub></sub></a>
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target=".navbar-collapse"  aria-controls="navbarsExample07" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse">
+              <ul class="navbar-nav me-auto">
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span data-i18n="ClientStrings|UIOptionsSectionTitleItems|Name">아이템</span> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu" aria-labelledby="themes">
+                    <li><a class="dropdown-item" href="/kr/Items" data-i18n="ClientStrings|UIOptionsSectionTitleItems|Name">아이템</a></li>
+                    <li><a class="dropdown-item" href="/kr/Unique_item" data-i18n="ClientStrings|ItemDisplayStringUnique|Name"></a></li>
+                    <li><a class="dropdown-item" href="/kr/Reforging_Bench" data-i18n="ClientStrings|RecipeBenchTitle|Name"></a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="/kr/Gem" data-i18n="ClientStrings|ItemDisplayStringGem|Name">젬</a></li>
+                    <li><a class="dropdown-item" href="/kr/Skill_Gems" data-i18n="ItemClasses|Active Skill Gem|Name">스킬 젬</a></li>
+                    <li><a class="dropdown-item" href="/kr/Support_Gems" data-i18n="ItemClasses|Support Skill Gem|Name">보조 젬</a></li>
+                    <li><a class="dropdown-item" href="/kr/Spirit_Gems" data-i18n-tw="精神寶石">Spirit Gems</a></li>
+                    <li><a class="dropdown-item" href="/kr/Lineage_Supports" data-i18n="KeywordPopups|LineageSupports|Name">Lineage Supports</a></li>
+                  </ul>
+                </li>
+    
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span data-i18n="ClientStrings|ExpeditionModsTitle|Name">속성 부여</span> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu" aria-labelledby="themes">
+                    <li><a class="dropdown-item" href="/kr/Modifiers" data-i18n="ClientStrings|ExpeditionModsTitle|Name">속성 부여</a></li>
+                    <li><a class="dropdown-item" href="/kr/Keywords" data-i18n-tw="提示字">Keywords</a></li>
+                    <li><a class="dropdown-item" href="/kr/Desecrated_Modifiers" data-i18n="KeywordPopups|Abyssalify|Name">훼손된 속성</a></li>
+                    <li><a class="dropdown-item" href="/kr/Crafting" data-i18n="ClientStrings|CraftingWindowTitle|Name">제작</a></li>
+                    <li><a class="dropdown-item" href="/kr/Liquid_Emotions" data-i18n="KeywordPopups|DistilledEmotion|Name"></a></li>
+                  </ul>
+                </li>
+    
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span data-i18n="ClientStrings|ItemDisplayStringQuest|Name">퀘스트</span> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu">
+                    <li><a class="dropdown-item" href="/kr/Quest" data-i18n="ClientStrings|ItemDisplayStringQuest|Name">퀘스트</a></li>
+                    <li><a class="dropdown-item" href="/kr/Ascendancy_class" data-i18n="ClientStrings|TutorialPanelAscendancies|Name">전직 클래스</a></li>
+                    <li><a class="dropdown-item" href="/kr/passive-skill-tree/" data-i18n="ClientStrings|ActionOpenPassivePanel|Name">패시브 스킬 트리</a></li>
+                    <li><a class="dropdown-item" href="/kr/Act" data-i18n-tw="章節">Act</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="/kr/Waystones" data-i18n="ItemClasses|Map|Name">경로석</a></li>
+                    <li><a class="dropdown-item" href="/kr/EndGame" data-i18n="Acts|Endgame|Name"></a></li>
+                    <li><a class="dropdown-item" href="/kr/atlas-skill-tree/" data-i18n="ClientStrings|ActionOpenAtlasPassivesScreen|Name"></a></li>
+                  </ul>
+                </li>
+    
+                <li class="nav-item"><a class="nav-link" href="Economy" data-i18n-tw="經濟" data-i18n-cn="经济">Economy</a></li>
+    
+                <li class="nav-item"><a class="ms-4 nav-link  bg-warning rounded-circle" style="color: white" href="/kr/patreon">Patreon</a></li>
+              </ul>
+    
+    
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link fw-bold" aria-current="page" href="https://poedb.tw/kr/">PoE<span class="brand-suffix">DB</span></a>
+                </li>
+    
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> <i class="fas fa-language fa-lg"></i> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu">
+                    <li><a class="dropdown-item" href="/tw/Unravelling">TW 繁體中文</a></li>
+                    <li><a class="dropdown-item" href="/cn/Unravelling">CN 简体中文</a></li>
+                    <li><a class="dropdown-item" href="/us/Unravelling">US English</a></li>
+                    <li><a class="dropdown-item" href="/kr/Unravelling">KR 한국어</a></li>
+                    <li><a class="dropdown-item" href="/ru/Unravelling">RU Русский</a></li>
+                    <li><a class="dropdown-item" href="/jp/Unravelling">JP Japanese</a></li>
+                    <li><a class="dropdown-item" href="/fr/Unravelling">FR Français</a></li>
+                    <li><a class="dropdown-item" href="/de/Unravelling">DE Deutsch</a></li>
+                    <li><a class="dropdown-item" href="/th/Unravelling">TH ภาษาไทย</a></li>
+                    <li><a class="dropdown-item" href="/pt/Unravelling">PO Português</a></li>
+                    <li><a class="dropdown-item" href="/sp/Unravelling">ES Spanish</a></li>
+                  </ul>
+                </li>
+              </ul>
+    
+            <form class="form-inline my-2 my-lg-0" role="search" action="search">
+              <input type="hidden" name="token" value="69327f1810a14b9d8d9d329d072f4ad2af39c642acf3c9748951dc9ec6440ccd62c308">
+              <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search" name="q" id="navautosearch">
+            </form>
+    
+            </div><!--/.nav-collapse -->
+          </div><!--/.container-fluid -->
+        </nav>
+    </header>
+
+<script>sidebar160("leftside_banner", "left");</script>
+<script>sidebar160("rightside_banner", "right");</script>
+
+
+
+    <div class="page poe2">
+    <div class="page-content theme-showcase container" role="main">
+
+
+<div class="card mb-2" id="head_toolbar">
+  <div class="card-body p-1">
+    <div class="league_bar text-center">
+      <a href="Runes_of_Aldur_league" data-bs-toggle="tooltip" title="Runes of Aldur v0.5" ><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Expedition2RemnantActive.webp" alt="Expedition2RemnantActive" class="league_minimap" /></span></a><a href="Atziris_Temple" data-bs-toggle="tooltip" title="앗지리 v0.4" ><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/IncursionAtziriActive.webp" alt="IncursionAtziriActive" class="league_minimap" /></span></a><a href="Waystones" data-bs-toggle="tooltip" title="경로석" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c3d402b1eb6b0e25a05d03747bc154609ebc8c12a729deb245dad3cb127cb7b3"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2ditems/maps/endgamemaps/endgamemap1.webp" class="league_minimap"/></a><a href="Shrine" data-bs-toggle="tooltip" title="성소" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/404eefa3d14c0ee93bb17d0145ac496da504cc88fbaba669c3be2d0700379f84"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/ShrineActive.webp" alt="ShrineActive" class="league_minimap" /></span></a><a href="Strongbox" data-bs-toggle="tooltip" title="금고" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/9037539b2259a47ae93bec940c5fb9daf12228f50dde9e391ba3f98712fa068c"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Strongbox.webp" alt="Strongbox" class="league_minimap" /></span></a><a href="Essence" data-bs-toggle="tooltip" title="에센스" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/52fb2e24341a11dd096464b875bb903c72fb294528e9e3e5ae7b0c30c5f493c5"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp" alt="Essence" class="league_minimap" /></span></a><a href="Archnemesis" data-bs-toggle="tooltip" title="강적" ><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/RareMonsterAlive.webp" alt="RareMonsterAlive" class="league_minimap" /></span></a><a href="Azmeri_Spirit" data-bs-toggle="tooltip" title="아즈메리 혼백 v0.2" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/7dda450f3f9a919a04ed37767e5dcf1dd57757741ebc86f59d565ee098e0b30a"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/SpiritActivated.webp" alt="SpiritActivated" class="league_minimap" /></span></a><a href="Rogue_Exile" data-bs-toggle="tooltip" title="탈주 유배자" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/01651ae49daa99eb9a56e07017497cee76958e1159f5e138d40b8cd0dc57aab5"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/RogueExile.webp" alt="RogueExile" class="league_minimap" /></span></a><a href="Abyss" data-bs-toggle="tooltip" title="심연 v0.3" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/17a7a115bdbb83d37679761048b6e0dd51397e210afd87fe8c29205a219e7f69"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/textures/interface/2d/2dart/uiimages/ingame/worldmap/mapbuttonabysshub.webp" class="league_minimap"/></a><a href="Breach" data-bs-toggle="tooltip" title="균열" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/77b477e94889e02bdd2964f9412290d09cdadd424a4e99183f552ca13f2b2298"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentbreach.webp" class="league_minimap"/></a><a href="Ritual" data-bs-toggle="tooltip" title="의식" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/12c60c0c91fcaee44b185bf57a5ce2b9fe98bedfa600c5ca75566f5606d014d3"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentritual.webp" class="league_minimap"/></a><a href="Delirium" data-bs-toggle="tooltip" title="환영" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4ccbc34b5173089a3d246250e4d7d6cccbf20912404c0b8954065cad10528ae5"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentdelirium.webp" class="league_minimap"/></a><a href="Expedition" data-bs-toggle="tooltip" title="탐험" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/28dd20c201447a027221962af8f8394ab079753438b06e0aa544ce3a35374a12"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentexpedition.webp" class="league_minimap"/></a><a href="The_Burning_Monolith" data-bs-toggle="tooltip" title="불타는 거석" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/74846547ac28970ad2b8e9cc8e6d7fb68cdb9a309976306703b4f5a81134260e"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/maplegend/monolith.webp" class="league_minimap"/></a><a href="Trial_of_the_Sekhemas" data-bs-toggle="tooltip" title="세케마의 시련" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/170c67b6c7149dce21fc87bcf561191729e2fc47cd5ec081468b0f61e39940e3"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/WorldMap/MapButtonSanctum.webp" class="league_minimap"/></a><a href="The_Trial_of_Chaos" data-bs-toggle="tooltip" title="혼돈의 시련" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/170c67b6c7149dce21fc87bcf561191729e2fc47cd5ec081468b0f61e39940e3"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/WorldMap/MapButtonUltimatum.webp" class="league_minimap"/></a>
+    </div>
+  </div>
+</div>
+
+
+
+<div id="topbanner970"></div><script>topbanner970("topbanner970");</script>
+
+<ul class="nav nav-tabs d-flex flex-wrap" role="tablist"><li class="nav-item"><a class="nav-link active" data-bs-toggle="tab" role="tab" aria-selected="true" href="#AscendancyMonk3Notable2">흐트러짐 Attr /5 </a></li><li class="nav-item"><a class="nav-link" data-bs-toggle="tab" role="tab" aria-selected="false" href="#UnravellingBuffRef">UnravellingBuff Ref /1 </a></li></ul><div class="tab-content"><div id="AscendancyMonk3Notable2" class="tab-pane fade show active"><div class="my-2"><div class="d-flex flex-wrap">
+
+<div class="newItemPopup ascendancyPassivePopup item-popup--poe2 "
+>
+    <div class="itemHeader singleLine">
+
+        <div class="itemName typeLine">
+            <span class="lc">흐트러짐</span>
+        </div>
+    </div>
+    <div class="content">
+        <div class="Stats">
+            <div class="property">전직: <span class='colourDefault'><a class="Monk" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_Ascendancy_hover/f323cf874b98fc511a1ea7303f7ac0f932ebb063f1e183b30f7d7d32d1026bb6" href="/kr/Acolyte_of_Chayula">애컬라이트 오브 차율라</a></span></div><div class="property">캐릭터: <span class='colourDefault'><a class="Monk" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_Characters_hover/4c5e567c262a05b6e5d2cdcc3c0ff0469683b4086715ffe7954e5343e54ca9fc" href="/kr/Monk">몽크</a></span></div><div class="separator"></div><div class="implicitMod"><a data-keyword="UnravellingBuff" href="Unravelling" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/787541e0483ef86ba0852d5cfa6029258740f8069835a2149a0b42747294a762">해결</a> 부여</div>
+        </div>
+
+
+
+        <div>
+            Unravelling
+        </div>
+    </div>
+</div>
+
+
+        <div class="itemboximage">
+
+          <div class="passive-icon-container passive-icon-type__ascendancy_notable ">
+            <div class="passive-icon-frame"></div>
+            <a>
+              <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaUnravelling.webp">
+            </a>
+          </div>
+
+        </div>
+
+
+
+</div>
+</div><div  data-tabid="AscendancyMonk3Notable2" class="card mb-2 ">
+   <h5 class="card-header">흐트러짐 Attr /5 </h5>   <div class='table-responsive'><table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>
+<tr><td>ID</td><td>AscendancyMonk3Notable2</td></tr>
+<tr><td>Icon</td><td><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaUnravelling.webp" alt="AcolyteOfChayulaUnravelling" /></td></tr>
+<tr><td>AscendancyID</td><td><a class="Monk" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_Ascendancy_hover/f323cf874b98fc511a1ea7303f7ac0f932ebb063f1e183b30f7d7d32d1026bb6" href="/kr/Acolyte_of_Chayula">애컬라이트 오브 차율라</a></td></tr>
+<tr><td>PassiveSkillsHash</td><td>3781</td></tr>
+<tr><td>Tags</td><td><span class="badge bg-info">isNotable: true</span> <span class="badge bg-info">isUsed: true</span></td></tr></tbody></table></div>  </div><style>#n3781 {color:yellow}
+</style><svg id="passive_skill_tree" viewBox='15583.54 -6142.15 3000 3000' class='ascendancySVG'
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:xlink="http://www.w3.org/1999/xlink">
+<style>
+svg {
+    background-color: #222;
+}
+.nodes, .connections {
+    color: gray;
+}
+.connections .black {
+    color: black;
+    stroke-width: 3;
+}
+circle.notable.Druid1 {
+    stroke: lightblue;
+}
+circle.normal.Druid1 {
+    fill: lightblue;
+}
+image.circle-image {
+    clip-path: circle(50%);
+}
+
+</style>
+<defs>
+  <image id="basic" width="96" height="96" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameSmallCanAllocate.webp"/>
+  <image id="notable" width="160" height="160" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameLargeCanAllocate.webp"/>
+  <image id="keystone" width="160" height="160" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameLargeCanAllocate.webp"/>
+  <image id="basic2" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameSmallCanAllocate.webp"/>
+  <image id="notable2" width="240" height="240" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameLargeCanAllocate.webp"/>
+  <image id="keystone2" width="240" height="240" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyFrameLargeCanAllocate.webp"/>
+</defs>
+<g class="connections" fill="none" stroke-width="12" stroke="currentColor">
+<image x="15583" y="-6142" width="3000" height="3000" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/BaseClassIllustrations/AcolyteofChayulaAscendancy.webp"/><path d='M 17542.74 -5891.15 A 1326 1326 0 0 0 17089.24 -5971.15' id='c18826-47344'/>
+<path class='black' d='M 17542.74 -5891.15 A 1326 1326 0 0 0 17089.24 -5971.15' id='c18826-47344'/>
+<path d='M 17460.64 -5665.65 A 493 493 0 0 0 16994.54 -5727.05' id='c59759-60251'/>
+<path class='black' d='M 17460.64 -5665.65 A 493 493 0 0 0 16994.54 -5727.05' id='c59759-60251'/>
+<path d='M 17741.14 -4760.15 A 662 662 0 0 1 17711.34 -4418.75' id='c50098-11771'/>
+<path class='black' d='M 17741.14 -4760.15 A 662 662 0 0 1 17711.34 -4418.75' id='c50098-11771'/>
+<line x1='17557' y1='-4177' x2='17657' y2='-4117' id='c52395-56331'/>
+<line class='black' x1='17557' y1='-4177' x2='17657' y2='-4117' id='c52395-56331'/>
+<line x1='17557' y1='-4177' x2='17553' y2='-4300' id='c52395-26283'/>
+<line class='black' x1='17557' y1='-4177' x2='17553' y2='-4300' id='c52395-26283'/>
+<line x1='17557' y1='-4177' x2='17447' y2='-4119' id='c52395-664'/>
+<line class='black' x1='17557' y1='-4177' x2='17447' y2='-4119' id='c52395-664'/>
+<path d='M 18314.34 -4137.75 A 1326 1326 0 0 1 17985.04 -3667.55' id='c41076-32771'/>
+<path class='black' d='M 18314.34 -4137.75 A 1326 1326 0 0 1 17985.04 -3667.55' id='c41076-32771'/>
+<path d='M 17941.54 -5660.95 A 1326 1326 0 0 0 17542.74 -5891.15' id='c17923-18826'/>
+<path class='black' d='M 17941.54 -5660.95 A 1326 1326 0 0 0 17542.74 -5891.15' id='c17923-18826'/>
+<path d='M 16994.54 -5727.05 A 846 846 0 0 0 16666.24 -5377.85' id='c60251-34567'/>
+<path d='M 17089.24 -5971.15 A 1326 1326 0 0 0 16635.74 -5891.15' id='c47344-3781'/>
+<path class='black' d='M 17089.24 -5971.15 A 1326 1326 0 0 0 16635.74 -5891.15' id='c47344-3781'/>
+<line x1='17633' y1='-5293' x2='17204' y2='-5297' id='c36788-25781'/>
+<line class='black' x1='17633' y1='-5293' x2='17204' y2='-5297' id='c36788-25781'/>
+<path d='M 17787.34 -5477.05 A 1326 1326 0 0 1 17460.64 -5665.65' id='c24475-59759'/>
+<path class='black' d='M 17787.34 -5477.05 A 1326 1326 0 0 1 17460.64 -5665.65' id='c24475-59759'/>
+<path d='M 17821.94 -5068.15 A 248 248 0 0 0 17741.14 -4760.15' id='c1347-50098'/>
+<path d='M 17711.34 -4418.75 A 662 662 0 0 1 17557.34 -4177.05' id='c11771-52395'/>
+<path class='black' d='M 17711.34 -4418.75 A 662 662 0 0 1 17557.34 -4177.05' id='c11771-52395'/>
+<path d='M 18410.24 -4760.75 A 1326 1326 0 0 1 18314.34 -4137.75' id='c25779-41076'/>
+<path class='black' d='M 18410.24 -4760.75 A 1326 1326 0 0 1 18314.34 -4137.75' id='c25779-41076'/>
+<path d='M 18175.24 -4645.15 A 1086 1086 0 0 1 18029.74 -4102.15' id='c25885-31116'/>
+<path class='black' d='M 18175.24 -4645.15 A 1086 1086 0 0 1 18029.74 -4102.15' id='c25885-31116'/>
+<path d='M 17985.04 -3667.55 A 1326 1326 0 0 1 17542.74 -3399.15' id='c32771-34817'/>
+<path class='black' d='M 17985.04 -3667.55 A 1326 1326 0 0 1 17542.74 -3399.15' id='c32771-34817'/>
+<path d='M 18237.54 -5308.15 A 1326 1326 0 0 0 17941.54 -5660.95' id='c74-17923'/>
+<path class='black' d='M 18237.54 -5308.15 A 1326 1326 0 0 0 17941.54 -5660.95' id='c74-17923'/>
+<path d='M 18237.54 -5308.15 A 1326 1326 0 0 1 17787.34 -5477.05' id='c74-24475'/>
+<line x1='18237' y1='-5308' x2='17633' y2='-5293' id='c74-36788'/>
+<line class='black' x1='18237' y1='-5308' x2='17633' y2='-5293' id='c74-36788'/>
+<path d='M 18237.54 -5308.15 A 1326 1326 0 0 1 18410.24 -4760.75' id='c74-25779'/>
+<path class='black' d='M 18237.54 -5308.15 A 1326 1326 0 0 1 18410.24 -4760.75' id='c74-25779'/>
+<path d='M 18237.54 -5308.15 A 1086 1086 0 0 1 17821.94 -5068.15' id='c74-1347'/>
+<line x1='18237' y1='-5308' x2='18175' y2='-4645' id='c74-25885'/>
+<line class='black' x1='18237' y1='-5308' x2='18175' y2='-4645' id='c74-25885'/>
+
+</g>
+<g class="nodes" stroke="currentColor" fill="currentColor">
+<image class="circle-image" x="17467" y="-5966" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaManaLeechInstant.webp" />
+<a xlink:href="Inner_Turmoil#"><use x="17422" y="-6011" id="n18826" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/c87f8e5da5ebf10dd90400443a2f4a77ea938d57924ffcfaaa9fb8a079b6ac69" xlink:href="#notable2"/></a><image class="circle-image" x="16591" y="-5452" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaSpecialNode.webp" />
+<a xlink:href="Archon_of_Chayula#"><use x="16546" y="-5497" id="n34567" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/8e33aca0eb48a167eee2b5b85a57fb48c0b24af51b2a288d11a57c25c96dbb84" xlink:href="#notable2"/></a><image class="circle-image" x="16560" y="-5966" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaUnravelling.webp" />
+<a xlink:href="Unravelling#"><use x="16515" y="-6011" id="n3781" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/12d9d3e0c0c9dfabcde9b4e28857e2a7fe158f4f1f7950bfc6a3af32d9524436" xlink:href="#notable2"/></a><image class="circle-image" x="17129" y="-5372" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaExtraChaosDamage.webp" />
+<a xlink:href="Sap_of_Nightmares#"><use x="17084" y="-5417" id="n25781" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/9a936464d4d9b2dabc657145ae8e9c143cd980699926a1f81f527a28baac28fe" xlink:href="#notable2"/></a><image class="circle-image" x="17385" y="-5740" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaExtraChaosResistance.webp" />
+<a xlink:href="Chayulas_Gift#"><use x="17340" y="-5785" id="n59759" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/181837c105b36ba6b066bc73546b920b8a2f9cfeb6de8204f90afe12c2a02d45" xlink:href="#notable2"/></a><image class="circle-image" x="17666" y="-4835" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaBreachWalk.webp" />
+<a xlink:href="Waking_Dream#"><use x="17621" y="-4880" id="n50098" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/c51813918b9e610bcb86ee55484112f2d741efec88ff8ab0a6a8e9418fbcce1f" xlink:href="#notable2"/></a><image class="circle-image" x="17482" y="-4252" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaFlameSelector.webp" />
+<a xlink:href="Lucid_Dreaming#"><use x="17437" y="-4297" id="n52395" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/e642bcf6a896db8f9942c29e04be6fb052833ba133c51b582b9921656c11cf77" xlink:href="#notable2"/></a><image class="circle-image" x="18239" y="-4212" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaReplaceSpiritWithDarkness.webp" />
+<a xlink:href="Embrace_the_Darkness#"><use x="18194" y="-4257" id="n41076" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/0acc803c2e1b5a7084a55197b9e84119769e5f19002a62464da98a0bd3dd74ff" xlink:href="#notable2"/></a><image class="circle-image" x="17954" y="-4177" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaExtraChaosDamagePerDarkness.webp" />
+<a xlink:href="Grasp_of_the_Void#"><use x="17909" y="-4222" id="n31116" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/c5aad155a91ab2c7e118ac5465a9187b51aba2fd53c0e5711b01a9d997330029" xlink:href="#notable2"/></a><image class="circle-image" x="17467" y="-3474" width="150" height="150" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaDarknessProtectsLonger.webp" />
+<a xlink:href="Deepening_Shadows#"><use x="17422" y="-3519" id="n34817" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/2e62dd8a7de6a6f4848ad6edbd9d7a11e5f35213e62c32f60a7212893b6d2158" xlink:href="#notable2"/></a><image class="circle-image" x="17896" y="-5705" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaNode.webp" />
+<a xlink:href="Volatility#"><use x="17869" y="-5732" id="n17923" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/12b327f990f0845dad3e7857eef4d7aa6755bc28ac86181d81be2332f2700042" xlink:href="#basic2"/></a><image class="circle-image" x="16949" y="-5772" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaNode.webp" />
+<a xlink:href="Chaos_Damage#"><use x="16922" y="-5799" id="n60251" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/b8b82109dc9bb06b031fc6158f041b69ec0c723d84754c3f7dd11493898c9f7e" xlink:href="#basic2"/></a><image class="circle-image" x="17044" y="-6016" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaNode.webp" />
+<a xlink:href="Chaos_Damage#"><use x="17017" y="-6043" id="n47344" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/b8b82109dc9bb06b031fc6158f041b69ec0c723d84754c3f7dd11493898c9f7e" xlink:href="#basic2"/></a><image class="circle-image" x="17588" y="-5338" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaNode.webp" />
+<a xlink:href="Leech#"><use x="17561" y="-5365" id="n36788" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/069d142b4375f826a7fb61600ef6262f8789fd6eac97301cb8d3cacf825f9a01" xlink:href="#basic2"/></a><image class="circle-image" x="17742" y="-5522" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaNode.webp" />
+<a xlink:href="Chaos_Resistance#"><use x="17715" y="-5549" id="n24475" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/d10ed307191d7f15105e8c2544a36f834f3bbdf51f68ff6bd6c92f3bd656ea3f" xlink:href="#basic2"/></a><image class="circle-image" x="17776" y="-5113" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaNode.webp" />
+<a xlink:href="Skill_Speed#"><use x="17749" y="-5140" id="n1347" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/c4cec7fad4bf286552c9c6fedc9d1dfb9455b38baff9905ea87bfd814f750e70" xlink:href="#basic2"/></a><image class="circle-image" x="17666" y="-4463" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaNode.webp" />
+<a xlink:href="Skill_Speed#"><use x="17639" y="-4490" id="n11771" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/c4cec7fad4bf286552c9c6fedc9d1dfb9455b38baff9905ea87bfd814f750e70" xlink:href="#basic2"/></a><image class="circle-image" x="18365" y="-4805" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaNode.webp" />
+<a xlink:href="Darkness#"><use x="18338" y="-4832" id="n25779" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/2f2211d59353fbe3fa961f06d4a921db64b03bd84a8c490ab6bc36000d29dc5f" xlink:href="#basic2"/></a><image class="circle-image" x="18130" y="-4690" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaNode.webp" />
+<a xlink:href="Damage_as_Chaos#"><use x="18103" y="-4717" id="n25885" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/01f40925874cfe73a0cd9cb06a5aecf77eebf82f2658db453f2974d4def471a3" xlink:href="#basic2"/></a><image class="circle-image" x="17940" y="-3712" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaNode.webp" />
+<a xlink:href="Darkness#"><use x="17913" y="-3739" id="n32771" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/2f2211d59353fbe3fa961f06d4a921db64b03bd84a8c490ab6bc36000d29dc5f" xlink:href="#basic2"/></a><image class="circle-image" x="18192" y="-5353" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/PassiveSkillScreenAscendancyMiddle.webp" />
+<image class="circle-image" x="17402" y="-4164" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaBreachFlameDoubles.webp" />
+<a xlink:href="Choice_of_Power#"><use x="17375" y="-4191" id="n664" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/71b38cef81b46331e7fced919a0892241257e5fbe0376d7709b98d7f8e306225" xlink:href="#basic2"/></a><image class="circle-image" x="17508" y="-4345" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaExtraChaosDamageBlue.webp" />
+<a xlink:href="Choice_of_Mana#"><use x="17481" y="-4372" id="n26283" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/575a73a933da845329d83fb6ac67fa2d1bdb649838b80711911274c79a0f3913" xlink:href="#basic2"/></a><image class="circle-image" x="17612" y="-4162" width="90" height="90" xlink:href="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaExtraChaosDamageRed.webp" />
+<a xlink:href="Choice_of_Life#"><use x="17585" y="-4189" id="n56331" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/2a91dca327a84837399832915bd380174e826f1b972ec49990406ba2221d54fe" xlink:href="#basic2"/></a>
+</g>
+</svg></div><div id="UnravellingBuffRef" class="tab-pane fade"><div   class="card mb-2 ">
+   <h5 class="card-header">UnravellingBuff Ref /1 </h5> <div class="newItemPopup keywordPopups"><div   class="card mb-2 ">
+   <h5 class="card-header"><a href="Unravelling">흐트러짐</a></h5>  <div class="card-body"><div class="keyword-body"><div class="ItemRareSeparator"></div>흐트러짐의 영향을 받는 동안, <a data-keyword="Chaos" href="Chaos_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/bc0eb55caeda86a3633cfa7a28432aaed35649f18fe054a05f3d34b9c0dd281e">카오스</a> 피해가 <a data-keyword="Freeze" href="Freeze" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/206770bb722fdedb9dab7b59f5759a86ea0d829c982e5f8e745cdf7fa039a249">동결</a> 축적, <a data-keyword="Flammability" href="Flammability" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/261bd0afd35c654c03bf9d80a89d0f9c4943be37c2254fb258b6990305034fca">인화성</a> 및 <a data-keyword="Ignite" href="Ignite" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/6e9769c0f80a94b6b72dcd55698b6af598d1651ff6b393d10961e3759f6121f0">점화</a> <a data-keyword="BuffMagnitude" href="Buff_Debuff_Magnitude" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d1109f6fb53c727ff1e57fb01fa51d2934ba8b91559cf248f3718dbfeded9353">강도</a> 또는 <a data-keyword="Shock" href="Shock" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/aff2a5444af4f552da114788508cd0047b999ccced998f7102af14796bfce08d">감전</a> 확률에 무작위로 반영됩니다. 2초마다 반영되는 곳이 바뀝니다.</div></div>   </div></div>  <div class="row row-cols-1 row-cols-lg-2 g-2 bg-dark"><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0">  <div class="passive-icon-container passive-icon-type__ascendancy_notable ">
+    <div class="passive-icon-frame"></div>
+    <a href="/kr/Unravelling" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/12d9d3e0c0c9dfabcde9b4e28857e2a7fe158f4f1f7950bfc6a3af32d9524436">
+      <img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaUnravelling.webp">
+    </a>
+  </div></div><div class="flex-grow-1 ms-2"><div><a class="PassiveSkills" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/12d9d3e0c0c9dfabcde9b4e28857e2a7fe158f4f1f7950bfc6a3af32d9524436" href="Unravelling">흐트러짐</a></div><div class="property">전직: <span class='colourDefault'><a class="Monk" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_Ascendancy_hover/f323cf874b98fc511a1ea7303f7ac0f932ebb063f1e183b30f7d7d32d1026bb6" href="/kr/Acolyte_of_Chayula">애컬라이트 오브 차율라</a></span></div><div class="property">캐릭터: <span class='colourDefault'><a class="Monk" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_Characters_hover/4c5e567c262a05b6e5d2cdcc3c0ff0469683b4086715ffe7954e5343e54ca9fc" href="/kr/Monk">몽크</a></span></div><div class="separator"></div><div class="implicitMod"><a data-keyword="UnravellingBuff" href="Unravelling" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/787541e0483ef86ba0852d5cfa6029258740f8069835a2149a0b42747294a762">해결</a> 부여</div></div></div></div></div>  </div></div></div><div class="card mb-1">
+    <div class="card-body markdown-body">
+        <a class="btn btn-primary float-end" href='/kr/marked?id=Unravelling' data-i18n="ClientStrings|HideoutEditControlEdit|Name">Edit</a>
+        
+        <div><hr style='border-top: 1px solid white'>Wikis Content is available under <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/" target="_blank">CC BY-NC-SA 3.0</a> unless otherwise noted.</div>
+    </div>
+</div>
+
+
+<footer class="ccontainer text-center text-lg-left">
+  <div class="card p-4">
+    <div class="row">
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">Sites</h5>
+        <ul class="list-unstyled mb-0">
+          <li> <a target="_blank" href="https://poedb.tw/">poedb.tw</a> </li>
+          <li> <a target="_blank" href="https://tlidb.com/">tlidb.com</a> </li>
+          <!--<li> <a target="_blank" href="https://diablo4.cc/">diablo4.cc</a> </li>-->
+          <li> <a target="_blank" href="https://poe2db.tw/">poe2db.tw</a> </li>
+              <li> <a target="_blank" href="https://paldb.cc/">paldb.cc</a> </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">News</h5>
+        <ul class="list-unstyled mb-0">
+          <li> <a href="news">GGG Tracker</a> </li>
+          <li> <a href="League#ConcurrentPlayers">Concurrent Players</a> </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">About Site</h5>
+        <ul class="list-unstyled mb-0">
+          <li> <a href="privacy">Privacy</a> </li>
+          <li> <a href="patreon">Patreon</a> </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">Community</h5>
+        <ul class="list-unstyled mb-0">
+
+
+
+          <li><a target="_blank" href="https://www.reddit.com/user/chuanhsing">/u/chuanhsing</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+    Copyright &copy; 2014-2026 PoE2DB.
+  </div>
+</footer>
+
+<div style=""></div>
+<div class="clearfix"></div><div id="bottom_banner"></div><script>topbanner970("bottom_banner");</script>
+    </div>
+    </div>
+
+    <a href="#top" id="toTop"><span class="fas fa-arrow-circle-up fa-3x"></span></a>
+<script>
+ $(document).ready(function()
+ {
+    if (window.location.hostname != "poedb.tw" && window.location.hostname != "poe2db.tw") {
+        window.location.href="https://poedb.tw/";
+    }
+ });
+</script>
+    <script src="https://cdn.poe2db.tw/js/poedb_footer.4e9aa29eb48d77c7.js"></script>
+
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495" integrity="sha512-iIg7k2xntmwu6/uSb5tpc/hySgZc4eoL31yB29W6tJFo2akwjPWcEqnCEdJvGexCL0KEQwVYv5BlowfhVz26hg==" data-cf-beacon='{"version":"2024.11.0","token":"369404df4026486bb42f428b903a2162","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

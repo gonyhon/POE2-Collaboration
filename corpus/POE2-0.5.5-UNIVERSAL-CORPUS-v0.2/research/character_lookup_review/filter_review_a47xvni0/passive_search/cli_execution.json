@@ -1,0 +1,45 @@
+[
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Damage",
+      "--character",
+      "--character-search",
+      "stats",
+      "--character-scope",
+      "override",
+      "--limit",
+      "2",
+      "--character-extra-limit",
+      "0",
+      "--json"
+    ],
+    "exit_code": 0,
+    "output": "example.json"
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/search_corpus.py",
+      "Damage",
+      "--character",
+      "--character-search",
+      "stats",
+      "--character-scope",
+      "override",
+      "--limit",
+      "2",
+      "--character-extra-limit",
+      "0"
+    ],
+    "exit_code": 0,
+    "output": "example.md"
+  }
+]

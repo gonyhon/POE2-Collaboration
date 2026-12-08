@@ -1,0 +1,1326 @@
+{
+  "record_id": "6b46422ef92170ef:page",
+  "url": "https://poe2db.tw/kr/Jade_Amulet",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Jade_Amulet",
+    "origin": "new",
+    "collected_at": "2026-09-19T03:31:10.765837+00:00",
+    "version_status": "version_unconfirmed",
+    "final_url": "https://poe2db.tw/kr/Jade_Amulet",
+    "http_status": 200,
+    "bytes": 41141,
+    "sha256": "19423b6fbac7e96e31d6e9fdc88012836036328089d0f720ef2b0f5df4c6a854",
+    "local_path": "collections/poe2db_base_items/20260919/html/6b46422ef92170ef.html",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:dba5d83b841c772c:card:3",
+      "ordinal": 3,
+      "category": "Amulets",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Amulets",
+        "final_url": "https://poe2db.tw/kr/Amulets",
+        "http_status": 200,
+        "collected_at": "2026-09-19T01:59:37.908398+00:00",
+        "bytes": 2699348,
+        "sha256": "32e2efa9e3168364597ebe66e04d97a97d33d7e63771c54773b26eb82fe277f7",
+        "local_path": "research/base_source_probe/sources/dba5d83b841c772c.bin",
+        "origin": "reused",
+        "original_manifest": "research/base_source_probe/manifest.json",
+        "version_status": "version_unconfirmed",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 86282,
+        "character_end": 129109
+      },
+      "links": [
+        {
+          "name": "비취 목걸이",
+          "href": "Jade_Amulet",
+          "url": "https://poe2db.tw/kr/Jade_Amulet",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/dac5e9e6b03b58e1de1d6e48a16fde085e9007158734e6d7c35349c93b041875",
+          "location": {
+            "character_start": 89419,
+            "character_end": 89615
+          },
+          "classes": [
+            "whiteitem",
+            "Amulet"
+          ]
+        }
+      ],
+      "text": "비취 목걸이\n\n요구 사항:  레벨 8\n\n\n\n민첩 +(10—15)",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem Amulet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/dac5e9e6b03b58e1de1d6e48a16fde085e9007158734e6d7c35349c93b041875\" href=\"Jade_Amulet\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/JadeAmulet.webp\" alt=\"JadeAmulet\" class=\"w1\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem Amulet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/dac5e9e6b03b58e1de1d6e48a16fde085e9007158734e6d7c35349c93b041875\" href=\"Jade_Amulet\">비취 목걸이</a><div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 8</span></div><div class=\"separator\"></div><div class=\"implicitMod\"><a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/727c60f71ffa2f1e922f62bc45da52b98cc475abea535ce76062fa6fb7a99624\">민첩</a> <span class='mod-value'>+(10<span class=\"ndash\">—</span>15)</span></div></div></div></div></div>",
+      "location": {
+        "character_start": 88980,
+        "character_end": 90062
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 8",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 8</span></div>",
+            "location": {
+              "character_start": 89620,
+              "character_end": 89699
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [
+          {
+            "text": "민첩 +(10—15)",
+            "raw_html": "<div class=\"implicitMod\"><a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/727c60f71ffa2f1e922f62bc45da52b98cc475abea535ce76062fa6fb7a99624\">민첩</a> <span class='mod-value'>+(10<span class=\"ndash\">—</span>15)</span></div>",
+            "location": {
+              "character_start": 89728,
+              "character_end": 90038
+            },
+            "attributes": {
+              "class": "implicitMod"
+            }
+          }
+        ],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "목걸이아이템",
+        "location": {
+          "character_start": 85823,
+          "character_end": 129123
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "6b46422ef92170ef:popup:0",
+      "role": "base_expression",
+      "names": [
+        "비취 목걸이"
+      ],
+      "tab_context": {
+        "id": "비취목걸이FourAmulet4",
+        "location": {
+          "character_start": 24378,
+          "character_end": 28539
+        }
+      },
+      "text": "비취 목걸이\n        \n\n    \n\n    \n\n        \n\n            \n목걸이\n\n\n\n요구 사항:  레벨 8\n\n\n\n민첩 +(10—15)\n\n        \n\n\n\n\n        \n\n            Jade Amulet",
+      "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">비취 목걸이</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">목걸이</div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 8</span></div><div class=\"separator\"></div><div class=\"implicitMod\"><a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f5656fbf935f739ecb11a07744fa09d7bf0e954e2d6809c4a24476f0c00ea270\">민첩</a> <span class='mod-value'>+(10<span class=\"ndash\">—</span>15)</span></div>\n        </div>\n\n\n\n        <div>\n            Jade Amulet\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 24551,
+        "character_end": 25392
+      },
+      "attributes": {
+        "class": "newItemPopup NormalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "목걸이",
+            "raw_html": "<div class=\"property\">목걸이</div>",
+            "location": {
+              "character_start": 24825,
+              "character_end": 24856
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 8",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 8</span></div>",
+            "location": {
+              "character_start": 24885,
+              "character_end": 24964
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [
+          {
+            "text": "민첩 +(10—15)",
+            "raw_html": "<div class=\"implicitMod\"><a data-keyword=\"Dexterity\" href=\"Dexterity\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f5656fbf935f739ecb11a07744fa09d7bf0e954e2d6809c4a24476f0c00ea270\">민첩</a> <span class='mod-value'>+(10<span class=\"ndash\">—</span>15)</span></div>",
+            "location": {
+              "character_start": 24993,
+              "character_end": 25303
+            },
+            "attributes": {
+              "class": "implicitMod"
+            }
+          }
+        ],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "6b46422ef92170ef:table:0",
+      "role": "identity_table",
+      "tab_context": {
+        "id": "비취목걸이FourAmulet4",
+        "location": {
+          "character_start": 24378,
+          "character_end": 28539
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 25784,
+                "character_end": 25795
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 25795,
+                "character_end": 25812
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 25780,
+            "character_end": 25817
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "8"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25837,
+                "character_end": 25941
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "8",
+              "raw_html": "<td>8</td>",
+              "location": {
+                "character_start": 25941,
+                "character_end": 25951
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 8",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>8</td></tr>",
+          "location": {
+            "character_start": 25833,
+            "character_end": 25956
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Jade Amulet"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25961,
+                "character_end": 26064
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Jade Amulet",
+              "raw_html": "<td>Jade Amulet</td>",
+              "location": {
+                "character_start": 26064,
+                "character_end": 26084
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Jade Amulet",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Jade Amulet</td></tr>",
+          "location": {
+            "character_start": 25957,
+            "character_end": 26089
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "비취 목걸이"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 26094,
+                "character_end": 26197
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "비취 목걸이",
+              "raw_html": "<td>비취 목걸이</td>",
+              "location": {
+                "character_start": 26197,
+                "character_end": 26212
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 비취 목걸이",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>비취 목걸이</td></tr>",
+          "location": {
+            "character_start": 26090,
+            "character_end": 26217
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "목걸이"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 26222,
+                "character_end": 26322
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "목걸이",
+              "raw_html": "<td><a class=\"ItemClasses \" href=\"Amulets\">목걸이</a></td>",
+              "location": {
+                "character_start": 26322,
+                "character_end": 26377
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 목걸이",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Amulets\">목걸이</a></td></tr>",
+          "location": {
+            "character_start": 26218,
+            "character_end": 26382
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 26387,
+                "character_end": 26401
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+              "raw_html": "<td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td>",
+              "location": {
+                "character_start": 26401,
+                "character_end": 26621
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+          "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>",
+          "location": {
+            "character_start": 26383,
+            "character_end": 26626
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/Amulets/FourAmulet4"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 26631,
+                "character_end": 26644
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/Amulets/FourAmulet4",
+              "raw_html": "<td>Metadata/Items/Amulets/FourAmulet4</td>",
+              "location": {
+                "character_start": 26644,
+                "character_end": 26687
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/Amulets/FourAmulet4",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/Amulets/FourAmulet4</td></tr>",
+          "location": {
+            "character_start": 26627,
+            "character_end": 26692
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "amulet"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 26697,
+                "character_end": 26710
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "amulet",
+              "raw_html": "<td>amulet</td>",
+              "location": {
+                "character_start": 26710,
+                "character_end": 26725
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagsamulet",
+          "raw_html": "<tr><td>Tags</td><td>amulet</td></tr>",
+          "location": {
+            "character_start": 26693,
+            "character_end": 26730
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Amulets/Basetypes/JadeAmulet"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 26735,
+                "character_end": 26748
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Amulets/Basetypes/JadeAmulet",
+              "raw_html": "<td>Art/2DItems/Amulets/Basetypes/JadeAmulet</td>",
+              "location": {
+                "character_start": 26748,
+                "character_end": 26797
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Amulets/Basetypes/JadeAmulet",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Amulets/Basetypes/JadeAmulet</td></tr>",
+          "location": {
+            "character_start": 26731,
+            "character_end": 26802
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 8\n\n\nBaseType Jade Amulet\n\n\nBaseType 비취 목걸이\n\n\nClass 목걸이\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge\n\n\nTypeMetadata/Items/Amulets/FourAmulet4\n\n\nTagsamulet\n\n\nIconArt/2DItems/Amulets/Basetypes/JadeAmulet",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>8</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Jade Amulet</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>비취 목걸이</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Amulets\">목걸이</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Amulets/FourAmulet4</td></tr>\n<tr><td>Tags</td><td>amulet</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Amulets/Basetypes/JadeAmulet</td></tr></tbody></table>",
+      "location": {
+        "character_start": 25704,
+        "character_end": 26818
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "6b46422ef92170ef:table:1",
+      "role": "modifier_or_other_context",
+      "tab_context": {
+        "id": "비취목걸이FourAmulet4",
+        "location": {
+          "character_start": 24378,
+          "character_end": 28539
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "Family",
+            "Dexterity"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Family",
+              "raw_html": "<th>Family",
+              "location": {
+                "character_start": 27302,
+                "character_end": 27312
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Dexterity",
+              "raw_html": "<td>Dexterity\n",
+              "location": {
+                "character_start": 27312,
+                "character_end": 27326
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FamilyDexterity",
+          "raw_html": "<tr><th>Family<td>Dexterity\n",
+          "location": {
+            "character_start": 27298,
+            "character_end": 27326
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Domains",
+            "아이템 (1)"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Domains",
+              "raw_html": "<th>Domains",
+              "location": {
+                "character_start": 27330,
+                "character_end": 27341
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "아이템 (1)",
+              "raw_html": "<td>아이템 (1)\n",
+              "location": {
+                "character_start": 27341,
+                "character_end": 27353
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Domains아이템 (1)",
+          "raw_html": "<tr><th>Domains<td>아이템 (1)\n",
+          "location": {
+            "character_start": 27326,
+            "character_end": 27353
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "GenerationType",
+            "고유 (3)"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "GenerationType",
+              "raw_html": "<th>GenerationType",
+              "location": {
+                "character_start": 27357,
+                "character_end": 27375
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "고유 (3)",
+              "raw_html": "<td>고유 (3)\n",
+              "location": {
+                "character_start": 27375,
+                "character_end": 27386
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "GenerationType고유 (3)",
+          "raw_html": "<tr><th>GenerationType<td>고유 (3)\n",
+          "location": {
+            "character_start": 27353,
+            "character_end": 27386
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Req. level",
+            "10 (Effective: 8)"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Req. level",
+              "raw_html": "<th>Req. level",
+              "location": {
+                "character_start": 27390,
+                "character_end": 27404
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "10 (Effective: 8)",
+              "raw_html": "<td>10 (Effective: 8)\n",
+              "location": {
+                "character_start": 27404,
+                "character_end": 27426
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Req. level10 (Effective: 8)",
+          "raw_html": "<tr><th>Req. level<td>10 (Effective: 8)\n",
+          "location": {
+            "character_start": 27386,
+            "character_end": 27426
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Stats",
+            "additional dexterity 10 — 15 Global"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Stats",
+              "raw_html": "<th>Stats",
+              "location": {
+                "character_start": 27430,
+                "character_end": 27439
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "additional dexterity 10 — 15 Global",
+              "raw_html": "<td><li>additional dexterity <span class=\"badge bg-primary\">10 <span class=\"ndash\">—</span> 15</span> <span class=\"badge bg-secondary\">Global</span></li>\n",
+              "location": {
+                "character_start": 27439,
+                "character_end": 27593
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Stats\nadditional dexterity 10 — 15 Global",
+          "raw_html": "<tr><th>Stats<td><li>additional dexterity <span class=\"badge bg-primary\">10 <span class=\"ndash\">—</span> 15</span> <span class=\"badge bg-secondary\">Global</span></li>\n",
+          "location": {
+            "character_start": 27426,
+            "character_end": 27593
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Craft Tags",
+            "능력치"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Craft Tags",
+              "raw_html": "<th>Craft Tags",
+              "location": {
+                "character_start": 27597,
+                "character_end": 27611
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "능력치",
+              "raw_html": "<td><span class='badge bg-primary'>능력치</span> ",
+              "location": {
+                "character_start": 27611,
+                "character_end": 27657
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Craft Tags능력치",
+          "raw_html": "<tr><th>Craft Tags<td><span class='badge bg-primary'>능력치</span> ",
+          "location": {
+            "character_start": 27593,
+            "character_end": 27657
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "FamilyDexterity\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level10 (Effective: 8)\n\nStats\nadditional dexterity 10 — 15 Global\n\n\nCraft Tags능력치",
+      "raw_html": "<table class='table table-hover table-striped mb-0'>\n<tr><th>Family<td>Dexterity\n<tr><th>Domains<td>아이템 (1)\n<tr><th>GenerationType<td>고유 (3)\n<tr><th>Req. level<td>10 (Effective: 8)\n<tr><th>Stats<td><li>additional dexterity <span class=\"badge bg-primary\">10 <span class=\"ndash\">—</span> 15</span> <span class=\"badge bg-secondary\">Global</span></li>\n<tr><th>Craft Tags<td><span class='badge bg-primary'>능력치</span> </table>",
+      "location": {
+        "character_start": 27245,
+        "character_end": 27665
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0"
+      }
+    },
+    {
+      "record_id": "6b46422ef92170ef:table:2",
+      "role": "inheritance_parameters",
+      "tab_context": {
+        "id": "비취목걸이FourAmulet4",
+        "location": {
+          "character_start": 24378,
+          "character_end": 28539
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 27828,
+                "character_end": 27840
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 27840,
+                "character_end": 27852
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 27824,
+            "character_end": 27857
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 27892,
+                "character_end": 27916
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 27916,
+                "character_end": 27926
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 27888,
+            "character_end": 27931
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default, amulet"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 27935,
+                "character_end": 27952
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default, amulet",
+              "raw_html": "<td>default, amulet</td>",
+              "location": {
+                "character_start": 27952,
+                "character_end": 27976
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault, amulet",
+          "raw_html": "<tr><td>Base.tag</td><td>default, amulet</td></tr>",
+          "location": {
+            "character_start": 27931,
+            "character_end": 27981
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Base.x_size",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.x_size",
+              "raw_html": "<td>Base.x_size</td>",
+              "location": {
+                "character_start": 27985,
+                "character_end": 28005
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 28005,
+                "character_end": 28015
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.x_size1",
+          "raw_html": "<tr><td>Base.x_size</td><td>1</td></tr>",
+          "location": {
+            "character_start": 27981,
+            "character_end": 28020
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Base.y_size",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.y_size",
+              "raw_html": "<td>Base.y_size</td>",
+              "location": {
+                "character_start": 28024,
+                "character_end": 28044
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 28044,
+                "character_end": 28054
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.y_size1",
+          "raw_html": "<tr><td>Base.y_size</td><td>1</td></tr>",
+          "location": {
+            "character_start": 28020,
+            "character_end": 28059
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 28063,
+                "character_end": 28098
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 28098,
+                "character_end": 28150
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 28059,
+            "character_end": 28155
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Mods.mod_stat_description_list",
+            "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.mod_stat_description_list",
+              "raw_html": "<td>Mods.mod_stat_description_list</td>",
+              "location": {
+                "character_start": 28159,
+                "character_end": 28198
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 28198,
+                "character_end": 28263
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 28155,
+            "character_end": 28268
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Mods.enable_rarity",
+            "normal, magic, rare, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 28272,
+                "character_end": 28299
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "normal, magic, rare, unique",
+              "raw_html": "<td>normal, magic, rare, unique</td>",
+              "location": {
+                "character_start": 28299,
+                "character_end": 28335
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritynormal, magic, rare, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+          "location": {
+            "character_start": 28268,
+            "character_end": 28340
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Mods.inventory_type",
+            "Amulet"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.inventory_type",
+              "raw_html": "<td>Mods.inventory_type</td>",
+              "location": {
+                "character_start": 28344,
+                "character_end": 28372
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Amulet",
+              "raw_html": "<td>Amulet</td>",
+              "location": {
+                "character_start": 28372,
+                "character_end": 28387
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.inventory_typeAmulet",
+          "raw_html": "<tr><td>Mods.inventory_type</td><td>Amulet</td></tr>",
+          "location": {
+            "character_start": 28340,
+            "character_end": 28392
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 9,
+          "cells": [
+            "Sockets.socket_info",
+            "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Sockets.socket_info",
+              "raw_html": "<td>Sockets.socket_info</td>",
+              "location": {
+                "character_start": 28396,
+                "character_end": 28424
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5",
+              "raw_html": "<td>0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5</td>",
+              "location": {
+                "character_start": 28424,
+                "character_end": 28498
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Sockets.socket_info0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5",
+          "raw_html": "<tr><td>Sockets.socket_info</td><td>0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5</td></tr>",
+          "location": {
+            "character_start": 28392,
+            "character_end": 28503
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, amulet\n\nBase.x_size1\n\nBase.y_size1\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeAmulet\n\nSockets.socket_info0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"nx9KCuGByX\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, amulet</td></tr><tr><td>Base.x_size</td><td>1</td></tr><tr><td>Base.y_size</td><td>1</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Amulet</td></tr><tr><td>Sockets.socket_info</td><td>0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5</td></tr></tbody></table>",
+      "location": {
+        "character_start": 27748,
+        "character_end": 28519
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "6b46422ef92170ef:table:3",
+      "role": "modifier_or_other_context",
+      "tab_context": {
+        "id": "Forgerecipe",
+        "location": {
+          "character_start": 35956,
+          "character_end": 37252
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "제안",
+            "당신의 제안",
+            "Note"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "제안",
+              "raw_html": "<th>제안</th>",
+              "location": {
+                "character_start": 36281,
+                "character_end": 36292
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "당신의 제안",
+              "raw_html": "<th>당신의 제안</th>",
+              "location": {
+                "character_start": 36292,
+                "character_end": 36307
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "Note",
+              "raw_html": "<th>Note</th>",
+              "location": {
+                "character_start": 36307,
+                "character_end": 36320
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "제안당신의 제안Note",
+          "raw_html": "<tr><th>제안</th><th>당신의 제안</th><th>Note</th></tr>",
+          "location": {
+            "character_start": 36277,
+            "character_end": 36325
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "진줏빛 목걸이",
+            "1x 비취 목걸이 \n1x 호박 목걸이 \n1x 청금석 목걸이",
+            ""
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "진줏빛 목걸이",
+              "raw_html": "<td><a class=\"whiteitem Amulet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/04f6d76fc9ef43fffaa0993137b42ba4c323be28b553238feb1477b9711465e2\" href=\"Pearlescent_Amulet\">진줏빛 목걸이</a> <br></td>",
+              "location": {
+                "character_start": 36345,
+                "character_end": 36563
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1x 비취 목걸이 \n1x 호박 목걸이 \n1x 청금석 목걸이",
+              "raw_html": "<td>1x <a class=\"whiteitem Amulet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/dac5e9e6b03b58e1de1d6e48a16fde085e9007158734e6d7c35349c93b041875\" href=\"Jade_Amulet\">비취 목걸이</a> <br>1x <a class=\"whiteitem Amulet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/3152058e4c6a6375d054a5ebc7c63e8a72e9832948d2f6373fdaeaccebfe1a83\" href=\"Amber_Amulet\">호박 목걸이</a> <br>1x <a class=\"whiteitem Amulet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/e5d7eba4c10105df86f1ebbd74994c712226fc87c00a9b688fa4d2c9f6f141d6\" href=\"Lapis_Amulet\">청금석 목걸이</a> <br></td>",
+              "location": {
+                "character_start": 36563,
+                "character_end": 37187
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "",
+              "raw_html": "<td></td>",
+              "location": {
+                "character_start": 37187,
+                "character_end": 37196
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "진줏빛 목걸이 \n1x 비취 목걸이 \n1x 호박 목걸이 \n1x 청금석 목걸이",
+          "raw_html": "<tr><td><a class=\"whiteitem Amulet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/04f6d76fc9ef43fffaa0993137b42ba4c323be28b553238feb1477b9711465e2\" href=\"Pearlescent_Amulet\">진줏빛 목걸이</a> <br></td><td>1x <a class=\"whiteitem Amulet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/dac5e9e6b03b58e1de1d6e48a16fde085e9007158734e6d7c35349c93b041875\" href=\"Jade_Amulet\">비취 목걸이</a> <br>1x <a class=\"whiteitem Amulet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/3152058e4c6a6375d054a5ebc7c63e8a72e9832948d2f6373fdaeaccebfe1a83\" href=\"Amber_Amulet\">호박 목걸이</a> <br>1x <a class=\"whiteitem Amulet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/e5d7eba4c10105df86f1ebbd74994c712226fc87c00a9b688fa4d2c9f6f141d6\" href=\"Lapis_Amulet\">청금석 목걸이</a> <br></td><td></td></tr>",
+          "location": {
+            "character_start": 36341,
+            "character_end": 37201
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "제안당신의 제안Note\n\n\n진줏빛 목걸이 \n1x 비취 목걸이 \n1x 호박 목걸이 \n1x 청금석 목걸이",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>제안</th><th>당신의 제안</th><th>Note</th></tr></thead><tbody>\n<tr><td><a class=\"whiteitem Amulet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/04f6d76fc9ef43fffaa0993137b42ba4c323be28b553238feb1477b9711465e2\" href=\"Pearlescent_Amulet\">진줏빛 목걸이</a> <br></td><td>1x <a class=\"whiteitem Amulet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/dac5e9e6b03b58e1de1d6e48a16fde085e9007158734e6d7c35349c93b041875\" href=\"Jade_Amulet\">비취 목걸이</a> <br>1x <a class=\"whiteitem Amulet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/3152058e4c6a6375d054a5ebc7c63e8a72e9832948d2f6373fdaeaccebfe1a83\" href=\"Amber_Amulet\">호박 목걸이</a> <br>1x <a class=\"whiteitem Amulet\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/e5d7eba4c10105df86f1ebbd74994c712226fc87c00a9b688fa4d2c9f6f141d6\" href=\"Lapis_Amulet\">청금석 목걸이</a> <br></td><td></td></tr></tbody></table>",
+      "location": {
+        "character_start": 36201,
+        "character_end": 37217
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/Amulets/FourAmulet4",
+      "table_id": "6b46422ef92170ef:table:0",
+      "row_index": 6,
+      "location": {
+        "character_start": 26627,
+        "character_end": 26692
+      },
+      "tab_context": {
+        "id": "비취목걸이FourAmulet4",
+        "location": {
+          "character_start": 24378,
+          "character_end": 28539
+        }
+      },
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/Amulets/FourAmulet4",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1Amulets~1FourAmulet4",
+      "raw_value": {
+        "domain": "item",
+        "drop_level": 8,
+        "implicits": [
+          "AmuletImplicitDexterity1"
+        ],
+        "inventory_height": 1,
+        "inventory_width": 1,
+        "inherits_from": "Metadata/Items/Amulets/AbstractAmulet",
+        "item_class": "Amulet",
+        "name": "Jade Amulet",
+        "properties": {},
+        "release_state": "released",
+        "tags": [
+          "amulet",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Amulets/Basetypes/JadeAmulet.dds",
+          "id": "FourAmulet4"
+        }
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "비취 목걸이 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

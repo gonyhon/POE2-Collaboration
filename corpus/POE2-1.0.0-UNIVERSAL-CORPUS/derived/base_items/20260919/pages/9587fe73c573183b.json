@@ -1,0 +1,986 @@
+{
+  "record_id": "9587fe73c573183b:page",
+  "url": "https://poe2db.tw/kr/Attuned_Wand",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Attuned_Wand",
+    "origin": "new",
+    "collected_at": "2026-09-19T03:07:17.101875+00:00",
+    "version_status": "version_unconfirmed",
+    "final_url": "https://poe2db.tw/kr/Attuned_Wand",
+    "http_status": 200,
+    "bytes": 33774,
+    "sha256": "00fba258e547987f06e9176990d9a26a4e90b1a77fb7a746081389ef2a15480f",
+    "local_path": "collections/poe2db_base_items/20260919/html/9587fe73c573183b.html",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:00a30700fdac9bf1:card:2",
+      "ordinal": 2,
+      "category": "Wands",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Wands",
+        "final_url": "https://poe2db.tw/kr/Wands",
+        "http_status": 200,
+        "collected_at": "2026-09-14T12:21:35.526859+00:00",
+        "bytes": 596006,
+        "sha256": "889a883a0bd509da4b6e8305cd1a3a79d1956877c5b4c8c7dcbd65d323113d65",
+        "local_path": "collections/poe2db_modifier_pages/html/00a30700fdac9bf1.html",
+        "origin": "reused",
+        "original_manifest": "collections/poe2db_modifier_pages/manifest.json",
+        "version_status": "version_unconfirmed",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 48134,
+        "character_end": 68668
+      },
+      "links": [
+        {
+          "name": "조율된 마법봉",
+          "href": "Attuned_Wand",
+          "url": "https://poe2db.tw/kr/Attuned_Wand",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/75206fb2639600450fdeaa83d0c1b62d1aea25d5b5ab8b263f7abc7c479675f5",
+          "location": {
+            "character_start": 50788,
+            "character_end": 50984
+          },
+          "classes": [
+            "whiteitem",
+            "Wand"
+          ]
+        }
+      ],
+      "text": "조율된 마법봉\n\n요구 사항:  레벨 2\n\n\n\n 스킬 부여: 마나 고갈",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem Wand\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/75206fb2639600450fdeaa83d0c1b62d1aea25d5b5ab8b263f7abc7c479675f5\" href=\"Attuned_Wand\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand03.webp\" alt=\"Wand03\" class=\"w1\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem Wand\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/75206fb2639600450fdeaa83d0c1b62d1aea25d5b5ab8b263f7abc7c479675f5\" href=\"Attuned_Wand\">조율된 마법봉</a><div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 2</span></div><div class=\"separator\"></div><div class=\"implicitMod\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ManaDrainWeaponSkill.webp\" class=\"grantsSkill\"> 스킬 부여: <a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/c9fd3913076e74ddb520c37e83f1a7a250341aee52c989fd57e44330b410d9b0\" href=\"/kr/Mana_Drain\">마나 고갈</a></div></div></div></div></div>",
+      "location": {
+        "character_start": 50337,
+        "character_end": 51468
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 2",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 2</span></div>",
+            "location": {
+              "character_start": 50989,
+              "character_end": 51068
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [
+          {
+            "text": "스킬 부여: 마나 고갈",
+            "raw_html": "<div class=\"implicitMod\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ManaDrainWeaponSkill.webp\" class=\"grantsSkill\"> 스킬 부여: <a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/c9fd3913076e74ddb520c37e83f1a7a250341aee52c989fd57e44330b410d9b0\" href=\"/kr/Mana_Drain\">마나 고갈</a></div>",
+            "location": {
+              "character_start": 51097,
+              "character_end": 51444
+            },
+            "attributes": {
+              "class": "implicitMod"
+            }
+          }
+        ],
+        "granted_skills": [
+          {
+            "text": "스킬 부여: 마나 고갈",
+            "raw_html": "<div class=\"implicitMod\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ManaDrainWeaponSkill.webp\" class=\"grantsSkill\"> 스킬 부여: <a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/c9fd3913076e74ddb520c37e83f1a7a250341aee52c989fd57e44330b410d9b0\" href=\"/kr/Mana_Drain\">마나 고갈</a></div>",
+            "location": {
+              "character_start": 51097,
+              "character_end": 51444
+            },
+            "attributes": {
+              "class": "implicitMod"
+            },
+            "links": [
+              {
+                "href": "/kr/Mana_Drain",
+                "url": "https://poe2db.tw/kr/Mana_Drain",
+                "name": "마나 고갈",
+                "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/c9fd3913076e74ddb520c37e83f1a7a250341aee52c989fd57e44330b410d9b0"
+              }
+            ],
+            "corpus_link": "not_asserted"
+          }
+        ],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "마법봉아이템",
+        "location": {
+          "character_start": 46378,
+          "character_end": 68682
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "9587fe73c573183b:popup:0",
+      "role": "base_expression",
+      "names": [
+        "조율된 마법봉"
+      ],
+      "tab_context": {
+        "id": "조율된마법봉FourWand3",
+        "location": {
+          "character_start": 24259,
+          "character_end": 27767
+        }
+      },
+      "text": "조율된 마법봉\n        \n\n    \n\n    \n\n        \n\n            \n마법봉\n\n\n\n요구 사항:  레벨 2\n\n\n\n 스킬 부여: 마나 고갈\n\n        \n\n\n\n\n        \n\n            Attuned Wand",
+      "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">조율된 마법봉</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">마법봉</div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 2</span></div><div class=\"separator\"></div><div class=\"implicitMod\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ManaDrainWeaponSkill.webp\" class=\"grantsSkill\"> 스킬 부여: <a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/c9fd3913076e74ddb520c37e83f1a7a250341aee52c989fd57e44330b410d9b0\" href=\"/kr/Mana_Drain\">마나 고갈</a></div>\n        </div>\n\n\n\n        <div>\n            Attuned Wand\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 24430,
+        "character_end": 25310
+      },
+      "attributes": {
+        "class": "newItemPopup NormalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "마법봉",
+            "raw_html": "<div class=\"property\">마법봉</div>",
+            "location": {
+              "character_start": 24705,
+              "character_end": 24736
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 2",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 2</span></div>",
+            "location": {
+              "character_start": 24765,
+              "character_end": 24844
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [
+          {
+            "text": "스킬 부여: 마나 고갈",
+            "raw_html": "<div class=\"implicitMod\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ManaDrainWeaponSkill.webp\" class=\"grantsSkill\"> 스킬 부여: <a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/c9fd3913076e74ddb520c37e83f1a7a250341aee52c989fd57e44330b410d9b0\" href=\"/kr/Mana_Drain\">마나 고갈</a></div>",
+            "location": {
+              "character_start": 24873,
+              "character_end": 25220
+            },
+            "attributes": {
+              "class": "implicitMod"
+            }
+          }
+        ],
+        "granted_skills": [
+          {
+            "text": "스킬 부여: 마나 고갈",
+            "raw_html": "<div class=\"implicitMod\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ManaDrainWeaponSkill.webp\" class=\"grantsSkill\"> 스킬 부여: <a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/c9fd3913076e74ddb520c37e83f1a7a250341aee52c989fd57e44330b410d9b0\" href=\"/kr/Mana_Drain\">마나 고갈</a></div>",
+            "location": {
+              "character_start": 24873,
+              "character_end": 25220
+            },
+            "attributes": {
+              "class": "implicitMod"
+            },
+            "links": [
+              {
+                "href": "/kr/Mana_Drain",
+                "url": "https://poe2db.tw/kr/Mana_Drain",
+                "name": "마나 고갈",
+                "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/c9fd3913076e74ddb520c37e83f1a7a250341aee52c989fd57e44330b410d9b0"
+              }
+            ],
+            "corpus_link": "not_asserted"
+          }
+        ],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "9587fe73c573183b:table:0",
+      "role": "identity_table",
+      "tab_context": {
+        "id": "조율된마법봉FourWand3",
+        "location": {
+          "character_start": 24259,
+          "character_end": 27767
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 25718,
+                "character_end": 25729
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 25729,
+                "character_end": 25746
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 25714,
+            "character_end": 25751
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25771,
+                "character_end": 25875
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 25875,
+                "character_end": 25885
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 2",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>2</td></tr>",
+          "location": {
+            "character_start": 25767,
+            "character_end": 25890
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Attuned Wand"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25895,
+                "character_end": 25998
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Attuned Wand",
+              "raw_html": "<td>Attuned Wand</td>",
+              "location": {
+                "character_start": 25998,
+                "character_end": 26019
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Attuned Wand",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Attuned Wand</td></tr>",
+          "location": {
+            "character_start": 25891,
+            "character_end": 26024
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "조율된 마법봉"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 26029,
+                "character_end": 26132
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "조율된 마법봉",
+              "raw_html": "<td>조율된 마법봉</td>",
+              "location": {
+                "character_start": 26132,
+                "character_end": 26148
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 조율된 마법봉",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>조율된 마법봉</td></tr>",
+          "location": {
+            "character_start": 26025,
+            "character_end": 26153
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "마법봉"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 26158,
+                "character_end": 26258
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "마법봉",
+              "raw_html": "<td><a class=\"ItemClasses  KeywordPopups\" href=\"Wands\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/cd5ff723d6947e7981f9c14e9635741a1cac6798ddc4f6ff1f83a38debf89035\">마법봉</a></td>",
+              "location": {
+                "character_start": 26258,
+                "character_end": 26464
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 마법봉",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"Wands\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/cd5ff723d6947e7981f9c14e9635741a1cac6798ddc4f6ff1f83a38debf89035\">마법봉</a></td></tr>",
+          "location": {
+            "character_start": 26154,
+            "character_end": 26469
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 26474,
+                "character_end": 26488
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+              "raw_html": "<td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td>",
+              "location": {
+                "character_start": 26488,
+                "character_end": 26708
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+          "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>",
+          "location": {
+            "character_start": 26470,
+            "character_end": 26713
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 26718,
+                "character_end": 26731
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3",
+              "raw_html": "<td>Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3</td>",
+              "location": {
+                "character_start": 26731,
+                "character_end": 26793
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/Weapons/OneHandWeapons/Wands/FourWand3",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3</td></tr>",
+          "location": {
+            "character_start": 26714,
+            "character_end": 26798
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "wand, onehand"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 26803,
+                "character_end": 26816
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "wand, onehand",
+              "raw_html": "<td>wand, onehand</td>",
+              "location": {
+                "character_start": 26816,
+                "character_end": 26838
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagswand, onehand",
+          "raw_html": "<tr><td>Tags</td><td>wand, onehand</td></tr>",
+          "location": {
+            "character_start": 26799,
+            "character_end": 26843
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand03"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 26848,
+                "character_end": 26861
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand03",
+              "raw_html": "<td>Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand03</td>",
+              "location": {
+                "character_start": 26861,
+                "character_end": 26927
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand03",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand03</td></tr>",
+          "location": {
+            "character_start": 26844,
+            "character_end": 26932
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 2\n\n\nBaseType Attuned Wand\n\n\nBaseType 조율된 마법봉\n\n\nClass 마법봉\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge\n\n\nTypeMetadata/Items/Weapons/OneHandWeapons/Wands/FourWand3\n\n\nTagswand, onehand\n\n\nIconArt/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand03",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>2</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Attuned Wand</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>조율된 마법봉</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"Wands\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/cd5ff723d6947e7981f9c14e9635741a1cac6798ddc4f6ff1f83a38debf89035\">마법봉</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3</td></tr>\n<tr><td>Tags</td><td>wand, onehand</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand03</td></tr></tbody></table>",
+      "location": {
+        "character_start": 25638,
+        "character_end": 26948
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "9587fe73c573183b:table:1",
+      "role": "inheritance_parameters",
+      "tab_context": {
+        "id": "조율된마법봉FourWand3",
+        "location": {
+          "character_start": 24259,
+          "character_end": 27767
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 27137,
+                "character_end": 27149
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 27149,
+                "character_end": 27161
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 27133,
+            "character_end": 27166
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 27201,
+                "character_end": 27225
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 27225,
+                "character_end": 27235
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 27197,
+            "character_end": 27240
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default, wand, onehand"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 27244,
+                "character_end": 27261
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default, wand, onehand",
+              "raw_html": "<td>default, wand, onehand</td>",
+              "location": {
+                "character_start": 27261,
+                "character_end": 27292
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault, wand, onehand",
+          "raw_html": "<tr><td>Base.tag</td><td>default, wand, onehand</td></tr>",
+          "location": {
+            "character_start": 27240,
+            "character_end": 27297
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 27301,
+                "character_end": 27336
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 27336,
+                "character_end": 27388
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 27297,
+            "character_end": 27393
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Mods.mod_stat_description_list",
+            "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.mod_stat_description_list",
+              "raw_html": "<td>Mods.mod_stat_description_list</td>",
+              "location": {
+                "character_start": 27397,
+                "character_end": 27436
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 27436,
+                "character_end": 27501
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 27393,
+            "character_end": 27506
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Mods.enable_rarity",
+            "normal, magic, rare, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 27510,
+                "character_end": 27537
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "normal, magic, rare, unique",
+              "raw_html": "<td>normal, magic, rare, unique</td>",
+              "location": {
+                "character_start": 27537,
+                "character_end": 27573
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritynormal, magic, rare, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+          "location": {
+            "character_start": 27506,
+            "character_end": 27578
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Mods.inventory_type",
+            "Weapon"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.inventory_type",
+              "raw_html": "<td>Mods.inventory_type</td>",
+              "location": {
+                "character_start": 27582,
+                "character_end": 27610
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Weapon",
+              "raw_html": "<td>Weapon</td>",
+              "location": {
+                "character_start": 27610,
+                "character_end": 27625
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.inventory_typeWeapon",
+          "raw_html": "<tr><td>Mods.inventory_type</td><td>Weapon</td></tr>",
+          "location": {
+            "character_start": 27578,
+            "character_end": 27630
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Quality.max_quality",
+            "20"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Quality.max_quality",
+              "raw_html": "<td>Quality.max_quality</td>",
+              "location": {
+                "character_start": 27634,
+                "character_end": 27662
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "20",
+              "raw_html": "<td>20</td>",
+              "location": {
+                "character_start": 27662,
+                "character_end": 27673
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Quality.max_quality20",
+          "raw_html": "<tr><td>Quality.max_quality</td><td>20</td></tr>",
+          "location": {
+            "character_start": 27630,
+            "character_end": 27678
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Sockets.socket_info",
+            "1:5:100"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Sockets.socket_info",
+              "raw_html": "<td>Sockets.socket_info</td>",
+              "location": {
+                "character_start": 27682,
+                "character_end": 27710
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1:5:100",
+              "raw_html": "<td>1:5:100</td>",
+              "location": {
+                "character_start": 27710,
+                "character_end": 27726
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Sockets.socket_info1:5:100",
+          "raw_html": "<tr><td>Sockets.socket_info</td><td>1:5:100</td></tr>",
+          "location": {
+            "character_start": 27678,
+            "character_end": 27731
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, wand, onehand\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeWeapon\n\nQuality.max_quality20\n\nSockets.socket_info1:5:100",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"PyluGMcpDA\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, wand, onehand</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Weapon</td></tr><tr><td>Quality.max_quality</td><td>20</td></tr><tr><td>Sockets.socket_info</td><td>1:5:100</td></tr></tbody></table>",
+      "location": {
+        "character_start": 27057,
+        "character_end": 27747
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3",
+      "table_id": "9587fe73c573183b:table:0",
+      "row_index": 6,
+      "location": {
+        "character_start": 26714,
+        "character_end": 26798
+      },
+      "tab_context": {
+        "id": "조율된마법봉FourWand3",
+        "location": {
+          "character_start": 24259,
+          "character_end": 27767
+        }
+      },
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1Weapons~1OneHandWeapons~1Wands~1FourWand3",
+      "raw_value": {
+        "domain": "item",
+        "drop_level": 2,
+        "implicits": [],
+        "inventory_height": 3,
+        "inventory_width": 1,
+        "inherits_from": "Metadata/Items/Wands/AbstractWand",
+        "item_class": "Wand",
+        "name": "Attuned Wand",
+        "properties": {},
+        "release_state": "released",
+        "tags": [
+          "wand",
+          "onehand",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand03.dds",
+          "id": "FourWand3"
+        },
+        "requirements": {
+          "dexterity": 0,
+          "intelligence": 0,
+          "level": 2,
+          "strength": 0
+        },
+        "skills_granted": [
+          "Metadata/Items/Gem/SkillGemManaDrain"
+        ]
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "조율된 마법봉 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

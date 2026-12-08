@@ -1,0 +1,772 @@
+{
+  "query": "Greed's Embrace",
+  "status": "AUDITED_PARTIAL",
+  "version": "version_unconfirmed",
+  "total_matches": 1,
+  "returned": 1,
+  "count_notice_ko": "조회 그룹·표현 변형·문서 수는 고유 게임 아이템 수가 아닙니다.",
+  "results": [
+    {
+      "current_snapshot": {
+        "group_id": "704c2c098d209051b77c",
+        "page_url": "https://poe2db.tw/kr/Greeds_Embrace",
+        "slug": "Greeds_Embrace",
+        "names_ko": [
+          "탐욕의 포옹"
+        ],
+        "english_name_candidates": [
+          {
+            "name": "Greed's Embrace",
+            "source_path": "raw/gemling_table/uniques.json",
+            "pointer": "/items/147",
+            "version": "0.5",
+            "status": "link_unconfirmed",
+            "basis_ko": "영문명과 페이지 slug 정규화 일치; 검색 후보이며 효과/변형 동일성 미확정"
+          }
+        ],
+        "categories": [
+          "armour",
+          "cultivated"
+        ],
+        "variant_ids": [
+          "armour:6",
+          "cultivated:0"
+        ],
+        "source_row_ids": [
+          "armour:6",
+          "cultivated:0"
+        ],
+        "identity_scope": "source_page",
+        "game_item_link": "link_unconfirmed"
+      },
+      "variants": [
+        {
+          "variant_id": "armour:6",
+          "representation": "standard_listing",
+          "game_variant_status": "link_unconfirmed",
+          "source_row_id": "armour:6",
+          "source": {
+            "path": "raw/poe2db_kr/unique_items.html",
+            "url": "https://poe2db.tw/kr/Unique_item",
+            "collected_at": "2026-09-08T04:55:28.942837+00:00",
+            "sha256": "ce1a85fe1d2097dac7549958cf4c9c090eab722fd73a391b7823d59c5263e35f",
+            "version": "version_unconfirmed",
+            "snapshot_target": "0.5.5"
+          },
+          "line": 232,
+          "page_url": "https://poe2db.tw/kr/Greeds_Embrace",
+          "hover_url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/5fc2f6981cb99f078661f4d62118d610aadeb89049b8884ebcd6c3f17b0f9883",
+          "fields": {
+            "name": [
+              {
+                "order": 0,
+                "field": "name",
+                "text": "탐욕의 포옹",
+                "line": 232,
+                "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[0]",
+                "classes": "uniqueName",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "base": [
+              {
+                "order": 1,
+                "field": "base",
+                "text": "바알 흉갑",
+                "line": 232,
+                "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[2]",
+                "classes": "uniqueTypeLine",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "requirements": [
+              {
+                "order": 2,
+                "field": "requirements",
+                "text": "요구 사항: 레벨 37 , 90 힘",
+                "line": 232,
+                "dom_path": "row/div[0]/div[1]/div[1]",
+                "classes": "requirements",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "implicit": [],
+            "explicit": [
+              {
+                "order": 3,
+                "field": "explicit",
+                "text": "힘 요구사항 50 % 증가",
+                "line": 232,
+                "dom_path": "row/div[0]/div[1]/div[2]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "50"
+                ],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "힘",
+                    "href": "Strength",
+                    "keyword": "Strength"
+                  }
+                ]
+              },
+              {
+                "order": 4,
+                "field": "explicit",
+                "text": "이동 속도 20 % 감소",
+                "line": 232,
+                "dom_path": "row/div[0]/div[1]/div[3]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "20"
+                ],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              },
+              {
+                "order": 5,
+                "field": "explicit",
+                "text": "방어도 (100 — 150) % 증가",
+                "line": 232,
+                "dom_path": "row/div[0]/div[1]/div[4]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "(100 — 150)"
+                ],
+                "range_tokens": [
+                  "(100 — 150)"
+                ],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "방어도",
+                    "href": "Armour",
+                    "keyword": "Armour"
+                  }
+                ]
+              },
+              {
+                "order": 6,
+                "field": "explicit",
+                "text": "발견하는 아이템 희귀도 (30 — 50) % 증가",
+                "line": 232,
+                "dom_path": "row/div[0]/div[1]/div[5]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "(30 — 50)"
+                ],
+                "range_tokens": [
+                  "(30 — 50)"
+                ],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "아이템 희귀도",
+                    "href": "Item_Rarity",
+                    "keyword": "ItemRarity"
+                  }
+                ]
+              },
+              {
+                "order": 7,
+                "field": "explicit",
+                "text": "화염 저항 +(20 — 30) %",
+                "line": 232,
+                "dom_path": "row/div[0]/div[1]/div[6]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "+(20 — 30)"
+                ],
+                "range_tokens": [
+                  "(20 — 30)"
+                ],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "화염",
+                    "href": "Resistances",
+                    "keyword": "Resistances"
+                  }
+                ]
+              }
+            ],
+            "cultivated_options": [],
+            "base_stats": [],
+            "corruption": [],
+            "unclassified": []
+          },
+          "field_status": {
+            "name": "available",
+            "base": "available",
+            "requirements": "available",
+            "implicit": "not_stated",
+            "explicit": "available",
+            "cultivated_options": "not_stated",
+            "base_stats": "not_stated",
+            "corruption": "not_stated",
+            "unclassified": "not_stated"
+          },
+          "ordered_blocks": [
+            {
+              "order": 0,
+              "field": "name",
+              "text": "탐욕의 포옹",
+              "line": 232,
+              "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[0]",
+              "classes": "uniqueName",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 1,
+              "field": "base",
+              "text": "바알 흉갑",
+              "line": 232,
+              "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[2]",
+              "classes": "uniqueTypeLine",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 2,
+              "field": "requirements",
+              "text": "요구 사항: 레벨 37 , 90 힘",
+              "line": 232,
+              "dom_path": "row/div[0]/div[1]/div[1]",
+              "classes": "requirements",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 3,
+              "field": "explicit",
+              "text": "힘 요구사항 50 % 증가",
+              "line": 232,
+              "dom_path": "row/div[0]/div[1]/div[2]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "50"
+              ],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "힘",
+                  "href": "Strength",
+                  "keyword": "Strength"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "field": "explicit",
+              "text": "이동 속도 20 % 감소",
+              "line": 232,
+              "dom_path": "row/div[0]/div[1]/div[3]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "20"
+              ],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 5,
+              "field": "explicit",
+              "text": "방어도 (100 — 150) % 증가",
+              "line": 232,
+              "dom_path": "row/div[0]/div[1]/div[4]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "(100 — 150)"
+              ],
+              "range_tokens": [
+                "(100 — 150)"
+              ],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "방어도",
+                  "href": "Armour",
+                  "keyword": "Armour"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "field": "explicit",
+              "text": "발견하는 아이템 희귀도 (30 — 50) % 증가",
+              "line": 232,
+              "dom_path": "row/div[0]/div[1]/div[5]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "(30 — 50)"
+              ],
+              "range_tokens": [
+                "(30 — 50)"
+              ],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "아이템 희귀도",
+                  "href": "Item_Rarity",
+                  "keyword": "ItemRarity"
+                }
+              ]
+            },
+            {
+              "order": 7,
+              "field": "explicit",
+              "text": "화염 저항 +(20 — 30) %",
+              "line": 232,
+              "dom_path": "row/div[0]/div[1]/div[6]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "+(20 — 30)"
+              ],
+              "range_tokens": [
+                "(20 — 30)"
+              ],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "화염",
+                  "href": "Resistances",
+                  "keyword": "Resistances"
+                }
+              ]
+            }
+          ],
+          "requirements": {
+            "raw": "요구 사항: 레벨 37 , 90 힘",
+            "level": 37,
+            "attributes": {
+              "힘": 90
+            },
+            "status": "available",
+            "level_status": "available",
+            "attribute_status": "available",
+            "notice_ko": "원문 숫자만 보존합니다. 표기 없음은 요구치 0이 아니며 소수값의 인게임 반올림 규칙은 미검증입니다.",
+            "unparsed": ""
+          },
+          "internal_id": {
+            "status": "not_stated",
+            "value": null
+          },
+          "baseline_link_status": "link_unconfirmed"
+        },
+        {
+          "variant_id": "cultivated:0",
+          "representation": "cultivated_listing",
+          "game_variant_status": "link_unconfirmed",
+          "source_row_id": "cultivated:0",
+          "source": {
+            "path": "raw/poe2db_kr/unique_items.html",
+            "url": "https://poe2db.tw/kr/Unique_item",
+            "collected_at": "2026-09-08T04:55:28.942837+00:00",
+            "sha256": "ce1a85fe1d2097dac7549958cf4c9c090eab722fd73a391b7823d59c5263e35f",
+            "version": "version_unconfirmed",
+            "snapshot_target": "0.5.5"
+          },
+          "line": 256,
+          "page_url": "https://poe2db.tw/kr/Greeds_Embrace",
+          "hover_url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/5fc2f6981cb99f078661f4d62118d610aadeb89049b8884ebcd6c3f17b0f9883",
+          "fields": {
+            "name": [
+              {
+                "order": 0,
+                "field": "name",
+                "text": "탐욕의 포옹",
+                "line": 256,
+                "dom_path": "row/div[0]/div[1]/a[0]",
+                "classes": "UniqueItems UniqueItem",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "탐욕의 포옹",
+                    "href": "Greeds_Embrace",
+                    "keyword": null
+                  }
+                ]
+              }
+            ],
+            "base": [],
+            "requirements": [],
+            "implicit": [],
+            "explicit": [
+              {
+                "order": 1,
+                "field": "explicit",
+                "text": "방어도 (100 — 150) % 증가",
+                "line": 256,
+                "dom_path": "row/div[0]/div[1]/div[1]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "(100 — 150)"
+                ],
+                "range_tokens": [
+                  "(100 — 150)"
+                ],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "방어도",
+                    "href": "Armour",
+                    "keyword": "Armour"
+                  }
+                ]
+              },
+              {
+                "order": 2,
+                "field": "explicit",
+                "text": "힘 요구사항 50 % 증가",
+                "line": 256,
+                "dom_path": "row/div[0]/div[1]/div[2]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "50"
+                ],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "힘",
+                    "href": "Strength",
+                    "keyword": "Strength"
+                  }
+                ]
+              },
+              {
+                "order": 3,
+                "field": "explicit",
+                "text": "발견하는 아이템 희귀도 (30 — 50) % 증가",
+                "line": 256,
+                "dom_path": "row/div[0]/div[1]/div[3]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "(30 — 50)"
+                ],
+                "range_tokens": [
+                  "(30 — 50)"
+                ],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "아이템 희귀도",
+                    "href": "Item_Rarity",
+                    "keyword": "ItemRarity"
+                  }
+                ]
+              },
+              {
+                "order": 4,
+                "field": "explicit",
+                "text": "이동 속도 20 % 감소",
+                "line": 256,
+                "dom_path": "row/div[0]/div[1]/div[4]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "20"
+                ],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              },
+              {
+                "order": 5,
+                "field": "explicit",
+                "text": "화염 저항 +(20 — 30) %",
+                "line": 256,
+                "dom_path": "row/div[0]/div[1]/div[5]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "+(20 — 30)"
+                ],
+                "range_tokens": [
+                  "(20 — 30)"
+                ],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "화염",
+                    "href": "Resistances",
+                    "keyword": "Resistances"
+                  }
+                ]
+              }
+            ],
+            "cultivated_options": [
+              {
+                "order": 6,
+                "field": "cultivated_options",
+                "text": "접근 효과 범위 100 % 감소",
+                "line": 256,
+                "dom_path": "row/div[0]/div[1]/div[6]/div[0]",
+                "classes": "poe2 mutatedMod",
+                "numeric_tokens": [
+                  "100"
+                ],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "접근",
+                    "href": "Presence",
+                    "keyword": "Presence"
+                  }
+                ]
+              },
+              {
+                "order": 7,
+                "field": "cultivated_options",
+                "text": "포위 당한 동안 공격 피해 (-40 — 40) % 감소",
+                "line": 256,
+                "dom_path": "row/div[0]/div[1]/div[6]/div[1]",
+                "classes": "poe2 mutatedMod",
+                "numeric_tokens": [
+                  "(-40 — 40)"
+                ],
+                "range_tokens": [
+                  "(-40 — 40)"
+                ],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "포위",
+                    "href": "Surrounded",
+                    "keyword": "Surrounded"
+                  },
+                  {
+                    "text": "공격",
+                    "href": "Attacks",
+                    "keyword": "Attack"
+                  }
+                ]
+              }
+            ],
+            "base_stats": [],
+            "corruption": [],
+            "unclassified": []
+          },
+          "field_status": {
+            "name": "available",
+            "base": "not_stated",
+            "requirements": "not_stated",
+            "implicit": "not_stated",
+            "explicit": "available",
+            "cultivated_options": "available",
+            "base_stats": "not_stated",
+            "corruption": "not_stated",
+            "unclassified": "not_stated"
+          },
+          "ordered_blocks": [
+            {
+              "order": 0,
+              "field": "name",
+              "text": "탐욕의 포옹",
+              "line": 256,
+              "dom_path": "row/div[0]/div[1]/a[0]",
+              "classes": "UniqueItems UniqueItem",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "탐욕의 포옹",
+                  "href": "Greeds_Embrace",
+                  "keyword": null
+                }
+              ]
+            },
+            {
+              "order": 1,
+              "field": "explicit",
+              "text": "방어도 (100 — 150) % 증가",
+              "line": 256,
+              "dom_path": "row/div[0]/div[1]/div[1]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "(100 — 150)"
+              ],
+              "range_tokens": [
+                "(100 — 150)"
+              ],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "방어도",
+                  "href": "Armour",
+                  "keyword": "Armour"
+                }
+              ]
+            },
+            {
+              "order": 2,
+              "field": "explicit",
+              "text": "힘 요구사항 50 % 증가",
+              "line": 256,
+              "dom_path": "row/div[0]/div[1]/div[2]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "50"
+              ],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "힘",
+                  "href": "Strength",
+                  "keyword": "Strength"
+                }
+              ]
+            },
+            {
+              "order": 3,
+              "field": "explicit",
+              "text": "발견하는 아이템 희귀도 (30 — 50) % 증가",
+              "line": 256,
+              "dom_path": "row/div[0]/div[1]/div[3]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "(30 — 50)"
+              ],
+              "range_tokens": [
+                "(30 — 50)"
+              ],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "아이템 희귀도",
+                  "href": "Item_Rarity",
+                  "keyword": "ItemRarity"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "field": "explicit",
+              "text": "이동 속도 20 % 감소",
+              "line": 256,
+              "dom_path": "row/div[0]/div[1]/div[4]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "20"
+              ],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 5,
+              "field": "explicit",
+              "text": "화염 저항 +(20 — 30) %",
+              "line": 256,
+              "dom_path": "row/div[0]/div[1]/div[5]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "+(20 — 30)"
+              ],
+              "range_tokens": [
+                "(20 — 30)"
+              ],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "화염",
+                  "href": "Resistances",
+                  "keyword": "Resistances"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "field": "cultivated_options",
+              "text": "접근 효과 범위 100 % 감소",
+              "line": 256,
+              "dom_path": "row/div[0]/div[1]/div[6]/div[0]",
+              "classes": "poe2 mutatedMod",
+              "numeric_tokens": [
+                "100"
+              ],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "접근",
+                  "href": "Presence",
+                  "keyword": "Presence"
+                }
+              ]
+            },
+            {
+              "order": 7,
+              "field": "cultivated_options",
+              "text": "포위 당한 동안 공격 피해 (-40 — 40) % 감소",
+              "line": 256,
+              "dom_path": "row/div[0]/div[1]/div[6]/div[1]",
+              "classes": "poe2 mutatedMod",
+              "numeric_tokens": [
+                "(-40 — 40)"
+              ],
+              "range_tokens": [
+                "(-40 — 40)"
+              ],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "포위",
+                  "href": "Surrounded",
+                  "keyword": "Surrounded"
+                },
+                {
+                  "text": "공격",
+                  "href": "Attacks",
+                  "keyword": "Attack"
+                }
+              ]
+            }
+          ],
+          "requirements": {
+            "raw": "",
+            "level": null,
+            "attributes": {},
+            "status": "not_stated",
+            "level_status": "not_stated",
+            "attribute_status": "not_stated",
+            "notice_ko": "원문 숫자만 보존합니다. 표기 없음은 요구치 0이 아니며 소수값의 인게임 반올림 규칙은 미검증입니다."
+          },
+          "internal_id": {
+            "status": "not_stated",
+            "value": null
+          },
+          "baseline_link_status": "link_unconfirmed",
+          "related_standard_rows": [
+            "armour:6"
+          ],
+          "relation_evidence": "same_page_and_hover"
+        }
+      ]
+    }
+  ]
+}

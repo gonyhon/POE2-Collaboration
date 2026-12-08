@@ -1,0 +1,527 @@
+{
+  "query": "Spark",
+  "supported_by_snapshot": {
+    "query": "Spark",
+    "direction": "forward",
+    "status": "AUDITED_PARTIAL",
+    "version": "version_unconfirmed",
+    "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+    "limitations_ko": [
+      "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다.",
+      "0.5 baseline과 별도 자료입니다. 추천 보조젬 목록은 포함하지 않습니다.",
+      "전체 수집·Corpus 연결·변형 연결이 불완전하면 그 상태가 우선입니다. 목록에서 관측되지 않음은 장착 불가가 아닙니다."
+    ],
+    "collection_coverage": {
+      "candidate_count": 407,
+      "recorded_pages": 407,
+      "collected_at_range": [
+        "2026-09-08T21:57:30.433091+00:00",
+        "2026-09-08T22:11:17.885531+00:00"
+      ],
+      "manifest_path": "collections/poe2db_supported_by/manifest.json",
+      "unresolved_pages": [],
+      "corpus_link_status": "unconfirmed",
+      "equip_verification": "unconfirmed",
+      "effect_verification": "unconfirmed"
+    },
+    "filters": {
+      "skill_id": null,
+      "support": null
+    },
+    "pages": [
+      {
+        "page_url": "https://poe2db.tw/us/Spark",
+        "page_status": "success",
+        "response": {
+          "requested_url": "https://poe2db.tw/us/Spark",
+          "collected_at": "2026-09-08T21:57:31.795794+00:00",
+          "version": "version_unconfirmed",
+          "response_status": 200,
+          "final_url": "https://poe2db.tw/us/Spark",
+          "error": null,
+          "headers": {
+            "Date": "Tue, 08 Sep 2026 21:57:32 GMT",
+            "Content-Type": "text/html; charset=utf-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "close",
+            "Server": "cloudflare",
+            "Expires": "Wed, 09 Sep 2026 21:57:32 GMT",
+            "Pragma": "cache",
+            "Cache-Control": "max-age=86400",
+            "Set-Cookie": "PHPSESSID=1krqrll76b0vjvsr0h2iqma1o9; path=/",
+            "Vary": "Accept-Encoding",
+            "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+            "X-Frame-Options": "SAMEORIGIN",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=pfr%2FzSh3T%2ByLjV%2FYZ7jsO7%2FTEEj6CNiDJmfpQ%2B5NuUOO75rkQUuuh6trzmCWheKVnDBqvdjH1fnQYl8%2B2FqfGf7lG65Wl0dXU64MLWBphy2W2%2FFtuNKHRi1hiNQ%3D\"}]}",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "cf-cache-status": "DYNAMIC",
+            "CF-RAY": "a381359bafcddd65-HKG",
+            "alt-svc": "h3=\":443\"; ma=86400"
+          },
+          "sha256": "922726fa5a2bbc6b55ab9124033690048f1766731381f2cf6ddfeb2aeeac21cf",
+          "bytes": 698913,
+          "local_path": "collections/poe2db_supported_by/html/c464058c38d129bd9b180e71067910e2e150eece40eb0e969ff77d31e9675165.html"
+        },
+        "version": "version_unconfirmed",
+        "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+        "corpus_link_status": "page_candidate",
+        "corpus_link_explanation_ko": "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다.",
+        "variants": [
+          {
+            "page_url": "https://poe2db.tw/us/Spark",
+            "variant": {
+              "tab_id": "SparkSkillGemSpark",
+              "identity": {
+                "Id": "Spark",
+                "ItemType": "Metadata/Items/Gems/SkillGemSpark",
+                "ActiveSkillsCode": "spark"
+              },
+              "line": 211
+            },
+            "list_status": "container_present",
+            "equip_verification": "unconfirmed",
+            "effect_verification": "unconfirmed",
+            "explanation_ko": "원문 목록 컨테이너 확보; 내부 효과 동일성·인게임 적용 미확정"
+          },
+          {
+            "page_url": "https://poe2db.tw/us/Spark",
+            "variant": {
+              "tab_id": "SparkSkillGemUniqueEarthboundTriggeredSpark",
+              "identity": {
+                "Id": "UniqueEarthboundTriggeredSpark",
+                "ItemType": "Metadata/Items/Gem/SkillGemUniqueEarthboundTriggeredSpark",
+                "ActiveSkillsCode": "unique_earthbound_triggered_spark"
+              },
+              "line": 388
+            },
+            "list_status": "container_present",
+            "equip_verification": "unconfirmed",
+            "effect_verification": "unconfirmed",
+            "explanation_ko": "원문 목록 컨테이너 확보; 내부 효과 동일성·인게임 적용 미확정"
+          }
+        ],
+        "follow_up_sources": [],
+        "sections": [
+          {
+            "container_id": "SupportedBy",
+            "line": 376,
+            "header": "Supported By /213",
+            "declared_count": 213,
+            "raw_row_count": 213,
+            "variant": {
+              "tab_id": "SparkSkillGemSpark",
+              "identity": {
+                "Id": "Spark",
+                "ItemType": "Metadata/Items/Gems/SkillGemSpark",
+                "ActiveSkillsCode": "spark"
+              },
+              "line": 211
+            },
+            "variant_linkage": "source_tab_order",
+            "variant_linkage_limit": "DOM tab adjacency; no inferred merging across containers",
+            "status": "success",
+            "errors": [],
+            "assigned_variant": {
+              "tab_id": "SparkSkillGemSpark",
+              "identity": {
+                "Id": "Spark",
+                "ItemType": "Metadata/Items/Gems/SkillGemSpark",
+                "ActiveSkillsCode": "spark"
+              },
+              "line": 211
+            },
+            "source_variant_candidate": {
+              "tab_id": "SparkSkillGemSpark",
+              "identity": {
+                "Id": "Spark",
+                "ItemType": "Metadata/Items/Gems/SkillGemSpark",
+                "ActiveSkillsCode": "spark"
+              },
+              "line": 211
+            },
+            "total_relations": 213,
+            "displayed_relations": 2,
+            "omitted_relations": 211,
+            "relations": [
+              {
+                "relation_id": "86c8dc05c9058f7db6c2ac2245e7a146e0c34f9a7f8a1d368b3b8de374af7fcb",
+                "page_url": "https://poe2db.tw/us/Spark",
+                "final_url": "https://poe2db.tw/us/Spark",
+                "source_path": "collections/poe2db_supported_by/html/c464058c38d129bd9b180e71067910e2e150eece40eb0e969ff77d31e9675165.html",
+                "source_sha256": "922726fa5a2bbc6b55ab9124033690048f1766731381f2cf6ddfeb2aeeac21cf",
+                "collected_at": "2026-09-08T21:57:31.795794+00:00",
+                "container_id": "SupportedBy",
+                "variant": {
+                  "tab_id": "SparkSkillGemSpark",
+                  "identity": {
+                    "Id": "Spark",
+                    "ItemType": "Metadata/Items/Gems/SkillGemSpark",
+                    "ActiveSkillsCode": "spark"
+                  },
+                  "line": 211
+                },
+                "variant_linkage": "source_tab_order",
+                "row": 0,
+                "line": 388,
+                "original_text": "Fire Attunement Supports any skill that deals damage, causing them to Gain Fire Damage but deal less Cold and Lightning Damage.",
+                "anchor_count": 2,
+                "support": {
+                  "url": "https://poe2db.tw/us/Fire_Attunement",
+                  "hover_url": "https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/f801d045f0c4a99886f3a1b8714b3a99c47ef011f0c86cfb126c71dbbc52b210",
+                  "name": "Fire Attunement"
+                },
+                "observation": "source_listed",
+                "version": "version_unconfirmed",
+                "equip_verification": "unconfirmed",
+                "effect_verification": "unconfirmed",
+                "corpus_link": {
+                  "status": "unconfirmed",
+                  "candidate_rows": [
+                    {
+                      "row_id": "support_gems:25",
+                      "location": "derived/gems_normalized.json#/rows/505",
+                      "dataset": "support_gems",
+                      "original_href": "/kr/Fire_Attunement"
+                    }
+                  ],
+                  "basis": "Exact source URL slug candidate only; no support internal ID in list",
+                  "needed": "Verify list hover identity against corpus variant identity"
+                },
+                "section_status": "success",
+                "source_rows": [
+                  0
+                ],
+                "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+                "status_ko": {
+                  "version": "버전 미확정",
+                  "corpus_link": "미확정 — 원본 후보 근거만 보존",
+                  "variant_linkage": "원문 탭 순서 근거만 확보",
+                  "equip_verification": "인게임 장착 미검증 (unconfirmed)",
+                  "effect_verification": "인게임 효과 미검증 (unconfirmed)"
+                },
+                "source_variant_candidate": {
+                  "tab_id": "SparkSkillGemSpark",
+                  "identity": {
+                    "Id": "Spark",
+                    "ItemType": "Metadata/Items/Gems/SkillGemSpark",
+                    "ActiveSkillsCode": "spark"
+                  },
+                  "line": 211
+                },
+                "assigned_variant": {
+                  "tab_id": "SparkSkillGemSpark",
+                  "identity": {
+                    "Id": "Spark",
+                    "ItemType": "Metadata/Items/Gems/SkillGemSpark",
+                    "ActiveSkillsCode": "spark"
+                  },
+                  "line": 211
+                },
+                "assignment_scope_ko": "수집 페이지 내부 목록 구분만 적용; Corpus 팝업에 확정 연결하지 않음",
+                "corpus_skill_link": {
+                  "status": "page_candidate",
+                  "explanation_ko": "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다."
+                }
+              },
+              {
+                "relation_id": "6485dae41c7625422779774cfa5ee8f094431f950631cf02f96fa5646fa148b2",
+                "page_url": "https://poe2db.tw/us/Spark",
+                "final_url": "https://poe2db.tw/us/Spark",
+                "source_path": "collections/poe2db_supported_by/html/c464058c38d129bd9b180e71067910e2e150eece40eb0e969ff77d31e9675165.html",
+                "source_sha256": "922726fa5a2bbc6b55ab9124033690048f1766731381f2cf6ddfeb2aeeac21cf",
+                "collected_at": "2026-09-08T21:57:31.795794+00:00",
+                "container_id": "SupportedBy",
+                "variant": {
+                  "tab_id": "SparkSkillGemSpark",
+                  "identity": {
+                    "Id": "Spark",
+                    "ItemType": "Metadata/Items/Gems/SkillGemSpark",
+                    "ActiveSkillsCode": "spark"
+                  },
+                  "line": 211
+                },
+                "variant_linkage": "source_tab_order",
+                "row": 1,
+                "line": 388,
+                "original_text": "Efficiency I Supports any skill, making it cost less to use. Cannot support skills which reserve Spirit .",
+                "anchor_count": 2,
+                "support": {
+                  "url": "https://poe2db.tw/us/Efficiency_I",
+                  "hover_url": "https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/711354edc049ff61bbba21b7205593815760939ec46606e51b9c0d254ffb4ae3",
+                  "name": "Efficiency I"
+                },
+                "observation": "source_listed",
+                "version": "version_unconfirmed",
+                "equip_verification": "unconfirmed",
+                "effect_verification": "unconfirmed",
+                "corpus_link": {
+                  "status": "unconfirmed",
+                  "candidate_rows": [
+                    {
+                      "row_id": "support_gems:34",
+                      "location": "derived/gems_normalized.json#/rows/514",
+                      "dataset": "support_gems",
+                      "original_href": "/kr/Efficiency_I"
+                    }
+                  ],
+                  "basis": "Exact source URL slug candidate only; no support internal ID in list",
+                  "needed": "Verify list hover identity against corpus variant identity"
+                },
+                "section_status": "success",
+                "source_rows": [
+                  1
+                ],
+                "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+                "status_ko": {
+                  "version": "버전 미확정",
+                  "corpus_link": "미확정 — 원본 후보 근거만 보존",
+                  "variant_linkage": "원문 탭 순서 근거만 확보",
+                  "equip_verification": "인게임 장착 미검증 (unconfirmed)",
+                  "effect_verification": "인게임 효과 미검증 (unconfirmed)"
+                },
+                "source_variant_candidate": {
+                  "tab_id": "SparkSkillGemSpark",
+                  "identity": {
+                    "Id": "Spark",
+                    "ItemType": "Metadata/Items/Gems/SkillGemSpark",
+                    "ActiveSkillsCode": "spark"
+                  },
+                  "line": 211
+                },
+                "assigned_variant": {
+                  "tab_id": "SparkSkillGemSpark",
+                  "identity": {
+                    "Id": "Spark",
+                    "ItemType": "Metadata/Items/Gems/SkillGemSpark",
+                    "ActiveSkillsCode": "spark"
+                  },
+                  "line": 211
+                },
+                "assignment_scope_ko": "수집 페이지 내부 목록 구분만 적용; Corpus 팝업에 확정 연결하지 않음",
+                "corpus_skill_link": {
+                  "status": "page_candidate",
+                  "explanation_ko": "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다."
+                }
+              }
+            ],
+            "explanation_ko": "수집 페이지의 내부 식별자별 목록입니다. Corpus 팝업 확정 연결은 아닙니다."
+          },
+          {
+            "container_id": "SupportedBy_Data\\GemEffects4",
+            "line": 548,
+            "header": "Supported By /179",
+            "declared_count": 179,
+            "raw_row_count": 179,
+            "variant": {
+              "tab_id": "SparkSkillGemUniqueEarthboundTriggeredSpark",
+              "identity": {
+                "Id": "UniqueEarthboundTriggeredSpark",
+                "ItemType": "Metadata/Items/Gem/SkillGemUniqueEarthboundTriggeredSpark",
+                "ActiveSkillsCode": "unique_earthbound_triggered_spark"
+              },
+              "line": 388
+            },
+            "variant_linkage": "source_tab_order",
+            "variant_linkage_limit": "DOM tab adjacency; no inferred merging across containers",
+            "status": "success",
+            "errors": [],
+            "assigned_variant": {
+              "tab_id": "SparkSkillGemUniqueEarthboundTriggeredSpark",
+              "identity": {
+                "Id": "UniqueEarthboundTriggeredSpark",
+                "ItemType": "Metadata/Items/Gem/SkillGemUniqueEarthboundTriggeredSpark",
+                "ActiveSkillsCode": "unique_earthbound_triggered_spark"
+              },
+              "line": 388
+            },
+            "source_variant_candidate": {
+              "tab_id": "SparkSkillGemUniqueEarthboundTriggeredSpark",
+              "identity": {
+                "Id": "UniqueEarthboundTriggeredSpark",
+                "ItemType": "Metadata/Items/Gem/SkillGemUniqueEarthboundTriggeredSpark",
+                "ActiveSkillsCode": "unique_earthbound_triggered_spark"
+              },
+              "line": 388
+            },
+            "total_relations": 179,
+            "displayed_relations": 2,
+            "omitted_relations": 177,
+            "relations": [
+              {
+                "relation_id": "0c6589d434819a4feb28b424f6f17624c9b13d48bcaee36381c5441c1b6f3e79",
+                "page_url": "https://poe2db.tw/us/Spark",
+                "final_url": "https://poe2db.tw/us/Spark",
+                "source_path": "collections/poe2db_supported_by/html/c464058c38d129bd9b180e71067910e2e150eece40eb0e969ff77d31e9675165.html",
+                "source_sha256": "922726fa5a2bbc6b55ab9124033690048f1766731381f2cf6ddfeb2aeeac21cf",
+                "collected_at": "2026-09-08T21:57:31.795794+00:00",
+                "container_id": "SupportedBy_Data\\GemEffects4",
+                "variant": {
+                  "tab_id": "SparkSkillGemUniqueEarthboundTriggeredSpark",
+                  "identity": {
+                    "Id": "UniqueEarthboundTriggeredSpark",
+                    "ItemType": "Metadata/Items/Gem/SkillGemUniqueEarthboundTriggeredSpark",
+                    "ActiveSkillsCode": "unique_earthbound_triggered_spark"
+                  },
+                  "line": 388
+                },
+                "variant_linkage": "source_tab_order",
+                "row": 0,
+                "line": 560,
+                "original_text": "Fire Attunement Supports any skill that deals damage, causing them to Gain Fire Damage but deal less Cold and Lightning Damage.",
+                "anchor_count": 2,
+                "support": {
+                  "url": "https://poe2db.tw/us/Fire_Attunement",
+                  "hover_url": "https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/f801d045f0c4a99886f3a1b8714b3a99c47ef011f0c86cfb126c71dbbc52b210",
+                  "name": "Fire Attunement"
+                },
+                "observation": "source_listed",
+                "version": "version_unconfirmed",
+                "equip_verification": "unconfirmed",
+                "effect_verification": "unconfirmed",
+                "corpus_link": {
+                  "status": "unconfirmed",
+                  "candidate_rows": [
+                    {
+                      "row_id": "support_gems:25",
+                      "location": "derived/gems_normalized.json#/rows/505",
+                      "dataset": "support_gems",
+                      "original_href": "/kr/Fire_Attunement"
+                    }
+                  ],
+                  "basis": "Exact source URL slug candidate only; no support internal ID in list",
+                  "needed": "Verify list hover identity against corpus variant identity"
+                },
+                "section_status": "success",
+                "source_rows": [
+                  0
+                ],
+                "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+                "status_ko": {
+                  "version": "버전 미확정",
+                  "corpus_link": "미확정 — 원본 후보 근거만 보존",
+                  "variant_linkage": "원문 탭 순서 근거만 확보",
+                  "equip_verification": "인게임 장착 미검증 (unconfirmed)",
+                  "effect_verification": "인게임 효과 미검증 (unconfirmed)"
+                },
+                "source_variant_candidate": {
+                  "tab_id": "SparkSkillGemUniqueEarthboundTriggeredSpark",
+                  "identity": {
+                    "Id": "UniqueEarthboundTriggeredSpark",
+                    "ItemType": "Metadata/Items/Gem/SkillGemUniqueEarthboundTriggeredSpark",
+                    "ActiveSkillsCode": "unique_earthbound_triggered_spark"
+                  },
+                  "line": 388
+                },
+                "assigned_variant": {
+                  "tab_id": "SparkSkillGemUniqueEarthboundTriggeredSpark",
+                  "identity": {
+                    "Id": "UniqueEarthboundTriggeredSpark",
+                    "ItemType": "Metadata/Items/Gem/SkillGemUniqueEarthboundTriggeredSpark",
+                    "ActiveSkillsCode": "unique_earthbound_triggered_spark"
+                  },
+                  "line": 388
+                },
+                "assignment_scope_ko": "수집 페이지 내부 목록 구분만 적용; Corpus 팝업에 확정 연결하지 않음",
+                "corpus_skill_link": {
+                  "status": "page_candidate",
+                  "explanation_ko": "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다."
+                }
+              },
+              {
+                "relation_id": "d891d02af4f67e7efaaedd1e917cded1c55bed3fb8678f843c3227173f2612ce",
+                "page_url": "https://poe2db.tw/us/Spark",
+                "final_url": "https://poe2db.tw/us/Spark",
+                "source_path": "collections/poe2db_supported_by/html/c464058c38d129bd9b180e71067910e2e150eece40eb0e969ff77d31e9675165.html",
+                "source_sha256": "922726fa5a2bbc6b55ab9124033690048f1766731381f2cf6ddfeb2aeeac21cf",
+                "collected_at": "2026-09-08T21:57:31.795794+00:00",
+                "container_id": "SupportedBy_Data\\GemEffects4",
+                "variant": {
+                  "tab_id": "SparkSkillGemUniqueEarthboundTriggeredSpark",
+                  "identity": {
+                    "Id": "UniqueEarthboundTriggeredSpark",
+                    "ItemType": "Metadata/Items/Gem/SkillGemUniqueEarthboundTriggeredSpark",
+                    "ActiveSkillsCode": "unique_earthbound_triggered_spark"
+                  },
+                  "line": 388
+                },
+                "variant_linkage": "source_tab_order",
+                "row": 1,
+                "line": 560,
+                "original_text": "Efficiency I Supports any skill, making it cost less to use. Cannot support skills which reserve Spirit .",
+                "anchor_count": 2,
+                "support": {
+                  "url": "https://poe2db.tw/us/Efficiency_I",
+                  "hover_url": "https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/711354edc049ff61bbba21b7205593815760939ec46606e51b9c0d254ffb4ae3",
+                  "name": "Efficiency I"
+                },
+                "observation": "source_listed",
+                "version": "version_unconfirmed",
+                "equip_verification": "unconfirmed",
+                "effect_verification": "unconfirmed",
+                "corpus_link": {
+                  "status": "unconfirmed",
+                  "candidate_rows": [
+                    {
+                      "row_id": "support_gems:34",
+                      "location": "derived/gems_normalized.json#/rows/514",
+                      "dataset": "support_gems",
+                      "original_href": "/kr/Efficiency_I"
+                    }
+                  ],
+                  "basis": "Exact source URL slug candidate only; no support internal ID in list",
+                  "needed": "Verify list hover identity against corpus variant identity"
+                },
+                "section_status": "success",
+                "source_rows": [
+                  1
+                ],
+                "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+                "status_ko": {
+                  "version": "버전 미확정",
+                  "corpus_link": "미확정 — 원본 후보 근거만 보존",
+                  "variant_linkage": "원문 탭 순서 근거만 확보",
+                  "equip_verification": "인게임 장착 미검증 (unconfirmed)",
+                  "effect_verification": "인게임 효과 미검증 (unconfirmed)"
+                },
+                "source_variant_candidate": {
+                  "tab_id": "SparkSkillGemUniqueEarthboundTriggeredSpark",
+                  "identity": {
+                    "Id": "UniqueEarthboundTriggeredSpark",
+                    "ItemType": "Metadata/Items/Gem/SkillGemUniqueEarthboundTriggeredSpark",
+                    "ActiveSkillsCode": "unique_earthbound_triggered_spark"
+                  },
+                  "line": 388
+                },
+                "assigned_variant": {
+                  "tab_id": "SparkSkillGemUniqueEarthboundTriggeredSpark",
+                  "identity": {
+                    "Id": "UniqueEarthboundTriggeredSpark",
+                    "ItemType": "Metadata/Items/Gem/SkillGemUniqueEarthboundTriggeredSpark",
+                    "ActiveSkillsCode": "unique_earthbound_triggered_spark"
+                  },
+                  "line": 388
+                },
+                "assignment_scope_ko": "수집 페이지 내부 목록 구분만 적용; Corpus 팝업에 확정 연결하지 않음",
+                "corpus_skill_link": {
+                  "status": "page_candidate",
+                  "explanation_ko": "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다."
+                }
+              }
+            ],
+            "explanation_ko": "수집 페이지의 내부 식별자별 목록입니다. Corpus 팝업 확정 연결은 아닙니다."
+          }
+        ],
+        "page_total_relations": 392,
+        "page_displayed_relations": 4
+      }
+    ],
+    "total_relations": 392,
+    "displayed_relations": 4,
+    "support_filter_candidates": null,
+    "total_pages": 1,
+    "displayed_pages": 1,
+    "query_status": "source_listed_with_unconfirmed_linkage",
+    "omitted_relations": 388,
+    "display_notice_ko": "생략된 관계가 없는 관계를 뜻하지 않습니다. --relation-limit과 --limit을 늘려 확인하세요."
+  }
+}

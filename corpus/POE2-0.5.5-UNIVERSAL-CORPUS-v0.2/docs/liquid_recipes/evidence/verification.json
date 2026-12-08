@@ -1,0 +1,118 @@
+{
+  "counts": {
+    "cards": 892,
+    "records": 892,
+    "incomplete_or_unsupported": 0,
+    "explicit_identity_linked": 0,
+    "page_link_only": 892,
+    "duplicate_name_groups": 21,
+    "duplicate_url_groups": 18
+  },
+  "independent_dom_cards": 892,
+  "representative": "liquid:6b57004088ec088a:액체감정Passives:716",
+  "representative_material_hrefs": [
+    "Liquid_Disgust",
+    "Liquid_Disgust",
+    "Concentrated_Liquid_Isolation"
+  ],
+  "duplicate_example": "파편",
+  "protected_files_unchanged": 5,
+  "commands": [
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"원소 조종\" --liquid-recipes --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "name.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"원소 조종\" --liquid-recipes --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "name.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py https://poe2db.tw/kr/Harness_the_Elements --liquid-recipes --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "url.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py https://poe2db.tw/kr/Harness_the_Elements --liquid-recipes --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "url.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py liquid:6b57004088ec088a:액체감정Passives:716 --liquid-recipes --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "row.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py liquid:6b57004088ec088a:액체감정Passives:716 --liquid-recipes --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "row.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py 파편 --liquid-recipes --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "duplicate.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py 파편 --liquid-recipes --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "duplicate.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py liquid:6b57004088ec088a:액체감정Passives:71 --liquid-recipes --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "additional.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py liquid:6b57004088ec088a:액체감정Passives:71 --liquid-recipes --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "additional.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py liquid:6b57004088ec088a:액체감정OnlyPassives:0 --liquid-recipes --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "only.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py liquid:6b57004088ec088a:액체감정OnlyPassives:0 --liquid-recipes --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "only.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py liquid:not-present --liquid-recipes --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "missing.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py liquid:not-present --liquid-recipes --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "missing.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"Iron Rune\" --augments --json --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "augment.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"원소 조종\" --korean-passives --json --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "korean_passive.json"
+    }
+  ]
+}

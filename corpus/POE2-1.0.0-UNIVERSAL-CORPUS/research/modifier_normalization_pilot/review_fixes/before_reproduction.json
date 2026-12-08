@@ -1,0 +1,44 @@
+{
+  "line": [
+    {
+      "fake": 1
+    }
+  ],
+  "block": [
+    {
+      "fake": 1
+    }
+  ],
+  "string": [
+    {
+      "fake": 1
+    }
+  ],
+  "mixed": [
+    {
+      "fake": 1
+    },
+    {
+      "real": 1
+    }
+  ],
+  "different_explicit_id": [
+    {
+      "relation_id": "relation:75",
+      "type": "language_expression_mapping",
+      "status": "link_unconfirmed",
+      "effect_equivalence": "unconfirmed",
+      "version_equivalence": "unconfirmed",
+      "in_game_validation": "unverified",
+      "explicit_rows": [
+        "03b9f1b29baf1673:view:0:corrupted:0"
+      ],
+      "candidate_rows": [
+        "397ff18e28a8434d:view:0:corrupted:0"
+      ],
+      "mod_id": "CorruptionIncreasedMana1",
+      "basis": "상대 Name 문자열이 명시 ID와 일치하나 상대의 독립 ID 근거 미확보",
+      "cardinality": "1:1"
+    }
+  ]
+}

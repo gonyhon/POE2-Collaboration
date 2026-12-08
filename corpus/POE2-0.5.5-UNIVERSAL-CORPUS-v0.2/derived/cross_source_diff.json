@@ -1,0 +1,555 @@
+{
+  "snapshot": "2026-09-08 / target 0.5.5",
+  "counts": {
+    "poe2db_live": {
+      "skill_gems_rows": 427,
+      "spirit_gems_rows": 53,
+      "support_gems_rows": 557,
+      "lineage_supports_rows": 77,
+      "unique_items_rows": 445
+    },
+    "structured_0_5": {
+      "skill_gems": 399,
+      "support_gems": 571,
+      "unique_items": 395
+    }
+  },
+  "skill_live_not_matched_to_structured": [
+    {
+      "slug": "Untether",
+      "name_ko": "연 끊기",
+      "row_index": 85
+    },
+    {
+      "slug": "Abyssal_Pact",
+      "name_ko": "심연의 맹약",
+      "row_index": 86
+    },
+    {
+      "slug": "Cast_on_Freeze",
+      "name_ko": "동결 시 시전",
+      "row_index": 88
+    },
+    {
+      "slug": "Cast_on_Ignite",
+      "name_ko": "점화 시 시전",
+      "row_index": 89
+    },
+    {
+      "slug": "Cast_on_Shock",
+      "name_ko": "감전 시 시전",
+      "row_index": 90
+    },
+    {
+      "slug": "Conductivity",
+      "name_ko": "전도성",
+      "row_index": 93
+    },
+    {
+      "slug": "DNT_Crushing_Earth",
+      "name_ko": "[DNT] Crushing Earth",
+      "row_index": 95
+    },
+    {
+      "slug": "Dark_Pact",
+      "name_ko": "어둠의 서약",
+      "row_index": 96
+    },
+    {
+      "slug": "Flammability",
+      "name_ko": "인화성",
+      "row_index": 102
+    },
+    {
+      "slug": "Hypothermia",
+      "name_ko": "체온저하",
+      "row_index": 107
+    },
+    {
+      "slug": "Bind_Spectre",
+      "name_ko": "망령 속박",
+      "row_index": 162
+    },
+    {
+      "slug": "Ruzhans_Trap",
+      "name_ko": "루잔의 덫",
+      "row_index": 204
+    },
+    {
+      "slug": "Ruzhans_Fury",
+      "name_ko": "루잔의 광분",
+      "row_index": 205
+    },
+    {
+      "slug": "Ruzhans_Reckoning",
+      "name_ko": "루잔의 선고",
+      "row_index": 206
+    },
+    {
+      "slug": "Kelaris_Deception",
+      "name_ko": "켈라리의 기만",
+      "row_index": 207
+    },
+    {
+      "slug": "Kelaris_Judgment",
+      "name_ko": "켈라리의 심판",
+      "row_index": 208
+    },
+    {
+      "slug": "Naviras_Well",
+      "name_ko": "나비라의 우물",
+      "row_index": 209
+    },
+    {
+      "slug": "Naviras_Fracturing",
+      "name_ko": "나비라의 파열",
+      "row_index": 210
+    },
+    {
+      "slug": "Naviras_Oasis",
+      "name_ko": "나비라의 오아시스",
+      "row_index": 211
+    },
+    {
+      "slug": "Axe_Slash",
+      "name_ko": "도끼 베기",
+      "row_index": 278
+    },
+    {
+      "slug": "Sword_Slash",
+      "name_ko": "검 베기",
+      "row_index": 280
+    },
+    {
+      "slug": "Axe_Slash",
+      "name_ko": "도끼 베기",
+      "row_index": 281
+    },
+    {
+      "slug": "Sword_Slash",
+      "name_ko": "검 베기",
+      "row_index": 283
+    },
+    {
+      "slug": "Axe_Slash",
+      "name_ko": "도끼 베기",
+      "row_index": 284
+    },
+    {
+      "slug": "Claw_Stab",
+      "name_ko": "클로 찌르기",
+      "row_index": 286
+    },
+    {
+      "slug": "Claw_Stab",
+      "name_ko": "클로 찌르기",
+      "row_index": 287
+    },
+    {
+      "slug": "Dagger_Stab",
+      "name_ko": "단검 찌르기",
+      "row_index": 289
+    },
+    {
+      "slug": "Dagger_Stab",
+      "name_ko": "단검 찌르기",
+      "row_index": 290
+    },
+    {
+      "slug": "Flail_Strike",
+      "name_ko": "도리깨 타격",
+      "row_index": 291
+    },
+    {
+      "slug": "Sword_Slash",
+      "name_ko": "검 베기",
+      "row_index": 297
+    },
+    {
+      "slug": "Punch",
+      "name_ko": "주먹질",
+      "row_index": 298
+    },
+    {
+      "slug": "Queens_Procession",
+      "name_ko": "여왕의 행진",
+      "row_index": 301
+    }
+  ],
+  "skill_structured_not_matched_to_live": [
+    "Abyssal Apparition",
+    "Cast on Melee Kill",
+    "Cast on Melee Stun",
+    "Curse on Block",
+    "Detonate Minion",
+    "Gelid Palm",
+    "Grenade",
+    "His Foul Emergence",
+    "His Scattering Calamity",
+    "His Vile Intrusion",
+    "His Winnowing Flame",
+    "Ice Fragments",
+    "Smash to Smithereens",
+    "Spectre: {0}"
+  ],
+  "support_live_not_matched_to_structured": [
+    {
+      "slug": "Atziris_Communion",
+      "name_ko": "앗지리의 성찬식",
+      "row_index": 351
+    }
+  ],
+  "support_structured_not_matched_to_live": [
+    "Ancestral Aid",
+    "Arms Length",
+    "Charm Bounty",
+    "Daze",
+    "Flame Pillar",
+    "Lasting Ground",
+    "Magnetic Remnants",
+    "Oisin's Oath",
+    "Relentless Rage",
+    "Reverberate",
+    "Ruthless",
+    "Undermine",
+    "Unerring Power",
+    "Untouchable",
+    "Wind Wave"
+  ],
+  "unique_live_not_matched_to_structured": [
+    {
+      "slug": "Brutus_Lead_Sprinkler",
+      "name_ko": "브루투스의 리드 스프링클러 모닝스타",
+      "category": "weapon"
+    },
+    {
+      "slug": "Serles_Grit",
+      "name_ko": "세를의 근성 칼구르 대장망치",
+      "category": "weapon"
+    },
+    {
+      "slug": "Liminal_Coil",
+      "name_ko": "경계 감개 뒤틀린 마법봉",
+      "category": "weapon"
+    },
+    {
+      "slug": "Runeseekers_Call",
+      "name_ko": "룬 탐구자의 소명 룬 쇠스랑",
+      "category": "weapon"
+    },
+    {
+      "slug": "The_Ravens_Flock",
+      "name_ko": "큰까마귀의 떼 홰 지팡이",
+      "category": "weapon"
+    },
+    {
+      "slug": "Ironbound",
+      "name_ko": "철결속 간수 활",
+      "category": "weapon"
+    },
+    {
+      "slug": "Sylvans_Effigy",
+      "name_ko": "숲의 제웅 엄숙한 셉터",
+      "category": "weapon"
+    },
+    {
+      "slug": "Spiteful_Floret",
+      "name_ko": "악의에 찬 소화 쐐기풀 부적",
+      "category": "weapon"
+    },
+    {
+      "slug": "Surge_of_the_Tide",
+      "name_ko": "밀려드는 파도 굼뜬 부적",
+      "category": "weapon"
+    },
+    {
+      "slug": "Sadists_Mercy",
+      "name_ko": "가학자의 자비 테두리 철퇴",
+      "category": "weapon"
+    },
+    {
+      "slug": "Twisted_Empyrean",
+      "name_ko": "뒤틀린 천공인 특이한 대형 양손 망치",
+      "category": "weapon"
+    },
+    {
+      "slug": "Duality",
+      "name_ko": "이중성 수호하는 육척봉",
+      "category": "weapon"
+    },
+    {
+      "slug": "Periphery",
+      "name_ko": "주변부 심목 단궁",
+      "category": "weapon"
+    },
+    {
+      "slug": "Redemption",
+      "name_ko": "구원 트라투스 대포",
+      "category": "weapon"
+    },
+    {
+      "slug": "The_Ordained",
+      "name_ko": "명을 받은 자 우수한 창",
+      "category": "weapon"
+    },
+    {
+      "slug": "The_Auspex",
+      "name_ko": "복점관 정교한 조끼",
+      "category": "armour"
+    },
+    {
+      "slug": "The_Sunken_Vessel",
+      "name_ko": "가라앉은 함선 기사 방어구",
+      "category": "armour"
+    },
+    {
+      "slug": "Geofris_Sanctuary",
+      "name_ko": "조프리의 성역 존경받는 법의",
+      "category": "armour"
+    },
+    {
+      "slug": "The_Unleashed",
+      "name_ko": "해방된 자 존경받는 법의",
+      "category": "armour"
+    },
+    {
+      "slug": "Loreweave",
+      "name_ko": "지식의 매듭 화려한 고리 갑옷",
+      "category": "armour"
+    },
+    {
+      "slug": "Decree_of_Loyalty",
+      "name_ko": "충성의 법령 고대 사슬옷",
+      "category": "armour"
+    },
+    {
+      "slug": "Decree_of_Acuity",
+      "name_ko": "예민함의 법령 고대 차양",
+      "category": "armour"
+    },
+    {
+      "slug": "Vestige_of_Darkness",
+      "name_ko": "어둠의 자취 어둑한 왕관",
+      "category": "armour"
+    },
+    {
+      "slug": "Horrors_Flight",
+      "name_ko": "경악의 비행 아로새긴 팔보호구",
+      "category": "armour"
+    },
+    {
+      "slug": "Decree_of_Flight",
+      "name_ko": "비행의 법령 고대 레깅스",
+      "category": "armour"
+    },
+    {
+      "slug": "Forgotten_Warden",
+      "name_ko": "잊혀진 간수 원시 표식",
+      "category": "armour"
+    },
+    {
+      "slug": "The_Masters_Reach",
+      "name_ko": "대가의 깜냥 연을 맺는 고리",
+      "category": "armour"
+    },
+    {
+      "slug": "Nightfall",
+      "name_ko": "해질녘 빙하 요새",
+      "category": "armour"
+    },
+    {
+      "slug": "Eyes_of_the_Runefather",
+      "name_ko": "룬 아버지의 눈 덕망 있는 방어자",
+      "category": "armour"
+    },
+    {
+      "slug": "Split_Personality",
+      "name_ko": "이중 인격 루비",
+      "category": "other"
+    },
+    {
+      "slug": "Voices",
+      "name_ko": "목소리 사파이어",
+      "category": "other"
+    },
+    {
+      "slug": "Megalomaniac",
+      "name_ko": "과대망상 다이아몬드",
+      "category": "other"
+    },
+    {
+      "slug": "From_Nothing",
+      "name_ko": "허무의 산물 다이아몬드",
+      "category": "other"
+    },
+    {
+      "slug": "Prism_of_Belief",
+      "name_ko": "믿음의 분광기 다이아몬드",
+      "category": "other"
+    },
+    {
+      "slug": "Heart_of_the_Well",
+      "name_ko": "우물의 심장 다이아몬드",
+      "category": "other"
+    },
+    {
+      "slug": "Flesh_Crucible",
+      "name_ko": "살점 도가니 다이아몬드",
+      "category": "other"
+    },
+    {
+      "slug": "Against_the_Darkness",
+      "name_ko": "어둠 저항 오래된 다이아몬드",
+      "category": "other"
+    },
+    {
+      "slug": "The_Peacemakers_Draught",
+      "name_ko": "평화주의자의 영약 손잡이 항아리 유물",
+      "category": "other"
+    },
+    {
+      "slug": "The_Desperate_Alliance",
+      "name_ko": "필사적인 동맹 화병 유물",
+      "category": "other"
+    },
+    {
+      "slug": "The_Changing_Seasons",
+      "name_ko": "변화하는 계절 인장 유물",
+      "category": "other"
+    },
+    {
+      "slug": "The_Burden_of_Leadership",
+      "name_ko": "통솔의 짐 융단 유물",
+      "category": "other"
+    },
+    {
+      "slug": "The_Last_Flame",
+      "name_ko": "마지막 불길 향 유물",
+      "category": "other"
+    },
+    {
+      "slug": "Immaculate_Adherence",
+      "name_ko": "완전무결한 준수 태양의 목걸이",
+      "category": "other"
+    },
+    {
+      "slug": "Eventide_Petals",
+      "name_ko": "해거름 꽃잎 현실 합치 사슬",
+      "category": "other"
+    },
+    {
+      "slug": "Veilpiercer",
+      "name_ko": "장막송곳 자수정 반지",
+      "category": "other"
+    },
+    {
+      "slug": "The_Taming",
+      "name_ko": "조련 분광 반지",
+      "category": "other"
+    },
+    {
+      "slug": "Grip_of_Kulemak",
+      "name_ko": "쿨레막의 손아귀 심연의 인장",
+      "category": "other"
+    },
+    {
+      "slug": "Bereks_Pass",
+      "name_ko": "베렉의 길 쌍보석 반지",
+      "category": "other"
+    },
+    {
+      "slug": "Bereks_Respite",
+      "name_ko": "베렉의 유예 쌍보석 반지",
+      "category": "other"
+    },
+    {
+      "slug": "Bereks_Grip",
+      "name_ko": "베렉의 손아귀 쌍보석 반지",
+      "category": "other"
+    },
+    {
+      "slug": "Waistgate",
+      "name_ko": "허리문 무거운 허리띠",
+      "category": "other"
+    },
+    {
+      "slug": "Cat_O_Nine_Tails",
+      "name_ko": "아홉 꼬리 고양이 특수 허리띠",
+      "category": "other"
+    },
+    {
+      "slug": "Mageblood",
+      "name_ko": "마법사의 피 특수 허리띠",
+      "category": "other"
+    },
+    {
+      "slug": "Opportunity",
+      "name_ko": "기회 극한의 생명력 플라스크",
+      "category": "other"
+    },
+    {
+      "slug": "Uhtreds_Chalice",
+      "name_ko": "우트레드의 성배 초월한 마나 플라스크",
+      "category": "other"
+    },
+    {
+      "slug": "Wraeclast_Besieged",
+      "name_ko": "포위당한 레이클라스트 균열 서판",
+      "category": "other"
+    },
+    {
+      "slug": "Clear_Skies",
+      "name_ko": "맑은 하늘 환영 서판",
+      "category": "other"
+    },
+    {
+      "slug": "Freedom_of_Faith",
+      "name_ko": "신념의 자유 의식 서판",
+      "category": "other"
+    },
+    {
+      "slug": "The_Grand_Project",
+      "name_ko": "대공사 방사능 노출 서판",
+      "category": "other"
+    },
+    {
+      "slug": "Visions_of_Paradise",
+      "name_ko": "낙원의 환영 방사능 노출 서판",
+      "category": "other"
+    },
+    {
+      "slug": "Mastered_Domain",
+      "name_ko": "통달한 영토 방사능 노출 서판",
+      "category": "other"
+    },
+    {
+      "slug": "Season_of_the_Hunt",
+      "name_ko": "사냥철 감독관 서판",
+      "category": "other"
+    },
+    {
+      "slug": "Cruel_Hegemony",
+      "name_ko": "잔혹한 헤게모니 감독관 서판",
+      "category": "other"
+    },
+    {
+      "slug": "Unforeseen_Consequences",
+      "name_ko": "예기치 못한 결과 심연 서판",
+      "category": "other"
+    }
+  ],
+  "unique_structured_not_matched_to_live": [
+    "Blessed Bonds",
+    "Forbidden Gaze",
+    "Guiding Palm",
+    "Infernoclasp",
+    "Merit of Service",
+    "The Deepest Tower",
+    "The Fallen Formation",
+    "The Road Warrior",
+    "The Wailing Wall",
+    "Thunderstep",
+    "Waistgate Heavy Belt",
+    "Wylund's Stake"
+  ]
+}

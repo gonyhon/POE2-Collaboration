@@ -1,0 +1,376 @@
+{
+  "status": "PASS",
+  "source_sections": {
+    "regular_bases": 9,
+    "unique_jewels": 7,
+    "cluster": 3,
+    "timeless": 3,
+    "crafted_mods": 377
+  },
+  "query_records": 381,
+  "cluster_skills": 55,
+  "all_record_id_checks": 381,
+  "regular_projection_matches": [
+    [
+      231
+    ],
+    [
+      271
+    ],
+    [
+      687
+    ],
+    [
+      1441
+    ],
+    [
+      1595
+    ],
+    [
+      1596
+    ],
+    [
+      1597
+    ],
+    [
+      1598
+    ],
+    [
+      1599
+    ]
+  ],
+  "unique_full_value_matches": [
+    [
+      304
+    ],
+    [
+      70
+    ],
+    [
+      143
+    ],
+    [
+      144
+    ],
+    [
+      145
+    ],
+    [
+      159
+    ],
+    [
+      363
+    ]
+  ],
+  "protected_files": 1712,
+  "changed": [],
+  "commands": [
+    {
+      "argv": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "Large Cluster Jewel",
+        "--jewel-baseline"
+      ],
+      "exit": 0,
+      "stdout": "docs\\jewel_reference\\evidence\\cli_0.md",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "Large Cluster Jewel",
+        "--jewel-baseline",
+        "--json"
+      ],
+      "exit": 0,
+      "stdout": "docs\\jewel_reference\\evidence\\cli_0.json",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "affliction_attack_damage_",
+        "--jewel-baseline"
+      ],
+      "exit": 0,
+      "stdout": "docs\\jewel_reference\\evidence\\cli_1.md",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "affliction_attack_damage_",
+        "--jewel-baseline",
+        "--json"
+      ],
+      "exit": 0,
+      "stdout": "docs\\jewel_reference\\evidence\\cli_1.json",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "CraftedJewelAdditionalPrefixAllowed",
+        "--jewel-baseline"
+      ],
+      "exit": 0,
+      "stdout": "docs\\jewel_reference\\evidence\\cli_2.md",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "CraftedJewelAdditionalPrefixAllowed",
+        "--jewel-baseline",
+        "--json"
+      ],
+      "exit": 0,
+      "stdout": "docs\\jewel_reference\\evidence\\cli_2.json",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "jewels:0.5:/crafted_mods/0",
+        "--jewel-baseline"
+      ],
+      "exit": 0,
+      "stdout": "docs\\jewel_reference\\evidence\\cli_3.md",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "jewels:0.5:/crafted_mods/0",
+        "--jewel-baseline",
+        "--json"
+      ],
+      "exit": 0,
+      "stdout": "docs\\jewel_reference\\evidence\\cli_3.json",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "/cluster/0/skills/0",
+        "--jewel-baseline"
+      ],
+      "exit": 0,
+      "stdout": "docs\\jewel_reference\\evidence\\cli_4.md",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "/cluster/0/skills/0",
+        "--jewel-baseline",
+        "--json"
+      ],
+      "exit": 0,
+      "stdout": "docs\\jewel_reference\\evidence\\cli_4.json",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "timeless",
+        "--jewel-baseline"
+      ],
+      "exit": 0,
+      "stdout": "docs\\jewel_reference\\evidence\\cli_5.md",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "timeless",
+        "--jewel-baseline",
+        "--json"
+      ],
+      "exit": 0,
+      "stdout": "docs\\jewel_reference\\evidence\\cli_5.json",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "absent_jewel_xyz",
+        "--jewel-baseline"
+      ],
+      "exit": 0,
+      "stdout": "docs\\jewel_reference\\evidence\\cli_6.md",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "absent_jewel_xyz",
+        "--jewel-baseline",
+        "--json"
+      ],
+      "exit": 0,
+      "stdout": "docs\\jewel_reference\\evidence\\cli_6.json",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "",
+        "--jewel-baseline",
+        "--limit",
+        "1"
+      ],
+      "exit": 0,
+      "stdout": "docs\\jewel_reference\\evidence\\cli_7.md",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "",
+        "--jewel-baseline",
+        "--limit",
+        "1",
+        "--json"
+      ],
+      "exit": 0,
+      "stdout": "docs\\jewel_reference\\evidence\\cli_7.json",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "Ruby",
+        "--base-items",
+        "--base-category",
+        "Jewels",
+        "--json",
+        "--limit",
+        "1"
+      ],
+      "exit": 0,
+      "stdout": "docs\\jewel_reference\\evidence\\existing_0.txt",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "Grand Spectrum",
+        "--uniques",
+        "--baseline",
+        "--json",
+        "--limit",
+        "1"
+      ],
+      "exit": 0,
+      "stdout": "docs\\jewel_reference\\evidence\\existing_1.txt",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "CraftedJewelAdditionalPrefixAllowed",
+        "--modifiers",
+        "--json",
+        "--limit",
+        "1"
+      ],
+      "exit": 0,
+      "stdout": "docs\\jewel_reference\\evidence\\existing_2.txt",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "scripts/search_corpus.py",
+        "Ruby",
+        "--dataset",
+        "bases",
+        "--limit",
+        "1"
+      ],
+      "exit": 0,
+      "stdout": "docs\\jewel_reference\\evidence\\existing_3.txt",
+      "stderr": ""
+    }
+  ]
+}

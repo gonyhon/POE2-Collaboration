@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "failures": [],
+  "source_rows_by_dataset": {
+    "skill_gems": 427,
+    "spirit_gems": 53
+  },
+  "candidate_pages": 407,
+  "source_rows_total": 480,
+  "nav_verified_containers": 426,
+  "variant_coverage": {
+    "container_present": 426,
+    "list_absent": 1
+  },
+  "ambiguous_identity_panes": [],
+  "protected_files": 2068,
+  "protected_unchanged": true,
+  "relations": 65350,
+  "support_url_count": 551,
+  "checks": [
+    "candidate set equality",
+    "HTML SHA256",
+    "offline parse replay",
+    "navigation tab adjacency",
+    "multiple identity detection",
+    "raw rows vs forward",
+    "variant isolation",
+    "reverse equality",
+    "observation semantics",
+    "protected hashes"
+  ]
+}

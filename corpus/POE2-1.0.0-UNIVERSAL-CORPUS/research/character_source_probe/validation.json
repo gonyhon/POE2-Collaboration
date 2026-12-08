@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "scope": "대표 출처 조사/기존 재고",
+  "responses": 14,
+  "response_statuses": {
+    "200": 14
+  },
+  "original_byte_hashes_checked": true,
+  "official_commit_and_blob_checked": true,
+  "preservation": [
+    {
+      "baseline": "preservation_before.json",
+      "checked": 4049,
+      "mismatches": []
+    },
+    {
+      "baseline": "additional_preservation_before.json",
+      "checked": 220,
+      "mismatches": []
+    }
+  ],
+  "limitations": [
+    "전체 한국어 전직 상세 미수집",
+    "그래프 게임 규칙 미확정",
+    "조회/운영 DB 통합 없음"
+  ]
+}

@@ -1,0 +1,1014 @@
+{
+  "status": "found",
+  "notice": "저장 Base Items 출처 조회 · AUDITED_PARTIAL · PoE2DB/RePoE version_unconfirmed. 목록→상세 URL 수준, Type Metadata 페이지 후보. 표현 귀속·계산 조건·버전·게임 적용 미확정. baseline 0.5 자동 보충·override·수치 환산 없음.",
+  "query": "https://poe2db.tw/kr/Rattling_Sceptre",
+  "category": null,
+  "total": 1,
+  "shown": 1,
+  "omitted": 0,
+  "unit": "요청 URL 묶음. 같은 URL의 카드/표현은 별도 유지",
+  "list_source": {
+    "access": "각 list_cards.source에 원문 경로/시각/해시 제공"
+  },
+  "repoe_source": {
+    "ok": true,
+    "url": "https://repoe-fork.github.io/poe2/base_items.min.json",
+    "path": "raw\\repoe\\base_items.min.json",
+    "bytes": 3097514,
+    "sha256": "c95315f5198e37c162b154c167a4c2c7deed98d751c628e7fd4327286e430a9f",
+    "fetched_at": "2026-09-08T04:55:06.386702+00:00",
+    "version_status": "version_unconfirmed"
+  },
+  "results": [
+    {
+      "record_id": "6bf56baa4982ce88:page",
+      "url": "https://poe2db.tw/kr/Rattling_Sceptre",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Rattling_Sceptre",
+        "origin": "new",
+        "collected_at": "2026-09-19T03:07:57.314865+00:00",
+        "version_status": "version_unconfirmed",
+        "final_url": "https://poe2db.tw/kr/Rattling_Sceptre",
+        "http_status": 200,
+        "bytes": 33916,
+        "sha256": "fd42e55617dc942ff081e4370949617f1e37a752d03ee105c53c7e3eb313054f",
+        "local_path": "collections/poe2db_base_items/20260919/html/6bf56baa4982ce88.html",
+        "status": "html_observed"
+      },
+      "list_cards": [
+        {
+          "source_row_id": "base:13de41916820f0e2:card:0",
+          "ordinal": 0,
+          "category": "Sceptres",
+          "source": {
+            "request_url": "https://poe2db.tw/kr/Sceptres",
+            "final_url": "https://poe2db.tw/kr/Sceptres",
+            "http_status": 200,
+            "collected_at": "2026-09-14T12:21:05.518675+00:00",
+            "bytes": 480231,
+            "sha256": "4eda2950a31134cdd6a9f0dfabfd952a5a5ae74035fb6064b3e1760e76bb6012",
+            "local_path": "collections/poe2db_modifier_pages/html/13de41916820f0e2.html",
+            "origin": "reused",
+            "original_manifest": "collections/poe2db_modifier_pages/manifest.json",
+            "version_status": "version_unconfirmed",
+            "status": "html_observed"
+          },
+          "container_location": {
+            "character_start": 56604,
+            "character_end": 77522
+          },
+          "links": [
+            {
+              "name": "덜컹대는 셉터",
+              "href": "Rattling_Sceptre",
+              "url": "https://poe2db.tw/kr/Rattling_Sceptre",
+              "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/d8e3bd05577107fe9ed1d489d05638900408728f69f5e4360eee988fc55f79c6",
+              "location": {
+                "character_start": 57125,
+                "character_end": 57328
+              },
+              "classes": [
+                "whiteitem",
+                "Sceptre"
+              ]
+            }
+          ],
+          "text": "덜컹대는 셉터\n\n정신력: 100\n\n\n\n 스킬 부여: 해골 전사",
+          "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem Sceptre\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/d8e3bd05577107fe9ed1d489d05638900408728f69f5e4360eee988fc55f79c6\" href=\"Rattling_Sceptre\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre01.webp\" alt=\"Sceptre01\" class=\"w2\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem Sceptre\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/d8e3bd05577107fe9ed1d489d05638900408728f69f5e4360eee988fc55f79c6\" href=\"Rattling_Sceptre\">덜컹대는 셉터</a><div><div class=\"property\">정신력: <span class='colourDefault'>100</span></div><div class=\"separator\"></div><div class=\"implicitMod\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchWarriorSkeleton.webp\" class=\"grantsSkill\"> 스킬 부여: <a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/45488b65306243d93763bd89dd227b61978c5b269b1ebe55a031be379733cb9e\" href=\"/kr/Skeletal_Warrior\">해골 전사</a></div></div></div></div></div>",
+          "location": {
+            "character_start": 56658,
+            "character_end": 57810
+          },
+          "attributes": {
+            "class": "col"
+          },
+          "fields": {
+            "display_properties": [
+              {
+                "text": "정신력: 100",
+                "raw_html": "<div class=\"property\">정신력: <span class='colourDefault'>100</span></div>",
+                "location": {
+                  "character_start": 57333,
+                  "character_end": 57404
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              }
+            ],
+            "wear_requirements": [],
+            "fixed_effects": [
+              {
+                "text": "스킬 부여: 해골 전사",
+                "raw_html": "<div class=\"implicitMod\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchWarriorSkeleton.webp\" class=\"grantsSkill\"> 스킬 부여: <a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/45488b65306243d93763bd89dd227b61978c5b269b1ebe55a031be379733cb9e\" href=\"/kr/Skeletal_Warrior\">해골 전사</a></div>",
+                "location": {
+                  "character_start": 57433,
+                  "character_end": 57786
+                },
+                "attributes": {
+                  "class": "implicitMod"
+                }
+              }
+            ],
+            "granted_skills": [
+              {
+                "text": "스킬 부여: 해골 전사",
+                "raw_html": "<div class=\"implicitMod\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchWarriorSkeleton.webp\" class=\"grantsSkill\"> 스킬 부여: <a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/45488b65306243d93763bd89dd227b61978c5b269b1ebe55a031be379733cb9e\" href=\"/kr/Skeletal_Warrior\">해골 전사</a></div>",
+                "location": {
+                  "character_start": 57433,
+                  "character_end": 57786
+                },
+                "attributes": {
+                  "class": "implicitMod"
+                },
+                "links": [
+                  {
+                    "href": "/kr/Skeletal_Warrior",
+                    "url": "https://poe2db.tw/kr/Skeletal_Warrior",
+                    "name": "해골 전사",
+                    "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/45488b65306243d93763bd89dd227b61978c5b269b1ebe55a031be379733cb9e"
+                  }
+                ],
+                "corpus_link": "not_asserted"
+              }
+            ],
+            "unclassified_blocks": [],
+            "requirements_state": "not_recorded",
+            "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+            "source_notices": []
+          },
+          "container_context": {
+            "id": "셉터아이템",
+            "location": {
+              "character_start": 54407,
+              "character_end": 77536
+            }
+          },
+          "role": "base_list_card",
+          "detail_link_status": "exact_source_url_page_candidate",
+          "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+        }
+      ],
+      "detail_expressions": [
+        {
+          "record_id": "6bf56baa4982ce88:popup:0",
+          "role": "base_expression",
+          "names": [
+            "덜컹대는 셉터"
+          ],
+          "tab_context": {
+            "id": "덜컹대는셉터FourSceptre1",
+            "location": {
+              "character_start": 24315,
+              "character_end": 27859
+            }
+          },
+          "text": "덜컹대는 셉터\n        \n\n    \n\n    \n\n        \n\n            \n셉터\n\n정신력: 100\n\n\n\n 스킬 부여: 해골 전사\n\n        \n\n\n\n\n        \n\n            Rattling Sceptre",
+          "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">덜컹대는 셉터</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">셉터</div><div class=\"property\">정신력: <span class='colourDefault'>100</span></div><div class=\"separator\"></div><div class=\"implicitMod\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchWarriorSkeleton.webp\" class=\"grantsSkill\"> 스킬 부여: <a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/45488b65306243d93763bd89dd227b61978c5b269b1ebe55a031be379733cb9e\" href=\"/kr/Skeletal_Warrior\">해골 전사</a></div>\n        </div>\n\n\n\n        <div>\n            Rattling Sceptre\n        </div>\n    </div>\n</div>",
+          "location": {
+            "character_start": 24492,
+            "character_end": 25344
+          },
+          "attributes": {
+            "class": "newItemPopup NormalPopup item-popup--poe2 "
+          },
+          "fields": {
+            "display_properties": [
+              {
+                "text": "셉터",
+                "raw_html": "<div class=\"property\">셉터</div>",
+                "location": {
+                  "character_start": 24767,
+                  "character_end": 24797
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              },
+              {
+                "text": "정신력: 100",
+                "raw_html": "<div class=\"property\">정신력: <span class='colourDefault'>100</span></div>",
+                "location": {
+                  "character_start": 24797,
+                  "character_end": 24868
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              }
+            ],
+            "wear_requirements": [],
+            "fixed_effects": [
+              {
+                "text": "스킬 부여: 해골 전사",
+                "raw_html": "<div class=\"implicitMod\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchWarriorSkeleton.webp\" class=\"grantsSkill\"> 스킬 부여: <a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/45488b65306243d93763bd89dd227b61978c5b269b1ebe55a031be379733cb9e\" href=\"/kr/Skeletal_Warrior\">해골 전사</a></div>",
+                "location": {
+                  "character_start": 24897,
+                  "character_end": 25250
+                },
+                "attributes": {
+                  "class": "implicitMod"
+                }
+              }
+            ],
+            "granted_skills": [
+              {
+                "text": "스킬 부여: 해골 전사",
+                "raw_html": "<div class=\"implicitMod\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchWarriorSkeleton.webp\" class=\"grantsSkill\"> 스킬 부여: <a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/45488b65306243d93763bd89dd227b61978c5b269b1ebe55a031be379733cb9e\" href=\"/kr/Skeletal_Warrior\">해골 전사</a></div>",
+                "location": {
+                  "character_start": 24897,
+                  "character_end": 25250
+                },
+                "attributes": {
+                  "class": "implicitMod"
+                },
+                "links": [
+                  {
+                    "href": "/kr/Skeletal_Warrior",
+                    "url": "https://poe2db.tw/kr/Skeletal_Warrior",
+                    "name": "해골 전사",
+                    "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/45488b65306243d93763bd89dd227b61978c5b269b1ebe55a031be379733cb9e"
+                  }
+                ],
+                "corpus_link": "not_asserted"
+              }
+            ],
+            "unclassified_blocks": [],
+            "requirements_state": "not_recorded",
+            "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+            "source_notices": []
+          },
+          "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+        }
+      ],
+      "context_tables": [
+        {
+          "record_id": "6bf56baa4982ce88:table:0",
+          "role": "identity_table",
+          "tab_context": {
+            "id": "덜컹대는셉터FourSceptre1",
+            "location": {
+              "character_start": 24315,
+              "character_end": 27859
+            }
+          },
+          "rows": [
+            {
+              "ordinal": 0,
+              "cells": [
+                "이름",
+                "상세 설명 표시"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "th",
+                  "text": "이름",
+                  "raw_html": "<th>이름</th>",
+                  "location": {
+                    "character_start": 25761,
+                    "character_end": 25772
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "th",
+                  "text": "상세 설명 표시",
+                  "raw_html": "<th>상세 설명 표시</th>",
+                  "location": {
+                    "character_start": 25772,
+                    "character_end": 25789
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "이름상세 설명 표시",
+              "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+              "location": {
+                "character_start": 25757,
+                "character_end": 25794
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 1,
+              "cells": [
+                "DropLevel",
+                "1"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "DropLevel",
+                  "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+                  "location": {
+                    "character_start": 25814,
+                    "character_end": 25918
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "1",
+                  "raw_html": "<td>1</td>",
+                  "location": {
+                    "character_start": 25918,
+                    "character_end": 25928
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "DropLevel 1",
+              "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>1</td></tr>",
+              "location": {
+                "character_start": 25810,
+                "character_end": 25933
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 2,
+              "cells": [
+                "BaseType",
+                "Rattling Sceptre"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "BaseType",
+                  "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+                  "location": {
+                    "character_start": 25938,
+                    "character_end": 26041
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "Rattling Sceptre",
+                  "raw_html": "<td>Rattling Sceptre</td>",
+                  "location": {
+                    "character_start": 26041,
+                    "character_end": 26066
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "BaseType Rattling Sceptre",
+              "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Rattling Sceptre</td></tr>",
+              "location": {
+                "character_start": 25934,
+                "character_end": 26071
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 3,
+              "cells": [
+                "BaseType",
+                "덜컹대는 셉터"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "BaseType",
+                  "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+                  "location": {
+                    "character_start": 26076,
+                    "character_end": 26179
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "덜컹대는 셉터",
+                  "raw_html": "<td>덜컹대는 셉터</td>",
+                  "location": {
+                    "character_start": 26179,
+                    "character_end": 26195
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "BaseType 덜컹대는 셉터",
+              "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>덜컹대는 셉터</td></tr>",
+              "location": {
+                "character_start": 26072,
+                "character_end": 26200
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 4,
+              "cells": [
+                "Class",
+                "셉터"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Class",
+                  "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+                  "location": {
+                    "character_start": 26205,
+                    "character_end": 26305
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "셉터",
+                  "raw_html": "<td><a class=\"ItemClasses  KeywordPopups\" href=\"Sceptres\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/ed2ba43631e155033a4be82af2bb7fa509a7587d53cd7d1e450186bb18526d26\">셉터</a></td>",
+                  "location": {
+                    "character_start": 26305,
+                    "character_end": 26513
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Class 셉터",
+              "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"Sceptres\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/ed2ba43631e155033a4be82af2bb7fa509a7587d53cd7d1e450186bb18526d26\">셉터</a></td></tr>",
+              "location": {
+                "character_start": 26201,
+                "character_end": 26518
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 5,
+              "cells": [
+                "Flags",
+                "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Flags",
+                  "raw_html": "<td>Flags</td>",
+                  "location": {
+                    "character_start": 26523,
+                    "character_end": 26537
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+                  "raw_html": "<td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td>",
+                  "location": {
+                    "character_start": 26537,
+                    "character_end": 26757
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+              "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>",
+              "location": {
+                "character_start": 26519,
+                "character_end": 26762
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 6,
+              "cells": [
+                "Type",
+                "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre1"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Type",
+                  "raw_html": "<td>Type</td>",
+                  "location": {
+                    "character_start": 26767,
+                    "character_end": 26780
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre1",
+                  "raw_html": "<td>Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre1</td>",
+                  "location": {
+                    "character_start": 26780,
+                    "character_end": 26848
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "TypeMetadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre1",
+              "raw_html": "<tr><td>Type</td><td>Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre1</td></tr>",
+              "location": {
+                "character_start": 26763,
+                "character_end": 26853
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 7,
+              "cells": [
+                "Tags",
+                "physical_implicit_skill, sceptre, onehand"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Tags",
+                  "raw_html": "<td>Tags</td>",
+                  "location": {
+                    "character_start": 26858,
+                    "character_end": 26871
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "physical_implicit_skill, sceptre, onehand",
+                  "raw_html": "<td>physical_implicit_skill, sceptre, onehand</td>",
+                  "location": {
+                    "character_start": 26871,
+                    "character_end": 26921
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Tagsphysical_implicit_skill, sceptre, onehand",
+              "raw_html": "<tr><td>Tags</td><td>physical_implicit_skill, sceptre, onehand</td></tr>",
+              "location": {
+                "character_start": 26854,
+                "character_end": 26926
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 8,
+              "cells": [
+                "Icon",
+                "Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre01"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Icon",
+                  "raw_html": "<td>Icon</td>",
+                  "location": {
+                    "character_start": 26931,
+                    "character_end": 26944
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre01",
+                  "raw_html": "<td>Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre01</td>",
+                  "location": {
+                    "character_start": 26944,
+                    "character_end": 27016
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "IconArt/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre01",
+              "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre01</td></tr>",
+              "location": {
+                "character_start": 26927,
+                "character_end": 27021
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시\n\n\nDropLevel 1\n\n\nBaseType Rattling Sceptre\n\n\nBaseType 덜컹대는 셉터\n\n\nClass 셉터\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge\n\n\nTypeMetadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre1\n\n\nTagsphysical_implicit_skill, sceptre, onehand\n\n\nIconArt/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre01",
+          "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>1</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Rattling Sceptre</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>덜컹대는 셉터</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"Sceptres\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/ed2ba43631e155033a4be82af2bb7fa509a7587d53cd7d1e450186bb18526d26\">셉터</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre1</td></tr>\n<tr><td>Tags</td><td>physical_implicit_skill, sceptre, onehand</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre01</td></tr></tbody></table>",
+          "location": {
+            "character_start": 25681,
+            "character_end": 27037
+          },
+          "attributes": {
+            "class": "table table-hover table-striped mb-0 filters bg-dark "
+          }
+        },
+        {
+          "record_id": "6bf56baa4982ce88:table:1",
+          "role": "inheritance_parameters",
+          "tab_context": {
+            "id": "덜컹대는셉터FourSceptre1",
+            "location": {
+              "character_start": 24315,
+              "character_end": 27859
+            }
+          },
+          "rows": [
+            {
+              "ordinal": 0,
+              "cells": [
+                "key",
+                "val"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "th",
+                  "text": "key",
+                  "raw_html": "<th>key</th>",
+                  "location": {
+                    "character_start": 27226,
+                    "character_end": 27238
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "th",
+                  "text": "val",
+                  "raw_html": "<th>val</th>",
+                  "location": {
+                    "character_start": 27238,
+                    "character_end": 27250
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "keyval",
+              "raw_html": "<tr><th>key</th><th>val</th></tr>",
+              "location": {
+                "character_start": 27222,
+                "character_end": 27255
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 1,
+              "cells": [
+                "Base.base_level",
+                "1"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Base.base_level",
+                  "raw_html": "<td>Base.base_level</td>",
+                  "location": {
+                    "character_start": 27290,
+                    "character_end": 27314
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "1",
+                  "raw_html": "<td>1</td>",
+                  "location": {
+                    "character_start": 27314,
+                    "character_end": 27324
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Base.base_level1",
+              "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+              "location": {
+                "character_start": 27286,
+                "character_end": 27329
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 2,
+              "cells": [
+                "Base.tag",
+                "default, sceptre, onehand"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Base.tag",
+                  "raw_html": "<td>Base.tag</td>",
+                  "location": {
+                    "character_start": 27333,
+                    "character_end": 27350
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "default, sceptre, onehand",
+                  "raw_html": "<td>default, sceptre, onehand</td>",
+                  "location": {
+                    "character_start": 27350,
+                    "character_end": 27384
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Base.tagdefault, sceptre, onehand",
+              "raw_html": "<tr><td>Base.tag</td><td>default, sceptre, onehand</td></tr>",
+              "location": {
+                "character_start": 27329,
+                "character_end": 27389
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 3,
+              "cells": [
+                "Mods.stat_description_list",
+                "Data/StatDescriptions/stat_descriptions.csd"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Mods.stat_description_list",
+                  "raw_html": "<td>Mods.stat_description_list</td>",
+                  "location": {
+                    "character_start": 27393,
+                    "character_end": 27428
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "Data/StatDescriptions/stat_descriptions.csd",
+                  "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+                  "location": {
+                    "character_start": 27428,
+                    "character_end": 27480
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+              "location": {
+                "character_start": 27389,
+                "character_end": 27485
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 4,
+              "cells": [
+                "Mods.mod_stat_description_list",
+                "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Mods.mod_stat_description_list",
+                  "raw_html": "<td>Mods.mod_stat_description_list</td>",
+                  "location": {
+                    "character_start": 27489,
+                    "character_end": 27528
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+                  "raw_html": "<td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td>",
+                  "location": {
+                    "character_start": 27528,
+                    "character_end": 27593
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+              "location": {
+                "character_start": 27485,
+                "character_end": 27598
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 5,
+              "cells": [
+                "Mods.enable_rarity",
+                "normal, magic, rare, unique"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Mods.enable_rarity",
+                  "raw_html": "<td>Mods.enable_rarity</td>",
+                  "location": {
+                    "character_start": 27602,
+                    "character_end": 27629
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "normal, magic, rare, unique",
+                  "raw_html": "<td>normal, magic, rare, unique</td>",
+                  "location": {
+                    "character_start": 27629,
+                    "character_end": 27665
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Mods.enable_raritynormal, magic, rare, unique",
+              "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+              "location": {
+                "character_start": 27598,
+                "character_end": 27670
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 6,
+              "cells": [
+                "Mods.inventory_type",
+                "Weapon"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Mods.inventory_type",
+                  "raw_html": "<td>Mods.inventory_type</td>",
+                  "location": {
+                    "character_start": 27674,
+                    "character_end": 27702
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "Weapon",
+                  "raw_html": "<td>Weapon</td>",
+                  "location": {
+                    "character_start": 27702,
+                    "character_end": 27717
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Mods.inventory_typeWeapon",
+              "raw_html": "<tr><td>Mods.inventory_type</td><td>Weapon</td></tr>",
+              "location": {
+                "character_start": 27670,
+                "character_end": 27722
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 7,
+              "cells": [
+                "Quality.max_quality",
+                "20"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Quality.max_quality",
+                  "raw_html": "<td>Quality.max_quality</td>",
+                  "location": {
+                    "character_start": 27726,
+                    "character_end": 27754
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "20",
+                  "raw_html": "<td>20</td>",
+                  "location": {
+                    "character_start": 27754,
+                    "character_end": 27765
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Quality.max_quality20",
+              "raw_html": "<tr><td>Quality.max_quality</td><td>20</td></tr>",
+              "location": {
+                "character_start": 27722,
+                "character_end": 27770
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 8,
+              "cells": [
+                "Sockets.socket_info",
+                "1:5:100"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Sockets.socket_info",
+                  "raw_html": "<td>Sockets.socket_info</td>",
+                  "location": {
+                    "character_start": 27774,
+                    "character_end": 27802
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "1:5:100",
+                  "raw_html": "<td>1:5:100</td>",
+                  "location": {
+                    "character_start": 27802,
+                    "character_end": 27818
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Sockets.socket_info1:5:100",
+              "raw_html": "<tr><td>Sockets.socket_info</td><td>1:5:100</td></tr>",
+              "location": {
+                "character_start": 27770,
+                "character_end": 27823
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, sceptre, onehand\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeWeapon\n\nQuality.max_quality20\n\nSockets.socket_info1:5:100",
+          "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"hUK0g37e1Z\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, sceptre, onehand</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Weapon</td></tr><tr><td>Quality.max_quality</td><td>20</td></tr><tr><td>Sockets.socket_info</td><td>1:5:100</td></tr></tbody></table>",
+          "location": {
+            "character_start": 27146,
+            "character_end": 27839
+          },
+          "attributes": {
+            "class": "table table-hover table-striped mb-0 filters bg-dark "
+          }
+        }
+      ],
+      "metadata_evidence": [
+        {
+          "metadata": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre1",
+          "table_id": "6bf56baa4982ce88:table:0",
+          "row_index": 6,
+          "location": {
+            "character_start": 26763,
+            "character_end": 26853
+          },
+          "tab_context": {
+            "id": "덜컹대는셉터FourSceptre1",
+            "location": {
+              "character_start": 24315,
+              "character_end": 27859
+            }
+          },
+          "basis": "explicit_Type_Metadata",
+          "level": "page_candidate",
+          "repoe_match": true
+        }
+      ],
+      "repoe_candidates": [
+        {
+          "metadata": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre1",
+          "status": "explicit_metadata_string_match_page_level",
+          "pointer": "/Metadata~1Items~1Weapons~1OneHandWeapons~1Sceptres~1FourSceptre1",
+          "raw_value": {
+            "domain": "item",
+            "drop_level": 1,
+            "implicits": [],
+            "inventory_height": 3,
+            "inventory_width": 2,
+            "inherits_from": "Metadata/Items/Sceptres/AbstractSceptre",
+            "item_class": "Sceptre",
+            "name": "Rattling Sceptre",
+            "properties": {},
+            "release_state": "released",
+            "tags": [
+              "physical_implicit_skill",
+              "sceptre",
+              "onehand",
+              "default"
+            ],
+            "visual_identity": {
+              "dds_file": "Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre01.dds",
+              "id": "FourSceptre1"
+            },
+            "requirements": {
+              "dexterity": 0,
+              "intelligence": 0,
+              "level": 1,
+              "strength": 0
+            },
+            "skills_granted": [
+              "Metadata/Items/Gems/SkillGemSkeletalWarriorWeaponSkill"
+            ]
+          }
+        }
+      ],
+      "unmatched_metadata": [],
+      "diagnostics": [],
+      "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+      "structure_evidence": {
+        "title": "덜컹대는 셉터 - PoE2DB, Path of Exile Wiki kr",
+        "base_popups": 1,
+        "Type_Metadata_rows": 1
+      },
+      "status": "base_detail_observed",
+      "match_evidence": [
+        {
+          "kind": "exact_url",
+          "value": "https://poe2db.tw/kr/Rattling_Sceptre"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "query": "Grand Spectrum",
+  "status": "AUDITED_PARTIAL",
+  "version": "version_unconfirmed",
+  "total_matches": 1,
+  "returned": 1,
+  "count_notice_ko": "조회 그룹·표현 변형·문서 수는 고유 게임 아이템 수가 아닙니다.",
+  "results": [
+    {
+      "current_snapshot": {
+        "group_id": "dbd4afefdab19036b937",
+        "page_url": "https://poe2db.tw/kr/Grand_Spectrum",
+        "slug": "Grand_Spectrum",
+        "names_ko": [
+          "장대한 파장"
+        ],
+        "english_name_candidates": [
+          {
+            "name": "Grand Spectrum",
+            "source_path": "raw/gemling_table/uniques.json",
+            "pointer": "/items/143",
+            "version": "0.5",
+            "status": "link_unconfirmed",
+            "basis_ko": "영문명과 페이지 slug 정규화 일치; 검색 후보이며 효과/변형 동일성 미확정"
+          },
+          {
+            "name": "Grand Spectrum",
+            "source_path": "raw/gemling_table/uniques.json",
+            "pointer": "/items/144",
+            "version": "0.5",
+            "status": "link_unconfirmed",
+            "basis_ko": "영문명과 페이지 slug 정규화 일치; 검색 후보이며 효과/변형 동일성 미확정"
+          },
+          {
+            "name": "Grand Spectrum",
+            "source_path": "raw/gemling_table/uniques.json",
+            "pointer": "/items/145",
+            "version": "0.5",
+            "status": "link_unconfirmed",
+            "basis_ko": "영문명과 페이지 slug 정규화 일치; 검색 후보이며 효과/변형 동일성 미확정"
+          }
+        ],
+        "categories": [
+          "other"
+        ],
+        "variant_ids": [
+          "other:2"
+        ],
+        "source_row_ids": [
+          "other:2"
+        ],
+        "identity_scope": "source_page",
+        "game_item_link": "link_unconfirmed"
+      },
+      "variants": [
+        {
+          "variant_id": "other:2",
+          "representation": "standard_listing",
+          "game_variant_status": "link_unconfirmed",
+          "source_row_id": "other:2",
+          "source": {
+            "path": "raw/poe2db_kr/unique_items.html",
+            "url": "https://poe2db.tw/kr/Unique_item",
+            "collected_at": "2026-09-08T04:55:28.942837+00:00",
+            "sha256": "ce1a85fe1d2097dac7549958cf4c9c090eab722fd73a391b7823d59c5263e35f",
+            "version": "version_unconfirmed",
+            "snapshot_target": "0.5.5"
+          },
+          "line": 244,
+          "page_url": "https://poe2db.tw/kr/Grand_Spectrum",
+          "hover_url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/554b492ab7a3584d2177114fd083a60d0d0340f212b9c1c6c6e4c08c87b77a84",
+          "fields": {
+            "name": [
+              {
+                "order": 0,
+                "field": "name",
+                "text": "장대한 파장",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[0]",
+                "classes": "uniqueName",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "base": [
+              {
+                "order": 1,
+                "field": "base",
+                "text": "루비",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[2]",
+                "classes": "uniqueTypeLine",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "requirements": [
+              {
+                "order": 2,
+                "field": "requirements",
+                "text": "요구 사항: 레벨 20",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[1]",
+                "classes": "requirements",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "implicit": [],
+            "explicit": [
+              {
+                "order": 3,
+                "field": "explicit",
+                "text": "장대한 파장 하나당 최대 생명력 2 % 증가",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[2]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "2"
+                ],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              },
+              {
+                "order": 4,
+                "field": "explicit",
+                "text": "number of stackable unique jewels [1]",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[3]",
+                "classes": "explicitMod",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "cultivated_options": [],
+            "base_stats": [],
+            "corruption": [],
+            "unclassified": []
+          },
+          "field_status": {
+            "name": "available",
+            "base": "available",
+            "requirements": "available",
+            "implicit": "not_stated",
+            "explicit": "available",
+            "cultivated_options": "not_stated",
+            "base_stats": "not_stated",
+            "corruption": "not_stated",
+            "unclassified": "not_stated"
+          },
+          "ordered_blocks": [
+            {
+              "order": 0,
+              "field": "name",
+              "text": "장대한 파장",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[0]",
+              "classes": "uniqueName",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 1,
+              "field": "base",
+              "text": "루비",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[2]",
+              "classes": "uniqueTypeLine",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 2,
+              "field": "requirements",
+              "text": "요구 사항: 레벨 20",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[1]",
+              "classes": "requirements",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 3,
+              "field": "explicit",
+              "text": "장대한 파장 하나당 최대 생명력 2 % 증가",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[2]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "2"
+              ],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 4,
+              "field": "explicit",
+              "text": "number of stackable unique jewels [1]",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[3]",
+              "classes": "explicitMod",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            }
+          ],
+          "requirements": {
+            "raw": "요구 사항: 레벨 20",
+            "level": 20,
+            "attributes": {},
+            "status": "available",
+            "level_status": "available",
+            "attribute_status": "not_stated",
+            "notice_ko": "원문 숫자만 보존합니다. 표기 없음은 요구치 0이 아니며 소수값의 인게임 반올림 규칙은 미검증입니다.",
+            "unparsed": ""
+          },
+          "internal_id": {
+            "status": "not_stated",
+            "value": null
+          },
+          "baseline_link_status": "link_unconfirmed"
+        }
+      ]
+    }
+  ],
+  "baseline_0_5": {
+    "version": "0.5",
+    "source": "repoe-fork/pob-data PoB export",
+    "status": "link_unconfirmed",
+    "notice_ko": "0.5 과거 원문 보충. 현재 값으로 채우지 않으며 이름 후보의 동일성·패치 변경을 확정하지 않습니다.",
+    "records": [
+      {
+        "pointer": "/items/143",
+        "path": "raw/gemling_table/uniques.json",
+        "value": {
+          "name": "Grand Spectrum",
+          "slot": "jewel",
+          "baseType": "Ruby",
+          "requirements": {},
+          "implicits": [],
+          "explicits": [
+            "2% increased Maximum Life per socketed Grand Spectrum"
+          ],
+          "source": "",
+          "league": "",
+          "tags": [
+            "limited:3"
+          ],
+          "limitedTo": 3
+        }
+      },
+      {
+        "pointer": "/items/144",
+        "path": "raw/gemling_table/uniques.json",
+        "value": {
+          "name": "Grand Spectrum",
+          "slot": "jewel",
+          "baseType": "Emerald",
+          "requirements": {},
+          "implicits": [],
+          "explicits": [
+            "2% increased Spirit per socketed Grand Spectrum"
+          ],
+          "source": "",
+          "league": "",
+          "tags": [
+            "limited:3"
+          ],
+          "limitedTo": 3
+        }
+      },
+      {
+        "pointer": "/items/145",
+        "path": "raw/gemling_table/uniques.json",
+        "value": {
+          "name": "Grand Spectrum",
+          "slot": "jewel",
+          "baseType": "Sapphire",
+          "requirements": {},
+          "implicits": [],
+          "explicits": [
+            "+6% to all Elemental Resistances per socketed Grand Spectrum"
+          ],
+          "source": "",
+          "league": "",
+          "tags": [
+            "limited:3"
+          ],
+          "limitedTo": 3
+        }
+      }
+    ]
+  }
+}

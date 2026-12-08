@@ -1,0 +1,319 @@
+{
+  "status": "PASS",
+  "project_status": "AUDITED_PARTIAL",
+  "python": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/search_corpus.py",
+        "Spark",
+        "--gems",
+        "--supported-by",
+        "--relation-limit",
+        "2",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/search_corpus.py",
+        "전기불꽃",
+        "--gems",
+        "--supported-by",
+        "--relation-limit",
+        "2",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/search_corpus.py",
+        "Spark",
+        "--gems",
+        "--supported-by",
+        "--skill-id",
+        "Spark",
+        "--relation-limit",
+        "2",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/search_corpus.py",
+        "Spark",
+        "--gems",
+        "--supported-by",
+        "--skill-id",
+        "UniqueEarthboundTriggeredSpark",
+        "--relation-limit",
+        "2",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/search_corpus.py",
+        "Cast on Critical",
+        "--gems",
+        "--supported-by",
+        "--relation-limit",
+        "2",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/search_corpus.py",
+        "Raise Shield",
+        "--gems",
+        "--supported-by",
+        "--support",
+        "Styrn's Mountain",
+        "--relation-limit",
+        "2",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/search_corpus.py",
+        "스티른의 산",
+        "--gems",
+        "--supports-skills",
+        "--relation-limit",
+        "2",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/search_corpus.py",
+        "Styrn's Mountain",
+        "--gems",
+        "--supports-skills",
+        "--skill-id",
+        "ShieldBlock",
+        "--relation-limit",
+        "2",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/search_corpus.py",
+        "Firebolt",
+        "--gems",
+        "--supported-by",
+        "--relation-limit",
+        "2",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/search_corpus.py",
+        "Unleash",
+        "--gems",
+        "--supported-by",
+        "--relation-limit",
+        "2",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/search_corpus.py",
+        "Unleash",
+        "--gems",
+        "--supports-skills",
+        "--relation-limit",
+        "2",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/search_corpus.py",
+        "Firebolt",
+        "--gems",
+        "--supported-by",
+        "--relation-limit",
+        "2"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "scripts",
+        "-p",
+        "test_supported_by_lookup.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_absence_and_invalid_candidate_are_not_incompatible (test_supported_by_lookup.LookupTests.test_absence_and_invalid_candidate_are_not_incompatible) ... ok\ntest_every_relation_preserves_original_fields (test_supported_by_lookup.LookupTests.test_every_relation_preserves_original_fields) ... ok\ntest_firebolt_never_assigned (test_supported_by_lookup.LookupTests.test_firebolt_never_assigned) ... ok\ntest_json_opt_in_and_baseline_separate (test_supported_by_lookup.LookupTests.test_json_opt_in_and_baseline_separate) ... ok\ntest_lineage_forward_reverse_original_states (test_supported_by_lookup.LookupTests.test_lineage_forward_reverse_original_states) ... ok\ntest_meta_self_not_triggered_skills (test_supported_by_lookup.LookupTests.test_meta_self_not_triggered_skills) ... ok\ntest_spark_variants_and_languages (test_supported_by_lookup.LookupTests.test_spark_variants_and_languages) ... ok\ntest_unleash_absent_and_follow_up (test_supported_by_lookup.LookupTests.test_unleash_absent_and_follow_up) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 3.681s\n\nOK\n"
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "scripts",
+        "-p",
+        "test_gem_reference*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_all_source_rows_and_popups_queryable (test_gem_reference.ReferenceTests.test_all_source_rows_and_popups_queryable) ... ok\ntest_conditions_inline_and_quality (test_gem_reference.ReferenceTests.test_conditions_inline_and_quality) ... ok\ntest_normalized_effects_preserved_in_raw_blocks (test_gem_reference.ReferenceTests.test_normalized_effects_preserved_in_raw_blocks) ... ok\ntest_render_absence_and_baseline_separation (test_gem_reference.ReferenceTests.test_render_absence_and_baseline_separation) ... ok\ntest_variants_language_and_shared_hover (test_gem_reference.ReferenceTests.test_variants_language_and_shared_hover) ... ok\ntest_all_reported_raw_occurrences_preserved (test_gem_reference_fixes.FixTests.test_all_reported_raw_occurrences_preserved) ... ok\ntest_bilingual_conditions_and_unknown_blocks (test_gem_reference_fixes.FixTests.test_bilingual_conditions_and_unknown_blocks) ... ok\ntest_existing_identifiers_quality_and_sources_unchanged (test_gem_reference_fixes.FixTests.test_existing_identifiers_quality_and_sources_unchanged) ... ok\ntest_multiplier_not_fixed_cost (test_gem_reference_fixes.FixTests.test_multiplier_not_fixed_cost) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 21.493s\n\nOK\n"
+    },
+    {
+      "command": [
+        "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "scripts",
+        "-p",
+        "test_attribute_requirements.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_negative (test_attribute_requirements.AttributeTests.test_negative) ... ok\ntest_positive_and_unknown_values (test_attribute_requirements.AttributeTests.test_positive_and_unknown_values) ... ok\ntest_unclassified_and_irrelevant (test_attribute_requirements.AttributeTests.test_unclassified_and_irrelevant) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.007s\n\nOK\n"
+    }
+  ],
+  "protected_files": 2902,
+  "protected_unchanged": true,
+  "examples": {
+    "spark": {
+      "total": 392,
+      "displayed": 4,
+      "omitted": 388
+    },
+    "spark_ko": {
+      "total": 392,
+      "displayed": 4,
+      "omitted": 388
+    },
+    "spark_normal": {
+      "total": 213,
+      "displayed": 2,
+      "omitted": 211
+    },
+    "spark_trigger": {
+      "total": 179,
+      "displayed": 2,
+      "omitted": 177
+    },
+    "meta": {
+      "total": 34,
+      "displayed": 2,
+      "omitted": 32
+    },
+    "shield_lineage": {
+      "total": 1,
+      "displayed": 1,
+      "omitted": 0
+    },
+    "lineage_reverse": {
+      "total": 5,
+      "displayed": 2,
+      "omitted": 3
+    },
+    "lineage_shield_reverse": {
+      "total": 1,
+      "displayed": 1,
+      "omitted": 0
+    },
+    "firebolt": {
+      "total": 214,
+      "displayed": 2,
+      "omitted": 212
+    },
+    "unleash": {
+      "total": 74,
+      "displayed": 4,
+      "omitted": 70
+    },
+    "unleash_reverse": {
+      "total": 51,
+      "displayed": 2,
+      "omitted": 49
+    }
+  }
+}

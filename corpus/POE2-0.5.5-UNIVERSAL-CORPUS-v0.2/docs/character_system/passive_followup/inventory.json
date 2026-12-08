@@ -1,0 +1,103 @@
+{
+  "method": "저장 JSON 재고 읽기; 검증기/정규화/조회 전수 실행 아님",
+  "records": {
+    "classes": 12,
+    "ascendancies": 25,
+    "nodes": 5153,
+    "groups": 1623,
+    "edges": 6076,
+    "skillOverrides": 80,
+    "jewelSlots": 31
+  },
+  "general_nodes": 4483,
+  "korean_link_candidates_to_general": [
+    "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/19966",
+    "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/21327",
+    "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/28229",
+    "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/45230",
+    "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/46380",
+    "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/52676",
+    "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/53444",
+    "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/56876",
+    "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/6006",
+    "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/829",
+    "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/8540"
+  ],
+  "korean_link_unique_official_targets": 236,
+  "relations_by_kind": {
+    "class_ascendancy": 25,
+    "group": 5153,
+    "out": 6076,
+    "edges": 12152,
+    "ascendancyId": 673,
+    "in": 6070,
+    "classStartIndex": 12,
+    "group_member": 5152,
+    "edge_from": 6076,
+    "edge_to": 6076,
+    "jewel_slot": 31,
+    "override": 74
+  },
+  "examples": {
+    "nodes": {
+      "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/root",
+      "pointer": "/nodes/root",
+      "source_key": "root",
+      "raw": {
+        "group": 0,
+        "orbit": 0,
+        "orbitIndex": 0,
+        "out": [
+          "50459",
+          "47175",
+          "50986",
+          "61525",
+          "54447",
+          "44683"
+        ],
+        "in": [],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "identifiers": {}
+    },
+    "groups": {
+      "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/groups/1",
+      "pointer": "/groups/1",
+      "source_key": "1",
+      "raw": {
+        "x": -22597.4,
+        "y": -2727.53,
+        "orbits": [
+          0
+        ],
+        "nodes": [
+          "42761"
+        ]
+      },
+      "identifiers": {}
+    },
+    "edges": {
+      "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/edges/0",
+      "pointer": "/edges/0",
+      "source_key": 0,
+      "raw": {
+        "from": "root",
+        "to": 50459
+      },
+      "identifiers": {}
+    },
+    "jewelSlots": {
+      "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/jewelSlots/0",
+      "pointer": "/jewelSlots/0",
+      "source_key": 0,
+      "raw": 26725
+    }
+  }
+}

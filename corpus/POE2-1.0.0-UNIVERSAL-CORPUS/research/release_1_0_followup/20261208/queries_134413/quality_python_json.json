@@ -1,0 +1,171 @@
+{
+  "version": "1.0.0",
+  "status": "OFFICIAL_NOTICE_SOURCE_LINKED_CLIENT_UNVERIFIED",
+  "corpus_status": "AUDITED_PARTIAL",
+  "search_status": "found",
+  "query": "gemling-legionnaire:2",
+  "filters": {
+    "category": null,
+    "section": null,
+    "operation": null
+  },
+  "total": 1,
+  "matched_before_filters": 1,
+  "offset": 0,
+  "shown": 1,
+  "omitted": 0,
+  "source": {
+    "request_url": "https://pathofexile2.com/internal-api/community/posts/683",
+    "collected_at_utc": "2026-12-08T04:29:06.760232+00:00",
+    "final_url": "https://pathofexile2.com/internal-api/community/posts/683",
+    "http_status": 200,
+    "content_type": "application/json",
+    "path": "research/release_1_0_followup/20261208/sources/d2252d10d0afb7ce.bin",
+    "bytes": 446569,
+    "sha256": "2ae5498862f905e15ec86b90135bcc4bd6ac6e76c4eebe84eb7dc73f2c0d04cf",
+    "page_url": "https://pathofexile2.com/community/post/683",
+    "title": "Content Update 1.0.0 — Path of Exile 2: Full Release",
+    "source_locale": "en_US",
+    "publication_time": "2026-12-08T01:14:23+00:00",
+    "post_id": 683,
+    "version_status": "official_notice_labeled_1.0.0",
+    "client_status": "UNVERIFIED",
+    "version_effect_identity": "not_certified"
+  },
+  "diagnostics": [],
+  "meaning": "공식 공지에 기재된 변경층. 기존 자료는 유지하며 공지 미언급을 1.0 동일 확인으로 처리하지 않는다.",
+  "limitations": [
+    "출시 클라이언트·효과 전수·게임 적용 미검증.",
+    "분야·대상·변경 유형·일부 한국어 별칭은 기존 색인 후보다.",
+    "과거 자동 수치와 요약은 legacy_index에 보존되며 확정 수치로 승격하지 않는다.",
+    "한국어 검색은 확보된 별칭·대표 요약 범위이며 전체 번역이 아니다."
+  ],
+  "rows": [
+    {
+      "id": "gemling-legionnaire:2",
+      "section": "gemling-legionnaire",
+      "ordinal": 2,
+      "parent": "gemling-legionnaire:1",
+      "source_pointer": "/data/content/content/47/content/0/content/1/content/0",
+      "original_blocks": [
+        {
+          "pointer": "/data/content/content/47/content/0/content/1/content/0/content/0",
+          "kind": "paragraph",
+          "text": "Ancestral Warrior Totem: Now has 6% increased Attack Speed per Active Totem (previously 50% increased Totem Life)."
+        }
+      ],
+      "original_text": "Ancestral Warrior Totem: Now has 6% increased Attack Speed per Active Totem (previously 50% increased Totem Life).",
+      "subsection_context": null,
+      "historical_candidates": [],
+      "category": "전직",
+      "entity": "Ancestral Warrior Totem",
+      "aliases": [
+        "Gemling Legionnaire"
+      ],
+      "operation": "changed",
+      "target": null,
+      "legacy_index": {
+        "id": "gemling-legionnaire:2",
+        "section": "gemling-legionnaire",
+        "ordinal": 2,
+        "category": "전직",
+        "entity": "Ancestral Warrior Totem",
+        "aliases": [
+          "Gemling Legionnaire"
+        ],
+        "operation": "changed",
+        "parent": "gemling-legionnaire:1",
+        "source_url": "https://pathofexile2.com/community/post/683#gemling-legionnaire",
+        "source_basis": "official_fingerprint_match",
+        "details_ko": null,
+        "metrics": [
+          {
+            "field": "공격 속도",
+            "old": [
+              "50%"
+            ],
+            "new": [
+              "6%"
+            ],
+            "mode_before": "증가",
+            "mode_after": "증가",
+            "gem_level": null
+          }
+        ],
+        "terms": [
+          "공격 속도"
+        ],
+        "flags": [],
+        "target": null,
+        "existing_item_scope": "not_specified",
+        "source_line_fingerprint": "e4x6bc",
+        "historical_join": "not_asserted",
+        "remaining": "source_details_review",
+        "interpretation_status": "automated_factual_index",
+        "client_status": "UNVERIFIED",
+        "search_terms": "Ancestral Warrior Totem Gemling Legionnaire 공격 속도 gemling-legionnaire 전직"
+      },
+      "classification_status": "legacy_search_labels_not_game_identity",
+      "source": {
+        "request_url": "https://pathofexile2.com/internal-api/community/posts/683",
+        "collected_at_utc": "2026-12-08T04:29:06.760232+00:00",
+        "final_url": "https://pathofexile2.com/internal-api/community/posts/683",
+        "http_status": 200,
+        "content_type": "application/json",
+        "path": "research/release_1_0_followup/20261208/sources/d2252d10d0afb7ce.bin",
+        "bytes": 446569,
+        "sha256": "2ae5498862f905e15ec86b90135bcc4bd6ac6e76c4eebe84eb7dc73f2c0d04cf",
+        "page_url": "https://pathofexile2.com/community/post/683",
+        "title": "Content Update 1.0.0 — Path of Exile 2: Full Release",
+        "source_locale": "en_US",
+        "publication_time": "2026-12-08T01:14:23+00:00",
+        "post_id": 683,
+        "version_status": "official_notice_labeled_1.0.0",
+        "client_status": "UNVERIFIED",
+        "version_effect_identity": "not_certified"
+      },
+      "source_url": "https://pathofexile2.com/community/post/683",
+      "source_text_sha256": "5ae0f17b59422704c0f6c1f2bbd9244348c0be3b7f171469d21f2c74ae90a93b",
+      "details_ko": "Advanced Thaumaturgy의 추가 Quality, 20 Quality 기준: 토템 생명력 50% 증가에서 활성 토템당 공격 속도 6% 증가로 효과 종류가 바뀐다고 기재됐다. 같은 공격 속도 수치의 50→6 변화가 아니다.",
+      "interpretation_status": "representative_source_read_not_game_verified",
+      "client_status": "UNVERIFIED",
+      "metrics": [],
+      "legacy_metrics_status": "unverified_candidates_not_current_values",
+      "source_name_change": null,
+      "source_wording_flags": [
+        "Now",
+        "previously"
+      ],
+      "ancestor_ids": [
+        "gemling-legionnaire:1"
+      ],
+      "child_ids": [],
+      "context_pointers": [],
+      "search_terms": "gemling-legionnaire:2 /data/content/content/47/content/0/content/1/content/0 gemling-legionnaire ancestral warrior totem gemling legionnaire advanced thaumaturgy의 추가 quality, 20 quality 기준: 토템 생명력 50% 증가에서 활성 토템당 공격 속도 6% 증가로 효과 종류가 바뀐다고 기재됐다. 같은 공격 속도 수치의 50→6 변화가 아니다. ancestral warrior totem: now has 6% increased attack speed per active totem (previously 50% increased totem life). the additional quality effects granted by the advanced thaumaturgy ascendancy passive skill have been updated for the following skills (values listed at 20 quality):  ancestral warrior totem gemling legionnaire 공격 속도 gemling-legionnaire 전직 ",
+      "correction_link": null,
+      "source_issues": [],
+      "match_evidence": [
+        {
+          "field": "id",
+          "mode": "exact",
+          "value": "gemling-legionnaire:2",
+          "basis": "stored_source_or_local_id"
+        }
+      ],
+      "parent_context": [
+        {
+          "id": "gemling-legionnaire:1",
+          "entity": "additional Quality effects granted by the Advanced Thaumaturgy",
+          "original_text": "The additional Quality effects granted by the Advanced Thaumaturgy Ascendancy Passive Skill have been updated for the following skills (values listed at 20 quality):",
+          "source_pointer": "/data/content/content/47/content/0",
+          "parent": null,
+          "interpretation_status": "source_text_available_prior_summary_retained_not_reverified",
+          "correction_link": null
+        }
+      ],
+      "nested_items": [],
+      "section_context": [],
+      "related_corrections": []
+    }
+  ]
+}

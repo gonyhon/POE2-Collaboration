@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "checks": {
+    "protected_unchanged": true,
+    "html_hashes_match": true,
+    "candidate_source_rows_complete": true,
+    "candidate_urls_unique": true,
+    "help_exit_code": 0
+  },
+  "python": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+  "command": [
+    "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/analyze_unique_probe.py"
+  ],
+  "protected_files": 3341,
+  "response_count": 16,
+  "successful_html": 15,
+  "candidate_pages": 445
+}

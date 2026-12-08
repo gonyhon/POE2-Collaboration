@@ -1,0 +1,14 @@
+[
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/test_character_passive_search.py"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "test_actual_cli_and_legacy (__main__.Tests.test_actual_cli_and_legacy) ... ok\ntest_current_stats_and_unsupported_states (__main__.Tests.test_current_stats_and_unsupported_states) ... ERROR\ntest_evidence_scopes_flags_and_limits (__main__.Tests.test_evidence_scopes_flags_and_limits) ... ok\ntest_independent_sets_and_filters (__main__.Tests.test_independent_sets_and_filters) ... ok\n\n======================================================================\nERROR: test_current_stats_and_unsupported_states (__main__.Tests.test_current_stats_and_unsupported_states)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\gonyh\\Desktop\\POE2-UNIVERSAL-CORPUS\\POE2-0.5.5-UNIVERSAL-CORPUS-v0.2\\scripts\\test_character_passive_search.py\", line 54, in test_current_stats_and_unsupported_states\n    s=self.s;r=next(x for x in s.off['records']['nodes'] if x['source_key']=='58058');original=copy.deepcopy(r['raw']);q=original['stats'][0]\n                                                                                                                         ~~~~~~~~~~~~~~~~~^^^\nIndexError: list index out of range\n\n----------------------------------------------------------------------\nRan 4 tests in 31.507s\n\nFAILED (errors=1)\n"
+  }
+]

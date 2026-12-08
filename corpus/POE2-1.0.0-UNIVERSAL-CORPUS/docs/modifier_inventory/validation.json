@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "mods_db_raw_equal": true,
+    "bases_db_raw_equal": true,
+    "relation_multiset_equal": true,
+    "manifest_hashes_equal": true,
+    "mod_projection_and_list_order_equal": true,
+    "protected_unchanged": true
+  },
+  "protected_files": 3854,
+  "python": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+  "command": [
+    "scripts/audit_modifier_inventory.py"
+  ],
+  "status": "PASS"
+}

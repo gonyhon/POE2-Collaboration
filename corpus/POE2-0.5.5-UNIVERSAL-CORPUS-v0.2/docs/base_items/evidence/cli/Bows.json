@@ -1,0 +1,1324 @@
+{
+  "status": "found",
+  "notice": "저장 Base Items 출처 조회 · AUDITED_PARTIAL · PoE2DB/RePoE version_unconfirmed. 목록→상세 URL 수준, Type Metadata 페이지 후보. 표현 귀속·계산 조건·버전·게임 적용 미확정. baseline 0.5 자동 보충·override·수치 환산 없음.",
+  "query": "https://poe2db.tw/kr/Crude_Bow",
+  "category": null,
+  "total": 1,
+  "shown": 1,
+  "omitted": 0,
+  "unit": "요청 URL 묶음. 같은 URL의 카드/표현은 별도 유지",
+  "list_source": {
+    "access": "각 list_cards.source에 원문 경로/시각/해시 제공"
+  },
+  "repoe_source": {
+    "ok": true,
+    "url": "https://repoe-fork.github.io/poe2/base_items.min.json",
+    "path": "raw\\repoe\\base_items.min.json",
+    "bytes": 3097514,
+    "sha256": "c95315f5198e37c162b154c167a4c2c7deed98d751c628e7fd4327286e430a9f",
+    "fetched_at": "2026-09-08T04:55:06.386702+00:00",
+    "version_status": "version_unconfirmed"
+  },
+  "results": [
+    {
+      "record_id": "eb656c40d801a2fa:page",
+      "url": "https://poe2db.tw/kr/Crude_Bow",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Crude_Bow",
+        "origin": "new",
+        "collected_at": "2026-09-19T03:08:56.004000+00:00",
+        "version_status": "version_unconfirmed",
+        "final_url": "https://poe2db.tw/kr/Crude_Bow",
+        "http_status": 200,
+        "bytes": 39247,
+        "sha256": "ebda0c2d3e72e891164fd347d5d3a7e66bec7d2abafa58f591e08485e73c415c",
+        "local_path": "collections/poe2db_base_items/20260919/html/eb656c40d801a2fa.html",
+        "status": "html_observed"
+      },
+      "list_cards": [
+        {
+          "source_row_id": "base:e6af17f0b6a09298:card:0",
+          "ordinal": 0,
+          "category": "Bows",
+          "source": {
+            "request_url": "https://poe2db.tw/kr/Bows",
+            "final_url": "https://poe2db.tw/kr/Bows",
+            "http_status": 200,
+            "collected_at": "2026-09-14T12:20:06.939517+00:00",
+            "bytes": 763747,
+            "sha256": "a5e8ef348a3a71eb78881aac59217f30d44cb641559c647f46539e583da64992",
+            "local_path": "collections/poe2db_modifier_pages/html/e6af17f0b6a09298.html",
+            "origin": "reused",
+            "original_manifest": "collections/poe2db_modifier_pages/manifest.json",
+            "version_status": "version_unconfirmed",
+            "status": "html_observed"
+          },
+          "container_location": {
+            "character_start": 58821,
+            "character_end": 115215
+          },
+          "links": [
+            {
+              "name": "조잡한 활",
+              "href": "Crude_Bow",
+              "url": "https://poe2db.tw/kr/Crude_Bow",
+              "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/550e00385adf86f4bf70ca9cba27581a251d1559f7559281061fa8fc925efeae",
+              "location": {
+                "character_start": 59319,
+                "character_end": 59509
+              },
+              "classes": [
+                "whiteitem",
+                "Bow"
+              ]
+            }
+          ],
+          "text": "조잡한 활\n\n물리 피해: 6-9\n\n치명타 명중 확률: 5%\n\n초당 공격 횟수: 1.2",
+          "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem Bow\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/550e00385adf86f4bf70ca9cba27581a251d1559f7559281061fa8fc925efeae\" href=\"Crude_Bow\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Basetypes/Bow01.webp\" alt=\"Bow01\" class=\"w2\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem Bow\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/550e00385adf86f4bf70ca9cba27581a251d1559f7559281061fa8fc925efeae\" href=\"Crude_Bow\">조잡한 활</a><div><div class=\"property\"><a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/21a9e510d447cc439c7a6f61314592cd4d45f4b1b2f170f22ba163dae05fdcd0\">물리</a> 피해: <span class='colourPhysicalDamage'>6-9</span></div><div class=\"property\"><a data-keyword=\"Critical\" href=\"Critical_Hits\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/72cba7476c839fc1dcf5e9271d7aabb0226f2f0c8730cee3109c33bf93ad75be\">치명타 명중</a> 확률: <span class='colourDefault'>5%</span></div><div class=\"property\">초당 공격 횟수: <span class='colourDefault'>1.2</span></div></div></div></div></div>",
+          "location": {
+            "character_start": 58875,
+            "character_end": 60198
+          },
+          "attributes": {
+            "class": "col"
+          },
+          "fields": {
+            "display_properties": [
+              {
+                "text": "물리 피해: 6-9",
+                "raw_html": "<div class=\"property\"><a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/21a9e510d447cc439c7a6f61314592cd4d45f4b1b2f170f22ba163dae05fdcd0\">물리</a> 피해: <span class='colourPhysicalDamage'>6-9</span></div>",
+                "location": {
+                  "character_start": 59514,
+                  "character_end": 59809
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              },
+              {
+                "text": "치명타 명중 확률: 5%",
+                "raw_html": "<div class=\"property\"><a data-keyword=\"Critical\" href=\"Critical_Hits\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/72cba7476c839fc1dcf5e9271d7aabb0226f2f0c8730cee3109c33bf93ad75be\">치명타 명중</a> 확률: <span class='colourDefault'>5%</span></div>",
+                "location": {
+                  "character_start": 59809,
+                  "character_end": 60098
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              },
+              {
+                "text": "초당 공격 횟수: 1.2",
+                "raw_html": "<div class=\"property\">초당 공격 횟수: <span class='colourDefault'>1.2</span></div>",
+                "location": {
+                  "character_start": 60098,
+                  "character_end": 60174
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              }
+            ],
+            "wear_requirements": [],
+            "fixed_effects": [],
+            "granted_skills": [],
+            "unclassified_blocks": [],
+            "requirements_state": "not_recorded",
+            "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+            "utility_effects": [],
+            "source_notices": []
+          },
+          "container_context": {
+            "id": "활아이템",
+            "location": {
+              "character_start": 57145,
+              "character_end": 115229
+            }
+          },
+          "role": "base_list_card",
+          "detail_link_status": "exact_source_url_page_candidate",
+          "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+        }
+      ],
+      "detail_expressions": [
+        {
+          "record_id": "eb656c40d801a2fa:popup:0",
+          "role": "base_expression",
+          "names": [
+            "조잡한 활"
+          ],
+          "tab_context": {
+            "id": "조잡한활FourBow1",
+            "location": {
+              "character_start": 24347,
+              "character_end": 31487
+            }
+          },
+          "text": "조잡한 활\n        \n\n    \n\n    \n\n        \n\n            \n활\n\n물리 피해: 6-9\n\n치명타 명중 확률: 5%\n\n초당 공격 횟수: 1.2\n\n        \n\n\n\n\n        \n\n            Crude Bow",
+          "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">조잡한 활</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">활</div><div class=\"property\"><a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d25f7df2ee8b7becfbff177402e14a4121b97bba3bb7215099c04f58588080bf\">물리</a> 피해: <span class='colourPhysicalDamage'>6-9</span></div><div class=\"property\"><a data-keyword=\"Critical\" href=\"Critical_Hits\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/fa3dda354722b6fb82a7722cd4867105689835cc9b41fab746f7f1fdfe930465\">치명타 명중</a> 확률: <span class='colourDefault'>5%</span></div><div class=\"property\">초당 공격 횟수: <span class='colourDefault'>1.2</span></div>\n        </div>\n\n\n\n        <div>\n            Crude Bow\n        </div>\n    </div>\n</div>",
+          "location": {
+            "character_start": 24512,
+            "character_end": 25561
+          },
+          "attributes": {
+            "class": "newItemPopup NormalPopup item-popup--poe2 "
+          },
+          "fields": {
+            "display_properties": [
+              {
+                "text": "활",
+                "raw_html": "<div class=\"property\">활</div>",
+                "location": {
+                  "character_start": 24785,
+                  "character_end": 24814
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              },
+              {
+                "text": "물리 피해: 6-9",
+                "raw_html": "<div class=\"property\"><a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d25f7df2ee8b7becfbff177402e14a4121b97bba3bb7215099c04f58588080bf\">물리</a> 피해: <span class='colourPhysicalDamage'>6-9</span></div>",
+                "location": {
+                  "character_start": 24814,
+                  "character_end": 25109
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              },
+              {
+                "text": "치명타 명중 확률: 5%",
+                "raw_html": "<div class=\"property\"><a data-keyword=\"Critical\" href=\"Critical_Hits\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/fa3dda354722b6fb82a7722cd4867105689835cc9b41fab746f7f1fdfe930465\">치명타 명중</a> 확률: <span class='colourDefault'>5%</span></div>",
+                "location": {
+                  "character_start": 25109,
+                  "character_end": 25398
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              },
+              {
+                "text": "초당 공격 횟수: 1.2",
+                "raw_html": "<div class=\"property\">초당 공격 횟수: <span class='colourDefault'>1.2</span></div>",
+                "location": {
+                  "character_start": 25398,
+                  "character_end": 25474
+                },
+                "attributes": {
+                  "class": "property"
+                }
+              }
+            ],
+            "wear_requirements": [],
+            "fixed_effects": [],
+            "granted_skills": [],
+            "unclassified_blocks": [],
+            "requirements_state": "not_recorded",
+            "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+            "utility_effects": [],
+            "source_notices": []
+          },
+          "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+        }
+      ],
+      "context_tables": [
+        {
+          "record_id": "eb656c40d801a2fa:table:0",
+          "role": "identity_table",
+          "tab_context": {
+            "id": "조잡한활FourBow1",
+            "location": {
+              "character_start": 24347,
+              "character_end": 31487
+            }
+          },
+          "rows": [
+            {
+              "ordinal": 0,
+              "cells": [
+                "이름",
+                "상세 설명 표시"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "th",
+                  "text": "이름",
+                  "raw_html": "<th>이름</th>",
+                  "location": {
+                    "character_start": 28592,
+                    "character_end": 28603
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "th",
+                  "text": "상세 설명 표시",
+                  "raw_html": "<th>상세 설명 표시</th>",
+                  "location": {
+                    "character_start": 28603,
+                    "character_end": 28620
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "이름상세 설명 표시",
+              "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+              "location": {
+                "character_start": 28588,
+                "character_end": 28625
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 1,
+              "cells": [
+                "DropLevel",
+                "1"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "DropLevel",
+                  "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+                  "location": {
+                    "character_start": 28645,
+                    "character_end": 28749
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "1",
+                  "raw_html": "<td>1</td>",
+                  "location": {
+                    "character_start": 28749,
+                    "character_end": 28759
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "DropLevel 1",
+              "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>1</td></tr>",
+              "location": {
+                "character_start": 28641,
+                "character_end": 28764
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 2,
+              "cells": [
+                "BaseType",
+                "Crude Bow"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "BaseType",
+                  "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+                  "location": {
+                    "character_start": 28769,
+                    "character_end": 28872
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "Crude Bow",
+                  "raw_html": "<td>Crude Bow</td>",
+                  "location": {
+                    "character_start": 28872,
+                    "character_end": 28890
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "BaseType Crude Bow",
+              "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Crude Bow</td></tr>",
+              "location": {
+                "character_start": 28765,
+                "character_end": 28895
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 3,
+              "cells": [
+                "BaseType",
+                "조잡한 활"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "BaseType",
+                  "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+                  "location": {
+                    "character_start": 28900,
+                    "character_end": 29003
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "조잡한 활",
+                  "raw_html": "<td>조잡한 활</td>",
+                  "location": {
+                    "character_start": 29003,
+                    "character_end": 29017
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "BaseType 조잡한 활",
+              "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>조잡한 활</td></tr>",
+              "location": {
+                "character_start": 28896,
+                "character_end": 29022
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 4,
+              "cells": [
+                "Class",
+                "활"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Class",
+                  "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+                  "location": {
+                    "character_start": 29027,
+                    "character_end": 29127
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "활",
+                  "raw_html": "<td><a class=\"ItemClasses  KeywordPopups\" href=\"Bows\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/26a2edd3060ade858133147588c3140f8c6c6ec8c0d30b3e20cd470da29daa58\">활</a></td>",
+                  "location": {
+                    "character_start": 29127,
+                    "character_end": 29330
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Class 활",
+              "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"Bows\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/26a2edd3060ade858133147588c3140f8c6c6ec8c0d30b3e20cd470da29daa58\">활</a></td></tr>",
+              "location": {
+                "character_start": 29023,
+                "character_end": 29335
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 5,
+              "cells": [
+                "Flags",
+                "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Flags",
+                  "raw_html": "<td>Flags</td>",
+                  "location": {
+                    "character_start": 29340,
+                    "character_end": 29354
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+                  "raw_html": "<td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td>",
+                  "location": {
+                    "character_start": 29354,
+                    "character_end": 29574
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+              "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>",
+              "location": {
+                "character_start": 29336,
+                "character_end": 29579
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 6,
+              "cells": [
+                "Type",
+                "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Type",
+                  "raw_html": "<td>Type</td>",
+                  "location": {
+                    "character_start": 29584,
+                    "character_end": 29597
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1",
+                  "raw_html": "<td>Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1</td>",
+                  "location": {
+                    "character_start": 29597,
+                    "character_end": 29657
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "TypeMetadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1",
+              "raw_html": "<tr><td>Type</td><td>Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1</td></tr>",
+              "location": {
+                "character_start": 29580,
+                "character_end": 29662
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 7,
+              "cells": [
+                "Tags",
+                "ezomyte_basetype, bow, ranged, two_hand_weapon, twohand, weapon"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Tags",
+                  "raw_html": "<td>Tags</td>",
+                  "location": {
+                    "character_start": 29667,
+                    "character_end": 29680
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "ezomyte_basetype, bow, ranged, two_hand_weapon, twohand, weapon",
+                  "raw_html": "<td>ezomyte_basetype, bow, ranged, two_hand_weapon, twohand, weapon</td>",
+                  "location": {
+                    "character_start": 29680,
+                    "character_end": 29752
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Tagsezomyte_basetype, bow, ranged, two_hand_weapon, twohand, weapon",
+              "raw_html": "<tr><td>Tags</td><td>ezomyte_basetype, bow, ranged, two_hand_weapon, twohand, weapon</td></tr>",
+              "location": {
+                "character_start": 29663,
+                "character_end": 29757
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 8,
+              "cells": [
+                "Icon",
+                "Art/2DItems/Weapons/TwoHandWeapons/Bows/Basetypes/Bow01"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Icon",
+                  "raw_html": "<td>Icon</td>",
+                  "location": {
+                    "character_start": 29762,
+                    "character_end": 29775
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "Art/2DItems/Weapons/TwoHandWeapons/Bows/Basetypes/Bow01",
+                  "raw_html": "<td>Art/2DItems/Weapons/TwoHandWeapons/Bows/Basetypes/Bow01</td>",
+                  "location": {
+                    "character_start": 29775,
+                    "character_end": 29839
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "IconArt/2DItems/Weapons/TwoHandWeapons/Bows/Basetypes/Bow01",
+              "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Weapons/TwoHandWeapons/Bows/Basetypes/Bow01</td></tr>",
+              "location": {
+                "character_start": 29758,
+                "character_end": 29844
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시\n\n\nDropLevel 1\n\n\nBaseType Crude Bow\n\n\nBaseType 조잡한 활\n\n\nClass 활\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge\n\n\nTypeMetadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1\n\n\nTagsezomyte_basetype, bow, ranged, two_hand_weapon, twohand, weapon\n\n\nIconArt/2DItems/Weapons/TwoHandWeapons/Bows/Basetypes/Bow01",
+          "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>1</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Crude Bow</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>조잡한 활</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"Bows\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/26a2edd3060ade858133147588c3140f8c6c6ec8c0d30b3e20cd470da29daa58\">활</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1</td></tr>\n<tr><td>Tags</td><td>ezomyte_basetype, bow, ranged, two_hand_weapon, twohand, weapon</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Weapons/TwoHandWeapons/Bows/Basetypes/Bow01</td></tr></tbody></table>",
+          "location": {
+            "character_start": 28512,
+            "character_end": 29860
+          },
+          "attributes": {
+            "class": "table table-hover table-striped mb-0 filters bg-dark "
+          }
+        },
+        {
+          "record_id": "eb656c40d801a2fa:table:1",
+          "role": "inheritance_parameters",
+          "tab_context": {
+            "id": "조잡한활FourBow1",
+            "location": {
+              "character_start": 24347,
+              "character_end": 31487
+            }
+          },
+          "rows": [
+            {
+              "ordinal": 0,
+              "cells": [
+                "key",
+                "val"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "th",
+                  "text": "key",
+                  "raw_html": "<th>key</th>",
+                  "location": {
+                    "character_start": 30275,
+                    "character_end": 30287
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "th",
+                  "text": "val",
+                  "raw_html": "<th>val</th>",
+                  "location": {
+                    "character_start": 30287,
+                    "character_end": 30299
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "keyval",
+              "raw_html": "<tr><th>key</th><th>val</th></tr>",
+              "location": {
+                "character_start": 30271,
+                "character_end": 30304
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 1,
+              "cells": [
+                "Base.base_level",
+                "1"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Base.base_level",
+                  "raw_html": "<td>Base.base_level</td>",
+                  "location": {
+                    "character_start": 30339,
+                    "character_end": 30363
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "1",
+                  "raw_html": "<td>1</td>",
+                  "location": {
+                    "character_start": 30363,
+                    "character_end": 30373
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Base.base_level1",
+              "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+              "location": {
+                "character_start": 30335,
+                "character_end": 30378
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 2,
+              "cells": [
+                "Base.tag",
+                "default, weapon, twohand, bow, ranged, two_hand_weapon"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Base.tag",
+                  "raw_html": "<td>Base.tag</td>",
+                  "location": {
+                    "character_start": 30382,
+                    "character_end": 30399
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "default, weapon, twohand, bow, ranged, two_hand_weapon",
+                  "raw_html": "<td>default, weapon, twohand, bow, ranged, two_hand_weapon</td>",
+                  "location": {
+                    "character_start": 30399,
+                    "character_end": 30462
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Base.tagdefault, weapon, twohand, bow, ranged, two_hand_weapon",
+              "raw_html": "<tr><td>Base.tag</td><td>default, weapon, twohand, bow, ranged, two_hand_weapon</td></tr>",
+              "location": {
+                "character_start": 30378,
+                "character_end": 30467
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 3,
+              "cells": [
+                "Mods.stat_description_list",
+                "Data/StatDescriptions/stat_descriptions.csd"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Mods.stat_description_list",
+                  "raw_html": "<td>Mods.stat_description_list</td>",
+                  "location": {
+                    "character_start": 30471,
+                    "character_end": 30506
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "Data/StatDescriptions/stat_descriptions.csd",
+                  "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+                  "location": {
+                    "character_start": 30506,
+                    "character_end": 30558
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+              "location": {
+                "character_start": 30467,
+                "character_end": 30563
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 4,
+              "cells": [
+                "Mods.mod_stat_description_list",
+                "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Mods.mod_stat_description_list",
+                  "raw_html": "<td>Mods.mod_stat_description_list</td>",
+                  "location": {
+                    "character_start": 30567,
+                    "character_end": 30606
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+                  "raw_html": "<td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td>",
+                  "location": {
+                    "character_start": 30606,
+                    "character_end": 30671
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+              "location": {
+                "character_start": 30563,
+                "character_end": 30676
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 5,
+              "cells": [
+                "Mods.enable_rarity",
+                "normal, magic, rare, unique"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Mods.enable_rarity",
+                  "raw_html": "<td>Mods.enable_rarity</td>",
+                  "location": {
+                    "character_start": 30680,
+                    "character_end": 30707
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "normal, magic, rare, unique",
+                  "raw_html": "<td>normal, magic, rare, unique</td>",
+                  "location": {
+                    "character_start": 30707,
+                    "character_end": 30743
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Mods.enable_raritynormal, magic, rare, unique",
+              "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+              "location": {
+                "character_start": 30676,
+                "character_end": 30748
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 6,
+              "cells": [
+                "Mods.inventory_type",
+                "Weapon"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Mods.inventory_type",
+                  "raw_html": "<td>Mods.inventory_type</td>",
+                  "location": {
+                    "character_start": 30752,
+                    "character_end": 30780
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "Weapon",
+                  "raw_html": "<td>Weapon</td>",
+                  "location": {
+                    "character_start": 30780,
+                    "character_end": 30795
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Mods.inventory_typeWeapon",
+              "raw_html": "<tr><td>Mods.inventory_type</td><td>Weapon</td></tr>",
+              "location": {
+                "character_start": 30748,
+                "character_end": 30800
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 7,
+              "cells": [
+                "AttributeRequirements.strength_requirement",
+                "100"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "AttributeRequirements.strength_requirement",
+                  "raw_html": "<td>AttributeRequirements.strength_requirement</td>",
+                  "location": {
+                    "character_start": 30804,
+                    "character_end": 30855
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "100",
+                  "raw_html": "<td>100</td>",
+                  "location": {
+                    "character_start": 30855,
+                    "character_end": 30867
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "AttributeRequirements.strength_requirement100",
+              "raw_html": "<tr><td>AttributeRequirements.strength_requirement</td><td>100</td></tr>",
+              "location": {
+                "character_start": 30800,
+                "character_end": 30872
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 8,
+              "cells": [
+                "AttributeRequirements.dexterity_requirement",
+                "0"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "AttributeRequirements.dexterity_requirement",
+                  "raw_html": "<td>AttributeRequirements.dexterity_requirement</td>",
+                  "location": {
+                    "character_start": 30876,
+                    "character_end": 30928
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "0",
+                  "raw_html": "<td>0</td>",
+                  "location": {
+                    "character_start": 30928,
+                    "character_end": 30938
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "AttributeRequirements.dexterity_requirement0",
+              "raw_html": "<tr><td>AttributeRequirements.dexterity_requirement</td><td>0</td></tr>",
+              "location": {
+                "character_start": 30872,
+                "character_end": 30943
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 9,
+              "cells": [
+                "AttributeRequirements.intelligence_requirement",
+                "0"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "AttributeRequirements.intelligence_requirement",
+                  "raw_html": "<td>AttributeRequirements.intelligence_requirement</td>",
+                  "location": {
+                    "character_start": 30947,
+                    "character_end": 31002
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "0",
+                  "raw_html": "<td>0</td>",
+                  "location": {
+                    "character_start": 31002,
+                    "character_end": 31012
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "AttributeRequirements.intelligence_requirement0",
+              "raw_html": "<tr><td>AttributeRequirements.intelligence_requirement</td><td>0</td></tr>",
+              "location": {
+                "character_start": 30943,
+                "character_end": 31017
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 10,
+              "cells": [
+                "Weapon.minimum_attack_distance",
+                "0"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Weapon.minimum_attack_distance",
+                  "raw_html": "<td>Weapon.minimum_attack_distance</td>",
+                  "location": {
+                    "character_start": 31021,
+                    "character_end": 31060
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "0",
+                  "raw_html": "<td>0</td>",
+                  "location": {
+                    "character_start": 31060,
+                    "character_end": 31070
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Weapon.minimum_attack_distance0",
+              "raw_html": "<tr><td>Weapon.minimum_attack_distance</td><td>0</td></tr>",
+              "location": {
+                "character_start": 31017,
+                "character_end": 31075
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 11,
+              "cells": [
+                "Weapon.maximum_attack_distance",
+                "3"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Weapon.maximum_attack_distance",
+                  "raw_html": "<td>Weapon.maximum_attack_distance</td>",
+                  "location": {
+                    "character_start": 31079,
+                    "character_end": 31118
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "3",
+                  "raw_html": "<td>3</td>",
+                  "location": {
+                    "character_start": 31118,
+                    "character_end": 31128
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Weapon.maximum_attack_distance3",
+              "raw_html": "<tr><td>Weapon.maximum_attack_distance</td><td>3</td></tr>",
+              "location": {
+                "character_start": 31075,
+                "character_end": 31133
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 12,
+              "cells": [
+                "Weapon.minimum_damage",
+                "5"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Weapon.minimum_damage",
+                  "raw_html": "<td>Weapon.minimum_damage</td>",
+                  "location": {
+                    "character_start": 31137,
+                    "character_end": 31167
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "5",
+                  "raw_html": "<td>5</td>",
+                  "location": {
+                    "character_start": 31167,
+                    "character_end": 31177
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Weapon.minimum_damage5",
+              "raw_html": "<tr><td>Weapon.minimum_damage</td><td>5</td></tr>",
+              "location": {
+                "character_start": 31133,
+                "character_end": 31182
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 13,
+              "cells": [
+                "Weapon.maximum_damage",
+                "10"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Weapon.maximum_damage",
+                  "raw_html": "<td>Weapon.maximum_damage</td>",
+                  "location": {
+                    "character_start": 31186,
+                    "character_end": 31216
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "10",
+                  "raw_html": "<td>10</td>",
+                  "location": {
+                    "character_start": 31216,
+                    "character_end": 31227
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Weapon.maximum_damage10",
+              "raw_html": "<tr><td>Weapon.maximum_damage</td><td>10</td></tr>",
+              "location": {
+                "character_start": 31182,
+                "character_end": 31232
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 14,
+              "cells": [
+                "Weapon.weapon_speed",
+                "833"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Weapon.weapon_speed",
+                  "raw_html": "<td>Weapon.weapon_speed</td>",
+                  "location": {
+                    "character_start": 31236,
+                    "character_end": 31264
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "833",
+                  "raw_html": "<td>833</td>",
+                  "location": {
+                    "character_start": 31264,
+                    "character_end": 31276
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Weapon.weapon_speed833",
+              "raw_html": "<tr><td>Weapon.weapon_speed</td><td>833</td></tr>",
+              "location": {
+                "character_start": 31232,
+                "character_end": 31281
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 15,
+              "cells": [
+                "Weapon.critical_chance",
+                "500"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Weapon.critical_chance",
+                  "raw_html": "<td>Weapon.critical_chance</td>",
+                  "location": {
+                    "character_start": 31285,
+                    "character_end": 31316
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "500",
+                  "raw_html": "<td>500</td>",
+                  "location": {
+                    "character_start": 31316,
+                    "character_end": 31328
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Weapon.critical_chance500",
+              "raw_html": "<tr><td>Weapon.critical_chance</td><td>500</td></tr>",
+              "location": {
+                "character_start": 31281,
+                "character_end": 31333
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 16,
+              "cells": [
+                "Quality.max_quality",
+                "20"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Quality.max_quality",
+                  "raw_html": "<td>Quality.max_quality</td>",
+                  "location": {
+                    "character_start": 31337,
+                    "character_end": 31365
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "20",
+                  "raw_html": "<td>20</td>",
+                  "location": {
+                    "character_start": 31365,
+                    "character_end": 31376
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Quality.max_quality20",
+              "raw_html": "<tr><td>Quality.max_quality</td><td>20</td></tr>",
+              "location": {
+                "character_start": 31333,
+                "character_end": 31381
+              },
+              "attributes": {}
+            },
+            {
+              "ordinal": 17,
+              "cells": [
+                "Sockets.socket_info",
+                "1:5:100, 1:5:100 2:5:100"
+              ],
+              "cell_sources": [
+                {
+                  "tag": "td",
+                  "text": "Sockets.socket_info",
+                  "raw_html": "<td>Sockets.socket_info</td>",
+                  "location": {
+                    "character_start": 31385,
+                    "character_end": 31413
+                  },
+                  "attributes": {}
+                },
+                {
+                  "tag": "td",
+                  "text": "1:5:100, 1:5:100 2:5:100",
+                  "raw_html": "<td>1:5:100, 1:5:100 2:5:100</td>",
+                  "location": {
+                    "character_start": 31413,
+                    "character_end": 31446
+                  },
+                  "attributes": {}
+                }
+              ],
+              "text": "Sockets.socket_info1:5:100, 1:5:100 2:5:100",
+              "raw_html": "<tr><td>Sockets.socket_info</td><td>1:5:100, 1:5:100 2:5:100</td></tr>",
+              "location": {
+                "character_start": 31381,
+                "character_end": 31451
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, weapon, twohand, bow, ranged, two_hand_weapon\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeWeapon\n\nAttributeRequirements.strength_requirement100\n\nAttributeRequirements.dexterity_requirement0\n\nAttributeRequirements.intelligence_requirement0\n\nWeapon.minimum_attack_distance0\n\nWeapon.maximum_attack_distance3\n\nWeapon.minimum_damage5\n\nWeapon.maximum_damage10\n\nWeapon.weapon_speed833\n\nWeapon.critical_chance500\n\nQuality.max_quality20\n\nSockets.socket_info1:5:100, 1:5:100 2:5:100",
+          "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"xOIr3vkUH2\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, weapon, twohand, bow, ranged, two_hand_weapon</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Weapon</td></tr><tr><td>AttributeRequirements.strength_requirement</td><td>100</td></tr><tr><td>AttributeRequirements.dexterity_requirement</td><td>0</td></tr><tr><td>AttributeRequirements.intelligence_requirement</td><td>0</td></tr><tr><td>Weapon.minimum_attack_distance</td><td>0</td></tr><tr><td>Weapon.maximum_attack_distance</td><td>3</td></tr><tr><td>Weapon.minimum_damage</td><td>5</td></tr><tr><td>Weapon.maximum_damage</td><td>10</td></tr><tr><td>Weapon.weapon_speed</td><td>833</td></tr><tr><td>Weapon.critical_chance</td><td>500</td></tr><tr><td>Quality.max_quality</td><td>20</td></tr><tr><td>Sockets.socket_info</td><td>1:5:100, 1:5:100 2:5:100</td></tr></tbody></table>",
+          "location": {
+            "character_start": 30195,
+            "character_end": 31467
+          },
+          "attributes": {
+            "class": "table table-hover table-striped mb-0 filters bg-dark "
+          }
+        }
+      ],
+      "metadata_evidence": [
+        {
+          "metadata": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1",
+          "table_id": "eb656c40d801a2fa:table:0",
+          "row_index": 6,
+          "location": {
+            "character_start": 29580,
+            "character_end": 29662
+          },
+          "tab_context": {
+            "id": "조잡한활FourBow1",
+            "location": {
+              "character_start": 24347,
+              "character_end": 31487
+            }
+          },
+          "basis": "explicit_Type_Metadata",
+          "level": "page_candidate",
+          "repoe_match": true
+        }
+      ],
+      "repoe_candidates": [
+        {
+          "metadata": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1",
+          "status": "explicit_metadata_string_match_page_level",
+          "pointer": "/Metadata~1Items~1Weapons~1TwoHandWeapons~1Bows~1FourBow1",
+          "raw_value": {
+            "domain": "item",
+            "drop_level": 1,
+            "implicits": [],
+            "inventory_height": 4,
+            "inventory_width": 2,
+            "inherits_from": "Metadata/Items/Weapons/TwoHandWeapons/Bows/AbstractBow",
+            "item_class": "Bow",
+            "name": "Crude Bow",
+            "properties": {
+              "attack_time": 833,
+              "critical_strike_chance": 500,
+              "physical_damage_max": 9,
+              "physical_damage_min": 6,
+              "range": 120
+            },
+            "release_state": "released",
+            "tags": [
+              "ezomyte_basetype",
+              "bow",
+              "ranged",
+              "two_hand_weapon",
+              "twohand",
+              "weapon",
+              "default"
+            ],
+            "visual_identity": {
+              "dds_file": "Art/2DItems/Weapons/TwoHandWeapons/Bows/Basetypes/Bow01.dds",
+              "id": "FourBow1"
+            },
+            "requirements": {
+              "dexterity": 0,
+              "intelligence": 0,
+              "level": 1,
+              "strength": 0
+            }
+          }
+        }
+      ],
+      "unmatched_metadata": [],
+      "diagnostics": [],
+      "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+      "structure_evidence": {
+        "title": "조잡한 활 - PoE2DB, Path of Exile Wiki kr",
+        "base_popups": 1,
+        "Type_Metadata_rows": 1
+      },
+      "status": "base_detail_observed",
+      "match_evidence": [
+        {
+          "kind": "exact_url",
+          "value": "https://poe2db.tw/kr/Crude_Bow"
+        }
+      ]
+    }
+  ]
+}

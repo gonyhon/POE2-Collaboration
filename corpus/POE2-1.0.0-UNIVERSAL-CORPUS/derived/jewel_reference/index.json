@@ -1,0 +1,5934 @@
+{
+  "status": "AUDITED_PARTIAL",
+  "notice_ko": "저장 baseline 0.5 하위 자료입니다. cluster 및 timeless의 현재 PoE2 적용 여부는 미확정입니다. 이름·ID 문자열은 다른 snapshot의 효과·버전 동일성을 인증하지 않습니다. 빈 값은 효과 없음이 아니며 timeless node_count는 노드 원문 확보 수가 아닙니다.",
+  "version": "0.5",
+  "source": {
+    "ok": true,
+    "url": "https://raw.githubusercontent.com/spik3erickson/Gemling_Table/main/data/jewels.json",
+    "path": "raw/gemling_table/jewels.json",
+    "bytes": 103636,
+    "sha256": "5652c00e68d9f7003e3e115fe56f5aa0acd250d1754028b29360baf1cec2d259",
+    "fetched_at": "2026-09-08T04:55:01.849505+00:00",
+    "declared_source": "repoe-fork/pob-data PoB export",
+    "version_status": "baseline_0.5",
+    "version_certification": "unconfirmed"
+  },
+  "records": [
+    {
+      "record_id": "jewels:0.5:/cluster/0",
+      "pointer": "/cluster/0",
+      "category": "cluster",
+      "raw_value": {
+        "name": "Large Cluster Jewel",
+        "size": "Large",
+        "sizeIndex": 2,
+        "minNodes": 8,
+        "maxNodes": 12,
+        "notableCount": 5,
+        "skills": [
+          {
+            "name": "Attack Damage",
+            "tag": "affliction_attack_damage_",
+            "stats": [
+              "10% increased Attack Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 10% increased Attack Damage"
+            ]
+          },
+          {
+            "name": "Attack Damage while Dual Wielding",
+            "tag": "affliction_attack_damage_while_dual_wielding_",
+            "stats": [
+              "12% increased Attack Damage while Dual Wielding"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Attack Damage while Dual Wielding"
+            ]
+          },
+          {
+            "name": "Attack Damage while holding a Shield",
+            "tag": "affliction_attack_damage_while_holding_a_shield",
+            "stats": [
+              "12% increased Attack Damage while holding a Shield"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Attack Damage while holding a Shield"
+            ]
+          },
+          {
+            "name": "Axe and Sword Damage",
+            "tag": "affliction_axe_and_sword_damage",
+            "stats": [
+              "Axe Attacks deal 12% increased Damage with Hits and Ailments",
+              "Sword Attacks deal 12% increased Damage with Hits and Ailments"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: Axe Attacks deal 12% increased Damage with Hits and Ailments",
+              "Added Small Passive Skills grant: Sword Attacks deal 12% increased Damage with Hits and Ailments"
+            ]
+          },
+          {
+            "name": "Bow Damage",
+            "tag": "affliction_bow_damage",
+            "stats": [
+              "12% increased Damage with Bows",
+              "12% increased Damage Over Time with Bow Skills"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Damage with Bows",
+              "Added Small Passive Skills grant: 12% increased Damage Over Time with Bow Skills"
+            ]
+          },
+          {
+            "name": "Chaos Damage",
+            "tag": "affliction_chaos_damage",
+            "stats": [
+              "12% increased Chaos Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Chaos Damage"
+            ]
+          },
+          {
+            "name": "Cold Damage",
+            "tag": "affliction_cold_damage",
+            "stats": [
+              "12% increased Cold Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Cold Damage"
+            ]
+          },
+          {
+            "name": "Dagger and Claw Damage",
+            "tag": "affliction_dagger_and_claw_damage",
+            "stats": [
+              "Claw Attacks deal 12% increased Damage with Hits and Ailments",
+              "Dagger Attacks deal 12% increased Damage with Hits and Ailments"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: Claw Attacks deal 12% increased Damage with Hits and Ailments",
+              "Added Small Passive Skills grant: Dagger Attacks deal 12% increased Damage with Hits and Ailments"
+            ]
+          },
+          {
+            "name": "Damage with Two Handed Weapons",
+            "tag": "affliction_damage_with_two_handed_melee_weapons",
+            "stats": [
+              "12% increased Damage with Two Handed Weapons"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Damage with Two Handed Weapons"
+            ]
+          },
+          {
+            "name": "Elemental Damage",
+            "tag": "affliction_elemental_damage",
+            "stats": [
+              "10% increased Elemental Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 10% increased Elemental Damage"
+            ]
+          },
+          {
+            "name": "Fire Damage",
+            "tag": "affliction_fire_damage",
+            "stats": [
+              "12% increased Fire Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Fire Damage"
+            ]
+          },
+          {
+            "name": "Lightning Damage",
+            "tag": "affliction_lightning_damage",
+            "stats": [
+              "12% increased Lightning Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Lightning Damage"
+            ]
+          },
+          {
+            "name": "Mace and Staff Damage",
+            "tag": "affliction_mace_and_staff_damage",
+            "stats": [
+              "Staff Attacks deal 12% increased Damage with Hits and Ailments",
+              "Mace or Sceptre Attacks deal 12% increased Damage with Hits and Ailments"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: Staff Attacks deal 12% increased Damage with Hits and Ailments",
+              "Added Small Passive Skills grant: Mace or Sceptre Attacks deal 12% increased Damage with Hits and Ailments"
+            ]
+          },
+          {
+            "name": "Minion Damage",
+            "tag": "affliction_minion_damage",
+            "stats": [
+              "Minions deal 10% increased Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: Minions deal 10% increased Damage"
+            ]
+          },
+          {
+            "name": "Physical Damage",
+            "tag": "affliction_physical_damage",
+            "stats": [
+              "12% increased Physical Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Physical Damage"
+            ]
+          },
+          {
+            "name": "Spell Damage",
+            "tag": "affliction_spell_damage",
+            "stats": [
+              "10% increased Spell Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 10% increased Spell Damage"
+            ]
+          },
+          {
+            "name": "Wand Damage",
+            "tag": "affliction_wand_damage",
+            "stats": [
+              "Wand Attacks deal 12% increased Damage with Hits and Ailments"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: Wand Attacks deal 12% increased Damage with Hits and Ailments"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/cluster/1",
+      "pointer": "/cluster/1",
+      "category": "cluster",
+      "raw_value": {
+        "name": "Medium Cluster Jewel",
+        "size": "Medium",
+        "sizeIndex": 1,
+        "minNodes": 4,
+        "maxNodes": 6,
+        "notableCount": 4,
+        "skills": [
+          {
+            "name": "Area Damage",
+            "tag": "affliction_area_damage",
+            "stats": [
+              "10% increased Area Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 10% increased Area Damage"
+            ]
+          },
+          {
+            "name": "Aura Effect (Legacy)",
+            "tag": "old_do_not_use_affliction_aura_effect",
+            "stats": [
+              "3% increased effect of Non-Curse Auras from your Skills"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 3% increased effect of Non-Curse Auras from your Skills"
+            ]
+          },
+          {
+            "name": "Brand Damage",
+            "tag": "affliction_brand_damage",
+            "stats": [
+              "12% increased Brand Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Brand Damage"
+            ]
+          },
+          {
+            "name": "Channelling Skill Damage",
+            "tag": "affliction_channelling_skill_damage",
+            "stats": [
+              "Channelling Skills deal 12% increased Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: Channelling Skills deal 12% increased Damage"
+            ]
+          },
+          {
+            "name": "Chaos Damage over Time",
+            "tag": "affliction_chaos_damage_over_time_multiplier",
+            "stats": [
+              "12% increased Chaos Damage over Time"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Chaos Damage over Time"
+            ]
+          },
+          {
+            "name": "Cold Damage over Time",
+            "tag": "affliction_cold_damage_over_time_multiplier",
+            "stats": [
+              "12% increased Cold Damage over Time"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Cold Damage over Time"
+            ]
+          },
+          {
+            "name": "Critical Chance",
+            "tag": "affliction_critical_chance",
+            "stats": [
+              "15% increased Critical Strike Chance"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 15% increased Critical Strike Chance"
+            ]
+          },
+          {
+            "name": "Curse Effect (Legacy)",
+            "tag": "old_do_not_use_affliction_curse_effect",
+            "stats": [
+              "2% increased Effect of your Curses"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 2% increased Effect of your Curses"
+            ]
+          },
+          {
+            "name": "Damage over Time",
+            "tag": "affliction_damage_over_time_multiplier",
+            "stats": [
+              "10% increased Damage over Time"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 10% increased Damage over Time"
+            ]
+          },
+          {
+            "name": "Damage while you have a Herald",
+            "tag": "affliction_damage_while_you_have_a_herald",
+            "stats": [
+              "10% increased Damage while affected by a Herald"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 10% increased Damage while affected by a Herald"
+            ]
+          },
+          {
+            "name": "Effect of Non-Damaging Ailments",
+            "tag": "affliction_effect_of_non-damaging_ailments",
+            "stats": [
+              "10% increased Effect of Non-Damaging Ailments"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 10% increased Effect of Non-Damaging Ailments"
+            ]
+          },
+          {
+            "name": "Fire Damage over Time",
+            "tag": "affliction_fire_damage_over_time_multiplier",
+            "stats": [
+              "12% increased Burning Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Burning Damage"
+            ]
+          },
+          {
+            "name": "Flask Duration",
+            "tag": "affliction_flask_duration",
+            "stats": [
+              "6% increased Flask Effect Duration"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 6% increased Flask Effect Duration"
+            ]
+          },
+          {
+            "name": "Life and Mana recovery from Flasks",
+            "tag": "affliction_life_and_mana_recovery_from_flasks",
+            "stats": [
+              "10% increased Life Recovery from Flasks",
+              "10% increased Mana Recovery from Flasks"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 10% increased Life Recovery from Flasks",
+              "Added Small Passive Skills grant: 10% increased Mana Recovery from Flasks"
+            ]
+          },
+          {
+            "name": "Minion Damage while you have a Herald",
+            "tag": "affliction_minion_damage_while_you_have_a_herald",
+            "stats": [
+              "Minions deal 10% increased Damage while you are affected by a Herald"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: Minions deal 10% increased Damage while you are affected by a Herald"
+            ]
+          },
+          {
+            "name": "Minion Life",
+            "tag": "affliction_minion_life",
+            "stats": [
+              "Minions have 12% increased maximum Life"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: Minions have 12% increased maximum Life"
+            ]
+          },
+          {
+            "name": "Physical Damage over Time",
+            "tag": "affliction_physical_damage_over_time_multiplier",
+            "stats": [
+              "12% increased Physical Damage over Time"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Physical Damage over Time"
+            ]
+          },
+          {
+            "name": "Projectile Damage",
+            "tag": "affliction_projectile_damage",
+            "stats": [
+              "10% increased Projectile Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 10% increased Projectile Damage"
+            ]
+          },
+          {
+            "name": "Totem Damage",
+            "tag": "affliction_totem_damage",
+            "stats": [
+              "12% increased Totem Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Totem Damage"
+            ]
+          },
+          {
+            "name": "Trap and Mine Damage",
+            "tag": "affliction_trap_and_mine_damage",
+            "stats": [
+              "12% increased Trap Damage",
+              "12% increased Mine Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Trap Damage",
+              "Added Small Passive Skills grant: 12% increased Mine Damage"
+            ]
+          },
+          {
+            "name": "Exerted Attack Damage",
+            "tag": "affliction_warcry_buff_effect",
+            "stats": [
+              "Exerted Attacks deal 20% increased Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: Exerted Attacks deal 20% increased Damage"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/cluster/2",
+      "pointer": "/cluster/2",
+      "category": "cluster",
+      "raw_value": {
+        "name": "Small Cluster Jewel",
+        "size": "Small",
+        "sizeIndex": 0,
+        "minNodes": 2,
+        "maxNodes": 3,
+        "notableCount": 1,
+        "skills": [
+          {
+            "name": "Armour",
+            "tag": "affliction_armour",
+            "stats": [
+              "15% increased Armour"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 15% increased Armour"
+            ]
+          },
+          {
+            "name": "Chance to Block Attack Damage",
+            "tag": "affliction_chance_to_block",
+            "stats": [
+              "+2% Chance to Block Attack Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: +2% Chance to Block Attack Damage"
+            ]
+          },
+          {
+            "name": "Chance to Block Spell Damage",
+            "tag": "affliction_chance_to_block",
+            "stats": [
+              "2% Chance to Block Spell Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 2% Chance to Block Spell Damage"
+            ]
+          },
+          {
+            "name": "Chance to Suppress Spell Damage",
+            "tag": "affliction_chance_to_dodge_attacks",
+            "stats": [
+              "+4% chance to Suppress Spell Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: +4% chance to Suppress Spell Damage"
+            ]
+          },
+          {
+            "name": "Chaos Resistance",
+            "tag": "affliction_chaos_resistance",
+            "stats": [
+              "+12% to Chaos Resistance"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: +12% to Chaos Resistance"
+            ]
+          },
+          {
+            "name": "Cold Resistance",
+            "tag": "affliction_cold_resistance",
+            "stats": [
+              "+15% to Cold Resistance"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: +15% to Cold Resistance"
+            ]
+          },
+          {
+            "name": "Curse Effect",
+            "tag": "affliction_curse_effect_small",
+            "stats": [
+              "2% increased Effect of your Curses"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 2% increased Effect of your Curses"
+            ]
+          },
+          {
+            "name": "Dexterity",
+            "tag": "affliction_dexterity",
+            "stats": [
+              "+10 to Dexterity"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: +10 to Dexterity"
+            ]
+          },
+          {
+            "name": "Evasion",
+            "tag": "affliction_evasion",
+            "stats": [
+              "15% increased Evasion Rating"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 15% increased Evasion Rating"
+            ]
+          },
+          {
+            "name": "Fire Resistance",
+            "tag": "affliction_fire_resistance",
+            "stats": [
+              "+15% to Fire Resistance"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: +15% to Fire Resistance"
+            ]
+          },
+          {
+            "name": "Intelligence",
+            "tag": "affliction_intelligence",
+            "stats": [
+              "+10 to Intelligence"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: +10 to Intelligence"
+            ]
+          },
+          {
+            "name": "Lightning Resistance",
+            "tag": "affliction_lightning_resistance",
+            "stats": [
+              "+15% to Lightning Resistance"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: +15% to Lightning Resistance"
+            ]
+          },
+          {
+            "name": "Energy Shield",
+            "tag": "affliction_maximum_energy_shield",
+            "stats": [
+              "6% increased maximum Energy Shield"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+            ]
+          },
+          {
+            "name": "Life",
+            "tag": "affliction_maximum_life",
+            "stats": [
+              "4% increased maximum Life"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 4% increased maximum Life"
+            ]
+          },
+          {
+            "name": "Mana",
+            "tag": "affliction_maximum_mana",
+            "stats": [
+              "6% increased maximum Mana"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 6% increased maximum Mana"
+            ]
+          },
+          {
+            "name": "Reservation Efficiency",
+            "tag": "affliction_reservation_efficiency_small",
+            "stats": [
+              "6% increased Mana Reservation Efficiency of Skills"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 6% increased Mana Reservation Efficiency of Skills"
+            ]
+          },
+          {
+            "name": "Strength",
+            "tag": "affliction_strength",
+            "stats": [
+              "+10 to Strength"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: +10 to Strength"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/0",
+      "pointer": "/crafted_mods/0",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "CraftedJewelAdditionalPrefixAllowed",
+        "type": "Suffix",
+        "group": "PrefixSuffixAllowed",
+        "level": 1,
+        "mods": [
+          "+1 Prefix Modifier allowed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/1",
+      "pointer": "/crafted_mods/1",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "CraftedJewelAdditionalSuffixAllowed",
+        "type": "Prefix",
+        "group": "PrefixSuffixAllowed",
+        "level": 1,
+        "mods": [
+          "+1 Suffix Modifier allowed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/2",
+      "pointer": "/crafted_mods/2",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "CraftedJewelBlindOnHitWhileRubySapphireSocketed",
+        "type": "Suffix",
+        "group": "BlindOnHitWhileRubySapphireForJewel",
+        "level": 1,
+        "mods": [
+          "Blind Enemies on Hit while you have a Ruby and a Sapphire socketed in your tree"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/3",
+      "pointer": "/crafted_mods/3",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "CraftedJewelDebilitateOnHitWhileEmeraldSapphireSocketed",
+        "type": "Suffix",
+        "group": "DebilitateOnHitWhileEmeraldSapphireForJewel",
+        "level": 1,
+        "mods": [
+          "Debilitate Enemies on Hit while you have an Emerald and a Sapphire socketed in your tree"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/4",
+      "pointer": "/crafted_mods/4",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "CraftedJewelExposureOnHitWhileRubyEmeraldSocketed",
+        "type": "Suffix",
+        "group": "ExposureOnHitWhileRubyEmeraldForJewel",
+        "level": 1,
+        "mods": [
+          "Inflict Elemental Exposure on Hit while you have a Ruby and an Emerald socketed in your tree"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/5",
+      "pointer": "/crafted_mods/5",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "CraftedJewelMaximumChaosResistance",
+        "type": "Suffix",
+        "group": "MaximumChaosResistance",
+        "level": 1,
+        "mods": [
+          "+1% to Maximum Chaos Resistance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/6",
+      "pointer": "/crafted_mods/6",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "CraftedJewelPrefixEffect",
+        "type": "Suffix",
+        "group": "LocalPrefixEffect",
+        "level": 1,
+        "mods": [
+          "(40-60)% increased Effect of Prefixes"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/7",
+      "pointer": "/crafted_mods/7",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "CraftedJewelRadiusChaosResistance",
+        "type": "Suffix",
+        "group": "ChaosResistance",
+        "level": 1,
+        "mods": [
+          "+(4-5)% to Chaos Resistance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/8",
+      "pointer": "/crafted_mods/8",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "CraftedJewelRadiusColdResistance",
+        "type": "Suffix",
+        "group": "ColdResistance",
+        "level": 1,
+        "mods": [
+          "+(5-7)% to Cold Resistance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/9",
+      "pointer": "/crafted_mods/9",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "CraftedJewelRadiusExtraLargeSize",
+        "type": "Prefix",
+        "group": "JewelRadiusLargerRadius",
+        "level": 1,
+        "mods": [
+          "Upgrades Radius to Very Large"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/10",
+      "pointer": "/crafted_mods/10",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "CraftedJewelRadiusFireResistance",
+        "type": "Suffix",
+        "group": "FireResistance",
+        "level": 1,
+        "mods": [
+          "+(5-7)% to Fire Resistance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/11",
+      "pointer": "/crafted_mods/11",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "CraftedJewelRadiusLightningResistance",
+        "type": "Suffix",
+        "group": "LightningResistance",
+        "level": 1,
+        "mods": [
+          "+(5-7)% to Lightning Resistance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/12",
+      "pointer": "/crafted_mods/12",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "CraftedJewelSuffixEffect",
+        "type": "Prefix",
+        "group": "LocalSuffixEffect",
+        "level": 1,
+        "mods": [
+          "(40-60)% increased Effect of Suffixes"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/13",
+      "pointer": "/crafted_mods/13",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelAccuracy",
+        "type": "Prefix",
+        "group": "IncreasedAccuracyPercent",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Accuracy Rating"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/14",
+      "pointer": "/crafted_mods/14",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelAilmentChance",
+        "type": "Suffix",
+        "group": "AilmentChance",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased chance to inflict Ailments"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/15",
+      "pointer": "/crafted_mods/15",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelAilmentEffect",
+        "type": "Prefix",
+        "group": "AilmentEffect",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Magnitude of Ailments you inflict"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/16",
+      "pointer": "/crafted_mods/16",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelAilmentThreshold",
+        "type": "Suffix",
+        "group": "IncreasedAilmentThreshold",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Elemental Ailment Threshold"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/17",
+      "pointer": "/crafted_mods/17",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelAilmentThresholdfromEnergyShield",
+        "type": "Suffix",
+        "group": "AilmentThresholdfromEnergyShield",
+        "level": 1,
+        "mods": [
+          "Gain additional Ailment Threshold equal to (5-15)% of maximum Energy Shield"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/18",
+      "pointer": "/crafted_mods/18",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelAreaofEffect",
+        "type": "Prefix",
+        "group": "AreaOfEffect",
+        "level": 1,
+        "mods": [
+          "(4-6)% increased Area of Effect"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/19",
+      "pointer": "/crafted_mods/19",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelArmour",
+        "type": "Prefix",
+        "group": "GlobalPhysicalDamageReductionRatingPercent",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Armour"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/20",
+      "pointer": "/crafted_mods/20",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelArmourBreak",
+        "type": "Prefix",
+        "group": "ArmourBreak",
+        "level": 1,
+        "mods": [
+          "Break (5-15)% increased Armour"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/21",
+      "pointer": "/crafted_mods/21",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelArmourBreakDuration",
+        "type": "Suffix",
+        "group": "ArmourBreakDuration",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Armour Break Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/22",
+      "pointer": "/crafted_mods/22",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelAttackCriticalChance",
+        "type": "Suffix",
+        "group": "AttackCriticalStrikeChance",
+        "level": 1,
+        "mods": [
+          "(6-16)% increased Critical Hit Chance for Attacks"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/23",
+      "pointer": "/crafted_mods/23",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelAttackCriticalDamage",
+        "type": "Suffix",
+        "group": "AttackCriticalStrikeMultiplier",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Critical Damage Bonus for Attack Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/24",
+      "pointer": "/crafted_mods/24",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelAttackDamage",
+        "type": "Prefix",
+        "group": "AttackDamage",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Attack Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/25",
+      "pointer": "/crafted_mods/25",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelAttackSpeed",
+        "type": "Suffix",
+        "group": "IncreasedAttackSpeed",
+        "level": 1,
+        "mods": [
+          "(2-4)% increased Attack Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/26",
+      "pointer": "/crafted_mods/26",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelAuraEffect",
+        "type": "Prefix",
+        "group": "AuraEffectForJewel",
+        "level": 1,
+        "mods": [
+          "Aura Skills have (3-7)% increased Magnitudes"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/27",
+      "pointer": "/crafted_mods/27",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelAxeDamage",
+        "type": "Prefix",
+        "group": "IncreasedAxeDamageForJewel",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Damage with Axes"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/28",
+      "pointer": "/crafted_mods/28",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelAxeSpeed",
+        "type": "Suffix",
+        "group": "AxeAttackSpeedForJewel",
+        "level": 1,
+        "mods": [
+          "(2-4)% increased Attack Speed with Axes"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/29",
+      "pointer": "/crafted_mods/29",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelBannerArea",
+        "type": "Prefix",
+        "group": "BannerArea",
+        "level": 1,
+        "mods": [
+          "Banner Skills have (6-16)% increased Area of Effect"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/30",
+      "pointer": "/crafted_mods/30",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelBannerDuration",
+        "type": "Suffix",
+        "group": "BannerDuration",
+        "level": 1,
+        "mods": [
+          "Banner Skills have (15-25)% increased Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/31",
+      "pointer": "/crafted_mods/31",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelBannerValourGained",
+        "type": "Suffix",
+        "group": "BannerValourGained",
+        "level": 1,
+        "mods": [
+          "(15-20)% increased Glory generation for Banner Skills"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/32",
+      "pointer": "/crafted_mods/32",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelBleedingChance",
+        "type": "Prefix",
+        "group": "BaseChanceToBleed",
+        "level": 1,
+        "mods": [
+          "(3-7)% chance to inflict Bleeding on Hit"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/33",
+      "pointer": "/crafted_mods/33",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelBleedingDuration",
+        "type": "Suffix",
+        "group": "BleedDuration",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Bleeding Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/34",
+      "pointer": "/crafted_mods/34",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelBleedingEffect",
+        "type": "Prefix",
+        "group": "BleedDotMultiplier",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Magnitude of Bleeding you inflict"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/35",
+      "pointer": "/crafted_mods/35",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelBlindEffect",
+        "type": "Prefix",
+        "group": "BlindEffect",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Blind Effect"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/36",
+      "pointer": "/crafted_mods/36",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelBlindonHit",
+        "type": "Suffix",
+        "group": "AttacksBlindOnHitChance",
+        "level": 1,
+        "mods": [
+          "(3-7)% chance to Blind Enemies on Hit with Attacks"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/37",
+      "pointer": "/crafted_mods/37",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelBlock",
+        "type": "Prefix",
+        "group": "IncreasedBlockChance",
+        "level": 1,
+        "mods": [
+          "(3-7)% increased Block chance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/38",
+      "pointer": "/crafted_mods/38",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelBowAccuracyRating",
+        "type": "Prefix",
+        "group": "BowIncreasedAccuracyRating",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Accuracy Rating with Bows"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/39",
+      "pointer": "/crafted_mods/39",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelBowDamage",
+        "type": "Prefix",
+        "group": "IncreasedBowDamageForJewel",
+        "level": 1,
+        "mods": [
+          "(6-16)% increased Damage with Bows"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/40",
+      "pointer": "/crafted_mods/40",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelBowSpeed",
+        "type": "Suffix",
+        "group": "BowAttackSpeedForJewel",
+        "level": 1,
+        "mods": [
+          "(2-4)% increased Attack Speed with Bows"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/41",
+      "pointer": "/crafted_mods/41",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelCastSpeed",
+        "type": "Suffix",
+        "group": "IncreasedCastSpeed",
+        "level": 1,
+        "mods": [
+          "(2-4)% increased Cast Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/42",
+      "pointer": "/crafted_mods/42",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelChainFromTerrain",
+        "type": "Suffix",
+        "group": "ChainFromTerrain",
+        "level": 1,
+        "mods": [
+          "Projectiles have (3-5)% chance to Chain an additional time from terrain"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/43",
+      "pointer": "/crafted_mods/43",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelChaosDamage",
+        "type": "Prefix",
+        "group": "IncreasedChaosDamage",
+        "level": 1,
+        "mods": [
+          "(7-13)% increased Chaos Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/44",
+      "pointer": "/crafted_mods/44",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelCharmChargesGained",
+        "type": "Suffix",
+        "group": "CharmChargesGained",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Charm Charges gained"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/45",
+      "pointer": "/crafted_mods/45",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelCharmDamageWhileUsing",
+        "type": "Prefix",
+        "group": "CharmDamageWhileUsing",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Damage while you have an active Charm"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/46",
+      "pointer": "/crafted_mods/46",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelCharmDuration",
+        "type": "Suffix",
+        "group": "CharmDuration",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Charm Effect Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/47",
+      "pointer": "/crafted_mods/47",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelChillDuration",
+        "type": "Suffix",
+        "group": "IncreasedChillDuration",
+        "level": 1,
+        "mods": [
+          "(15-25)% increased Chill Duration on Enemies"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/48",
+      "pointer": "/crafted_mods/48",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelColdDamage",
+        "type": "Prefix",
+        "group": "ColdDamagePercentage",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Cold Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/49",
+      "pointer": "/crafted_mods/49",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelColdPenetration",
+        "type": "Prefix",
+        "group": "ColdResistancePenetration",
+        "level": 1,
+        "mods": [
+          "Damage Penetrates (5-10)% Cold Resistance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/50",
+      "pointer": "/crafted_mods/50",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelCompanionDamage",
+        "type": "Prefix",
+        "group": "CompanionDamage",
+        "level": 1,
+        "mods": [
+          "Companions deal (10-20)% increased Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/51",
+      "pointer": "/crafted_mods/51",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelCompanionLife",
+        "type": "Prefix",
+        "group": "CompanionLife",
+        "level": 1,
+        "mods": [
+          "Companions have (10-20)% increased maximum Life"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/52",
+      "pointer": "/crafted_mods/52",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelCooldownSpeed",
+        "type": "Suffix",
+        "group": "GlobalCooldownRecovery",
+        "level": 1,
+        "mods": [
+          "(3-5)% increased Cooldown Recovery Rate"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/53",
+      "pointer": "/crafted_mods/53",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelCorpses",
+        "type": "Prefix",
+        "group": "DamageIfConsumedCorpse",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Damage if you have Consumed a Corpse Recently"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/54",
+      "pointer": "/crafted_mods/54",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelCriticalAilmentEffect",
+        "type": "Prefix",
+        "group": "CriticalAilmentEffect",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Magnitude of Damaging Ailments you inflict with Critical Hits"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/55",
+      "pointer": "/crafted_mods/55",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelCriticalChance",
+        "type": "Suffix",
+        "group": "CriticalStrikeChance",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Critical Hit Chance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/56",
+      "pointer": "/crafted_mods/56",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelCriticalDamage",
+        "type": "Suffix",
+        "group": "CriticalStrikeMultiplier",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Critical Damage Bonus"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/57",
+      "pointer": "/crafted_mods/57",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelCrossbowDamage",
+        "type": "Prefix",
+        "group": "CrossbowDamage",
+        "level": 1,
+        "mods": [
+          "(6-16)% increased Damage with Crossbows"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/58",
+      "pointer": "/crafted_mods/58",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelCrossbowReloadSpeed",
+        "type": "Suffix",
+        "group": "CrossbowReloadSpeed",
+        "level": 1,
+        "mods": [
+          "(10-15)% increased Crossbow Reload Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/59",
+      "pointer": "/crafted_mods/59",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelCrossbowSpeed",
+        "type": "Suffix",
+        "group": "CrossbowSpeed",
+        "level": 1,
+        "mods": [
+          "(2-4)% increased Attack Speed with Crossbows"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/60",
+      "pointer": "/crafted_mods/60",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelCurseArea",
+        "type": "Prefix",
+        "group": "CurseAreaOfEffect",
+        "level": 1,
+        "mods": [
+          "(8-12)% increased Area of Effect of Curses"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/61",
+      "pointer": "/crafted_mods/61",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelCurseDelay",
+        "type": "Suffix",
+        "group": "CurseDelay",
+        "level": 1,
+        "mods": [
+          "(5-15)% faster Curse Activation"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/62",
+      "pointer": "/crafted_mods/62",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelCurseDuration",
+        "type": "Suffix",
+        "group": "BaseCurseDuration",
+        "level": 1,
+        "mods": [
+          "(15-25)% increased Curse Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/63",
+      "pointer": "/crafted_mods/63",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelCurseEffect",
+        "type": "Prefix",
+        "group": "CurseEffectivenessForJewel",
+        "level": 1,
+        "mods": [
+          "(2-4)% increased Curse Magnitudes"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/64",
+      "pointer": "/crafted_mods/64",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelDaggerCriticalChance",
+        "type": "Suffix",
+        "group": "CritChanceWithDaggerForJewel",
+        "level": 1,
+        "mods": [
+          "(6-16)% increased Critical Hit Chance with Daggers"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/65",
+      "pointer": "/crafted_mods/65",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelDaggerDamage",
+        "type": "Prefix",
+        "group": "IncreasedDaggerDamageForJewel",
+        "level": 1,
+        "mods": [
+          "(6-16)% increased Damage with Daggers"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/66",
+      "pointer": "/crafted_mods/66",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelDaggerSpeed",
+        "type": "Suffix",
+        "group": "DaggerAttackSpeedForJewel",
+        "level": 1,
+        "mods": [
+          "(2-4)% increased Attack Speed with Daggers"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/67",
+      "pointer": "/crafted_mods/67",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelDamageVsRareOrUnique",
+        "type": "Prefix",
+        "group": "DamageVsRareOrUnique",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Damage with Hits against Rare and Unique Enemies"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/68",
+      "pointer": "/crafted_mods/68",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelDamagefromMana",
+        "type": "Suffix",
+        "group": "DamageRemovedFromManaBeforeLife",
+        "level": 1,
+        "mods": [
+          "(2-4)% of Damage is taken from Mana before Life"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/69",
+      "pointer": "/crafted_mods/69",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelDamagevsArmourBrokenEnemies",
+        "type": "Prefix",
+        "group": "DamagevsArmourBrokenEnemies",
+        "level": 1,
+        "mods": [
+          "(15-25)% increased Damage against Enemies with Fully Broken Armour"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/70",
+      "pointer": "/crafted_mods/70",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelDamagingAilmentDuration",
+        "type": "Suffix",
+        "group": "DamagingAilmentDuration",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Duration of Damaging Ailments on Enemies"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/71",
+      "pointer": "/crafted_mods/71",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelDazeBuildup",
+        "type": "Suffix",
+        "group": "DazeBuildup",
+        "level": 1,
+        "mods": [
+          "(5-10)% chance to Daze on Hit"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/72",
+      "pointer": "/crafted_mods/72",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelDebuffExpiry",
+        "type": "Suffix",
+        "group": "DebuffTimePassed",
+        "level": 1,
+        "mods": [
+          "Debuffs on you expire (5-10)% faster"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/73",
+      "pointer": "/crafted_mods/73",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelElementalAilmentDuration",
+        "type": "Suffix",
+        "group": "ElementalAilmentDuration",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Duration of Ignite, Shock and Chill on Enemies"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/74",
+      "pointer": "/crafted_mods/74",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelElementalDamage",
+        "type": "Prefix",
+        "group": "ElementalDamagePercent",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Elemental Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/75",
+      "pointer": "/crafted_mods/75",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelEmpoweredAttackDamage",
+        "type": "Prefix",
+        "group": "ExertedAttackDamage",
+        "level": 1,
+        "mods": [
+          "Empowered Attacks deal (10-20)% increased Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/76",
+      "pointer": "/crafted_mods/76",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelEnergy",
+        "type": "Suffix",
+        "group": "EnergyGeneration",
+        "level": 1,
+        "mods": [
+          "Meta Skills gain (4-8)% increased Energy"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/77",
+      "pointer": "/crafted_mods/77",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelEnergyShield",
+        "type": "Prefix",
+        "group": "GlobalEnergyShieldPercent",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased maximum Energy Shield"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/78",
+      "pointer": "/crafted_mods/78",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelEnergyShieldDelay",
+        "type": "Prefix",
+        "group": "EnergyShieldDelay",
+        "level": 1,
+        "mods": [
+          "(10-15)% faster start of Energy Shield Recharge"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/79",
+      "pointer": "/crafted_mods/79",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelEnergyShieldRecharge",
+        "type": "Prefix",
+        "group": "EnergyShieldRegeneration",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Energy Shield Recharge Rate"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/80",
+      "pointer": "/crafted_mods/80",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelEvasion",
+        "type": "Prefix",
+        "group": "GlobalEvasionRatingPercent",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Evasion Rating"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/81",
+      "pointer": "/crafted_mods/81",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelFasterAilments",
+        "type": "Suffix",
+        "group": "FasterAilmentDamageForJewel",
+        "level": 1,
+        "mods": [
+          "Damaging Ailments deal damage (3-7)% faster"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/82",
+      "pointer": "/crafted_mods/82",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelFireDamage",
+        "type": "Prefix",
+        "group": "FireDamagePercentage",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Fire Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/83",
+      "pointer": "/crafted_mods/83",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelFirePenetration",
+        "type": "Prefix",
+        "group": "FireResistancePenetration",
+        "level": 1,
+        "mods": [
+          "Damage Penetrates (5-10)% Fire Resistance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/84",
+      "pointer": "/crafted_mods/84",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelFlailCriticalChance",
+        "type": "Suffix",
+        "group": "FlailCriticalChance",
+        "level": 1,
+        "mods": [
+          "(6-16)% increased Critical Hit Chance with Flails"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/85",
+      "pointer": "/crafted_mods/85",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelFlailDamage",
+        "type": "Prefix",
+        "group": "FlailDamage",
+        "level": 1,
+        "mods": [
+          "(6-16)% increased Damage with Flails"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/86",
+      "pointer": "/crafted_mods/86",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelFlaskChargesGained",
+        "type": "Suffix",
+        "group": "IncreasedFlaskChargesGained",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Flask Charges gained"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/87",
+      "pointer": "/crafted_mods/87",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelFlaskDuration",
+        "type": "Suffix",
+        "group": "FlaskDuration",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Flask Effect Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/88",
+      "pointer": "/crafted_mods/88",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelFocusEnergyShield",
+        "type": "Prefix",
+        "group": "FocusEnergyShield",
+        "level": 1,
+        "mods": [
+          "(30-50)% increased Energy Shield from Equipped Focus"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/89",
+      "pointer": "/crafted_mods/89",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelForkingProjectiles",
+        "type": "Suffix",
+        "group": "ForkingProjectiles",
+        "level": 1,
+        "mods": [
+          "Projectiles have (10-15)% chance for an additional Projectile when Forking"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/90",
+      "pointer": "/crafted_mods/90",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelFreezeAmount",
+        "type": "Suffix",
+        "group": "FreezeDamageIncrease",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Freeze Buildup"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/91",
+      "pointer": "/crafted_mods/91",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelFreezeThreshold",
+        "type": "Suffix",
+        "group": "FreezeThreshold",
+        "level": 1,
+        "mods": [
+          "(18-32)% increased Freeze Threshold"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/92",
+      "pointer": "/crafted_mods/92",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelHazardDamage",
+        "type": "Prefix",
+        "group": "HazardDamage",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Hazard Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/93",
+      "pointer": "/crafted_mods/93",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelHeraldDamage",
+        "type": "Prefix",
+        "group": "HeraldDamage",
+        "level": 1,
+        "mods": [
+          "Herald Skills deal (15-25)% increased Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/94",
+      "pointer": "/crafted_mods/94",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelIgniteChance",
+        "type": "Suffix",
+        "group": "IgniteChanceIncrease",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Flammability Magnitude"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/95",
+      "pointer": "/crafted_mods/95",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelIgniteEffect",
+        "type": "Prefix",
+        "group": "IgniteEffect",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Ignite Magnitude"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/96",
+      "pointer": "/crafted_mods/96",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelIncisionChance",
+        "type": "Prefix",
+        "group": "IncisionChance",
+        "level": 1,
+        "mods": [
+          "(15-25)% chance for Attack Hits to apply Incision"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/97",
+      "pointer": "/crafted_mods/97",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelIncreasedDuration",
+        "type": "Suffix",
+        "group": "SkillEffectDuration",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Skill Effect Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/98",
+      "pointer": "/crafted_mods/98",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelKnockback",
+        "type": "Suffix",
+        "group": "KnockbackDistance",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Knockback Distance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/99",
+      "pointer": "/crafted_mods/99",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelLifeCost",
+        "type": "Suffix",
+        "group": "LifeCost",
+        "level": 1,
+        "mods": [
+          "(4-6)% of Skill Mana Costs Converted to Life Costs"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/100",
+      "pointer": "/crafted_mods/100",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelLifeFlaskChargeGen",
+        "type": "Suffix",
+        "group": "LifeFlaskChargePercentGeneration",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Life Flask Charges gained"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/101",
+      "pointer": "/crafted_mods/101",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelLifeFlaskRecovery",
+        "type": "Suffix",
+        "group": "GlobalFlaskLifeRecovery",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Life Recovery from Flasks"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/102",
+      "pointer": "/crafted_mods/102",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelLifeLeech",
+        "type": "Suffix",
+        "group": "LifeLeechAmount",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased amount of Life Leeched"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/103",
+      "pointer": "/crafted_mods/103",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelLifeRecoup",
+        "type": "Suffix",
+        "group": "LifeRecoupForJewel",
+        "level": 1,
+        "mods": [
+          "(2-3)% of Damage taken Recouped as Life"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/104",
+      "pointer": "/crafted_mods/104",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelLifeRegeneration",
+        "type": "Suffix",
+        "group": "LifeRegenerationRate",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Life Regeneration rate"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/105",
+      "pointer": "/crafted_mods/105",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelLifeonKill",
+        "type": "Suffix",
+        "group": "MaximumLifeOnKillPercent",
+        "level": 1,
+        "mods": [
+          "Recover (1-2)% of maximum Life on Kill"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/106",
+      "pointer": "/crafted_mods/106",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelLightningDamage",
+        "type": "Prefix",
+        "group": "LightningDamagePercentage",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Lightning Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/107",
+      "pointer": "/crafted_mods/107",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelLightningPenetration",
+        "type": "Prefix",
+        "group": "LightningResistancePenetration",
+        "level": 1,
+        "mods": [
+          "Damage Penetrates (5-10)% Lightning Resistance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/108",
+      "pointer": "/crafted_mods/108",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMaceDamage",
+        "type": "Prefix",
+        "group": "IncreasedMaceDamageForJewel",
+        "level": 1,
+        "mods": [
+          "(6-16)% increased Damage with Maces"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/109",
+      "pointer": "/crafted_mods/109",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMaceStun",
+        "type": "Suffix",
+        "group": "MaceStun",
+        "level": 1,
+        "mods": [
+          "(15-25)% increased Stun Buildup with Maces"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/110",
+      "pointer": "/crafted_mods/110",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelManaFlaskChargeGen",
+        "type": "Suffix",
+        "group": "ManaFlaskChargePercentGeneration",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Mana Flask Charges gained"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/111",
+      "pointer": "/crafted_mods/111",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelManaFlaskRecovery",
+        "type": "Suffix",
+        "group": "FlaskManaRecovery",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Mana Recovery from Flasks"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/112",
+      "pointer": "/crafted_mods/112",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelManaLeech",
+        "type": "Suffix",
+        "group": "ManaLeechAmount",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased amount of Mana Leeched"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/113",
+      "pointer": "/crafted_mods/113",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelManaRegeneration",
+        "type": "Suffix",
+        "group": "ManaRegeneration",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Mana Regeneration Rate"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/114",
+      "pointer": "/crafted_mods/114",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelManaonKill",
+        "type": "Suffix",
+        "group": "ManaGainedOnKillPercentage",
+        "level": 1,
+        "mods": [
+          "Recover (1-2)% of maximum Mana on Kill"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/115",
+      "pointer": "/crafted_mods/115",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMarkCastSpeed",
+        "type": "Suffix",
+        "group": "MarkCastSpeed",
+        "level": 1,
+        "mods": [
+          "Mark Skills have (5-15)% increased Use Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/116",
+      "pointer": "/crafted_mods/116",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMarkDuration",
+        "type": "Suffix",
+        "group": "MarkDuration",
+        "level": 1,
+        "mods": [
+          "Mark Skills have (18-32)% increased Skill Effect Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/117",
+      "pointer": "/crafted_mods/117",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMarkEffect",
+        "type": "Prefix",
+        "group": "MarkEffect",
+        "level": 1,
+        "mods": [
+          "(4-8)% increased Effect of your Mark Skills"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/118",
+      "pointer": "/crafted_mods/118",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMaximumColdResistance",
+        "type": "Suffix",
+        "group": "MaximumColdResist",
+        "level": 1,
+        "mods": [
+          "+1% to Maximum Cold Resistance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/119",
+      "pointer": "/crafted_mods/119",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMaximumFireResistance",
+        "type": "Suffix",
+        "group": "MaximumFireResist",
+        "level": 1,
+        "mods": [
+          "+1% to Maximum Fire Resistance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/120",
+      "pointer": "/crafted_mods/120",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMaximumLightningResistance",
+        "type": "Suffix",
+        "group": "MaximumLightningResistance",
+        "level": 1,
+        "mods": [
+          "+1% to Maximum Lightning Resistance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/121",
+      "pointer": "/crafted_mods/121",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMaximumRage",
+        "type": "Prefix",
+        "group": "MaximumRage",
+        "level": 1,
+        "mods": [
+          "+(1-2) to Maximum Rage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/122",
+      "pointer": "/crafted_mods/122",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMeleeDamage",
+        "type": "Prefix",
+        "group": "MeleeDamage",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Melee Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/123",
+      "pointer": "/crafted_mods/123",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMeleeDamageIfProjectileHitRecently",
+        "type": "Prefix",
+        "group": "MeleeDamageIfProjectileHitRecently",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/124",
+      "pointer": "/crafted_mods/124",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMinionAccuracy",
+        "type": "Prefix",
+        "group": "MinionAccuracyRatingForJewel",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Minion Accuracy Rating"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/125",
+      "pointer": "/crafted_mods/125",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMinionArea",
+        "type": "Prefix",
+        "group": "MinionAreaOfEffect",
+        "level": 1,
+        "mods": [
+          "Minions have (5-8)% increased Area of Effect"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/126",
+      "pointer": "/crafted_mods/126",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMinionAttackandCastSpeed",
+        "type": "Suffix",
+        "group": "MinionAttackSpeedAndCastSpeed",
+        "level": 1,
+        "mods": [
+          "Minions have (2-4)% increased Attack and Cast Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/127",
+      "pointer": "/crafted_mods/127",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMinionChaosResistance",
+        "type": "Suffix",
+        "group": "MinionChaosResistance",
+        "level": 1,
+        "mods": [
+          "Minions have +(7-13)% to Chaos Resistance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/128",
+      "pointer": "/crafted_mods/128",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMinionCriticalChance",
+        "type": "Suffix",
+        "group": "MinionCriticalStrikeChanceIncrease",
+        "level": 1,
+        "mods": [
+          "Minions have (10-20)% increased Critical Hit Chance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/129",
+      "pointer": "/crafted_mods/129",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMinionCriticalMultiplier",
+        "type": "Suffix",
+        "group": "MinionCriticalStrikeMultiplier",
+        "level": 1,
+        "mods": [
+          "Minions have (15-25)% increased Critical Damage Bonus"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/130",
+      "pointer": "/crafted_mods/130",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMinionDamage",
+        "type": "Prefix",
+        "group": "MinionDamage",
+        "level": 1,
+        "mods": [
+          "Minions deal (5-15)% increased Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/131",
+      "pointer": "/crafted_mods/131",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMinionLife",
+        "type": "Prefix",
+        "group": "MinionLife",
+        "level": 1,
+        "mods": [
+          "Minions have (5-15)% increased maximum Life"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/132",
+      "pointer": "/crafted_mods/132",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMinionPhysicalDamageReduction",
+        "type": "Suffix",
+        "group": "MinionPhysicalDamageReduction",
+        "level": 1,
+        "mods": [
+          "Minions have (6-16)% additional Physical Damage Reduction"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/133",
+      "pointer": "/crafted_mods/133",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMinionResistances",
+        "type": "Suffix",
+        "group": "MinionElementalResistance",
+        "level": 1,
+        "mods": [
+          "Minions have +(5-10)% to all Elemental Resistances"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/134",
+      "pointer": "/crafted_mods/134",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMinionReviveSpeed",
+        "type": "Suffix",
+        "group": "MinionReviveSpeed",
+        "level": 1,
+        "mods": [
+          "Minions Revive (5-15)% faster"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/135",
+      "pointer": "/crafted_mods/135",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelMovementSpeed",
+        "type": "Suffix",
+        "group": "MovementVelocity",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Movement Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/136",
+      "pointer": "/crafted_mods/136",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelOfferingDuration",
+        "type": "Suffix",
+        "group": "OfferingDuration",
+        "level": 1,
+        "mods": [
+          "Offering Skills have (15-25)% increased Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/137",
+      "pointer": "/crafted_mods/137",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelOfferingLife",
+        "type": "Prefix",
+        "group": "OfferingLife",
+        "level": 1,
+        "mods": [
+          "Offerings have (15-25)% increased Maximum Life"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/138",
+      "pointer": "/crafted_mods/138",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelParriedDebuffDuration",
+        "type": "Suffix",
+        "group": "ParriedDebuffDuration",
+        "level": 1,
+        "mods": [
+          "(10-15)% increased Parried Debuff Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/139",
+      "pointer": "/crafted_mods/139",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelParryDamage",
+        "type": "Prefix",
+        "group": "ParryDamage",
+        "level": 1,
+        "mods": [
+          "(15-25)% increased Parry Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/140",
+      "pointer": "/crafted_mods/140",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelPhysicalDamage",
+        "type": "Prefix",
+        "group": "PhysicalDamagePercent",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Global Physical Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/141",
+      "pointer": "/crafted_mods/141",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelPiercingProjectiles",
+        "type": "Suffix",
+        "group": "ChanceToPierce",
+        "level": 1,
+        "mods": [
+          "(10-20)% chance to Pierce an Enemy"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/142",
+      "pointer": "/crafted_mods/142",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelPinBuildup",
+        "type": "Suffix",
+        "group": "PinBuildup",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Pin Buildup"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/143",
+      "pointer": "/crafted_mods/143",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelPlantDamage",
+        "type": "Prefix",
+        "group": "PlantDamageForJewel",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Damage with Plant Skills"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/144",
+      "pointer": "/crafted_mods/144",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelPoisonChance",
+        "type": "Suffix",
+        "group": "BaseChanceToPoison",
+        "level": 1,
+        "mods": [
+          "(5-10)% chance to Poison on Hit"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/145",
+      "pointer": "/crafted_mods/145",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelPoisonDamage",
+        "type": "Prefix",
+        "group": "PoisonEffect",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Magnitude of Poison you inflict"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/146",
+      "pointer": "/crafted_mods/146",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelPoisonDuration",
+        "type": "Suffix",
+        "group": "PoisonDuration",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Poison Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/147",
+      "pointer": "/crafted_mods/147",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelPresenceRadius",
+        "type": "Prefix",
+        "group": "PresenceRadius",
+        "level": 1,
+        "mods": [
+          "(15-25)% increased Presence Area of Effect"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/148",
+      "pointer": "/crafted_mods/148",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelProjectileDamage",
+        "type": "Prefix",
+        "group": "ProjectileDamage",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Projectile Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/149",
+      "pointer": "/crafted_mods/149",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelProjectileDamageIfMeleeHitRecently",
+        "type": "Prefix",
+        "group": "ProjectileDamageIfMeleeHitRecently",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/150",
+      "pointer": "/crafted_mods/150",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelProjectileSpeed",
+        "type": "Prefix",
+        "group": "ProjectileSpeed",
+        "level": 1,
+        "mods": [
+          "(4-8)% increased Projectile Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/151",
+      "pointer": "/crafted_mods/151",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelQuarterstaffDamage",
+        "type": "Prefix",
+        "group": "IncreasedStaffDamageForJewel",
+        "level": 1,
+        "mods": [
+          "(6-16)% increased Damage with Quarterstaves"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/152",
+      "pointer": "/crafted_mods/152",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelQuarterstaffFreezeBuildup",
+        "type": "Suffix",
+        "group": "QuarterstaffFreezeBuildup",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Freeze Buildup with Quarterstaves"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/153",
+      "pointer": "/crafted_mods/153",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelQuarterstaffSpeed",
+        "type": "Suffix",
+        "group": "StaffAttackSpeedForJewel",
+        "level": 1,
+        "mods": [
+          "(2-4)% increased Attack Speed with Quarterstaves"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/154",
+      "pointer": "/crafted_mods/154",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelQuiverEffect",
+        "type": "Prefix",
+        "group": "QuiverModifierEffect",
+        "level": 1,
+        "mods": [
+          "(4-6)% increased bonuses gained from Equipped Quiver"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/155",
+      "pointer": "/crafted_mods/155",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusAccuracy",
+        "type": "Prefix",
+        "group": "IncreasedAccuracyPercent",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Accuracy Rating"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/156",
+      "pointer": "/crafted_mods/156",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusAilmentChance",
+        "type": "Suffix",
+        "group": "AilmentChance",
+        "level": 1,
+        "mods": [
+          "(3-7)% increased chance to inflict Ailments"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/157",
+      "pointer": "/crafted_mods/157",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusAilmentEffect",
+        "type": "Prefix",
+        "group": "AilmentEffect",
+        "level": 1,
+        "mods": [
+          "(3-7)% increased Magnitude of Ailments you inflict"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/158",
+      "pointer": "/crafted_mods/158",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusAilmentThreshold",
+        "type": "Suffix",
+        "group": "IncreasedAilmentThreshold",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Elemental Ailment Threshold"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/159",
+      "pointer": "/crafted_mods/159",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusAilmentThresholdfromEnergyShield",
+        "type": "Suffix",
+        "group": "AilmentThresholdfromEnergyShield",
+        "level": 1,
+        "mods": [
+          "Gain additional Ailment Threshold equal to (1-2)% of maximum Energy Shield"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/160",
+      "pointer": "/crafted_mods/160",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusAreaofEffect",
+        "type": "Prefix",
+        "group": "AreaOfEffect",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Area of Effect"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/161",
+      "pointer": "/crafted_mods/161",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusArmour",
+        "type": "Prefix",
+        "group": "GlobalPhysicalDamageReductionRatingPercent",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Armour"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/162",
+      "pointer": "/crafted_mods/162",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusArmourBreak",
+        "type": "Prefix",
+        "group": "ArmourBreak",
+        "level": 1,
+        "mods": [
+          "Break (1-2)% increased Armour"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/163",
+      "pointer": "/crafted_mods/163",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusArmourBreakDuration",
+        "type": "Suffix",
+        "group": "ArmourBreakDuration",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Armour Break Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/164",
+      "pointer": "/crafted_mods/164",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusAttackCriticalChance",
+        "type": "Suffix",
+        "group": "AttackCriticalStrikeChance",
+        "level": 1,
+        "mods": [
+          "(3-7)% increased Critical Hit Chance for Attacks"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/165",
+      "pointer": "/crafted_mods/165",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusAttackCriticalDamage",
+        "type": "Suffix",
+        "group": "AttackCriticalStrikeMultiplier",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Critical Damage Bonus for Attack Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/166",
+      "pointer": "/crafted_mods/166",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusAttackDamage",
+        "type": "Prefix",
+        "group": "AttackDamage",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Attack Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/167",
+      "pointer": "/crafted_mods/167",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusAttackSpeed",
+        "type": "Suffix",
+        "group": "IncreasedAttackSpeed",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Attack Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/168",
+      "pointer": "/crafted_mods/168",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusAuraEffect",
+        "type": "Prefix",
+        "group": "AuraEffectForJewel",
+        "level": 1,
+        "mods": [
+          "Aura Skills have (1-3)% increased Magnitudes"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/169",
+      "pointer": "/crafted_mods/169",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusAxeDamage",
+        "type": "Prefix",
+        "group": "IncreasedAxeDamageForJewel",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Damage with Axes"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/170",
+      "pointer": "/crafted_mods/170",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusAxeSpeed",
+        "type": "Suffix",
+        "group": "AxeAttackSpeedForJewel",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Attack Speed with Axes"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/171",
+      "pointer": "/crafted_mods/171",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusBannerArea",
+        "type": "Prefix",
+        "group": "BannerArea",
+        "level": 1,
+        "mods": [
+          "Banner Skills have (2-3)% increased Area of Effect"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/172",
+      "pointer": "/crafted_mods/172",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusBannerDuration",
+        "type": "Suffix",
+        "group": "BannerDuration",
+        "level": 1,
+        "mods": [
+          "Banner Skills have (3-4)% increased Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/173",
+      "pointer": "/crafted_mods/173",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusBannerValourGained",
+        "type": "Suffix",
+        "group": "BannerValourGained",
+        "level": 1,
+        "mods": [
+          "(8-12)% increased Glory generation for Banner Skills"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/174",
+      "pointer": "/crafted_mods/174",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusBleedingChance",
+        "type": "Prefix",
+        "group": "BaseChanceToBleed",
+        "level": 1,
+        "mods": [
+          "1% chance to inflict Bleeding on Hit"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/175",
+      "pointer": "/crafted_mods/175",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusBleedingDuration",
+        "type": "Suffix",
+        "group": "BleedDuration",
+        "level": 1,
+        "mods": [
+          "(3-7)% increased Bleeding Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/176",
+      "pointer": "/crafted_mods/176",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusBleedingEffect",
+        "type": "Prefix",
+        "group": "BleedDotMultiplier",
+        "level": 1,
+        "mods": [
+          "(3-7)% increased Magnitude of Bleeding you inflict"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/177",
+      "pointer": "/crafted_mods/177",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusBlindEffect",
+        "type": "Prefix",
+        "group": "BlindEffect",
+        "level": 1,
+        "mods": [
+          "(3-5)% increased Blind Effect"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/178",
+      "pointer": "/crafted_mods/178",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusBlindonHit",
+        "type": "Suffix",
+        "group": "AttacksBlindOnHitChance",
+        "level": 1,
+        "mods": [
+          "1% chance to Blind Enemies on Hit with Attacks"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/179",
+      "pointer": "/crafted_mods/179",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusBlock",
+        "type": "Prefix",
+        "group": "IncreasedBlockChance",
+        "level": 1,
+        "mods": [
+          "(1-3)% increased Block chance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/180",
+      "pointer": "/crafted_mods/180",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusBowAccuracyRating",
+        "type": "Prefix",
+        "group": "BowIncreasedAccuracyRating",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Accuracy Rating with Bows"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/181",
+      "pointer": "/crafted_mods/181",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusBowDamage",
+        "type": "Prefix",
+        "group": "IncreasedBowDamageForJewel",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Damage with Bows"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/182",
+      "pointer": "/crafted_mods/182",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusBowSpeed",
+        "type": "Suffix",
+        "group": "BowAttackSpeedForJewel",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Attack Speed with Bows"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/183",
+      "pointer": "/crafted_mods/183",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusCastSpeed",
+        "type": "Suffix",
+        "group": "IncreasedCastSpeed",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Cast Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/184",
+      "pointer": "/crafted_mods/184",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusChainFromTerrain",
+        "type": "Suffix",
+        "group": "ChainFromTerrain",
+        "level": 1,
+        "mods": [
+          "Projectiles have (1-2)% chance to Chain an additional time from terrain"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/185",
+      "pointer": "/crafted_mods/185",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusChaosDamage",
+        "type": "Prefix",
+        "group": "IncreasedChaosDamage",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Chaos Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/186",
+      "pointer": "/crafted_mods/186",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusCharmChargesGained",
+        "type": "Suffix",
+        "group": "CharmChargesGained",
+        "level": 1,
+        "mods": [
+          "(3-7)% increased Charm Charges gained"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/187",
+      "pointer": "/crafted_mods/187",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusCharmDamageWhileUsing",
+        "type": "Prefix",
+        "group": "CharmDamageWhileUsing",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Damage while you have an active Charm"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/188",
+      "pointer": "/crafted_mods/188",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusCharmDuration",
+        "type": "Suffix",
+        "group": "CharmDuration",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Charm Effect Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/189",
+      "pointer": "/crafted_mods/189",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusChillDuration",
+        "type": "Suffix",
+        "group": "IncreasedChillDuration",
+        "level": 1,
+        "mods": [
+          "(6-12)% increased Chill Duration on Enemies"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/190",
+      "pointer": "/crafted_mods/190",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusColdDamage",
+        "type": "Prefix",
+        "group": "ColdDamagePercentage",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Cold Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/191",
+      "pointer": "/crafted_mods/191",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusColdPenetration",
+        "type": "Prefix",
+        "group": "ColdResistancePenetration",
+        "level": 1,
+        "mods": [
+          "Damage Penetrates (1-2)% Cold Resistance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/192",
+      "pointer": "/crafted_mods/192",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusCompanionDamage",
+        "type": "Prefix",
+        "group": "CompanionDamage",
+        "level": 1,
+        "mods": [
+          "Companions deal (2-3)% increased Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/193",
+      "pointer": "/crafted_mods/193",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusCompanionLife",
+        "type": "Prefix",
+        "group": "CompanionLife",
+        "level": 1,
+        "mods": [
+          "Companions have (2-3)% increased maximum Life"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/194",
+      "pointer": "/crafted_mods/194",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusCooldownSpeed",
+        "type": "Suffix",
+        "group": "GlobalCooldownRecovery",
+        "level": 1,
+        "mods": [
+          "(1-3)% increased Cooldown Recovery Rate"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/195",
+      "pointer": "/crafted_mods/195",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusCorpses",
+        "type": "Prefix",
+        "group": "DamageIfConsumedCorpse",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Damage if you have Consumed a Corpse Recently"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/196",
+      "pointer": "/crafted_mods/196",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusCriticalAilmentEffect",
+        "type": "Prefix",
+        "group": "CriticalAilmentEffect",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Magnitude of Damaging Ailments you inflict with Critical Hits"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/197",
+      "pointer": "/crafted_mods/197",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusCriticalChance",
+        "type": "Suffix",
+        "group": "CriticalStrikeChance",
+        "level": 1,
+        "mods": [
+          "(3-7)% increased Critical Hit Chance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/198",
+      "pointer": "/crafted_mods/198",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusCriticalDamage",
+        "type": "Suffix",
+        "group": "CriticalStrikeMultiplier",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Critical Damage Bonus"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/199",
+      "pointer": "/crafted_mods/199",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusCrossbowDamage",
+        "type": "Prefix",
+        "group": "CrossbowDamage",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Damage with Crossbows"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/200",
+      "pointer": "/crafted_mods/200",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusCrossbowReloadSpeed",
+        "type": "Suffix",
+        "group": "CrossbowReloadSpeed",
+        "level": 1,
+        "mods": [
+          "(5-7)% increased Crossbow Reload Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/201",
+      "pointer": "/crafted_mods/201",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusCrossbowSpeed",
+        "type": "Suffix",
+        "group": "CrossbowSpeed",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Attack Speed with Crossbows"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/202",
+      "pointer": "/crafted_mods/202",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusCurseArea",
+        "type": "Prefix",
+        "group": "CurseAreaOfEffect",
+        "level": 1,
+        "mods": [
+          "(3-6)% increased Area of Effect of Curses"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/203",
+      "pointer": "/crafted_mods/203",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusCurseDuration",
+        "type": "Suffix",
+        "group": "BaseCurseDuration",
+        "level": 1,
+        "mods": [
+          "(2-4)% increased Curse Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/204",
+      "pointer": "/crafted_mods/204",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusCurseEffect",
+        "type": "Prefix",
+        "group": "CurseEffectivenessForJewel",
+        "level": 1,
+        "mods": [
+          "1% increased Curse Magnitudes"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/205",
+      "pointer": "/crafted_mods/205",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusDaggerCriticalChance",
+        "type": "Suffix",
+        "group": "CritChanceWithDaggerForJewel",
+        "level": 1,
+        "mods": [
+          "(3-7)% increased Critical Hit Chance with Daggers"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/206",
+      "pointer": "/crafted_mods/206",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusDaggerDamage",
+        "type": "Prefix",
+        "group": "IncreasedDaggerDamageForJewel",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Damage with Daggers"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/207",
+      "pointer": "/crafted_mods/207",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusDaggerSpeed",
+        "type": "Suffix",
+        "group": "DaggerAttackSpeedForJewel",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Attack Speed with Daggers"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/208",
+      "pointer": "/crafted_mods/208",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusDamageVsRareOrUnique",
+        "type": "Prefix",
+        "group": "DamageVsRareOrUnique",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Damage with Hits against Rare and Unique Enemies"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/209",
+      "pointer": "/crafted_mods/209",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusDamagefromMana",
+        "type": "Suffix",
+        "group": "DamageRemovedFromManaBeforeLife",
+        "level": 1,
+        "mods": [
+          "1% of Damage is taken from Mana before Life"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/210",
+      "pointer": "/crafted_mods/210",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusDamagevsArmourBrokenEnemies",
+        "type": "Prefix",
+        "group": "DamagevsArmourBrokenEnemies",
+        "level": 1,
+        "mods": [
+          "(2-4)% increased Damage against Enemies with Fully Broken Armour"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/211",
+      "pointer": "/crafted_mods/211",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusDamagingAilmentDuration",
+        "type": "Suffix",
+        "group": "DamagingAilmentDuration",
+        "level": 1,
+        "mods": [
+          "(3-5)% increased Duration of Damaging Ailments on Enemies"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/212",
+      "pointer": "/crafted_mods/212",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusDazeBuildup",
+        "type": "Suffix",
+        "group": "DazeBuildup",
+        "level": 1,
+        "mods": [
+          "1% chance to Daze on Hit"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/213",
+      "pointer": "/crafted_mods/213",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusDebuffExpiry",
+        "type": "Suffix",
+        "group": "DebuffTimePassed",
+        "level": 1,
+        "mods": [
+          "Debuffs on you expire (3-5)% faster"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/214",
+      "pointer": "/crafted_mods/214",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusElementalAilmentDuration",
+        "type": "Suffix",
+        "group": "ElementalAilmentDuration",
+        "level": 1,
+        "mods": [
+          "(3-5)% increased Duration of Ignite, Shock and Chill on Enemies"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/215",
+      "pointer": "/crafted_mods/215",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusElementalDamage",
+        "type": "Prefix",
+        "group": "ElementalDamagePercent",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Elemental Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/216",
+      "pointer": "/crafted_mods/216",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusEmpoweredAttackDamage",
+        "type": "Prefix",
+        "group": "ExertedAttackDamage",
+        "level": 1,
+        "mods": [
+          "Empowered Attacks deal (2-3)% increased Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/217",
+      "pointer": "/crafted_mods/217",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusEnergy",
+        "type": "Suffix",
+        "group": "EnergyGeneration",
+        "level": 1,
+        "mods": [
+          "Meta Skills gain (2-4)% increased Energy"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/218",
+      "pointer": "/crafted_mods/218",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusEnergyShield",
+        "type": "Prefix",
+        "group": "GlobalEnergyShieldPercent",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased maximum Energy Shield"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/219",
+      "pointer": "/crafted_mods/219",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusEnergyShieldDelay",
+        "type": "Prefix",
+        "group": "EnergyShieldDelay",
+        "level": 1,
+        "mods": [
+          "(5-7)% faster start of Energy Shield Recharge"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/220",
+      "pointer": "/crafted_mods/220",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusEnergyShieldRecharge",
+        "type": "Prefix",
+        "group": "EnergyShieldRegeneration",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Energy Shield Recharge Rate"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/221",
+      "pointer": "/crafted_mods/221",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusEvasion",
+        "type": "Prefix",
+        "group": "GlobalEvasionRatingPercent",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Evasion Rating"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/222",
+      "pointer": "/crafted_mods/222",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusFasterAilments",
+        "type": "Suffix",
+        "group": "FasterAilmentDamageForJewel",
+        "level": 1,
+        "mods": [
+          "Damaging Ailments deal damage (2-3)% faster"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/223",
+      "pointer": "/crafted_mods/223",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusFireDamage",
+        "type": "Prefix",
+        "group": "FireDamagePercentage",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Fire Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/224",
+      "pointer": "/crafted_mods/224",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusFirePenetration",
+        "type": "Prefix",
+        "group": "FireResistancePenetration",
+        "level": 1,
+        "mods": [
+          "Damage Penetrates (1-2)% Fire Resistance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/225",
+      "pointer": "/crafted_mods/225",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusFlailCriticalChance",
+        "type": "Suffix",
+        "group": "FlailCriticalChance",
+        "level": 1,
+        "mods": [
+          "(3-7)% increased Critical Hit Chance with Flails"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/226",
+      "pointer": "/crafted_mods/226",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusFlailDamage",
+        "type": "Prefix",
+        "group": "FlailDamage",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Damage with Flails"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/227",
+      "pointer": "/crafted_mods/227",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusFlaskChargesGained",
+        "type": "Suffix",
+        "group": "IncreasedFlaskChargesGained",
+        "level": 1,
+        "mods": [
+          "(3-5)% increased Flask Charges gained"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/228",
+      "pointer": "/crafted_mods/228",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusFlaskDuration",
+        "type": "Suffix",
+        "group": "FlaskDuration",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Flask Effect Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/229",
+      "pointer": "/crafted_mods/229",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusFocusEnergyShield",
+        "type": "Prefix",
+        "group": "FocusEnergyShield",
+        "level": 1,
+        "mods": [
+          "(15-25)% increased Energy Shield from Equipped Focus"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/230",
+      "pointer": "/crafted_mods/230",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusForkingProjectiles",
+        "type": "Suffix",
+        "group": "ForkingProjectiles",
+        "level": 1,
+        "mods": [
+          "Projectiles have (5-7)% chance for an additional Projectile when Forking"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/231",
+      "pointer": "/crafted_mods/231",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusFreezeAmount",
+        "type": "Suffix",
+        "group": "FreezeDamageIncrease",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Freeze Buildup"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/232",
+      "pointer": "/crafted_mods/232",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusFreezeThreshold",
+        "type": "Suffix",
+        "group": "FreezeThreshold",
+        "level": 1,
+        "mods": [
+          "(2-4)% increased Freeze Threshold"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/233",
+      "pointer": "/crafted_mods/233",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusHazardDamage",
+        "type": "Prefix",
+        "group": "HazardDamage",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Hazard Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/234",
+      "pointer": "/crafted_mods/234",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusHeraldDamage",
+        "type": "Prefix",
+        "group": "HeraldDamage",
+        "level": 1,
+        "mods": [
+          "Herald Skills deal (2-4)% increased Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/235",
+      "pointer": "/crafted_mods/235",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusIgniteChance",
+        "type": "Suffix",
+        "group": "IgniteChanceIncrease",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Flammability Magnitude"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/236",
+      "pointer": "/crafted_mods/236",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusIgniteEffect",
+        "type": "Prefix",
+        "group": "IgniteEffect",
+        "level": 1,
+        "mods": [
+          "(3-7)% increased Ignite Magnitude"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/237",
+      "pointer": "/crafted_mods/237",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusIncColdFreToLightning",
+        "type": "Prefix",
+        "group": "IncreasedColdFreToLightning",
+        "level": 1,
+        "mods": [
+          "Increases and Reductions to",
+          " Cold and Fire Damage in Radius are transformed to apply to Lightning Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/238",
+      "pointer": "/crafted_mods/238",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusIncLightningColdToFire",
+        "type": "Prefix",
+        "group": "IncreasedLightningColdToFire",
+        "level": 1,
+        "mods": [
+          "Increases and Reductions to",
+          " Cold and Lightning Damage in Radius are transformed to apply to Fire Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/239",
+      "pointer": "/crafted_mods/239",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusIncLightningFireToCold",
+        "type": "Prefix",
+        "group": "IncreasedLightningFireToCold",
+        "level": 1,
+        "mods": [
+          "Increases and Reductions to",
+          " Fire and Lightning Damage in Radius are transformed to apply to Cold Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/240",
+      "pointer": "/crafted_mods/240",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusIncisionChance",
+        "type": "Prefix",
+        "group": "IncisionChance",
+        "level": 1,
+        "mods": [
+          "(3-5)% chance for Attack Hits to apply Incision"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/241",
+      "pointer": "/crafted_mods/241",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusIncreasedDuration",
+        "type": "Suffix",
+        "group": "SkillEffectDuration",
+        "level": 1,
+        "mods": [
+          "(3-5)% increased Skill Effect Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/242",
+      "pointer": "/crafted_mods/242",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusKnockback",
+        "type": "Suffix",
+        "group": "KnockbackDistance",
+        "level": 1,
+        "mods": [
+          "(3-7)% increased Knockback Distance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/243",
+      "pointer": "/crafted_mods/243",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusLargeSize",
+        "type": "Prefix",
+        "group": "JewelRadiusLargerRadius",
+        "level": 1,
+        "mods": [
+          "Upgrades Radius to Large"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/244",
+      "pointer": "/crafted_mods/244",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusLifeCost",
+        "type": "Suffix",
+        "group": "LifeCost",
+        "level": 1,
+        "mods": [
+          "(2-3)% of Skill Mana Costs Converted to Life Costs"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/245",
+      "pointer": "/crafted_mods/245",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusLifeFlaskChargeGen",
+        "type": "Suffix",
+        "group": "LifeFlaskChargePercentGeneration",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Life Flask Charges gained"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/246",
+      "pointer": "/crafted_mods/246",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusLifeFlaskRecovery",
+        "type": "Suffix",
+        "group": "GlobalFlaskLifeRecovery",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Life Recovery from Flasks"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/247",
+      "pointer": "/crafted_mods/247",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusLifeLeech",
+        "type": "Suffix",
+        "group": "LifeLeechAmount",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased amount of Life Leeched"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/248",
+      "pointer": "/crafted_mods/248",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusLifeRecoup",
+        "type": "Suffix",
+        "group": "LifeRecoupForJewel",
+        "level": 1,
+        "mods": [
+          "1% of Damage taken Recouped as Life"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/249",
+      "pointer": "/crafted_mods/249",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusLifeRegeneration",
+        "type": "Suffix",
+        "group": "LifeRegenerationRate",
+        "level": 1,
+        "mods": [
+          "(3-5)% increased Life Regeneration rate"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/250",
+      "pointer": "/crafted_mods/250",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusLifeonKill",
+        "type": "Suffix",
+        "group": "MaximumLifeOnKillPercent",
+        "level": 1,
+        "mods": [
+          "Recover 1% of maximum Life on Kill"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/251",
+      "pointer": "/crafted_mods/251",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusLightningDamage",
+        "type": "Prefix",
+        "group": "LightningDamagePercentage",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Lightning Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/252",
+      "pointer": "/crafted_mods/252",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusLightningPenetration",
+        "type": "Prefix",
+        "group": "LightningResistancePenetration",
+        "level": 1,
+        "mods": [
+          "Damage Penetrates (1-2)% Lightning Resistance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/253",
+      "pointer": "/crafted_mods/253",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusMaceDamage",
+        "type": "Prefix",
+        "group": "IncreasedMaceDamageForJewel",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Damage with Maces"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/254",
+      "pointer": "/crafted_mods/254",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusMaceStun",
+        "type": "Suffix",
+        "group": "MaceStun",
+        "level": 1,
+        "mods": [
+          "(6-12)% increased Stun Buildup with Maces"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/255",
+      "pointer": "/crafted_mods/255",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusManaFlaskChargeGen",
+        "type": "Suffix",
+        "group": "ManaFlaskChargePercentGeneration",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Mana Flask Charges gained"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/256",
+      "pointer": "/crafted_mods/256",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusManaFlaskRecovery",
+        "type": "Suffix",
+        "group": "FlaskManaRecovery",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Mana Recovery from Flasks"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/257",
+      "pointer": "/crafted_mods/257",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusManaLeech",
+        "type": "Suffix",
+        "group": "ManaLeechAmount",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased amount of Mana Leeched"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/258",
+      "pointer": "/crafted_mods/258",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusManaRegeneration",
+        "type": "Suffix",
+        "group": "ManaRegeneration",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Mana Regeneration Rate"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/259",
+      "pointer": "/crafted_mods/259",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusManaonKill",
+        "type": "Suffix",
+        "group": "ManaGainedOnKillPercentage",
+        "level": 1,
+        "mods": [
+          "Recover 1% of maximum Mana on Kill"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/260",
+      "pointer": "/crafted_mods/260",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusMarkCastSpeed",
+        "type": "Suffix",
+        "group": "MarkCastSpeed",
+        "level": 1,
+        "mods": [
+          "Mark Skills have (2-3)% increased Use Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/261",
+      "pointer": "/crafted_mods/261",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusMarkDuration",
+        "type": "Suffix",
+        "group": "MarkDuration",
+        "level": 1,
+        "mods": [
+          "Mark Skills have (3-4)% increased Skill Effect Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/262",
+      "pointer": "/crafted_mods/262",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusMarkEffect",
+        "type": "Prefix",
+        "group": "MarkEffect",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Effect of your Mark Skills"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/263",
+      "pointer": "/crafted_mods/263",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusMaximumRage",
+        "type": "Prefix",
+        "group": "MaximumRage",
+        "level": 1,
+        "mods": [
+          "+1 to Maximum Rage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/264",
+      "pointer": "/crafted_mods/264",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusMediumSize",
+        "type": "Prefix",
+        "group": "JewelRadiusLargerRadius",
+        "level": 1,
+        "mods": [
+          "Upgrades Radius to Medium"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/265",
+      "pointer": "/crafted_mods/265",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusMeleeDamage",
+        "type": "Prefix",
+        "group": "MeleeDamage",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Melee Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/266",
+      "pointer": "/crafted_mods/266",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusMeleeDamageIfProjectileHitRecently",
+        "type": "Prefix",
+        "group": "MeleeDamageIfProjectileHitRecently",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/267",
+      "pointer": "/crafted_mods/267",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusMinionAccuracy",
+        "type": "Prefix",
+        "group": "MinionAccuracyRatingForJewel",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Minion Accuracy Rating"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/268",
+      "pointer": "/crafted_mods/268",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusMinionArea",
+        "type": "Prefix",
+        "group": "MinionAreaOfEffect",
+        "level": 1,
+        "mods": [
+          "Minions have (3-5)% increased Area of Effect"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/269",
+      "pointer": "/crafted_mods/269",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusMinionAttackandCastSpeed",
+        "type": "Suffix",
+        "group": "MinionAttackSpeedAndCastSpeed",
+        "level": 1,
+        "mods": [
+          "Minions have (1-2)% increased Attack and Cast Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/270",
+      "pointer": "/crafted_mods/270",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusMinionChaosResistance",
+        "type": "Suffix",
+        "group": "MinionChaosResistance",
+        "level": 1,
+        "mods": [
+          "Minions have +(1-2)% to Chaos Resistance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/271",
+      "pointer": "/crafted_mods/271",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusMinionCriticalChance",
+        "type": "Suffix",
+        "group": "MinionCriticalStrikeChanceIncrease",
+        "level": 1,
+        "mods": [
+          "Minions have (5-10)% increased Critical Hit Chance"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/272",
+      "pointer": "/crafted_mods/272",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusMinionCriticalMultiplier",
+        "type": "Suffix",
+        "group": "MinionCriticalStrikeMultiplier",
+        "level": 1,
+        "mods": [
+          "Minions have (6-12)% increased Critical Damage Bonus"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/273",
+      "pointer": "/crafted_mods/273",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusMinionDamage",
+        "type": "Prefix",
+        "group": "MinionDamage",
+        "level": 1,
+        "mods": [
+          "Minions deal (1-2)% increased Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/274",
+      "pointer": "/crafted_mods/274",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusMinionLife",
+        "type": "Prefix",
+        "group": "MinionLife",
+        "level": 1,
+        "mods": [
+          "Minions have (1-2)% increased maximum Life"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/275",
+      "pointer": "/crafted_mods/275",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusMinionPhysicalDamageReduction",
+        "type": "Suffix",
+        "group": "MinionPhysicalDamageReduction",
+        "level": 1,
+        "mods": [
+          "Minions have (1-2)% additional Physical Damage Reduction"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/276",
+      "pointer": "/crafted_mods/276",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusMinionResistances",
+        "type": "Suffix",
+        "group": "MinionElementalResistance",
+        "level": 1,
+        "mods": [
+          "Minions have +(1-2)% to all Elemental Resistances"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/277",
+      "pointer": "/crafted_mods/277",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusMinionReviveSpeed",
+        "type": "Suffix",
+        "group": "MinionReviveSpeed",
+        "level": 1,
+        "mods": [
+          "Minions Revive (3-7)% faster"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/278",
+      "pointer": "/crafted_mods/278",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusMovementSpeed",
+        "type": "Suffix",
+        "group": "MovementVelocity",
+        "level": 1,
+        "mods": [
+          "1% increased Movement Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/279",
+      "pointer": "/crafted_mods/279",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusNotableEffect",
+        "type": "Suffix",
+        "group": "JewelRadiusSmallNodeEffect",
+        "level": 1,
+        "mods": [
+          "(15-25)% increased Effect of Small Passive Skills in Radius"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/280",
+      "pointer": "/crafted_mods/280",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusNotableEffectNew",
+        "type": "Suffix",
+        "group": "JewelRadiusNotableEffect",
+        "level": 1,
+        "mods": [
+          "(15-25)% increased Effect of Notable Passive Skills in Radius"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/281",
+      "pointer": "/crafted_mods/281",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusOfferingDuration",
+        "type": "Suffix",
+        "group": "OfferingDuration",
+        "level": 1,
+        "mods": [
+          "Offering Skills have (6-12)% increased Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/282",
+      "pointer": "/crafted_mods/282",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusOfferingLife",
+        "type": "Prefix",
+        "group": "OfferingLife",
+        "level": 1,
+        "mods": [
+          "Offerings have (2-3)% increased Maximum Life"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/283",
+      "pointer": "/crafted_mods/283",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusParriedDebuffDuration",
+        "type": "Suffix",
+        "group": "ParriedDebuffDuration",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Parried Debuff Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/284",
+      "pointer": "/crafted_mods/284",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusParryDamage",
+        "type": "Prefix",
+        "group": "ParryDamage",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Parry Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/285",
+      "pointer": "/crafted_mods/285",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusPhysicalDamage",
+        "type": "Prefix",
+        "group": "PhysicalDamagePercent",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Global Physical Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/286",
+      "pointer": "/crafted_mods/286",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusPiercingProjectiles",
+        "type": "Suffix",
+        "group": "ChanceToPierce",
+        "level": 1,
+        "mods": [
+          "(5-10)% chance to Pierce an Enemy"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/287",
+      "pointer": "/crafted_mods/287",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusPinBuildup",
+        "type": "Suffix",
+        "group": "PinBuildup",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Pin Buildup"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/288",
+      "pointer": "/crafted_mods/288",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusPlantDamage",
+        "type": "Prefix",
+        "group": "PlantDamageForJewel",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Damage with Plant Skills"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/289",
+      "pointer": "/crafted_mods/289",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusPoisonChance",
+        "type": "Suffix",
+        "group": "BaseChanceToPoison",
+        "level": 1,
+        "mods": [
+          "1% chance to Poison on Hit"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/290",
+      "pointer": "/crafted_mods/290",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusPoisonDamage",
+        "type": "Prefix",
+        "group": "PoisonEffect",
+        "level": 1,
+        "mods": [
+          "(3-7)% increased Magnitude of Poison you inflict"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/291",
+      "pointer": "/crafted_mods/291",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusPoisonDuration",
+        "type": "Suffix",
+        "group": "PoisonDuration",
+        "level": 1,
+        "mods": [
+          "(3-7)% increased Poison Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/292",
+      "pointer": "/crafted_mods/292",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusPresenceRadius",
+        "type": "Prefix",
+        "group": "PresenceRadius",
+        "level": 1,
+        "mods": [
+          "(8-12)% increased Presence Area of Effect"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/293",
+      "pointer": "/crafted_mods/293",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusProjectileDamage",
+        "type": "Prefix",
+        "group": "ProjectileDamage",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Projectile Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/294",
+      "pointer": "/crafted_mods/294",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusProjectileDamageIfMeleeHitRecently",
+        "type": "Prefix",
+        "group": "ProjectileDamageIfMeleeHitRecently",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/295",
+      "pointer": "/crafted_mods/295",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusProjectileSpeed",
+        "type": "Prefix",
+        "group": "ProjectileSpeed",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Projectile Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/296",
+      "pointer": "/crafted_mods/296",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusQuarterstaffDamage",
+        "type": "Prefix",
+        "group": "IncreasedStaffDamageForJewel",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Damage with Quarterstaves"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/297",
+      "pointer": "/crafted_mods/297",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusQuarterstaffFreezeBuildup",
+        "type": "Suffix",
+        "group": "QuarterstaffFreezeBuildup",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Freeze Buildup with Quarterstaves"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/298",
+      "pointer": "/crafted_mods/298",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusQuarterstaffSpeed",
+        "type": "Suffix",
+        "group": "StaffAttackSpeedForJewel",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Attack Speed with Quarterstaves"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/299",
+      "pointer": "/crafted_mods/299",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusQuiverEffect",
+        "type": "Prefix",
+        "group": "QuiverModifierEffect",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased bonuses gained from Equipped Quiver"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/300",
+      "pointer": "/crafted_mods/300",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusRageonHit",
+        "type": "Suffix",
+        "group": "RageOnHit",
+        "level": 1,
+        "mods": [
+          "Gain 1 Rage on Melee Hit"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/301",
+      "pointer": "/crafted_mods/301",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusRagewhenHit",
+        "type": "Suffix",
+        "group": "GainRageWhenHit",
+        "level": 1,
+        "mods": [
+          "Gain (1-2) Rage when Hit by an Enemy"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/302",
+      "pointer": "/crafted_mods/302",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusShapeshiftDamage",
+        "type": "Prefix",
+        "group": "ShapeshiftDamageForJewel",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Damage while Shapeshifted"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/303",
+      "pointer": "/crafted_mods/303",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusShapeshiftSpeed",
+        "type": "Suffix",
+        "group": "ShapeshiftSkillSpeedForJewel",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Skill Speed while Shapeshifted"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/304",
+      "pointer": "/crafted_mods/304",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusShieldDefences",
+        "type": "Prefix",
+        "group": "ShieldArmourIncrease",
+        "level": 1,
+        "mods": [
+          "(8-15)% increased Armour, Evasion and Energy Shield from Equipped Shield"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/305",
+      "pointer": "/crafted_mods/305",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusShockChance",
+        "type": "Suffix",
+        "group": "ShockChanceIncrease",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased chance to Shock"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/306",
+      "pointer": "/crafted_mods/306",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusShockDuration",
+        "type": "Suffix",
+        "group": "ShockDuration",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Shock Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/307",
+      "pointer": "/crafted_mods/307",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusShockEffect",
+        "type": "Prefix",
+        "group": "ShockEffect",
+        "level": 1,
+        "mods": [
+          "(5-7)% increased Magnitude of Shock you inflict"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/308",
+      "pointer": "/crafted_mods/308",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusSlowEffectOnSelf",
+        "type": "Suffix",
+        "group": "SlowPotency",
+        "level": 1,
+        "mods": [
+          "(2-5)% reduced Slowing Potency of Debuffs on You"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/309",
+      "pointer": "/crafted_mods/309",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusSmallNodeEffect",
+        "type": "Suffix",
+        "group": "JewelRadiusSmallNodeEffect",
+        "level": 1,
+        "mods": [
+          "(15-25)% increased Effect of Small Passive Skills in Radius"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/310",
+      "pointer": "/crafted_mods/310",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusSpearAttackSpeed",
+        "type": "Suffix",
+        "group": "SpearAttackSpeed",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Attack Speed with Spears"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/311",
+      "pointer": "/crafted_mods/311",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusSpearCriticalDamage",
+        "type": "Suffix",
+        "group": "SpearCriticalDamage",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Critical Damage Bonus with Spears"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/312",
+      "pointer": "/crafted_mods/312",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusSpearDamage",
+        "type": "Prefix",
+        "group": "SpearDamage",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Damage with Spears"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/313",
+      "pointer": "/crafted_mods/313",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusSpellCriticalChance",
+        "type": "Suffix",
+        "group": "SpellCriticalStrikeChance",
+        "level": 1,
+        "mods": [
+          "(3-7)% increased Critical Hit Chance for Spells"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/314",
+      "pointer": "/crafted_mods/314",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusSpellCriticalDamage",
+        "type": "Suffix",
+        "group": "SpellCritMultiplierForJewel",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Critical Spell Damage Bonus"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/315",
+      "pointer": "/crafted_mods/315",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusSpellDamage",
+        "type": "Prefix",
+        "group": "WeaponSpellDamage",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Spell Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/316",
+      "pointer": "/crafted_mods/316",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusStunBuildup",
+        "type": "Suffix",
+        "group": "StunDamageIncrease",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Stun Buildup"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/317",
+      "pointer": "/crafted_mods/317",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusStunThreshold",
+        "type": "Suffix",
+        "group": "IncreasedStunThreshold",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Stun Threshold"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/318",
+      "pointer": "/crafted_mods/318",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusStunThresholdDuringParry",
+        "type": "Suffix",
+        "group": "StunThresholdDuringParry",
+        "level": 1,
+        "mods": [
+          "(8-12)% increased Stun Threshold while Parrying"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/319",
+      "pointer": "/crafted_mods/319",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusStunThresholdIfNotStunnedRecently",
+        "type": "Suffix",
+        "group": "IncreasedStunThresholdIfNoRecentStun",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Stun Threshold if you haven't been Stunned Recently"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/320",
+      "pointer": "/crafted_mods/320",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusStunThresholdfromEnergyShield",
+        "type": "Suffix",
+        "group": "StunThresholdfromEnergyShield",
+        "level": 1,
+        "mods": [
+          "Gain additional Stun Threshold equal to (1-2)% of maximum Energy Shield"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/321",
+      "pointer": "/crafted_mods/321",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusSwordDamage",
+        "type": "Prefix",
+        "group": "IncreasedSwordDamageForJewel",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Damage with Swords"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/322",
+      "pointer": "/crafted_mods/322",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusSwordSpeed",
+        "type": "Suffix",
+        "group": "SwordAttackSpeedForJewel",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Attack Speed with Swords"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/323",
+      "pointer": "/crafted_mods/323",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusThorns",
+        "type": "Prefix",
+        "group": "ThornsDamageIncrease",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Thorns damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/324",
+      "pointer": "/crafted_mods/324",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusTotemDamage",
+        "type": "Prefix",
+        "group": "TotemDamageForJewel",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Totem Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/325",
+      "pointer": "/crafted_mods/325",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusTotemLife",
+        "type": "Prefix",
+        "group": "IncreasedTotemLife",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Totem Life"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/326",
+      "pointer": "/crafted_mods/326",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusTotemPlacementSpeed",
+        "type": "Suffix",
+        "group": "SummonTotemCastSpeed",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Totem Placement speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/327",
+      "pointer": "/crafted_mods/327",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusTrapDamage",
+        "type": "Prefix",
+        "group": "TrapDamage",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Trap Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/328",
+      "pointer": "/crafted_mods/328",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusTrapThrowSpeed",
+        "type": "Suffix",
+        "group": "TrapThrowSpeed",
+        "level": 1,
+        "mods": [
+          "(2-4)% increased Trap Throwing Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/329",
+      "pointer": "/crafted_mods/329",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusTriggeredSpellDamage",
+        "type": "Prefix",
+        "group": "DamageWithTriggeredSpells",
+        "level": 1,
+        "mods": [
+          "Triggered Spells deal (2-3)% increased Spell Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/330",
+      "pointer": "/crafted_mods/330",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusUnarmedAttackSpeed",
+        "type": "Suffix",
+        "group": "UnarmedAttackSpeed",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Unarmed Attack Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/331",
+      "pointer": "/crafted_mods/331",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusUnarmedDamage",
+        "type": "Prefix",
+        "group": "UnarmedDamage",
+        "level": 1,
+        "mods": [
+          "(1-2)% increased Damage with Unarmed Attacks"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/332",
+      "pointer": "/crafted_mods/332",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusVolatilityOnKillChance",
+        "type": "Suffix",
+        "group": "VolatilityOnKillChance",
+        "level": 1,
+        "mods": [
+          "1% chance to gain Volatility on Kill"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/333",
+      "pointer": "/crafted_mods/333",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusWarcryBuffEffect",
+        "type": "Prefix",
+        "group": "WarcryEffect",
+        "level": 1,
+        "mods": [
+          "(3-7)% increased Warcry Buff Effect"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/334",
+      "pointer": "/crafted_mods/334",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusWarcryCooldown",
+        "type": "Suffix",
+        "group": "WarcryCooldownSpeed",
+        "level": 1,
+        "mods": [
+          "(3-7)% increased Warcry Cooldown Recovery Rate"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/335",
+      "pointer": "/crafted_mods/335",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusWarcryDamage",
+        "type": "Prefix",
+        "group": "WarcryDamage",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Damage with Warcries"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/336",
+      "pointer": "/crafted_mods/336",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusWarcrySpeed",
+        "type": "Suffix",
+        "group": "WarcrySpeed",
+        "level": 1,
+        "mods": [
+          "(2-3)% increased Warcry Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/337",
+      "pointer": "/crafted_mods/337",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusWeaponSwapSpeed",
+        "type": "Suffix",
+        "group": "WeaponSwapSpeed",
+        "level": 1,
+        "mods": [
+          "(2-4)% increased Weapon Swap Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/338",
+      "pointer": "/crafted_mods/338",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRadiusWitheredEffect",
+        "type": "Prefix",
+        "group": "WitheredEffect",
+        "level": 1,
+        "mods": [
+          "(3-5)% increased Withered Magnitude"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/339",
+      "pointer": "/crafted_mods/339",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRageonHit",
+        "type": "Suffix",
+        "group": "RageOnHit",
+        "level": 1,
+        "mods": [
+          "Gain 1 Rage on Melee Hit"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/340",
+      "pointer": "/crafted_mods/340",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelRagewhenHit",
+        "type": "Suffix",
+        "group": "GainRageWhenHit",
+        "level": 1,
+        "mods": [
+          "Gain (1-3) Rage when Hit by an Enemy"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/341",
+      "pointer": "/crafted_mods/341",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelShapeshiftDamage",
+        "type": "Prefix",
+        "group": "ShapeshiftDamageForJewel",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Damage while Shapeshifted"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/342",
+      "pointer": "/crafted_mods/342",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelShapeshiftSpeed",
+        "type": "Suffix",
+        "group": "ShapeshiftSkillSpeedForJewel",
+        "level": 1,
+        "mods": [
+          "(2-4)% increased Skill Speed while Shapeshifted"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/343",
+      "pointer": "/crafted_mods/343",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelShieldDefences",
+        "type": "Prefix",
+        "group": "ShieldArmourIncrease",
+        "level": 1,
+        "mods": [
+          "(18-32)% increased Armour, Evasion and Energy Shield from Equipped Shield"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/344",
+      "pointer": "/crafted_mods/344",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelShockChance",
+        "type": "Suffix",
+        "group": "ShockChanceIncrease",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased chance to Shock"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/345",
+      "pointer": "/crafted_mods/345",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelShockDuration",
+        "type": "Suffix",
+        "group": "ShockDuration",
+        "level": 1,
+        "mods": [
+          "(15-25)% increased Shock Duration"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/346",
+      "pointer": "/crafted_mods/346",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelShockEffect",
+        "type": "Prefix",
+        "group": "ShockEffect",
+        "level": 1,
+        "mods": [
+          "(10-15)% increased Magnitude of Shock you inflict"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/347",
+      "pointer": "/crafted_mods/347",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelSlowEffectOnSelf",
+        "type": "Suffix",
+        "group": "SlowPotency",
+        "level": 1,
+        "mods": [
+          "(5-10)% reduced Slowing Potency of Debuffs on You"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/348",
+      "pointer": "/crafted_mods/348",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelSpearAttackSpeed",
+        "type": "Suffix",
+        "group": "SpearAttackSpeed",
+        "level": 1,
+        "mods": [
+          "(2-4)% increased Attack Speed with Spears"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/349",
+      "pointer": "/crafted_mods/349",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelSpearCriticalDamage",
+        "type": "Suffix",
+        "group": "SpearCriticalDamage",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Critical Damage Bonus with Spears"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/350",
+      "pointer": "/crafted_mods/350",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelSpearDamage",
+        "type": "Prefix",
+        "group": "SpearDamage",
+        "level": 1,
+        "mods": [
+          "(6-16)% increased Damage with Spears"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/351",
+      "pointer": "/crafted_mods/351",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelSpellCriticalChance",
+        "type": "Suffix",
+        "group": "SpellCriticalStrikeChance",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Critical Hit Chance for Spells"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/352",
+      "pointer": "/crafted_mods/352",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelSpellCriticalDamage",
+        "type": "Suffix",
+        "group": "SpellCritMultiplierForJewel",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Critical Spell Damage Bonus"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/353",
+      "pointer": "/crafted_mods/353",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelSpellDamage",
+        "type": "Prefix",
+        "group": "WeaponSpellDamage",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Spell Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/354",
+      "pointer": "/crafted_mods/354",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelStunBuildup",
+        "type": "Suffix",
+        "group": "StunDamageIncrease",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Stun Buildup"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/355",
+      "pointer": "/crafted_mods/355",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelStunThreshold",
+        "type": "Suffix",
+        "group": "IncreasedStunThreshold",
+        "level": 1,
+        "mods": [
+          "(6-16)% increased Stun Threshold"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/356",
+      "pointer": "/crafted_mods/356",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelStunThresholdDuringParry",
+        "type": "Suffix",
+        "group": "StunThresholdDuringParry",
+        "level": 1,
+        "mods": [
+          "(15-25)% increased Stun Threshold while Parrying"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/357",
+      "pointer": "/crafted_mods/357",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelStunThresholdIfNotStunnedRecently",
+        "type": "Suffix",
+        "group": "IncreasedStunThresholdIfNoRecentStun",
+        "level": 1,
+        "mods": [
+          "(15-25)% increased Stun Threshold if you haven't been Stunned Recently"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/358",
+      "pointer": "/crafted_mods/358",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelStunThresholdfromEnergyShield",
+        "type": "Suffix",
+        "group": "StunThresholdfromEnergyShield",
+        "level": 1,
+        "mods": [
+          "Gain additional Stun Threshold equal to (5-15)% of maximum Energy Shield"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/359",
+      "pointer": "/crafted_mods/359",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelSwordDamage",
+        "type": "Prefix",
+        "group": "IncreasedSwordDamageForJewel",
+        "level": 1,
+        "mods": [
+          "(6-16)% increased Damage with Swords"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/360",
+      "pointer": "/crafted_mods/360",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelSwordSpeed",
+        "type": "Suffix",
+        "group": "SwordAttackSpeedForJewel",
+        "level": 1,
+        "mods": [
+          "(2-4)% increased Attack Speed with Swords"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/361",
+      "pointer": "/crafted_mods/361",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelThorns",
+        "type": "Prefix",
+        "group": "ThornsDamageIncrease",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Thorns damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/362",
+      "pointer": "/crafted_mods/362",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelTotemDamage",
+        "type": "Prefix",
+        "group": "TotemDamageForJewel",
+        "level": 1,
+        "mods": [
+          "(10-18)% increased Totem Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/363",
+      "pointer": "/crafted_mods/363",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelTotemLife",
+        "type": "Prefix",
+        "group": "IncreasedTotemLife",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Totem Life"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/364",
+      "pointer": "/crafted_mods/364",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelTotemPlacementSpeed",
+        "type": "Suffix",
+        "group": "SummonTotemCastSpeed",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Totem Placement speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/365",
+      "pointer": "/crafted_mods/365",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelTrapDamage",
+        "type": "Prefix",
+        "group": "TrapDamage",
+        "level": 1,
+        "mods": [
+          "(6-16)% increased Trap Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/366",
+      "pointer": "/crafted_mods/366",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelTrapThrowSpeed",
+        "type": "Suffix",
+        "group": "TrapThrowSpeed",
+        "level": 1,
+        "mods": [
+          "(4-8)% increased Trap Throwing Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/367",
+      "pointer": "/crafted_mods/367",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelTriggeredSpellDamage",
+        "type": "Prefix",
+        "group": "DamageWithTriggeredSpells",
+        "level": 1,
+        "mods": [
+          "Triggered Spells deal (10-18)% increased Spell Damage"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/368",
+      "pointer": "/crafted_mods/368",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelUnarmedAttackSpeed",
+        "type": "Suffix",
+        "group": "UnarmedAttackSpeed",
+        "level": 1,
+        "mods": [
+          "(2-4)% increased Unarmed Attack Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/369",
+      "pointer": "/crafted_mods/369",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelUnarmedDamage",
+        "type": "Prefix",
+        "group": "UnarmedDamage",
+        "level": 1,
+        "mods": [
+          "(6-16)% increased Damage with Unarmed Attacks"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/370",
+      "pointer": "/crafted_mods/370",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelVolatilityOnKillChance",
+        "type": "Suffix",
+        "group": "VolatilityOnKillChance",
+        "level": 1,
+        "mods": [
+          "(2-3)% chance to gain Volatility on Kill"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/371",
+      "pointer": "/crafted_mods/371",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelWarcryBuffEffect",
+        "type": "Prefix",
+        "group": "WarcryEffect",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Warcry Buff Effect"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/372",
+      "pointer": "/crafted_mods/372",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelWarcryCooldown",
+        "type": "Suffix",
+        "group": "WarcryCooldownSpeed",
+        "level": 1,
+        "mods": [
+          "(5-15)% increased Warcry Cooldown Recovery Rate"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/373",
+      "pointer": "/crafted_mods/373",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelWarcryDamage",
+        "type": "Prefix",
+        "group": "WarcryDamage",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Damage with Warcries"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/374",
+      "pointer": "/crafted_mods/374",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelWarcrySpeed",
+        "type": "Suffix",
+        "group": "WarcrySpeed",
+        "level": 1,
+        "mods": [
+          "(10-20)% increased Warcry Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/375",
+      "pointer": "/crafted_mods/375",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelWeaponSwapSpeed",
+        "type": "Suffix",
+        "group": "WeaponSwapSpeed",
+        "level": 1,
+        "mods": [
+          "(15-25)% increased Weapon Swap Speed"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/crafted_mods/376",
+      "pointer": "/crafted_mods/376",
+      "category": "crafted_mods",
+      "raw_value": {
+        "id": "JewelWitheredEffect",
+        "type": "Prefix",
+        "group": "WitheredEffect",
+        "level": 1,
+        "mods": [
+          "(5-10)% increased Withered Magnitude"
+        ]
+      }
+    },
+    {
+      "record_id": "jewels:0.5:/timeless",
+      "pointer": "/timeless",
+      "category": "timeless",
+      "raw_value": {
+        "description": "Timeless jewels convert nearby passives based on legion type and seed.",
+        "source_files": [
+          "legion_passives",
+          "legion_trade_ids",
+          "nodes_index"
+        ],
+        "node_count": 231
+      }
+    }
+  ],
+  "existing_read_paths": {
+    "regular_bases": {
+      "count": 9,
+      "pointer": "/regular_bases",
+      "query": "--base-items --base-category Jewels",
+      "relationship": "별도 출처; 이름만으로 연결하지 않음"
+    },
+    "unique_jewels": {
+      "count": 7,
+      "pointer": "/unique_jewels",
+      "query": "--uniques --baseline",
+      "relationship": "uniques.json/items에 동일 원문 값 존재; 현재 snapshot 동일성 아님"
+    }
+  }
+}

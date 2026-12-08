@@ -1,0 +1,25 @@
+{
+  "date_kst": "2026-12-09",
+  "repository": "gonyhon/POE2-Collaboration",
+  "included": 18640,
+  "excluded": 32,
+  "source_bytes": 3362920600,
+  "stored_bytes": 1481681184,
+  "gzip_files": 34,
+  "manifest_sha256": "b11d6c8753f00e4df87e6d77099a42ffdb4dd87602ef4348435eb4c799fc7a7f",
+  "verification": {
+    "source_recheck": "all included source SHA256 values unchanged after copy",
+    "stored_files": "all included stored SHA256 values matched",
+    "decompressed_files": "all 18640 decoded bytes matched original SHA256",
+    "index_links": "all newly added corpus README links resolved locally",
+    "sample_query": "node scripts/search_release.cjs tactician:1 --json returned found, total=1; corpus status AUDITED_PARTIAL"
+  },
+  "scope_limit": "Transfer and byte integrity only; not a new audit of game data or licensing.",
+  "excluded_scope": [
+    "HuRoFarm repositories",
+    "pob-integration-lab",
+    "ai-collab-site",
+    "deliveries",
+    "independent_reviews"
+  ]
+}

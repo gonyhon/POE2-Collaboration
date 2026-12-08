@@ -1,0 +1,1455 @@
+{
+  "query": "Seeing Stars",
+  "status": "AUDITED_PARTIAL",
+  "version": "version_unconfirmed",
+  "total_matches": 1,
+  "returned": 1,
+  "count_notice_ko": "조회 그룹·표현 변형·문서 수는 고유 게임 아이템 수가 아닙니다.",
+  "results": [
+    {
+      "current_snapshot": {
+        "group_id": "327875b4424568768069",
+        "page_url": "https://poe2db.tw/kr/Seeing_Stars",
+        "slug": "Seeing_Stars",
+        "names_ko": [
+          "눈앞의 별"
+        ],
+        "english_name_candidates": [
+          {
+            "name": "Seeing Stars",
+            "source_path": "raw/gemling_table/uniques.json",
+            "pointer": "/items/270",
+            "version": "0.5",
+            "status": "link_unconfirmed",
+            "basis_ko": "영문명과 페이지 slug 정규화 일치; 검색 후보이며 효과/변형 동일성 미확정"
+          }
+        ],
+        "categories": [
+          "weapon"
+        ],
+        "variant_ids": [
+          "weapon:77"
+        ],
+        "source_row_ids": [
+          "weapon:77"
+        ],
+        "identity_scope": "source_page",
+        "game_item_link": "link_unconfirmed"
+      },
+      "variants": [
+        {
+          "variant_id": "weapon:77",
+          "representation": "standard_listing",
+          "game_variant_status": "link_unconfirmed",
+          "source_row_id": "weapon:77",
+          "source": {
+            "path": "raw/poe2db_kr/unique_items.html",
+            "url": "https://poe2db.tw/kr/Unique_item",
+            "collected_at": "2026-09-08T04:55:28.942837+00:00",
+            "sha256": "ce1a85fe1d2097dac7549958cf4c9c090eab722fd73a391b7823d59c5263e35f",
+            "version": "version_unconfirmed",
+            "snapshot_target": "0.5.5"
+          },
+          "line": 220,
+          "page_url": "https://poe2db.tw/kr/Seeing_Stars",
+          "hover_url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/a5a5ab98e8265e6fc694b384f71f832ef23cbb4ff5522f4957bc5a6f19515115",
+          "fields": {
+            "name": [
+              {
+                "order": 0,
+                "field": "name",
+                "text": "눈앞의 별",
+                "line": 220,
+                "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[0]",
+                "classes": "uniqueName",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "base": [
+              {
+                "order": 1,
+                "field": "base",
+                "text": "행진 철퇴",
+                "line": 220,
+                "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[2]",
+                "classes": "uniqueTypeLine",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "requirements": [
+              {
+                "order": 2,
+                "field": "requirements",
+                "text": "요구 사항: 레벨 54 , 96 힘",
+                "line": 220,
+                "dom_path": "row/div[0]/div[1]/div[1]",
+                "classes": "requirements",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "implicit": [],
+            "explicit": [
+              {
+                "order": 3,
+                "field": "explicit",
+                "text": "냉기 피해 (24 — 31) ~ (36 — 46) 추가",
+                "line": 220,
+                "dom_path": "row/div[0]/div[1]/div[2]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "(24 — 31)",
+                  "(36 — 46)"
+                ],
+                "range_tokens": [
+                  "(24 — 31)",
+                  "(36 — 46)"
+                ],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "냉기",
+                    "href": "Cold_Damage",
+                    "keyword": "Cold"
+                  }
+                ]
+              },
+              {
+                "order": 4,
+                "field": "explicit",
+                "text": "번개 피해 (1 — 5) ~ (66 — 90) 추가",
+                "line": 220,
+                "dom_path": "row/div[0]/div[1]/div[3]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "(1 — 5)",
+                  "(66 — 90)"
+                ],
+                "range_tokens": [
+                  "(1 — 5)",
+                  "(66 — 90)"
+                ],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "번개",
+                    "href": "Lightning_Damage",
+                    "keyword": "Lightning"
+                  }
+                ]
+              },
+              {
+                "order": 5,
+                "field": "explicit",
+                "text": "공격 속도 (10 — 20) % 증가",
+                "line": 220,
+                "dom_path": "row/div[0]/div[1]/div[4]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "(10 — 20)"
+                ],
+                "range_tokens": [
+                  "(10 — 20)"
+                ],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "공격",
+                    "href": "Attacks",
+                    "keyword": "Attack"
+                  }
+                ]
+              },
+              {
+                "order": 6,
+                "field": "explicit",
+                "text": "에너지 생성량 2배",
+                "line": 220,
+                "dom_path": "row/div[0]/div[1]/div[5]",
+                "classes": "explicitMod",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "에너지",
+                    "href": "Energy",
+                    "keyword": "Energy"
+                  }
+                ]
+              }
+            ],
+            "cultivated_options": [],
+            "base_stats": [],
+            "corruption": [],
+            "unclassified": []
+          },
+          "field_status": {
+            "name": "available",
+            "base": "available",
+            "requirements": "available",
+            "implicit": "not_stated",
+            "explicit": "available",
+            "cultivated_options": "not_stated",
+            "base_stats": "not_stated",
+            "corruption": "not_stated",
+            "unclassified": "not_stated"
+          },
+          "ordered_blocks": [
+            {
+              "order": 0,
+              "field": "name",
+              "text": "눈앞의 별",
+              "line": 220,
+              "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[0]",
+              "classes": "uniqueName",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 1,
+              "field": "base",
+              "text": "행진 철퇴",
+              "line": 220,
+              "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[2]",
+              "classes": "uniqueTypeLine",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 2,
+              "field": "requirements",
+              "text": "요구 사항: 레벨 54 , 96 힘",
+              "line": 220,
+              "dom_path": "row/div[0]/div[1]/div[1]",
+              "classes": "requirements",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 3,
+              "field": "explicit",
+              "text": "냉기 피해 (24 — 31) ~ (36 — 46) 추가",
+              "line": 220,
+              "dom_path": "row/div[0]/div[1]/div[2]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "(24 — 31)",
+                "(36 — 46)"
+              ],
+              "range_tokens": [
+                "(24 — 31)",
+                "(36 — 46)"
+              ],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "냉기",
+                  "href": "Cold_Damage",
+                  "keyword": "Cold"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "field": "explicit",
+              "text": "번개 피해 (1 — 5) ~ (66 — 90) 추가",
+              "line": 220,
+              "dom_path": "row/div[0]/div[1]/div[3]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "(1 — 5)",
+                "(66 — 90)"
+              ],
+              "range_tokens": [
+                "(1 — 5)",
+                "(66 — 90)"
+              ],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "번개",
+                  "href": "Lightning_Damage",
+                  "keyword": "Lightning"
+                }
+              ]
+            },
+            {
+              "order": 5,
+              "field": "explicit",
+              "text": "공격 속도 (10 — 20) % 증가",
+              "line": 220,
+              "dom_path": "row/div[0]/div[1]/div[4]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "(10 — 20)"
+              ],
+              "range_tokens": [
+                "(10 — 20)"
+              ],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "공격",
+                  "href": "Attacks",
+                  "keyword": "Attack"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "field": "explicit",
+              "text": "에너지 생성량 2배",
+              "line": 220,
+              "dom_path": "row/div[0]/div[1]/div[5]",
+              "classes": "explicitMod",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "에너지",
+                  "href": "Energy",
+                  "keyword": "Energy"
+                }
+              ]
+            }
+          ],
+          "requirements": {
+            "raw": "요구 사항: 레벨 54 , 96 힘",
+            "level": 54,
+            "attributes": {
+              "힘": 96
+            },
+            "status": "available",
+            "level_status": "available",
+            "attribute_status": "available",
+            "notice_ko": "원문 숫자만 보존합니다. 표기 없음은 요구치 0이 아니며 소수값의 인게임 반올림 규칙은 미검증입니다.",
+            "unparsed": ""
+          },
+          "internal_id": {
+            "status": "not_stated",
+            "value": null
+          },
+          "baseline_link_status": "link_unconfirmed"
+        }
+      ],
+      "additional_live_details": {
+        "version": "version_unconfirmed",
+        "status": "AUDITED_PARTIAL",
+        "notice_ko": "저장된 PoE2DB 추가 live 상세 자료. 출처 행과 URL의 페이지 수준 연결이며 표현 동일성·고유 내부 ID·계산 조건·공식 영문명 대조는 미확정입니다. 표기 없음은 게임상 0이 아닙니다.",
+        "page_link_status": "page_source_only",
+        "page_link_evidence": {
+          "candidate": {
+            "page_url": "https://poe2db.tw/kr/Seeing_Stars",
+            "slug": "Seeing_Stars",
+            "group_id": "327875b4424568768069",
+            "source_rows": [
+              "weapon:77"
+            ],
+            "hover_urls": [
+              "https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/a5a5ab98e8265e6fc694b384f71f832ef23cbb4ff5522f4957bc5a6f19515115"
+            ],
+            "representations": [
+              {
+                "row_id": "weapon:77",
+                "representation": "standard_listing"
+              }
+            ],
+            "status": "candidate_not_collected_by_this_probe"
+          },
+          "collection_status": "success",
+          "response": {
+            "requested_url": "https://poe2db.tw/kr/Seeing_Stars",
+            "final_url": "https://poe2db.tw/kr/Seeing_Stars",
+            "response_status": 200,
+            "collected_at": "2026-09-10T11:37:43.004976+00:00",
+            "version": "version_unconfirmed",
+            "role": "candidate",
+            "content_type": "text/html; charset=utf-8",
+            "path": "collections/poe2db_unique_details/html/327875b4424568768069219d516bb54ece0cb514313686d2e7024634ea4f1eb1-0.html",
+            "bytes": 1186673,
+            "sha256": "63b66d0217f760e4fd4caf8f477688d81dd44d0d40452f784a2dd7ecde2a9b1f",
+            "attempts": [
+              {
+                "requested_url": "https://poe2db.tw/kr/Seeing_Stars",
+                "final_url": "https://poe2db.tw/kr/Seeing_Stars",
+                "response_status": 200,
+                "collected_at": "2026-09-10T11:37:43.004976+00:00",
+                "version": "version_unconfirmed",
+                "role": "candidate",
+                "content_type": "text/html; charset=utf-8",
+                "path": "collections/poe2db_unique_details/html/327875b4424568768069219d516bb54ece0cb514313686d2e7024634ea4f1eb1-0.html",
+                "bytes": 1186673,
+                "sha256": "63b66d0217f760e4fd4caf8f477688d81dd44d0d40452f784a2dd7ecde2a9b1f"
+              }
+            ]
+          },
+          "representation_linkage": "연결 미확정",
+          "normalized_page_url": "https://poe2db.tw/kr/Seeing_Stars",
+          "source_row_links": [
+            {
+              "source_row": {
+                "row_id": "weapon:77",
+                "representation": "standard_listing"
+              },
+              "linkage": "page_source_only",
+              "candidate_popup_ids": [
+                "327875b442456876:popup:0"
+              ],
+              "observed_cultivated_row_lines": [],
+              "limit": "이전 snapshot 행에서 상세 URL로의 연결만 확정. 현재 팝업/일반/Cultivated의 게임 동일성 미확정."
+            }
+          ]
+        },
+        "link_error": null,
+        "representation_link_status": "link_unconfirmed",
+        "unique_internal_id_status": "link_unconfirmed",
+        "calculation_status": "interpretation_unconfirmed",
+        "official_english_status": "link_unconfirmed",
+        "primary_page": {
+          "status": "success",
+          "cultivated_rows": [],
+          "embedded_item_examples": [
+            {
+              "line": 287,
+              "value": {
+                "realm": "poe2",
+                "w": 2,
+                "h": 3,
+                "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kTWFjZXMvVW5pcXVlcy9TZWVpbmdTdGFycyIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3871a2dc54/SeeingStars.png",
+                "league": "Runes of Aldur",
+                "name": "Seeing Stars",
+                "typeLine": "Marching Mace",
+                "baseType": "Marching Mace",
+                "rarity": "Unique",
+                "ilvl": 58,
+                "properties": [
+                  {
+                    "name": "[Mace|One Hand Mace]",
+                    "values": [],
+                    "displayMode": 0,
+                    "type": 109
+                  },
+                  {
+                    "name": "[Physical] Damage",
+                    "values": [
+                      [
+                        "33-69",
+                        0
+                      ]
+                    ],
+                    "displayMode": 0,
+                    "type": 9
+                  },
+                  {
+                    "name": "[ElementalDamage|Elemental] Damage",
+                    "values": [
+                      [
+                        "31-46",
+                        5
+                      ],
+                      [
+                        "5-83",
+                        6
+                      ]
+                    ],
+                    "displayMode": 0,
+                    "type": 10
+                  },
+                  {
+                    "name": "[Critical|Critical Hit] Chance",
+                    "values": [
+                      [
+                        "5.00%",
+                        0
+                      ]
+                    ],
+                    "displayMode": 0,
+                    "type": 12
+                  },
+                  {
+                    "name": "Attacks per Second",
+                    "values": [
+                      [
+                        "1.68",
+                        1
+                      ]
+                    ],
+                    "displayMode": 0,
+                    "type": 13
+                  }
+                ],
+                "requirements": [
+                  {
+                    "name": "Level",
+                    "values": [
+                      [
+                        "54",
+                        0
+                      ]
+                    ],
+                    "displayMode": 0,
+                    "type": 62
+                  },
+                  {
+                    "name": "[Strength|Str]",
+                    "values": [
+                      [
+                        "96",
+                        0
+                      ]
+                    ],
+                    "displayMode": 1,
+                    "type": 63
+                  }
+                ],
+                "explicitMods": [
+                  "Adds 31 to 46 [Cold|Cold] Damage",
+                  "Adds 5 to 83 [Lightning|Lightning] Damage",
+                  "20% increased [Attack] Speed",
+                  "[Energy] Generation is doubled"
+                ],
+                "flavourText": [
+                  "Within lies a window."
+                ],
+                "frameType": 3,
+                "frameTypeId": "Unique"
+              },
+              "role": "embedded_item_example",
+              "limit": "개별 품질/ilvl/roll 예시. 일반 고유 또는 베이스 수치에 합치지 않음."
+            }
+          ],
+          "table_rows": [
+            {
+              "line": 254,
+              "class": "",
+              "text": "이름 상세 설명 표시",
+              "links": [],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "이름",
+              "value": "상세 설명 표시"
+            },
+            {
+              "line": 255,
+              "class": "",
+              "text": "시장 시장",
+              "links": [
+                {
+                  "target": "_blank",
+                  "href": "https://www.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur?q=%7B%22query%22%3A%7B%22name%22%3A%22Seeing+Stars%22%7D%7D"
+                }
+              ],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "시장",
+              "value": "시장"
+            },
+            {
+              "line": 256,
+              "class": "",
+              "text": "Acronym 에너지",
+              "links": [
+                {
+                  "href": "/kr/Energy"
+                }
+              ],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "Acronym",
+              "value": "에너지"
+            },
+            {
+              "line": 257,
+              "class": "",
+              "text": "Icon Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/SeeingStars",
+              "links": [],
+              "numeric_tokens": [
+                "2"
+              ],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "Icon",
+              "value": "Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/SeeingStars"
+            },
+            {
+              "line": 258,
+              "class": "",
+              "text": "Release Version Version 0.1.0",
+              "links": [
+                {
+                  "href": "Version_0.1.0_league"
+                }
+              ],
+              "numeric_tokens": [
+                "0.1",
+                "0"
+              ],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "Release Version",
+              "value": "Version 0.1.0"
+            },
+            {
+              "line": 259,
+              "class": "",
+              "text": "BaseType 행진 철퇴",
+              "links": [
+                {
+                  "class": "whiteitem OneHandMace",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/502768bef6f20233023fff9c5ca7666c758499b9564f15ce0c13837cddbf0cf1",
+                  "href": "Marching_Mace"
+                }
+              ],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "BaseType",
+              "value": "행진 철퇴"
+            },
+            {
+              "line": 428,
+              "class": "",
+              "text": "이름 상세 설명 표시",
+              "links": [],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "이름",
+              "value": "상세 설명 표시"
+            },
+            {
+              "line": 429,
+              "class": "",
+              "text": "ID daze_1",
+              "links": [],
+              "numeric_tokens": [
+                "1"
+              ],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "ID",
+              "value": "daze_1"
+            },
+            {
+              "line": 430,
+              "class": "",
+              "text": "Icon",
+              "links": [],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "Icon",
+              "value": ""
+            },
+            {
+              "line": 431,
+              "class": "",
+              "text": "PassiveSkillsHash 5009",
+              "links": [],
+              "numeric_tokens": [
+                "5009"
+              ],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "PassiveSkillsHash",
+              "value": "5009"
+            },
+            {
+              "line": 432,
+              "class": "",
+              "text": "Tags isNotable: true isUsed: true",
+              "links": [],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "Tags",
+              "value": "isNotable: true isUsed: true"
+            }
+          ],
+          "mutation_comparison_rows": [],
+          "base_metadata": [],
+          "identity_rows_unscoped": [],
+          "unique_internal_id": {
+            "status": "정상 페이지에 명시 ID 행 없음",
+            "value": null
+          },
+          "base_links": [
+            {
+              "line": 259,
+              "class": "",
+              "text": "BaseType 행진 철퇴",
+              "links": [
+                {
+                  "class": "whiteitem OneHandMace",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/502768bef6f20233023fff9c5ca7666c758499b9564f15ce0c13837cddbf0cf1",
+                  "href": "Marching_Mace"
+                }
+              ],
+              "numeric_tokens": [],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "BaseType",
+              "value": "행진 철퇴"
+            }
+          ],
+          "version_mentions": [
+            {
+              "line": 258,
+              "class": "",
+              "text": "Release Version Version 0.1.0",
+              "links": [
+                {
+                  "href": "Version_0.1.0_league"
+                }
+              ],
+              "numeric_tokens": [
+                "0.1",
+                "0"
+              ],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "key": "Release Version",
+              "value": "Version 0.1.0"
+            }
+          ],
+          "english_name": {
+            "status": "PoE2DB 팝업 하단 영문 후보: 무표제 원문, 공식 대조 별도",
+            "values": [
+              {
+                "representation_id": "327875b442456876:popup:0",
+                "evidence": [
+                  {
+                    "line": 236,
+                    "class": "",
+                    "text": "Seeing Stars",
+                    "links": [],
+                    "numeric_tokens": [],
+                    "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함."
+                  }
+                ]
+              },
+              {
+                "representation_id": "327875b442456876:popup:1",
+                "evidence": [
+                  {
+                    "line": 406,
+                    "class": "",
+                    "text": "Seeing Stars",
+                    "links": [],
+                    "numeric_tokens": [],
+                    "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함."
+                  }
+                ]
+              }
+            ],
+            "official_status": "공식 출처 대조 미완료"
+          },
+          "errors": [],
+          "version": "version_unconfirmed",
+          "unclassified_mutated_blocks": [],
+          "source": {
+            "requested_url": "https://poe2db.tw/kr/Seeing_Stars",
+            "final_url": "https://poe2db.tw/kr/Seeing_Stars",
+            "response_status": 200,
+            "collected_at": "2026-09-10T11:37:43.004976+00:00",
+            "version": "version_unconfirmed",
+            "role": "candidate",
+            "content_type": "text/html; charset=utf-8",
+            "path": "collections/poe2db_unique_details/html/327875b4424568768069219d516bb54ece0cb514313686d2e7024634ea4f1eb1-0.html",
+            "bytes": 1186673,
+            "sha256": "63b66d0217f760e4fd4caf8f477688d81dd44d0d40452f784a2dd7ecde2a9b1f",
+            "attempts": [
+              {
+                "requested_url": "https://poe2db.tw/kr/Seeing_Stars",
+                "final_url": "https://poe2db.tw/kr/Seeing_Stars",
+                "response_status": 200,
+                "collected_at": "2026-09-10T11:37:43.004976+00:00",
+                "version": "version_unconfirmed",
+                "role": "candidate",
+                "content_type": "text/html; charset=utf-8",
+                "path": "collections/poe2db_unique_details/html/327875b4424568768069219d516bb54ece0cb514313686d2e7024634ea4f1eb1-0.html",
+                "bytes": 1186673,
+                "sha256": "63b66d0217f760e4fd4caf8f477688d81dd44d0d40452f784a2dd7ecde2a9b1f"
+              }
+            ]
+          },
+          "source_row_linkage": "페이지 수준 출처 연결. 팝업별 게임 표현 확정 연결 아님.",
+          "all_popup_source_text_preserved": true,
+          "field_status": {
+            "itemName": "원문 확보",
+            "typeLine": "원문 확보",
+            "property": "원문 확보",
+            "requirements": "원문 확보",
+            "implicitMod": "정상 페이지에 해당 블록 표기 없음",
+            "explicitMod": "원문 확보",
+            "base_metadata": "베이스 상세 추가 확인 필요",
+            "unique_internal_id": "정상 페이지에 명시 ID 행 없음",
+            "calculation_context": "추출/해석 미확정",
+            "game_representation": "연결 미확정",
+            "official_english": "공식 대조 미완료",
+            "embedded_example": "원문 확보"
+          },
+          "unique_displays": [
+            {
+              "line": 214,
+              "class": "newItemPopup UniquePopup item-popup--poe2 ",
+              "text": "눈앞의 별 행진 철퇴 한손 철퇴 물리 피해: 33-69 치명타 명중 확률: 5% 초당 공격 횟수: (1.54-1.68) 무기 범위: 1.3 냉기 피해: (24-31) to (36-46) 번개 피해: (1-5) to (66-90) 요구 사항: 레벨 54 , 96 힘 냉기 피해 (24 — 31) ~ (36 — 46) 추가 번개 피해 (1 — 5) ~ (66 — 90) 추가 공격 속도 (10 — 20) % 증가 에너지 생성량 2배 안에 하나의 창문이 들어있다. Seeing Stars",
+              "links": [
+                {
+                  "data-keyword": "Physical",
+                  "href": "Physical_Damage",
+                  "class": "KeywordPopups",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d25f7df2ee8b7becfbff177402e14a4121b97bba3bb7215099c04f58588080bf"
+                },
+                {
+                  "data-keyword": "Critical",
+                  "href": "Critical_Hits",
+                  "class": "KeywordPopups",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/fa3dda354722b6fb82a7722cd4867105689835cc9b41fab746f7f1fdfe930465"
+                },
+                {
+                  "data-keyword": "Cold",
+                  "href": "Cold_Damage",
+                  "class": "KeywordPopups",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/dcfdc43c44a9780863159db034853e1843fad3edc114ce79e5fc90b6f2ddb0a3"
+                },
+                {
+                  "data-keyword": "Lightning",
+                  "href": "Lightning_Damage",
+                  "class": "KeywordPopups",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/0c5f28a74613d003aeea1f3d83a55f493d163356f0763bdd6bdd63fc5a2c7e11"
+                },
+                {
+                  "data-keyword": "Attack",
+                  "href": "Attacks",
+                  "class": "KeywordPopups",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f0417cc1244986b8ff045d649792b8afbc512893e892d0c0baad82ceb3d54f31"
+                },
+                {
+                  "data-keyword": "Energy",
+                  "href": "Energy",
+                  "class": "KeywordPopups",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/6ddb6fe14b6b5fe4242344601a6df0854e58838ca0fbd274cac833248ac5bcb6"
+                }
+              ],
+              "numeric_tokens": [
+                "33",
+                "-69",
+                "5",
+                "1.54",
+                "-1.68",
+                "1.3",
+                "24",
+                "-31",
+                "36",
+                "-46",
+                "1",
+                "-5",
+                "66",
+                "-90",
+                "54",
+                "96",
+                "24",
+                "31",
+                "36",
+                "46",
+                "1",
+                "5",
+                "66",
+                "90",
+                "10",
+                "20",
+                "2"
+              ],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "source_representation_id": "327875b442456876:popup:0",
+              "role": "unique_display",
+              "unlabelled_footer_text": [
+                {
+                  "line": 236,
+                  "class": "",
+                  "text": "Seeing Stars",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함."
+                }
+              ],
+              "fields": [
+                {
+                  "line": 218,
+                  "class": "itemName",
+                  "text": "눈앞의 별",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "itemName",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 221,
+                  "class": "itemName typeLine",
+                  "text": "행진 철퇴",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "typeLine",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 227,
+                  "class": "property",
+                  "text": "한손 철퇴",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "property",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                  "display_kind": "context_unconfirmed"
+                },
+                {
+                  "line": 227,
+                  "class": "property",
+                  "text": "물리 피해: 33-69",
+                  "links": [
+                    {
+                      "data-keyword": "Physical",
+                      "href": "Physical_Damage",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d25f7df2ee8b7becfbff177402e14a4121b97bba3bb7215099c04f58588080bf"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "33",
+                    "-69"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "property",
+                  "colour_markers": [
+                    "colourPhysicalDamage"
+                  ],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                  "display_kind": "context_unconfirmed"
+                },
+                {
+                  "line": 227,
+                  "class": "property",
+                  "text": "치명타 명중 확률: 5%",
+                  "links": [
+                    {
+                      "data-keyword": "Critical",
+                      "href": "Critical_Hits",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/fa3dda354722b6fb82a7722cd4867105689835cc9b41fab746f7f1fdfe930465"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "5"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "property",
+                  "colour_markers": [
+                    "colourDefault"
+                  ],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                  "display_kind": "context_unconfirmed"
+                },
+                {
+                  "line": 227,
+                  "class": "property",
+                  "text": "초당 공격 횟수: (1.54-1.68)",
+                  "links": [],
+                  "numeric_tokens": [
+                    "1.54",
+                    "-1.68"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "property",
+                  "colour_markers": [
+                    "colourAugmented"
+                  ],
+                  "calculation_context": "사이트 colourAugmented 표시: 증강 표시값. 품질/계산 적용 범위 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                  "display_kind": "source_marked_augmented_display"
+                },
+                {
+                  "line": 227,
+                  "class": "property",
+                  "text": "무기 범위: 1.3",
+                  "links": [],
+                  "numeric_tokens": [
+                    "1.3"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "property",
+                  "colour_markers": [
+                    "colourDefault"
+                  ],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                  "display_kind": "context_unconfirmed"
+                },
+                {
+                  "line": 227,
+                  "class": "property",
+                  "text": "냉기 피해: (24-31) to (36-46)",
+                  "links": [],
+                  "numeric_tokens": [
+                    "24",
+                    "-31",
+                    "36",
+                    "-46"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "property",
+                  "colour_markers": [
+                    "colourColdDamage"
+                  ],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                  "display_kind": "context_unconfirmed"
+                },
+                {
+                  "line": 227,
+                  "class": "property",
+                  "text": "번개 피해: (1-5) to (66-90)",
+                  "links": [],
+                  "numeric_tokens": [
+                    "1",
+                    "-5",
+                    "66",
+                    "-90"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "property",
+                  "colour_markers": [
+                    "colourLightningDamage"
+                  ],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                  "display_kind": "context_unconfirmed"
+                },
+                {
+                  "line": 227,
+                  "class": "requirements",
+                  "text": "요구 사항: 레벨 54 , 96 힘",
+                  "links": [],
+                  "numeric_tokens": [
+                    "54",
+                    "96"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "requirements",
+                  "colour_markers": [
+                    "colourDefault"
+                  ],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 227,
+                  "class": "explicitMod",
+                  "text": "냉기 피해 (24 — 31) ~ (36 — 46) 추가",
+                  "links": [
+                    {
+                      "data-keyword": "Cold",
+                      "href": "Cold_Damage",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/dcfdc43c44a9780863159db034853e1843fad3edc114ce79e5fc90b6f2ddb0a3"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "24",
+                    "31",
+                    "36",
+                    "46"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "explicitMod",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 227,
+                  "class": "explicitMod",
+                  "text": "번개 피해 (1 — 5) ~ (66 — 90) 추가",
+                  "links": [
+                    {
+                      "data-keyword": "Lightning",
+                      "href": "Lightning_Damage",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/0c5f28a74613d003aeea1f3d83a55f493d163356f0763bdd6bdd63fc5a2c7e11"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "1",
+                    "5",
+                    "66",
+                    "90"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "explicitMod",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 227,
+                  "class": "explicitMod",
+                  "text": "공격 속도 (10 — 20) % 증가",
+                  "links": [
+                    {
+                      "data-keyword": "Attack",
+                      "href": "Attacks",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f0417cc1244986b8ff045d649792b8afbc512893e892d0c0baad82ceb3d54f31"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "10",
+                    "20"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "explicitMod",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 227,
+                  "class": "explicitMod",
+                  "text": "에너지 생성량 2배",
+                  "links": [
+                    {
+                      "data-keyword": "Energy",
+                      "href": "Energy",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/6ddb6fe14b6b5fe4242344601a6df0854e58838ca0fbd274cac833248ac5bcb6"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "2"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "explicitMod",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                }
+              ],
+              "container_path": [
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "d-flex flex-wrap"
+                },
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "my-2"
+                },
+                {
+                  "tag": "div",
+                  "id": "눈앞의별고유",
+                  "class": "tab-pane fade show active"
+                },
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "tab-content"
+                },
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "page-content theme-showcase container"
+                }
+              ],
+              "game_identity_status": "연결 미확정",
+              "calculation_status": "기본값/옵션 반영 범위 미확정. colourAugmented는 사이트 표시 근거이며 전체 계산 검증이 아님.",
+              "quality_context": "표기된 원문/개별 예시 외 미확정",
+              "unclassified_blocks": [
+                {
+                  "line": 227,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 227,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 230,
+                  "class": "separator",
+                  "text": ""
+                },
+                {
+                  "line": 231,
+                  "class": "FlavourText",
+                  "text": "안에 하나의 창문이 들어있다."
+                }
+              ]
+            }
+          ],
+          "base_displays": [],
+          "related_source_popups": [
+            {
+              "line": 391,
+              "class": "newItemPopup notablePopup item-popup--poe2 ",
+              "text": "눈앞의 별 액체 감정 : 진노 , 죄책감 , 집착 명중 시 10 % 확률로 혼미 혼미 지속시간 25 % 증가 Seeing Stars",
+              "links": [
+                {
+                  "data-keyword": "DistilledEmotion",
+                  "href": "Liquid_Emotions",
+                  "class": "KeywordPopups",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/8e35ae5e1b7fb0246298f8520b117fd3c17429a607b7fa1a861074fe61d1dd33"
+                },
+                {
+                  "class": "BlightCraftingItems",
+                  "href": "Diluted_Liquid_Ire",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/dee0e8688df1388b725b7bd7e4bf1554ea95b0855bd5a1263335ff7cf3851ead"
+                },
+                {
+                  "class": "BlightCraftingItems",
+                  "href": "Diluted_Liquid_Guilt",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/d2edb19a7d2ca8c2fde0830e0adf4e57087b887a85f97e3a64446fd2533af254"
+                },
+                {
+                  "class": "BlightCraftingItems",
+                  "href": "Liquid_Paranoia",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/cbb5689b939cc4d0963c4749c6e31c5386606a231995d90bad7ea8115092f23f"
+                },
+                {
+                  "data-keyword": "Hit",
+                  "href": "Hit_Damage",
+                  "class": "KeywordPopups",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/23236a085c25e9ecfb543145d6072df4a2195628dbe443ebadd8bcc47044c0d5"
+                },
+                {
+                  "data-keyword": "Daze",
+                  "href": "Daze",
+                  "class": "KeywordPopups",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4fde16ba57c15207c8377dc6ae4fa2e88d23cf6e940df4667a198c40346861a6"
+                },
+                {
+                  "data-keyword": "Daze",
+                  "href": "Daze",
+                  "class": "KeywordPopups",
+                  "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4fde16ba57c15207c8377dc6ae4fa2e88d23cf6e940df4667a198c40346861a6"
+                }
+              ],
+              "numeric_tokens": [
+                "10",
+                "25"
+              ],
+              "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+              "source_representation_id": "327875b442456876:popup:1",
+              "role": "related_notable_popup",
+              "unlabelled_footer_text": [
+                {
+                  "line": 406,
+                  "class": "",
+                  "text": "Seeing Stars",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함."
+                }
+              ],
+              "fields": [
+                {
+                  "line": 395,
+                  "class": "itemName typeLine",
+                  "text": "눈앞의 별",
+                  "links": [],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "typeLine",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 401,
+                  "class": "property",
+                  "text": "액체 감정 : 진노 , 죄책감 , 집착",
+                  "links": [
+                    {
+                      "data-keyword": "DistilledEmotion",
+                      "href": "Liquid_Emotions",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/8e35ae5e1b7fb0246298f8520b117fd3c17429a607b7fa1a861074fe61d1dd33"
+                    },
+                    {
+                      "class": "BlightCraftingItems",
+                      "href": "Diluted_Liquid_Ire",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/dee0e8688df1388b725b7bd7e4bf1554ea95b0855bd5a1263335ff7cf3851ead"
+                    },
+                    {
+                      "class": "BlightCraftingItems",
+                      "href": "Diluted_Liquid_Guilt",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/d2edb19a7d2ca8c2fde0830e0adf4e57087b887a85f97e3a64446fd2533af254"
+                    },
+                    {
+                      "class": "BlightCraftingItems",
+                      "href": "Liquid_Paranoia",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/cbb5689b939cc4d0963c4749c6e31c5386606a231995d90bad7ea8115092f23f"
+                    }
+                  ],
+                  "numeric_tokens": [],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "property",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음.",
+                  "display_kind": "context_unconfirmed"
+                },
+                {
+                  "line": 401,
+                  "class": "implicitMod",
+                  "text": "명중 시 10 % 확률로 혼미",
+                  "links": [
+                    {
+                      "data-keyword": "Hit",
+                      "href": "Hit_Damage",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/23236a085c25e9ecfb543145d6072df4a2195628dbe443ebadd8bcc47044c0d5"
+                    },
+                    {
+                      "data-keyword": "Daze",
+                      "href": "Daze",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4fde16ba57c15207c8377dc6ae4fa2e88d23cf6e940df4667a198c40346861a6"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "10"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "implicitMod",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                },
+                {
+                  "line": 401,
+                  "class": "implicitMod",
+                  "text": "혼미 지속시간 25 % 증가",
+                  "links": [
+                    {
+                      "data-keyword": "Daze",
+                      "href": "Daze",
+                      "class": "KeywordPopups",
+                      "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4fde16ba57c15207c8377dc6ae4fa2e88d23cf6e940df4667a198c40346861a6"
+                    }
+                  ],
+                  "numeric_tokens": [
+                    "25"
+                  ],
+                  "numeric_interpretation": "원문 수치 토큰. 범위·단위·조건은 원문 전체와 함께 해석해야 함.",
+                  "field": "implicitMod",
+                  "colour_markers": [],
+                  "calculation_context": "원문 표시값. 기본값/최종값 계산 맥락 미확정",
+                  "conditions": "옵션·요구사항·property 원문 전체에 보존. 별도 수치로 조건을 제거하지 않음."
+                }
+              ],
+              "container_path": [
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "d-flex flex-wrap"
+                },
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "my-2"
+                },
+                {
+                  "tag": "div",
+                  "id": "daze_1",
+                  "class": "tab-pane fade"
+                },
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "tab-content"
+                },
+                {
+                  "tag": "div",
+                  "id": null,
+                  "class": "page-content theme-showcase container"
+                }
+              ],
+              "game_identity_status": "연결 미확정",
+              "calculation_status": "기본값/옵션 반영 범위 미확정. colourAugmented는 사이트 표시 근거이며 전체 계산 검증이 아님.",
+              "quality_context": "표기된 원문/개별 예시 외 미확정",
+              "unclassified_blocks": [
+                {
+                  "line": 401,
+                  "class": "separator",
+                  "text": ""
+                }
+              ]
+            }
+          ],
+          "shown_popup_count": 2,
+          "total_popup_count": 2,
+          "notice_ko": "저장된 PoE2DB 추가 live 상세 자료. 출처 행과 URL의 페이지 수준 연결이며 표현 동일성·고유 내부 ID·계산 조건·공식 영문명 대조는 미확정입니다. 표기 없음은 게임상 0이 아닙니다."
+        },
+        "historical_official_english_evidence": {
+          "path": "research/unique_detail_probe/official_english_note.md",
+          "names": [
+            "Brynhand's Mark",
+            "Bramblejack"
+          ],
+          "scope": "과거 공식 패치노트 영문 사용 확인. 현행 레코드/표현 확정 연결 아님."
+        },
+        "related_language_pages": [],
+        "base_source_pages": [],
+        "base_source_status": "연결 가능한 저장 베이스 상세 없음; 기본 수치 0이 아님"
+      }
+    }
+  ],
+  "baseline_0_5": {
+    "version": "0.5",
+    "source": "repoe-fork/pob-data PoB export",
+    "status": "link_unconfirmed",
+    "notice_ko": "0.5 과거 원문 보충. 현재 값으로 채우지 않으며 이름 후보의 동일성·패치 변경을 확정하지 않습니다.",
+    "records": [
+      {
+        "pointer": "/items/270",
+        "path": "raw/gemling_table/uniques.json",
+        "value": {
+          "name": "Seeing Stars",
+          "slot": "mace",
+          "baseType": "{variant:1,2}Plated Mace",
+          "requirements": {},
+          "implicits": [],
+          "explicits": [
+            "Variant: Pre 0.1.1",
+            "Variant: Pre 0.4.0",
+            "Variant: Current",
+            "(10-20)% increased Attack Speed",
+            "Energy Generation is doubled"
+          ],
+          "source": "",
+          "league": "",
+          "tags": []
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/normalize_modifier_pilot.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"status\": \"PASS\", \"scope\": \"저장 대표 자료 정규화 파일럿\", \"counts\": {\"modifier_rows\": 788, \"categories\": {\"normal\": 406, \"corrupted\": 24, \"desecrated\": 44, \"breach_otherworldly\": 32, \"breach_minion\": 72, \"breach_caster\": 98, \"corruption_upgrade\": 38, \"essence\": 58, \"perfect_essence\": 16}, \"languages\": {\"kr\": 394, \"us\": 394}, \"identification\": {\"field_absent\": 684, \"explicit_id\": 104}, \"relationships\": {\"essence_item_class_mod\": 68, \"other_crafting_item_class_mod\": 6, \"language_expression_mapping\": 47, \"language_page_mapping\": 4, \"augment_item_category_stats\": 7, \"item_page_metadata_mapping\": 4, \"display_template_stats\": 11, \"display_tokens_stats\": 1}, \"unresolved\": {\"http_access_failure\": 7, \"link_unconfirmed\": 713, \"extraction_unsupported\": 246, \"field_absent\": 3}, \"item_pages\": 6, \"popups\": 6, \"augment_items\": 2, \"translation_records\": 5}}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/test_modifier_pilot.py"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_all_rings_rows_fields_and_empty_categories (__main__.PilotTests.test_all_rings_rows_fields_and_empty_categories) ... ok\ntest_augments_all_fields_relations_and_no_invented_values (__main__.PilotTests.test_augments_all_fields_relations_and_no_invented_values) ... ok\ntest_essence_all_class_rows_and_metadata (__main__.PilotTests.test_essence_all_class_rows_and_metadata) ... ok\ntest_failure_states_and_determinism (__main__.PilotTests.test_failure_states_and_determinism) ... ok\ntest_isolated_conflict_multiple_candidates_and_no_fabrication (__main__.PilotTests.test_isolated_conflict_multiple_candidates_and_no_fabrication) ... ok\ntest_item_html_offsets_and_effect_channels (__main__.PilotTests.test_item_html_offsets_and_effect_channels) ... ok\ntest_language_relations_not_ordinal_or_name_confirmation (__main__.PilotTests.test_language_relations_not_ordinal_or_name_confirmation) ... ok\ntest_name_and_direct_ids (__main__.PilotTests.test_name_and_direct_ids) ... ok\ntest_safe_json_no_javascript_evaluation (__main__.PilotTests.test_safe_json_no_javascript_evaluation) ... ok\ntest_translation_all_rules_handlers_and_empty_reference (__main__.PilotTests.test_translation_all_rules_handlers_and_empty_reference) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 1.636s\n\nOK\n"
+  }
+]

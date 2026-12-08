@@ -1,0 +1,235 @@
+{
+  "query": "Raise Shield",
+  "supported_by_snapshot": {
+    "query": "Raise Shield",
+    "direction": "forward",
+    "status": "AUDITED_PARTIAL",
+    "version": "version_unconfirmed",
+    "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+    "limitations_ko": [
+      "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다.",
+      "0.5 baseline과 별도 자료입니다. 추천 보조젬 목록은 포함하지 않습니다.",
+      "전체 수집·Corpus 연결·변형 연결이 불완전하면 그 상태가 우선입니다. 목록에서 관측되지 않음은 장착 불가가 아닙니다."
+    ],
+    "collection_coverage": {
+      "candidate_count": 407,
+      "recorded_pages": 407,
+      "collected_at_range": [
+        "2026-09-08T21:57:30.433091+00:00",
+        "2026-09-08T22:11:17.885531+00:00"
+      ],
+      "manifest_path": "collections/poe2db_supported_by/manifest.json",
+      "unresolved_pages": [],
+      "corpus_link_status": "unconfirmed",
+      "equip_verification": "unconfirmed",
+      "effect_verification": "unconfirmed"
+    },
+    "filters": {
+      "skill_id": null,
+      "support": "Styrn's Mountain"
+    },
+    "pages": [
+      {
+        "page_url": "https://poe2db.tw/us/Raise_Shield",
+        "page_status": "success",
+        "response": {
+          "requested_url": "https://poe2db.tw/us/Raise_Shield",
+          "collected_at": "2026-09-08T21:57:34.553643+00:00",
+          "version": "version_unconfirmed",
+          "response_status": 200,
+          "final_url": "https://poe2db.tw/us/Raise_Shield",
+          "error": null,
+          "headers": {
+            "Date": "Tue, 08 Sep 2026 21:57:34 GMT",
+            "Content-Type": "text/html; charset=utf-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "close",
+            "Server": "cloudflare",
+            "Expires": "Wed, 09 Sep 2026 21:57:34 GMT",
+            "Pragma": "cache",
+            "Cache-Control": "max-age=86400",
+            "Set-Cookie": "PHPSESSID=r022esdtnt7e60e8kdedpo9v1n; path=/",
+            "Vary": "Accept-Encoding",
+            "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+            "X-Frame-Options": "SAMEORIGIN",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=NM8IxoTJUoYkkELzTqddRkpvmTRGSts9XbwAPm763ATP5AS3%2BCX3TyiHT9m%2F54KfDfClrE2JtPy976hq4pYMt8ZvHmy0UC1KHlfBOUlmFo5NT9%2BA5ly1F8q2yMw%3D\"}]}",
+            "cf-cache-status": "DYNAMIC",
+            "CF-RAY": "a38135ac483d1291-HKG",
+            "alt-svc": "h3=\":443\"; ma=86400"
+          },
+          "sha256": "1deda2184e692e76051852f517d5b9b19d53a2c7de19a87154854b8565e8a3f6",
+          "bytes": 446550,
+          "local_path": "collections/poe2db_supported_by/html/8fc3fb67bf4acbaa1e031b40b267995433cb3030d0378d87a3c4136cbc681275.html"
+        },
+        "version": "version_unconfirmed",
+        "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+        "corpus_link_status": "page_candidate",
+        "corpus_link_explanation_ko": "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다.",
+        "variants": [
+          {
+            "page_url": "https://poe2db.tw/us/Raise_Shield",
+            "variant": {
+              "tab_id": "RaiseShieldSkillGemShieldBlock",
+              "identity": {
+                "Id": "ShieldBlock",
+                "ItemType": "Metadata/Items/Gem/SkillGemShieldBlock",
+                "ActiveSkillsCode": "shield_block"
+              },
+              "line": 210
+            },
+            "list_status": "container_present",
+            "equip_verification": "unconfirmed",
+            "effect_verification": "unconfirmed",
+            "explanation_ko": "원문 목록 컨테이너 확보; 내부 효과 동일성·인게임 적용 미확정"
+          }
+        ],
+        "follow_up_sources": [],
+        "sections": [
+          {
+            "container_id": "SupportedBy",
+            "line": 304,
+            "header": "Supported By /235",
+            "declared_count": 235,
+            "raw_row_count": 235,
+            "variant": {
+              "tab_id": "RaiseShieldSkillGemShieldBlock",
+              "identity": {
+                "Id": "ShieldBlock",
+                "ItemType": "Metadata/Items/Gem/SkillGemShieldBlock",
+                "ActiveSkillsCode": "shield_block"
+              },
+              "line": 210
+            },
+            "variant_linkage": "source_tab_order",
+            "variant_linkage_limit": "DOM tab adjacency; no inferred merging across containers",
+            "status": "success",
+            "errors": [],
+            "assigned_variant": {
+              "tab_id": "RaiseShieldSkillGemShieldBlock",
+              "identity": {
+                "Id": "ShieldBlock",
+                "ItemType": "Metadata/Items/Gem/SkillGemShieldBlock",
+                "ActiveSkillsCode": "shield_block"
+              },
+              "line": 210
+            },
+            "source_variant_candidate": {
+              "tab_id": "RaiseShieldSkillGemShieldBlock",
+              "identity": {
+                "Id": "ShieldBlock",
+                "ItemType": "Metadata/Items/Gem/SkillGemShieldBlock",
+                "ActiveSkillsCode": "shield_block"
+              },
+              "line": 210
+            },
+            "total_relations": 1,
+            "displayed_relations": 1,
+            "omitted_relations": 0,
+            "relations": [
+              {
+                "relation_id": "7707a0a81bbdb79c46e7d9282fe305854da87f5366a163593e28cc63ed11cd3c",
+                "page_url": "https://poe2db.tw/us/Raise_Shield",
+                "final_url": "https://poe2db.tw/us/Raise_Shield",
+                "source_path": "collections/poe2db_supported_by/html/8fc3fb67bf4acbaa1e031b40b267995433cb3030d0378d87a3c4136cbc681275.html",
+                "source_sha256": "1deda2184e692e76051852f517d5b9b19d53a2c7de19a87154854b8565e8a3f6",
+                "collected_at": "2026-09-08T21:57:34.553643+00:00",
+                "container_id": "SupportedBy",
+                "variant": {
+                  "tab_id": "RaiseShieldSkillGemShieldBlock",
+                  "identity": {
+                    "Id": "ShieldBlock",
+                    "ItemType": "Metadata/Items/Gem/SkillGemShieldBlock",
+                    "ActiveSkillsCode": "shield_block"
+                  },
+                  "line": 210
+                },
+                "variant_linkage": "source_tab_order",
+                "row": 229,
+                "line": 318,
+                "original_text": "Styrn's Mountain Supports Skills that Raise your Shield causing your other melee skills to deal more damage if you block.",
+                "anchor_count": 2,
+                "support": {
+                  "url": "https://poe2db.tw/us/Styrns_Mountain",
+                  "hover_url": "https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/6dd0a6cbb0109778a4eb48dc789b07babdbd3169d217339cbfa07872c93e159c",
+                  "name": "Styrn's Mountain"
+                },
+                "observation": "source_listed",
+                "version": "version_unconfirmed",
+                "equip_verification": "unconfirmed",
+                "effect_verification": "unconfirmed",
+                "corpus_link": {
+                  "status": "unconfirmed",
+                  "candidate_rows": [
+                    {
+                      "row_id": "support_gems:549",
+                      "location": "derived/gems_normalized.json#/rows/1029",
+                      "dataset": "support_gems",
+                      "original_href": "/kr/Styrns_Mountain"
+                    },
+                    {
+                      "row_id": "lineage_supports:68",
+                      "location": "derived/gems_normalized.json#/rows/1105",
+                      "dataset": "lineage_supports",
+                      "original_href": "/kr/Styrns_Mountain"
+                    }
+                  ],
+                  "basis": "Exact source URL slug candidate only; no support internal ID in list",
+                  "needed": "Verify list hover identity against corpus variant identity"
+                },
+                "section_status": "success",
+                "source_rows": [
+                  229
+                ],
+                "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+                "status_ko": {
+                  "version": "버전 미확정",
+                  "corpus_link": "미확정 — 원본 후보 근거만 보존",
+                  "variant_linkage": "원문 탭 순서 근거만 확보",
+                  "equip_verification": "인게임 장착 미검증 (unconfirmed)",
+                  "effect_verification": "인게임 효과 미검증 (unconfirmed)"
+                },
+                "source_variant_candidate": {
+                  "tab_id": "RaiseShieldSkillGemShieldBlock",
+                  "identity": {
+                    "Id": "ShieldBlock",
+                    "ItemType": "Metadata/Items/Gem/SkillGemShieldBlock",
+                    "ActiveSkillsCode": "shield_block"
+                  },
+                  "line": 210
+                },
+                "assigned_variant": {
+                  "tab_id": "RaiseShieldSkillGemShieldBlock",
+                  "identity": {
+                    "Id": "ShieldBlock",
+                    "ItemType": "Metadata/Items/Gem/SkillGemShieldBlock",
+                    "ActiveSkillsCode": "shield_block"
+                  },
+                  "line": 210
+                },
+                "assignment_scope_ko": "수집 페이지 내부 목록 구분만 적용; Corpus 팝업에 확정 연결하지 않음",
+                "corpus_skill_link": {
+                  "status": "page_candidate",
+                  "explanation_ko": "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다."
+                }
+              }
+            ],
+            "explanation_ko": "수집 페이지의 내부 식별자별 목록입니다. Corpus 팝업 확정 연결은 아닙니다."
+          }
+        ],
+        "page_total_relations": 1,
+        "page_displayed_relations": 1
+      }
+    ],
+    "total_relations": 1,
+    "displayed_relations": 1,
+    "support_filter_candidates": [
+      "https://poe2db.tw/us/Styrns_Mountain"
+    ],
+    "total_pages": 1,
+    "displayed_pages": 1,
+    "query_status": "source_listed_with_unconfirmed_linkage",
+    "omitted_relations": 0,
+    "display_notice_ko": "생략된 관계가 없는 관계를 뜻하지 않습니다. --relation-limit과 --limit을 늘려 확인하세요."
+  }
+}

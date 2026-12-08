@@ -1,0 +1,969 @@
+{
+  "record_id": "68a99b75e4245317:page",
+  "url": "https://poe2db.tw/kr/Adherents_Raiment",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Adherents_Raiment",
+    "origin": "new",
+    "collected_at": "2026-09-19T03:24:11.002689+00:00",
+    "version_status": "version_unconfirmed",
+    "final_url": "https://poe2db.tw/kr/Adherents_Raiment",
+    "http_status": 200,
+    "bytes": 35338,
+    "sha256": "c32f8ec8a631e20ed4dafdd0f1e24d0417ed06d0e9f87da0b6db0edab455cda7",
+    "local_path": "collections/poe2db_base_items/20260919/html/68a99b75e4245317.html",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:ff2a55dba97fdf84:card:20",
+      "ordinal": 20,
+      "category": "Body_Armours",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Body_Armours_int",
+        "final_url": "https://poe2db.tw/kr/Body_Armours_int",
+        "http_status": 200,
+        "collected_at": "2026-09-14T12:19:49.341478+00:00",
+        "bytes": 546528,
+        "sha256": "f9041e86cc8cbefc1e1795438fb57c003e6c23a99904cb46766b79bd6c54cec9",
+        "local_path": "collections/poe2db_modifier_pages/html/ff2a55dba97fdf84.html",
+        "origin": "reused",
+        "original_manifest": "collections/poe2db_modifier_pages/manifest.json",
+        "version_status": "version_unconfirmed",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 445164,
+        "character_end": 523402
+      },
+      "links": [
+        {
+          "name": "지지자의 의복",
+          "href": "Adherents_Raiment",
+          "url": "https://poe2db.tw/kr/Adherents_Raiment",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/d5671d592ad1fa9b19a43c65ce1e5f1b21069de231ec314d6d6883374177eefe",
+          "location": {
+            "character_start": 470842,
+            "character_end": 471049
+          },
+          "classes": [
+            "whiteitem",
+            "BodyArmour"
+          ]
+        }
+      ],
+      "text": "지지자의 의복\n\n에너지 보호막: 127\n\nBase Movement Speed: -0.03\n\n\n\n요구 사항:  레벨 59, 94 지능",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem BodyArmour\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/d5671d592ad1fa9b19a43c65ce1e5f1b21069de231ec314d6d6883374177eefe\" href=\"Adherents_Raiment\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt07.webp\" alt=\"BodyInt07\" class=\"w2\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem BodyArmour\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/d5671d592ad1fa9b19a43c65ce1e5f1b21069de231ec314d6d6883374177eefe\" href=\"Adherents_Raiment\">지지자의 의복</a><div><div class=\"property\"><a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/feed60494eddf21ded67a2ed1caefad5dd0f7bd9bbc19ddebca74ff491144a52\">에너지 보호막</a>: <span class='colourDefault'>127</span></div><div class=\"property\">Base Movement Speed: <span class='colourDefault'>-0.03</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 59</span>, <span class=\"colourDefault\">94 지능</span></div></div></div></div></div>",
+      "location": {
+        "character_start": 470383,
+        "character_end": 471610
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "에너지 보호막: 127",
+            "raw_html": "<div class=\"property\"><a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/feed60494eddf21ded67a2ed1caefad5dd0f7bd9bbc19ddebca74ff491144a52\">에너지 보호막</a>: <span class='colourDefault'>127</span></div>",
+            "location": {
+              "character_start": 471054,
+              "character_end": 471346
+            },
+            "attributes": {
+              "class": "property"
+            }
+          },
+          {
+            "text": "Base Movement Speed: -0.03",
+            "raw_html": "<div class=\"property\">Base Movement Speed: <span class='colourDefault'>-0.03</span></div>",
+            "location": {
+              "character_start": 471346,
+              "character_end": 471435
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 59, 94 지능",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 59</span>, <span class=\"colourDefault\">94 지능</span></div>",
+            "location": {
+              "character_start": 471464,
+              "character_end": 471586
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "BodyArmourBaseItem",
+        "location": {
+          "character_start": 444680,
+          "character_end": 523416
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "68a99b75e4245317:popup:0",
+      "role": "base_expression",
+      "names": [
+        "지지자의 의복"
+      ],
+      "tab_context": {
+        "id": "지지자의의복FourBodyInt7Cruel",
+        "location": {
+          "character_start": 24326,
+          "character_end": 29728
+        }
+      },
+      "text": "지지자의 의복\n        \n\n    \n\n    \n\n        \n\n            \n갑옷\n\n에너지 보호막: 127\n\nBase Movement Speed: -0.03\n\n\n\n요구 사항:  레벨 59, 94 지능\n\n        \n\n\n\n\n        \n\n            Adherent's Raiment",
+      "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">지지자의 의복</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">갑옷</div><div class=\"property\"><a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/feed60494eddf21ded67a2ed1caefad5dd0f7bd9bbc19ddebca74ff491144a52\">에너지 보호막</a>: <span class='colourDefault'>127</span></div><div class=\"property\">Base Movement Speed: <span class='colourDefault'>-0.03</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 59</span>, <span class=\"colourDefault\">94 지능</span></div>\n        </div>\n\n\n\n        <div>\n            Adherent's Raiment\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 24513,
+        "character_end": 25446
+      },
+      "attributes": {
+        "class": "newItemPopup NormalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "갑옷",
+            "raw_html": "<div class=\"property\">갑옷</div>",
+            "location": {
+              "character_start": 24788,
+              "character_end": 24818
+            },
+            "attributes": {
+              "class": "property"
+            }
+          },
+          {
+            "text": "에너지 보호막: 127",
+            "raw_html": "<div class=\"property\"><a data-keyword=\"EnergyShield\" href=\"Energy_Shield\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/feed60494eddf21ded67a2ed1caefad5dd0f7bd9bbc19ddebca74ff491144a52\">에너지 보호막</a>: <span class='colourDefault'>127</span></div>",
+            "location": {
+              "character_start": 24818,
+              "character_end": 25110
+            },
+            "attributes": {
+              "class": "property"
+            }
+          },
+          {
+            "text": "Base Movement Speed: -0.03",
+            "raw_html": "<div class=\"property\">Base Movement Speed: <span class='colourDefault'>-0.03</span></div>",
+            "location": {
+              "character_start": 25110,
+              "character_end": 25199
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 59, 94 지능",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 59</span>, <span class=\"colourDefault\">94 지능</span></div>",
+            "location": {
+              "character_start": 25228,
+              "character_end": 25350
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "68a99b75e4245317:table:0",
+      "role": "identity_table",
+      "tab_context": {
+        "id": "지지자의의복FourBodyInt7Cruel",
+        "location": {
+          "character_start": 24326,
+          "character_end": 29728
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 27781,
+                "character_end": 27792
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 27792,
+                "character_end": 27809
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 27777,
+            "character_end": 27814
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "59"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 27834,
+                "character_end": 27938
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "59",
+              "raw_html": "<td>59</td>",
+              "location": {
+                "character_start": 27938,
+                "character_end": 27949
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 59",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>59</td></tr>",
+          "location": {
+            "character_start": 27830,
+            "character_end": 27954
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Adherent's Raiment"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 27959,
+                "character_end": 28062
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Adherent's Raiment",
+              "raw_html": "<td>Adherent's Raiment</td>",
+              "location": {
+                "character_start": 28062,
+                "character_end": 28089
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Adherent's Raiment",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Adherent's Raiment</td></tr>",
+          "location": {
+            "character_start": 27955,
+            "character_end": 28094
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "지지자의 의복"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 28099,
+                "character_end": 28202
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "지지자의 의복",
+              "raw_html": "<td>지지자의 의복</td>",
+              "location": {
+                "character_start": 28202,
+                "character_end": 28218
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 지지자의 의복",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>지지자의 의복</td></tr>",
+          "location": {
+            "character_start": 28095,
+            "character_end": 28223
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "갑옷"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 28228,
+                "character_end": 28328
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "갑옷",
+              "raw_html": "<td><a class=\"ItemClasses \" href=\"Body_Armours\">갑옷</a></td>",
+              "location": {
+                "character_start": 28328,
+                "character_end": 28387
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 갑옷",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Body_Armours\">갑옷</a></td></tr>",
+          "location": {
+            "character_start": 28224,
+            "character_end": 28392
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 28397,
+                "character_end": 28411
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+              "raw_html": "<td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td>",
+              "location": {
+                "character_start": 28411,
+                "character_end": 28631
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+          "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>",
+          "location": {
+            "character_start": 28393,
+            "character_end": 28636
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/Armours/BodyArmours/FourBodyInt7Cruel"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 28641,
+                "character_end": 28654
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/Armours/BodyArmours/FourBodyInt7Cruel",
+              "raw_html": "<td>Metadata/Items/Armours/BodyArmours/FourBodyInt7Cruel</td>",
+              "location": {
+                "character_start": 28654,
+                "character_end": 28715
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/Armours/BodyArmours/FourBodyInt7Cruel",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/Armours/BodyArmours/FourBodyInt7Cruel</td></tr>",
+          "location": {
+            "character_start": 28637,
+            "character_end": 28720
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "int_armour, body_armour, armour"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 28725,
+                "character_end": 28738
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "int_armour, body_armour, armour",
+              "raw_html": "<td>int_armour, body_armour, armour</td>",
+              "location": {
+                "character_start": 28738,
+                "character_end": 28778
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagsint_armour, body_armour, armour",
+          "raw_html": "<tr><td>Tags</td><td>int_armour, body_armour, armour</td></tr>",
+          "location": {
+            "character_start": 28721,
+            "character_end": 28783
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt07"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 28788,
+                "character_end": 28801
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt07",
+              "raw_html": "<td>Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt07</td>",
+              "location": {
+                "character_start": 28801,
+                "character_end": 28861
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Armours/BodyArmours/Basetypes/BodyInt07",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt07</td></tr>",
+          "location": {
+            "character_start": 28784,
+            "character_end": 28866
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 59\n\n\nBaseType Adherent's Raiment\n\n\nBaseType 지지자의 의복\n\n\nClass 갑옷\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge\n\n\nTypeMetadata/Items/Armours/BodyArmours/FourBodyInt7Cruel\n\n\nTagsint_armour, body_armour, armour\n\n\nIconArt/2DItems/Armours/BodyArmours/Basetypes/BodyInt07",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>59</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Adherent's Raiment</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>지지자의 의복</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Body_Armours\">갑옷</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Armours/BodyArmours/FourBodyInt7Cruel</td></tr>\n<tr><td>Tags</td><td>int_armour, body_armour, armour</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt07</td></tr></tbody></table>",
+      "location": {
+        "character_start": 27701,
+        "character_end": 28882
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "68a99b75e4245317:table:1",
+      "role": "inheritance_parameters",
+      "tab_context": {
+        "id": "지지자의의복FourBodyInt7Cruel",
+        "location": {
+          "character_start": 24326,
+          "character_end": 29728
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 29071,
+                "character_end": 29083
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 29083,
+                "character_end": 29095
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 29067,
+            "character_end": 29100
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 29135,
+                "character_end": 29159
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 29159,
+                "character_end": 29169
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 29131,
+            "character_end": 29174
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default, armour, body_armour"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 29178,
+                "character_end": 29195
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default, armour, body_armour",
+              "raw_html": "<td>default, armour, body_armour</td>",
+              "location": {
+                "character_start": 29195,
+                "character_end": 29232
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault, armour, body_armour",
+          "raw_html": "<tr><td>Base.tag</td><td>default, armour, body_armour</td></tr>",
+          "location": {
+            "character_start": 29174,
+            "character_end": 29237
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 29241,
+                "character_end": 29276
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 29276,
+                "character_end": 29328
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 29237,
+            "character_end": 29333
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Mods.mod_stat_description_list",
+            "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.mod_stat_description_list",
+              "raw_html": "<td>Mods.mod_stat_description_list</td>",
+              "location": {
+                "character_start": 29337,
+                "character_end": 29376
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 29376,
+                "character_end": 29441
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 29333,
+            "character_end": 29446
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Mods.enable_rarity",
+            "normal, magic, rare, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 29450,
+                "character_end": 29477
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "normal, magic, rare, unique",
+              "raw_html": "<td>normal, magic, rare, unique</td>",
+              "location": {
+                "character_start": 29477,
+                "character_end": 29513
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritynormal, magic, rare, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+          "location": {
+            "character_start": 29446,
+            "character_end": 29518
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Mods.inventory_type",
+            "BodyArmour"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.inventory_type",
+              "raw_html": "<td>Mods.inventory_type</td>",
+              "location": {
+                "character_start": 29522,
+                "character_end": 29550
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "BodyArmour",
+              "raw_html": "<td>BodyArmour</td>",
+              "location": {
+                "character_start": 29550,
+                "character_end": 29569
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.inventory_typeBodyArmour",
+          "raw_html": "<tr><td>Mods.inventory_type</td><td>BodyArmour</td></tr>",
+          "location": {
+            "character_start": 29518,
+            "character_end": 29574
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Quality.max_quality",
+            "20"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Quality.max_quality",
+              "raw_html": "<td>Quality.max_quality</td>",
+              "location": {
+                "character_start": 29578,
+                "character_end": 29606
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "20",
+              "raw_html": "<td>20</td>",
+              "location": {
+                "character_start": 29606,
+                "character_end": 29617
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Quality.max_quality20",
+          "raw_html": "<tr><td>Quality.max_quality</td><td>20</td></tr>",
+          "location": {
+            "character_start": 29574,
+            "character_end": 29622
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Sockets.socket_info",
+            "1:5:100, 1:5:100 2:5:100"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Sockets.socket_info",
+              "raw_html": "<td>Sockets.socket_info</td>",
+              "location": {
+                "character_start": 29626,
+                "character_end": 29654
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1:5:100, 1:5:100 2:5:100",
+              "raw_html": "<td>1:5:100, 1:5:100 2:5:100</td>",
+              "location": {
+                "character_start": 29654,
+                "character_end": 29687
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Sockets.socket_info1:5:100, 1:5:100 2:5:100",
+          "raw_html": "<tr><td>Sockets.socket_info</td><td>1:5:100, 1:5:100 2:5:100</td></tr>",
+          "location": {
+            "character_start": 29622,
+            "character_end": 29692
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, armour, body_armour\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeBodyArmour\n\nQuality.max_quality20\n\nSockets.socket_info1:5:100, 1:5:100 2:5:100",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"eT2YQGHHqa\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, armour, body_armour</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>BodyArmour</td></tr><tr><td>Quality.max_quality</td><td>20</td></tr><tr><td>Sockets.socket_info</td><td>1:5:100, 1:5:100 2:5:100</td></tr></tbody></table>",
+      "location": {
+        "character_start": 28991,
+        "character_end": 29708
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/Armours/BodyArmours/FourBodyInt7Cruel",
+      "table_id": "68a99b75e4245317:table:0",
+      "row_index": 6,
+      "location": {
+        "character_start": 28637,
+        "character_end": 28720
+      },
+      "tab_context": {
+        "id": "지지자의의복FourBodyInt7Cruel",
+        "location": {
+          "character_start": 24326,
+          "character_end": 29728
+        }
+      },
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/Armours/BodyArmours/FourBodyInt7Cruel",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1Armours~1BodyArmours~1FourBodyInt7Cruel",
+      "raw_value": {
+        "domain": "item",
+        "drop_level": 59,
+        "implicits": [],
+        "inventory_height": 3,
+        "inventory_width": 2,
+        "inherits_from": "Metadata/Items/Armours/BodyArmours/AbstractBodyArmour",
+        "item_class": "Body Armour",
+        "name": "Adherent's Raiment",
+        "properties": {
+          "energy_shield": {
+            "max": 127,
+            "min": 127
+          },
+          "movement_speed": -300
+        },
+        "release_state": "released",
+        "tags": [
+          "int_armour",
+          "body_armour",
+          "armour",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt07.dds",
+          "id": "FourBodyInt7"
+        },
+        "requirements": {
+          "dexterity": 0,
+          "intelligence": 94,
+          "level": 59,
+          "strength": 0
+        }
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "지지자의 의복 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

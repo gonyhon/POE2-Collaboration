@@ -1,0 +1,2548 @@
+{
+  "cards": 44,
+  "urls": 36,
+  "origins": {
+    "reused": 1,
+    "new": 35
+  },
+  "expressions": {
+    "base_expression": 44,
+    "related_passive": 1
+  },
+  "tables": 118,
+  "metadata_rows": 44,
+  "metadata_unique": 44,
+  "mod_req_tables": 0,
+  "table_issues": [
+    {
+      "url": "https://poe2db.tw/kr/Smithing_Hammer",
+      "table": "7e3ca63b04e3e155:table:1",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "WeaponImplicitDamageType"
+      ],
+      "actual_cells": [
+        "FamilyWeaponImplicitDamageType\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon implicit hidden % base damage is fire 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 28031,
+        "character_end": 28482
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Smithing_Hammer",
+      "table": "7e3ca63b04e3e155:table:1",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon implicit hidden % base damage is fire 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 28074,
+        "character_end": 28482
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Smithing_Hammer",
+      "table": "7e3ca63b04e3e155:table:1",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon implicit hidden % base damage is fire 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 28101,
+        "character_end": 28482
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Smithing_Hammer",
+      "table": "7e3ca63b04e3e155:table:1",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlocal weapon implicit hidden % base damage is fire 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 28134,
+        "character_end": 28482
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Smithing_Hammer",
+      "table": "7e3ca63b04e3e155:table:1",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "local weapon implicit hidden % base damage is fire 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "actual_cells": [
+        "Stats\nlocal weapon implicit hidden % base damage is fire 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 28158,
+        "character_end": 28482
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Warpick",
+      "table": "9def370da7219725:table:1",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "CriticalStrikeMultiplier"
+      ],
+      "actual_cells": [
+        "FamilyCriticalStrikeMultiplier\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal critical strike multiplier + 5 — 10 지역\n\n\nCraft Tags피해 공격 치명타"
+      ],
+      "location": {
+        "character_start": 31339,
+        "character_end": 31796
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Warpick",
+      "table": "9def370da7219725:table:1",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal critical strike multiplier + 5 — 10 지역\n\n\nCraft Tags피해 공격 치명타"
+      ],
+      "location": {
+        "character_start": 31382,
+        "character_end": 31796
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Warpick",
+      "table": "9def370da7219725:table:1",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal critical strike multiplier + 5 — 10 지역\n\n\nCraft Tags피해 공격 치명타"
+      ],
+      "location": {
+        "character_start": 31409,
+        "character_end": 31796
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Warpick",
+      "table": "9def370da7219725:table:1",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlocal critical strike multiplier + 5 — 10 지역\n\n\nCraft Tags피해 공격 치명타"
+      ],
+      "location": {
+        "character_start": 31442,
+        "character_end": 31796
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Warpick",
+      "table": "9def370da7219725:table:1",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "local critical strike multiplier + 5 — 10 지역"
+      ],
+      "actual_cells": [
+        "Stats\nlocal critical strike multiplier + 5 — 10 지역\n\n\nCraft Tags피해 공격 치명타"
+      ],
+      "location": {
+        "character_start": 31466,
+        "character_end": 31796
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Warpick",
+      "table": "9def370da7219725:table:1",
+      "row": 5,
+      "expected_cells": [
+        "Craft Tags",
+        "피해 공격 치명타"
+      ],
+      "actual_cells": [
+        "Craft Tags피해 공격 치명타"
+      ],
+      "location": {
+        "character_start": 31642,
+        "character_end": 31796
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Construct_Hammer",
+      "table": "f5cc3d7bbd452698:table:1",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "DazeBuildup"
+      ],
+      "actual_cells": [
+        "FamilyDazeBuildup\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon daze chance % 40 — 40 지역"
+      ],
+      "location": {
+        "character_start": 28247,
+        "character_end": 28537
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Construct_Hammer",
+      "table": "f5cc3d7bbd452698:table:1",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon daze chance % 40 — 40 지역"
+      ],
+      "location": {
+        "character_start": 28277,
+        "character_end": 28537
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Construct_Hammer",
+      "table": "f5cc3d7bbd452698:table:1",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon daze chance % 40 — 40 지역"
+      ],
+      "location": {
+        "character_start": 28304,
+        "character_end": 28537
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Construct_Hammer",
+      "table": "f5cc3d7bbd452698:table:1",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlocal weapon daze chance % 40 — 40 지역"
+      ],
+      "location": {
+        "character_start": 28337,
+        "character_end": 28537
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Construct_Hammer",
+      "table": "f5cc3d7bbd452698:table:1",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "local weapon daze chance % 40 — 40 지역"
+      ],
+      "actual_cells": [
+        "Stats\nlocal weapon daze chance % 40 — 40 지역"
+      ],
+      "location": {
+        "character_start": 28361,
+        "character_end": 28537
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Jade_Club",
+      "table": "2fbdebfa108cfa9a:table:1",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "AlwaysHits"
+      ],
+      "actual_cells": [
+        "FamilyAlwaysHits\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal always hit 1 — 1 지역  — 변경이 불가능한 값\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 27679,
+        "character_end": 28144
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Jade_Club",
+      "table": "2fbdebfa108cfa9a:table:1",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal always hit 1 — 1 지역  — 변경이 불가능한 값\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 27708,
+        "character_end": 28144
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Jade_Club",
+      "table": "2fbdebfa108cfa9a:table:1",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal always hit 1 — 1 지역  — 변경이 불가능한 값\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 27735,
+        "character_end": 28144
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Jade_Club",
+      "table": "2fbdebfa108cfa9a:table:1",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlocal always hit 1 — 1 지역  — 변경이 불가능한 값\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 27768,
+        "character_end": 28144
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Jade_Club",
+      "table": "2fbdebfa108cfa9a:table:1",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "local always hit 1 — 1 지역  — 변경이 불가능한 값"
+      ],
+      "actual_cells": [
+        "Stats\nlocal always hit 1 — 1 지역  — 변경이 불가능한 값\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 27792,
+        "character_end": 28144
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Jade_Club",
+      "table": "2fbdebfa108cfa9a:table:1",
+      "row": 5,
+      "expected_cells": [
+        "Craft Tags",
+        "공격"
+      ],
+      "actual_cells": [
+        "Craft Tags공격"
+      ],
+      "location": {
+        "character_start": 28073,
+        "character_end": 28144
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:1",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "ConvertLightningToCold"
+      ],
+      "actual_cells": [
+        "FamilyConvertLightningToCold\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nnon skill base lightning damage % to convert to cold 100 — 100 Global\n\n\nCraft Tagselemental_damage 피해 원소 냉기 번개"
+      ],
+      "location": {
+        "character_start": 34588,
+        "character_end": 35170
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:1",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nnon skill base lightning damage % to convert to cold 100 — 100 Global\n\n\nCraft Tagselemental_damage 피해 원소 냉기 번개"
+      ],
+      "location": {
+        "character_start": 34629,
+        "character_end": 35170
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:1",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nnon skill base lightning damage % to convert to cold 100 — 100 Global\n\n\nCraft Tagselemental_damage 피해 원소 냉기 번개"
+      ],
+      "location": {
+        "character_start": 34656,
+        "character_end": 35170
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:1",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nnon skill base lightning damage % to convert to cold 100 — 100 Global\n\n\nCraft Tagselemental_damage 피해 원소 냉기 번개"
+      ],
+      "location": {
+        "character_start": 34689,
+        "character_end": 35170
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:1",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "non skill base lightning damage % to convert to cold 100 — 100 Global"
+      ],
+      "actual_cells": [
+        "Stats\nnon skill base lightning damage % to convert to cold 100 — 100 Global\n\n\nCraft Tagselemental_damage 피해 원소 냉기 번개"
+      ],
+      "location": {
+        "character_start": 34713,
+        "character_end": 35170
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:1",
+      "row": 5,
+      "expected_cells": [
+        "Craft Tags",
+        "elemental_damage 피해 원소 냉기 번개"
+      ],
+      "actual_cells": [
+        "Craft Tagselemental_damage 피해 원소 냉기 번개"
+      ],
+      "location": {
+        "character_start": 34914,
+        "character_end": 35170
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:2",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "WeaponImplicitDamageType"
+      ],
+      "actual_cells": [
+        "FamilyWeaponImplicitDamageType\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon implicit hidden % base damage is cold 100 — 100 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 35432,
+        "character_end": 35885
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:2",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon implicit hidden % base damage is cold 100 — 100 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 35475,
+        "character_end": 35885
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:2",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon implicit hidden % base damage is cold 100 — 100 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 35502,
+        "character_end": 35885
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:2",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlocal weapon implicit hidden % base damage is cold 100 — 100 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 35535,
+        "character_end": 35885
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:2",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "local weapon implicit hidden % base damage is cold 100 — 100 지역  — 변경이 불가능한 값"
+      ],
+      "actual_cells": [
+        "Stats\nlocal weapon implicit hidden % base damage is cold 100 — 100 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 35559,
+        "character_end": 35885
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:5",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "DamagePerWardSpentOnSkill"
+      ],
+      "actual_cells": [
+        "FamilyDamagePerWardSpentOnSkill\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nnon skill base all damage % to gain as lightning per 50 ward cost 4 — 6 Global"
+      ],
+      "location": {
+        "character_start": 45880,
+        "character_end": 46225
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:5",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nnon skill base all damage % to gain as lightning per 50 ward cost 4 — 6 Global"
+      ],
+      "location": {
+        "character_start": 45924,
+        "character_end": 46225
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:5",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nnon skill base all damage % to gain as lightning per 50 ward cost 4 — 6 Global"
+      ],
+      "location": {
+        "character_start": 45951,
+        "character_end": 46225
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:5",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nnon skill base all damage % to gain as lightning per 50 ward cost 4 — 6 Global"
+      ],
+      "location": {
+        "character_start": 45984,
+        "character_end": 46225
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:5",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "non skill base all damage % to gain as lightning per 50 ward cost 4 — 6 Global"
+      ],
+      "actual_cells": [
+        "Stats\nnon skill base all damage % to gain as lightning per 50 ward cost 4 — 6 Global"
+      ],
+      "location": {
+        "character_start": 46008,
+        "character_end": 46225
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:8",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "MeleeWeaponAndUnarmedRange"
+      ],
+      "actual_cells": [
+        "FamilyMeleeWeaponAndUnarmedRange\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nmelee range + 15 — 20 Global\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 55443,
+        "character_end": 55803
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:8",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nmelee range + 15 — 20 Global\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 55488,
+        "character_end": 55803
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:8",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nmelee range + 15 — 20 Global\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 55515,
+        "character_end": 55803
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:8",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nmelee range + 15 — 20 Global\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 55548,
+        "character_end": 55803
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:8",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "melee range + 15 — 20 Global"
+      ],
+      "actual_cells": [
+        "Stats\nmelee range + 15 — 20 Global\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 55572,
+        "character_end": 55803
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:8",
+      "row": 5,
+      "expected_cells": [
+        "Craft Tags",
+        "공격"
+      ],
+      "actual_cells": [
+        "Craft Tags공격"
+      ],
+      "location": {
+        "character_start": 55732,
+        "character_end": 55803
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:11",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "LightningDamagePercentage"
+      ],
+      "actual_cells": [
+        "FamilyLightningDamagePercentage\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlightning damage +% 40 — 60 Global\n\n\nCraft Tagselemental_damage 피해 원소 번개"
+      ],
+      "location": {
+        "character_start": 64268,
+        "character_end": 64777
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:11",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlightning damage +% 40 — 60 Global\n\n\nCraft Tagselemental_damage 피해 원소 번개"
+      ],
+      "location": {
+        "character_start": 64312,
+        "character_end": 64777
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:11",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlightning damage +% 40 — 60 Global\n\n\nCraft Tagselemental_damage 피해 원소 번개"
+      ],
+      "location": {
+        "character_start": 64339,
+        "character_end": 64777
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:11",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlightning damage +% 40 — 60 Global\n\n\nCraft Tagselemental_damage 피해 원소 번개"
+      ],
+      "location": {
+        "character_start": 64372,
+        "character_end": 64777
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:11",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "lightning damage +% 40 — 60 Global"
+      ],
+      "actual_cells": [
+        "Stats\nlightning damage +% 40 — 60 Global\n\n\nCraft Tagselemental_damage 피해 원소 번개"
+      ],
+      "location": {
+        "character_start": 64396,
+        "character_end": 64777
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:11",
+      "row": 5,
+      "expected_cells": [
+        "Craft Tags",
+        "elemental_damage 피해 원소 번개"
+      ],
+      "actual_cells": [
+        "Craft Tagselemental_damage 피해 원소 번개"
+      ],
+      "location": {
+        "character_start": 64562,
+        "character_end": 64777
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:12",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "WeaponImplicitDamageType"
+      ],
+      "actual_cells": [
+        "FamilyWeaponImplicitDamageType\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon implicit hidden % base damage is lightning 100 — 100 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 65044,
+        "character_end": 65502
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:12",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon implicit hidden % base damage is lightning 100 — 100 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 65087,
+        "character_end": 65502
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:12",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon implicit hidden % base damage is lightning 100 — 100 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 65114,
+        "character_end": 65502
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:12",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlocal weapon implicit hidden % base damage is lightning 100 — 100 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 65147,
+        "character_end": 65502
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:12",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "local weapon implicit hidden % base damage is lightning 100 — 100 지역  — 변경이 불가능한 값"
+      ],
+      "actual_cells": [
+        "Stats\nlocal weapon implicit hidden % base damage is lightning 100 — 100 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 65171,
+        "character_end": 65502
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:15",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "Chain"
+      ],
+      "actual_cells": [
+        "FamilyChain\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlightning skill additional chain chance % 50 — 100 Global"
+      ],
+      "location": {
+        "character_start": 74792,
+        "character_end": 75096
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:15",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlightning skill additional chain chance % 50 — 100 Global"
+      ],
+      "location": {
+        "character_start": 74816,
+        "character_end": 75096
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:15",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlightning skill additional chain chance % 50 — 100 Global"
+      ],
+      "location": {
+        "character_start": 74843,
+        "character_end": 75096
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:15",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlightning skill additional chain chance % 50 — 100 Global"
+      ],
+      "location": {
+        "character_start": 74876,
+        "character_end": 75096
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Torment_Club",
+      "table": "0c58c1fd29619e10:table:15",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "lightning skill additional chain chance % 50 — 100 Global"
+      ],
+      "actual_cells": [
+        "Stats\nlightning skill additional chain chance % 50 — 100 Global"
+      ],
+      "location": {
+        "character_start": 74900,
+        "character_end": 75096
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Kalguuran_Forgehammer",
+      "table": "58d254a2ece19dda:table:1",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "Other"
+      ],
+      "actual_cells": [
+        "FamilyOther\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 39279,
+        "character_end": 39554
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Kalguuran_Forgehammer",
+      "table": "58d254a2ece19dda:table:1",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 39303,
+        "character_end": 39554
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Kalguuran_Forgehammer",
+      "table": "58d254a2ece19dda:table:1",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 39330,
+        "character_end": 39554
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Kalguuran_Forgehammer",
+      "table": "58d254a2ece19dda:table:1",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 39363,
+        "character_end": 39554
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Kalguuran_Forgehammer",
+      "table": "58d254a2ece19dda:table:1",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "local has X sockets 3 — 3 지역"
+      ],
+      "actual_cells": [
+        "Stats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 39387,
+        "character_end": 39554
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Calescent_Hammer",
+      "table": "57f9bc8b276f91f8:table:1",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "WeaponImplicitDamageType"
+      ],
+      "actual_cells": [
+        "FamilyWeaponImplicitDamageType\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon implicit hidden % base damage is fire 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 27608,
+        "character_end": 28059
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Calescent_Hammer",
+      "table": "57f9bc8b276f91f8:table:1",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon implicit hidden % base damage is fire 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 27651,
+        "character_end": 28059
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Calescent_Hammer",
+      "table": "57f9bc8b276f91f8:table:1",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon implicit hidden % base damage is fire 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 27678,
+        "character_end": 28059
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Calescent_Hammer",
+      "table": "57f9bc8b276f91f8:table:1",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlocal weapon implicit hidden % base damage is fire 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 27711,
+        "character_end": 28059
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Calescent_Hammer",
+      "table": "57f9bc8b276f91f8:table:1",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "local weapon implicit hidden % base damage is fire 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "actual_cells": [
+        "Stats\nlocal weapon implicit hidden % base damage is fire 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 27735,
+        "character_end": 28059
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Battle_Pick",
+      "table": "00d998f96fe96900:table:1",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "CriticalStrikeMultiplier"
+      ],
+      "actual_cells": [
+        "FamilyCriticalStrikeMultiplier\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal critical strike multiplier + 5 — 10 지역\n\n\nCraft Tags피해 공격 치명타"
+      ],
+      "location": {
+        "character_start": 27899,
+        "character_end": 28356
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Battle_Pick",
+      "table": "00d998f96fe96900:table:1",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal critical strike multiplier + 5 — 10 지역\n\n\nCraft Tags피해 공격 치명타"
+      ],
+      "location": {
+        "character_start": 27942,
+        "character_end": 28356
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Battle_Pick",
+      "table": "00d998f96fe96900:table:1",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal critical strike multiplier + 5 — 10 지역\n\n\nCraft Tags피해 공격 치명타"
+      ],
+      "location": {
+        "character_start": 27969,
+        "character_end": 28356
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Battle_Pick",
+      "table": "00d998f96fe96900:table:1",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlocal critical strike multiplier + 5 — 10 지역\n\n\nCraft Tags피해 공격 치명타"
+      ],
+      "location": {
+        "character_start": 28002,
+        "character_end": 28356
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Battle_Pick",
+      "table": "00d998f96fe96900:table:1",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "local critical strike multiplier + 5 — 10 지역"
+      ],
+      "actual_cells": [
+        "Stats\nlocal critical strike multiplier + 5 — 10 지역\n\n\nCraft Tags피해 공격 치명타"
+      ],
+      "location": {
+        "character_start": 28026,
+        "character_end": 28356
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Battle_Pick",
+      "table": "00d998f96fe96900:table:1",
+      "row": 5,
+      "expected_cells": [
+        "Craft Tags",
+        "피해 공격 치명타"
+      ],
+      "actual_cells": [
+        "Craft Tags피해 공격 치명타"
+      ],
+      "location": {
+        "character_start": 28202,
+        "character_end": 28356
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Structured_Hammer",
+      "table": "8f35e0656928e40d:table:1",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "DazeBuildup"
+      ],
+      "actual_cells": [
+        "FamilyDazeBuildup\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon daze chance % 40 — 40 지역"
+      ],
+      "location": {
+        "character_start": 28267,
+        "character_end": 28557
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Structured_Hammer",
+      "table": "8f35e0656928e40d:table:1",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon daze chance % 40 — 40 지역"
+      ],
+      "location": {
+        "character_start": 28297,
+        "character_end": 28557
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Structured_Hammer",
+      "table": "8f35e0656928e40d:table:1",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon daze chance % 40 — 40 지역"
+      ],
+      "location": {
+        "character_start": 28324,
+        "character_end": 28557
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Structured_Hammer",
+      "table": "8f35e0656928e40d:table:1",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlocal weapon daze chance % 40 — 40 지역"
+      ],
+      "location": {
+        "character_start": 28357,
+        "character_end": 28557
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Structured_Hammer",
+      "table": "8f35e0656928e40d:table:1",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "local weapon daze chance % 40 — 40 지역"
+      ],
+      "actual_cells": [
+        "Stats\nlocal weapon daze chance % 40 — 40 지역"
+      ],
+      "location": {
+        "character_start": 28381,
+        "character_end": 28557
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Wooden_Club",
+      "table": "9176108950066419:table:1",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "IncreasedAttackAreaOfEffect"
+      ],
+      "actual_cells": [
+        "FamilyIncreasedAttackAreaOfEffect\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nattack area of effect +% 20 — 30 Global\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 34249,
+        "character_end": 34621
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Wooden_Club",
+      "table": "9176108950066419:table:1",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nattack area of effect +% 20 — 30 Global\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 34295,
+        "character_end": 34621
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Wooden_Club",
+      "table": "9176108950066419:table:1",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nattack area of effect +% 20 — 30 Global\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 34322,
+        "character_end": 34621
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Wooden_Club",
+      "table": "9176108950066419:table:1",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nattack area of effect +% 20 — 30 Global\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 34355,
+        "character_end": 34621
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Wooden_Club",
+      "table": "9176108950066419:table:1",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "attack area of effect +% 20 — 30 Global"
+      ],
+      "actual_cells": [
+        "Stats\nattack area of effect +% 20 — 30 Global\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 34379,
+        "character_end": 34621
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Wooden_Club",
+      "table": "9176108950066419:table:1",
+      "row": 5,
+      "expected_cells": [
+        "Craft Tags",
+        "공격"
+      ],
+      "actual_cells": [
+        "Craft Tags공격"
+      ],
+      "location": {
+        "character_start": 34550,
+        "character_end": 34621
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Wooden_Club",
+      "table": "1bb80e8d666f214e:table:1",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "IncreasedAttackAreaOfEffect"
+      ],
+      "actual_cells": [
+        "FamilyIncreasedAttackAreaOfEffect\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nattack area of effect +% 20 — 30 Global\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 31492,
+        "character_end": 31864
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Wooden_Club",
+      "table": "1bb80e8d666f214e:table:1",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nattack area of effect +% 20 — 30 Global\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 31538,
+        "character_end": 31864
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Wooden_Club",
+      "table": "1bb80e8d666f214e:table:1",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nattack area of effect +% 20 — 30 Global\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 31565,
+        "character_end": 31864
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Wooden_Club",
+      "table": "1bb80e8d666f214e:table:1",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nattack area of effect +% 20 — 30 Global\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 31598,
+        "character_end": 31864
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Wooden_Club",
+      "table": "1bb80e8d666f214e:table:1",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "attack area of effect +% 20 — 30 Global"
+      ],
+      "actual_cells": [
+        "Stats\nattack area of effect +% 20 — 30 Global\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 31622,
+        "character_end": 31864
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runemastered_Wooden_Club",
+      "table": "1bb80e8d666f214e:table:1",
+      "row": 5,
+      "expected_cells": [
+        "Craft Tags",
+        "공격"
+      ],
+      "actual_cells": [
+        "Craft Tags공격"
+      ],
+      "location": {
+        "character_start": 31793,
+        "character_end": 31864
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Slim_Mace",
+      "table": "1380db0322a4c1b1:table:1",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "WeaponImplicitDamageType"
+      ],
+      "actual_cells": [
+        "FamilyWeaponImplicitDamageType\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon implicit hidden % base damage is cold 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 30975,
+        "character_end": 31426
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Slim_Mace",
+      "table": "1380db0322a4c1b1:table:1",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon implicit hidden % base damage is cold 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 31018,
+        "character_end": 31426
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Slim_Mace",
+      "table": "1380db0322a4c1b1:table:1",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon implicit hidden % base damage is cold 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 31045,
+        "character_end": 31426
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Slim_Mace",
+      "table": "1380db0322a4c1b1:table:1",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlocal weapon implicit hidden % base damage is cold 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 31078,
+        "character_end": 31426
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Slim_Mace",
+      "table": "1380db0322a4c1b1:table:1",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "local weapon implicit hidden % base damage is cold 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "actual_cells": [
+        "Stats\nlocal weapon implicit hidden % base damage is cold 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 31102,
+        "character_end": 31426
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Warpick",
+      "table": "eb44edbc1a848580:table:1",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "ArmourBreakEffect"
+      ],
+      "actual_cells": [
+        "FamilyArmourBreakEffect\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nbroken armour and sundered armour debuff effect +% 30 — 40 Global\n\n\nCraft Tags물리"
+      ],
+      "location": {
+        "character_start": 31437,
+        "character_end": 31825
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Warpick",
+      "table": "eb44edbc1a848580:table:1",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nbroken armour and sundered armour debuff effect +% 30 — 40 Global\n\n\nCraft Tags물리"
+      ],
+      "location": {
+        "character_start": 31473,
+        "character_end": 31825
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Warpick",
+      "table": "eb44edbc1a848580:table:1",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nbroken armour and sundered armour debuff effect +% 30 — 40 Global\n\n\nCraft Tags물리"
+      ],
+      "location": {
+        "character_start": 31500,
+        "character_end": 31825
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Warpick",
+      "table": "eb44edbc1a848580:table:1",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nbroken armour and sundered armour debuff effect +% 30 — 40 Global\n\n\nCraft Tags물리"
+      ],
+      "location": {
+        "character_start": 31533,
+        "character_end": 31825
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Warpick",
+      "table": "eb44edbc1a848580:table:1",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "broken armour and sundered armour debuff effect +% 30 — 40 Global"
+      ],
+      "actual_cells": [
+        "Stats\nbroken armour and sundered armour debuff effect +% 30 — 40 Global\n\n\nCraft Tags물리"
+      ],
+      "location": {
+        "character_start": 31557,
+        "character_end": 31825
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Warpick",
+      "table": "eb44edbc1a848580:table:1",
+      "row": 5,
+      "expected_cells": [
+        "Craft Tags",
+        "물리"
+      ],
+      "actual_cells": [
+        "Craft Tags물리"
+      ],
+      "location": {
+        "character_start": 31754,
+        "character_end": 31825
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:1",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "Other"
+      ],
+      "actual_cells": [
+        "FamilyOther\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 31985,
+        "character_end": 32260
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:1",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 32009,
+        "character_end": 32260
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:1",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 32036,
+        "character_end": 32260
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:1",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 32069,
+        "character_end": 32260
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:1",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "local has X sockets 3 — 3 지역"
+      ],
+      "actual_cells": [
+        "Stats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 32093,
+        "character_end": 32260
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:4",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "Other"
+      ],
+      "actual_cells": [
+        "FamilyOther\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 40072,
+        "character_end": 40347
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:4",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 40096,
+        "character_end": 40347
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:4",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 40123,
+        "character_end": 40347
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:4",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 40156,
+        "character_end": 40347
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:4",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "local has X sockets 3 — 3 지역"
+      ],
+      "actual_cells": [
+        "Stats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 40180,
+        "character_end": 40347
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:7",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "Other"
+      ],
+      "actual_cells": [
+        "FamilyOther\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 48159,
+        "character_end": 48434
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:7",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 48183,
+        "character_end": 48434
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:7",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 48210,
+        "character_end": 48434
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:7",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 48243,
+        "character_end": 48434
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:7",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "local has X sockets 3 — 3 지역"
+      ],
+      "actual_cells": [
+        "Stats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 48267,
+        "character_end": 48434
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:10",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "BaseRunicWard"
+      ],
+      "actual_cells": [
+        "FamilyBaseRunicWard\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nbase maximum ward 100 — 150 Global\n\n\nCraft Tagsrunic_ward"
+      ],
+      "location": {
+        "character_start": 57117,
+        "character_end": 57485
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:10",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nbase maximum ward 100 — 150 Global\n\n\nCraft Tagsrunic_ward"
+      ],
+      "location": {
+        "character_start": 57149,
+        "character_end": 57485
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:10",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nbase maximum ward 100 — 150 Global\n\n\nCraft Tagsrunic_ward"
+      ],
+      "location": {
+        "character_start": 57176,
+        "character_end": 57485
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:10",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nbase maximum ward 100 — 150 Global\n\n\nCraft Tagsrunic_ward"
+      ],
+      "location": {
+        "character_start": 57209,
+        "character_end": 57485
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:10",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "base maximum ward 100 — 150 Global"
+      ],
+      "actual_cells": [
+        "Stats\nbase maximum ward 100 — 150 Global\n\n\nCraft Tagsrunic_ward"
+      ],
+      "location": {
+        "character_start": 57233,
+        "character_end": 57485
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:10",
+      "row": 5,
+      "expected_cells": [
+        "Craft Tags",
+        "runic_ward"
+      ],
+      "actual_cells": [
+        "Craft Tagsrunic_ward"
+      ],
+      "location": {
+        "character_start": 57399,
+        "character_end": 57485
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:11",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "Other"
+      ],
+      "actual_cells": [
+        "FamilyOther\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 57695,
+        "character_end": 57970
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:11",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 57719,
+        "character_end": 57970
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:11",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 57746,
+        "character_end": 57970
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:11",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 57779,
+        "character_end": 57970
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer",
+      "table": "f9b8b20acab1cc0e:table:11",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "local has X sockets 3 — 3 지역"
+      ],
+      "actual_cells": [
+        "Stats\nlocal has X sockets 3 — 3 지역"
+      ],
+      "location": {
+        "character_start": 57803,
+        "character_end": 57970
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Morning_Star",
+      "table": "880b3a622ecc6cd2:table:1",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "WeaponImplicitDamageType"
+      ],
+      "actual_cells": [
+        "FamilyWeaponImplicitDamageType\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon implicit hidden % base damage is fire 100 — 100 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 30442,
+        "character_end": 30895
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Morning_Star",
+      "table": "880b3a622ecc6cd2:table:1",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon implicit hidden % base damage is fire 100 — 100 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 30485,
+        "character_end": 30895
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Morning_Star",
+      "table": "880b3a622ecc6cd2:table:1",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon implicit hidden % base damage is fire 100 — 100 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 30512,
+        "character_end": 30895
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Morning_Star",
+      "table": "880b3a622ecc6cd2:table:1",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlocal weapon implicit hidden % base damage is fire 100 — 100 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 30545,
+        "character_end": 30895
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Runeforged_Morning_Star",
+      "table": "880b3a622ecc6cd2:table:1",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "local weapon implicit hidden % base damage is fire 100 — 100 지역  — 변경이 불가능한 값"
+      ],
+      "actual_cells": [
+        "Stats\nlocal weapon implicit hidden % base damage is fire 100 — 100 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 30569,
+        "character_end": 30895
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Molten_Hammer",
+      "table": "18d39df10048ffab:table:1",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "WeaponImplicitDamageType"
+      ],
+      "actual_cells": [
+        "FamilyWeaponImplicitDamageType\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon implicit hidden % base damage is fire 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 27574,
+        "character_end": 28025
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Molten_Hammer",
+      "table": "18d39df10048ffab:table:1",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon implicit hidden % base damage is fire 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 27617,
+        "character_end": 28025
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Molten_Hammer",
+      "table": "18d39df10048ffab:table:1",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon implicit hidden % base damage is fire 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 27644,
+        "character_end": 28025
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Molten_Hammer",
+      "table": "18d39df10048ffab:table:1",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlocal weapon implicit hidden % base damage is fire 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 27677,
+        "character_end": 28025
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Molten_Hammer",
+      "table": "18d39df10048ffab:table:1",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "local weapon implicit hidden % base damage is fire 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "actual_cells": [
+        "Stats\nlocal weapon implicit hidden % base damage is fire 50 — 50 지역  — 변경이 불가능한 값"
+      ],
+      "location": {
+        "character_start": 27701,
+        "character_end": 28025
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Strife_Pick",
+      "table": "8e57766ef22bb703:table:1",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "CriticalStrikeMultiplier"
+      ],
+      "actual_cells": [
+        "FamilyCriticalStrikeMultiplier\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal critical strike multiplier + 5 — 10 지역\n\n\nCraft Tags피해 공격 치명타"
+      ],
+      "location": {
+        "character_start": 27906,
+        "character_end": 28363
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Strife_Pick",
+      "table": "8e57766ef22bb703:table:1",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal critical strike multiplier + 5 — 10 지역\n\n\nCraft Tags피해 공격 치명타"
+      ],
+      "location": {
+        "character_start": 27949,
+        "character_end": 28363
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Strife_Pick",
+      "table": "8e57766ef22bb703:table:1",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal critical strike multiplier + 5 — 10 지역\n\n\nCraft Tags피해 공격 치명타"
+      ],
+      "location": {
+        "character_start": 27976,
+        "character_end": 28363
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Strife_Pick",
+      "table": "8e57766ef22bb703:table:1",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlocal critical strike multiplier + 5 — 10 지역\n\n\nCraft Tags피해 공격 치명타"
+      ],
+      "location": {
+        "character_start": 28009,
+        "character_end": 28363
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Strife_Pick",
+      "table": "8e57766ef22bb703:table:1",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "local critical strike multiplier + 5 — 10 지역"
+      ],
+      "actual_cells": [
+        "Stats\nlocal critical strike multiplier + 5 — 10 지역\n\n\nCraft Tags피해 공격 치명타"
+      ],
+      "location": {
+        "character_start": 28033,
+        "character_end": 28363
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Strife_Pick",
+      "table": "8e57766ef22bb703:table:1",
+      "row": 5,
+      "expected_cells": [
+        "Craft Tags",
+        "피해 공격 치명타"
+      ],
+      "actual_cells": [
+        "Craft Tags피해 공격 치명타"
+      ],
+      "location": {
+        "character_start": 28209,
+        "character_end": 28363
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Fortified_Hammer",
+      "table": "8d2924ace484da00:table:1",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "DazeBuildup"
+      ],
+      "actual_cells": [
+        "FamilyDazeBuildup\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon daze chance % 40 — 40 지역"
+      ],
+      "location": {
+        "character_start": 28254,
+        "character_end": 28544
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Fortified_Hammer",
+      "table": "8d2924ace484da00:table:1",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon daze chance % 40 — 40 지역"
+      ],
+      "location": {
+        "character_start": 28284,
+        "character_end": 28544
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Fortified_Hammer",
+      "table": "8d2924ace484da00:table:1",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal weapon daze chance % 40 — 40 지역"
+      ],
+      "location": {
+        "character_start": 28311,
+        "character_end": 28544
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Fortified_Hammer",
+      "table": "8d2924ace484da00:table:1",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlocal weapon daze chance % 40 — 40 지역"
+      ],
+      "location": {
+        "character_start": 28344,
+        "character_end": 28544
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Fortified_Hammer",
+      "table": "8d2924ace484da00:table:1",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "local weapon daze chance % 40 — 40 지역"
+      ],
+      "actual_cells": [
+        "Stats\nlocal weapon daze chance % 40 — 40 지역"
+      ],
+      "location": {
+        "character_start": 28368,
+        "character_end": 28544
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Akoyan_Club",
+      "table": "6f42ef5468a44b75:table:1",
+      "row": 0,
+      "expected_cells": [
+        "Family",
+        "AlwaysHits"
+      ],
+      "actual_cells": [
+        "FamilyAlwaysHits\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal always hit 1 — 1 지역  — 변경이 불가능한 값\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 27739,
+        "character_end": 28204
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Akoyan_Club",
+      "table": "6f42ef5468a44b75:table:1",
+      "row": 1,
+      "expected_cells": [
+        "Domains",
+        "아이템 (1)"
+      ],
+      "actual_cells": [
+        "Domains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal always hit 1 — 1 지역  — 변경이 불가능한 값\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 27768,
+        "character_end": 28204
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Akoyan_Club",
+      "table": "6f42ef5468a44b75:table:1",
+      "row": 2,
+      "expected_cells": [
+        "GenerationType",
+        "고유 (3)"
+      ],
+      "actual_cells": [
+        "GenerationType고유 (3)\n\nReq. level1\n\nStats\nlocal always hit 1 — 1 지역  — 변경이 불가능한 값\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 27795,
+        "character_end": 28204
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Akoyan_Club",
+      "table": "6f42ef5468a44b75:table:1",
+      "row": 3,
+      "expected_cells": [
+        "Req. level",
+        "1"
+      ],
+      "actual_cells": [
+        "Req. level1\n\nStats\nlocal always hit 1 — 1 지역  — 변경이 불가능한 값\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 27828,
+        "character_end": 28204
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Akoyan_Club",
+      "table": "6f42ef5468a44b75:table:1",
+      "row": 4,
+      "expected_cells": [
+        "Stats",
+        "local always hit 1 — 1 지역  — 변경이 불가능한 값"
+      ],
+      "actual_cells": [
+        "Stats\nlocal always hit 1 — 1 지역  — 변경이 불가능한 값\n\n\nCraft Tags공격"
+      ],
+      "location": {
+        "character_start": 27852,
+        "character_end": 28204
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Akoyan_Club",
+      "table": "6f42ef5468a44b75:table:1",
+      "row": 5,
+      "expected_cells": [
+        "Craft Tags",
+        "공격"
+      ],
+      "actual_cells": [
+        "Craft Tags공격"
+      ],
+      "location": {
+        "character_start": 28133,
+        "character_end": 28204
+      }
+    }
+  ],
+  "multiple": {
+    "https://poe2db.tw/kr/Runemastered_Torment_Club": [
+      6,
+      6,
+      19
+    ],
+    "https://poe2db.tw/kr/Runeforged_Kalguuran_Forgehammer": [
+      4,
+      4,
+      13
+    ]
+  },
+  "protected": {
+    "files": 19,
+    "changed": []
+  },
+  "review_status": "defect_found",
+  "note": "검사 종료 코드 0은 대조 완료이며, table_issues 157행 불일치가 제품 결함으로 남음"
+}

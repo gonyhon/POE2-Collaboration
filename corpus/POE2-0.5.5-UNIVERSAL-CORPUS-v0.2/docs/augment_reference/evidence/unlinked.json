@@ -1,0 +1,319 @@
+{
+  "status": "found",
+  "notice": "AUDITED_PARTIAL · version_unconfirmed. 기재 대상은 실제 장착 가능성이 아닙니다. Metadata 문자열 일치는 효과·버전 동일성 인증이 아닙니다. 한국어 문장별 stat 대응·인게임 검증 미확정. baseline 0.5 보충·수치 역산 없음.",
+  "query": "Amanamu's Gaze",
+  "search_mode": "exact_name_casefold",
+  "total": 1,
+  "shown": 1,
+  "omitted": 0,
+  "sources": {
+    "augment": {
+      "url": "https://repoe-fork.github.io/poe2/augments.min.json",
+      "final_url": "https://repoe-fork.github.io/poe2/augments.min.json",
+      "local_path": "research/modifier_source_probe/sources/a17f3a4f283e71aa.bin",
+      "collected_at": "2026-09-12T13:17:07.951952+00:00",
+      "collection_time_status": "recorded",
+      "version_status": "version_unconfirmed",
+      "sha256": "8f39db1eec0f927c30bd944a3a5bf62d6ce74d9d4a655161a91fce3e85d76977",
+      "http_status": 200,
+      "bytes": 206170,
+      "recording_status": {
+        "url": "recorded",
+        "final_url": "recorded",
+        "local_path": "recorded",
+        "collected_at": "recorded",
+        "sha256": "recorded",
+        "http_status": "recorded",
+        "bytes": "recorded"
+      },
+      "version_basis": "source_manifest"
+    },
+    "base": {
+      "url": "https://repoe-fork.github.io/poe2/base_items.min.json",
+      "final_url": null,
+      "local_path": "raw/repoe/base_items.min.json",
+      "collected_at": "2026-09-08T04:55:06.386702+00:00",
+      "collection_time_status": "recorded",
+      "version_status": "version_unconfirmed",
+      "sha256": "c95315f5198e37c162b154c167a4c2c7deed98d751c628e7fd4327286e430a9f",
+      "http_status": null,
+      "bytes": 3097514,
+      "recording_status": {
+        "url": "recorded",
+        "final_url": "not_recorded",
+        "local_path": "recorded",
+        "collected_at": "recorded",
+        "sha256": "recorded",
+        "http_status": "not_recorded",
+        "bytes": "recorded"
+      },
+      "version_basis": "버전 인증 근거 미기록; version_unconfirmed로 분리"
+    }
+  },
+  "results": [
+    {
+      "record_id": "8f39db1eec0f927c:/Metadata~1Items~1SoulCores~1AmanamusGaze",
+      "metadata": "Metadata/Items/SoulCores/AmanamusGaze",
+      "source": {
+        "source_id": "augment",
+        "json_pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze"
+      },
+      "raw_value": {
+        "categories": {
+          "Body Armour": {
+            "stat_text": [
+              "+2 to [Armour] per 1 [Spirit]"
+            ],
+            "stats": [
+              {
+                "id": "armour_+_per_1_spirit",
+                "local": false
+              }
+            ],
+            "target": [
+              "Body Armours"
+            ]
+          },
+          "Boots": {
+            "stat_text": [
+              "1% increased Movement Speed per 15 [Spirit], up to a maximum of 40%\nOther Modifiers to Movement Speed except for Sprinting do not apply"
+            ],
+            "stats": [
+              {
+                "id": "abyss_socketable_movement_speed_is_only_base_+%_per_15_spirit_up_to_+40%",
+                "local": false
+              }
+            ],
+            "target": [
+              "Boots"
+            ]
+          },
+          "Helmet": {
+            "stat_text": [
+              "Remove a [DamagingAilments|Damaging Ailment] when you use a [Command] Skill"
+            ],
+            "stats": [
+              {
+                "id": "remove_damaging_ailment_on_using_command_skill",
+                "local": false
+              }
+            ],
+            "target": [
+              "Helmets"
+            ]
+          }
+        },
+        "limit": "1 [Ancient|Ancient Augment]",
+        "required_level": 60,
+        "type_id": "AbyssalEye",
+        "type_name": "[AbyssalEye|Abyssal Eye]"
+      },
+      "categories": [
+        {
+          "category": "Body Armour",
+          "pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/categories/Body Armour",
+          "target": [
+            "Body Armours"
+          ],
+          "target_state": "source_present",
+          "channels": [
+            {
+              "channel": "ordinary",
+              "pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/categories/Body Armour",
+              "stats": [
+                {
+                  "id": "armour_+_per_1_spirit",
+                  "local": false
+                }
+              ],
+              "stats_state": "source_present",
+              "stats_pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/categories/Body Armour/stats",
+              "stat_text": [
+                "+2 to [Armour] per 1 [Spirit]"
+              ],
+              "stat_text_state": "source_present",
+              "stat_text_pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/categories/Body Armour/stat_text",
+              "sentence_stat_mapping": "unconfirmed",
+              "raw_numeric_values_status": "field_absent",
+              "interpretation": "source_display_uninterpreted"
+            },
+            {
+              "channel": "bonded",
+              "pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/categories/Body Armour",
+              "stats": null,
+              "stats_state": "field_absent",
+              "stats_pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/categories/Body Armour/bonded_stats",
+              "stat_text": null,
+              "stat_text_state": "field_absent",
+              "stat_text_pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/categories/Body Armour/bonded_stat_text",
+              "sentence_stat_mapping": "unconfirmed",
+              "raw_numeric_values_status": "field_absent",
+              "interpretation": "source_display_uninterpreted"
+            }
+          ],
+          "uninterpreted_fields": {},
+          "raw_value": {
+            "stat_text": [
+              "+2 to [Armour] per 1 [Spirit]"
+            ],
+            "stats": [
+              {
+                "id": "armour_+_per_1_spirit",
+                "local": false
+              }
+            ],
+            "target": [
+              "Body Armours"
+            ]
+          }
+        },
+        {
+          "category": "Boots",
+          "pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/categories/Boots",
+          "target": [
+            "Boots"
+          ],
+          "target_state": "source_present",
+          "channels": [
+            {
+              "channel": "ordinary",
+              "pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/categories/Boots",
+              "stats": [
+                {
+                  "id": "abyss_socketable_movement_speed_is_only_base_+%_per_15_spirit_up_to_+40%",
+                  "local": false
+                }
+              ],
+              "stats_state": "source_present",
+              "stats_pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/categories/Boots/stats",
+              "stat_text": [
+                "1% increased Movement Speed per 15 [Spirit], up to a maximum of 40%\nOther Modifiers to Movement Speed except for Sprinting do not apply"
+              ],
+              "stat_text_state": "source_present",
+              "stat_text_pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/categories/Boots/stat_text",
+              "sentence_stat_mapping": "unconfirmed",
+              "raw_numeric_values_status": "field_absent",
+              "interpretation": "source_display_uninterpreted"
+            },
+            {
+              "channel": "bonded",
+              "pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/categories/Boots",
+              "stats": null,
+              "stats_state": "field_absent",
+              "stats_pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/categories/Boots/bonded_stats",
+              "stat_text": null,
+              "stat_text_state": "field_absent",
+              "stat_text_pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/categories/Boots/bonded_stat_text",
+              "sentence_stat_mapping": "unconfirmed",
+              "raw_numeric_values_status": "field_absent",
+              "interpretation": "source_display_uninterpreted"
+            }
+          ],
+          "uninterpreted_fields": {},
+          "raw_value": {
+            "stat_text": [
+              "1% increased Movement Speed per 15 [Spirit], up to a maximum of 40%\nOther Modifiers to Movement Speed except for Sprinting do not apply"
+            ],
+            "stats": [
+              {
+                "id": "abyss_socketable_movement_speed_is_only_base_+%_per_15_spirit_up_to_+40%",
+                "local": false
+              }
+            ],
+            "target": [
+              "Boots"
+            ]
+          }
+        },
+        {
+          "category": "Helmet",
+          "pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/categories/Helmet",
+          "target": [
+            "Helmets"
+          ],
+          "target_state": "source_present",
+          "channels": [
+            {
+              "channel": "ordinary",
+              "pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/categories/Helmet",
+              "stats": [
+                {
+                  "id": "remove_damaging_ailment_on_using_command_skill",
+                  "local": false
+                }
+              ],
+              "stats_state": "source_present",
+              "stats_pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/categories/Helmet/stats",
+              "stat_text": [
+                "Remove a [DamagingAilments|Damaging Ailment] when you use a [Command] Skill"
+              ],
+              "stat_text_state": "source_present",
+              "stat_text_pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/categories/Helmet/stat_text",
+              "sentence_stat_mapping": "unconfirmed",
+              "raw_numeric_values_status": "field_absent",
+              "interpretation": "source_display_uninterpreted"
+            },
+            {
+              "channel": "bonded",
+              "pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/categories/Helmet",
+              "stats": null,
+              "stats_state": "field_absent",
+              "stats_pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/categories/Helmet/bonded_stats",
+              "stat_text": null,
+              "stat_text_state": "field_absent",
+              "stat_text_pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/categories/Helmet/bonded_stat_text",
+              "sentence_stat_mapping": "unconfirmed",
+              "raw_numeric_values_status": "field_absent",
+              "interpretation": "source_display_uninterpreted"
+            }
+          ],
+          "uninterpreted_fields": {},
+          "raw_value": {
+            "stat_text": [
+              "Remove a [DamagingAilments|Damaging Ailment] when you use a [Command] Skill"
+            ],
+            "stats": [
+              {
+                "id": "remove_damaging_ailment_on_using_command_skill",
+                "local": false
+              }
+            ],
+            "target": [
+              "Helmets"
+            ]
+          }
+        }
+      ],
+      "names": [
+        {
+          "value": "Amanamu's Gaze",
+          "language": "en",
+          "source_id": "base",
+          "pointer": "/Metadata~1Items~1SoulCores~1AmanamusGaze/name",
+          "status": "metadata_string_match",
+          "evidence": {
+            "augment_metadata": "Metadata/Items/SoulCores/AmanamusGaze",
+            "base_metadata": "Metadata/Items/SoulCores/AmanamusGaze"
+          },
+          "effect_version_equivalence": "unconfirmed"
+        }
+      ],
+      "name_status": "source_names",
+      "required_level_state": "source_present",
+      "limit_state": "source_present",
+      "uninterpreted_fields": {},
+      "korean": {
+        "status": "no_confirmed_identity_bridge",
+        "rows": []
+      },
+      "diagnostics": [
+        {
+          "status": "no_confirmed_identity_bridge",
+          "note": "한국어 class 행이 없다는 뜻이 아니라 Metadata 연결 근거 미확보"
+        }
+      ],
+      "raw_numeric_values_status": "field_absent",
+      "in_game_validation": "unverified"
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "status": "found",
+  "query": "능력치",
+  "snapshot": "20260918",
+  "total": 325,
+  "shown": 3,
+  "omitted": 322,
+  "source": {
+    "request_url": "https://poe2db.tw/data/passive-skill-tree/4.5/data_kr.json?5",
+    "discovery_reason": "트리 HTML lang=kr 및 직접 script getUrl의 /data/${t}/${s}/${n}_${e}.json?5, poe2version=4.5, type=data로 산출",
+    "collected_at_utc": "2026-09-18T05:04:36.216262+00:00",
+    "version_status": "version_unconfirmed",
+    "snapshot": "20260918",
+    "final_url": "https://poe2db.tw/data/passive-skill-tree/4.5/data_kr.json?5",
+    "http_status": 200,
+    "content_type": "application/json",
+    "response_headers": {
+      "Date": "Fri, 18 Sep 2026 05:04:36 GMT",
+      "Content-Type": "application/json",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Server": "cloudflare",
+      "Last-Modified": "Sat, 05 Sep 2026 11:25:53 GMT",
+      "Vary": "Accept-Encoding",
+      "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Cache-Control": "max-age=31536000, public",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=m57UMYrFNZWwY3ivQx77zy7SaQWBjomCiRoHOMjr2rX5K9VIQFsoHNEu9IViC9TBzjSHlAvh%2FqRNaU9JMoSBVQiX6XT1zLqtzGi%2FLeuzb3n4BmyBmVx%2BEk9gGak%3D\"}]}",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "cf-cache-status": "DYNAMIC",
+      "ETag": "W/\"1ed2db-65abaa5dbbdba-br\"",
+      "CF-RAY": "a3cdcf93b84ed748-NRT",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "status": "http_success_content_unchecked",
+    "path": "collections/poe2db_korean_passives/20260918/responses/77fa7debd25626bdf0c1.bin",
+    "bytes": 2020059,
+    "sha256": "745fb4c358bed25ba6d3f41ceca53df6eb457af358010d68b128b5ed93696963"
+  },
+  "official_source": {
+    "commit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+    "version_status": "commit_labeled_0.5.5",
+    "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+    "git_blob_sha1": "04f67f6704c9076ddd4ae6ca67174224dfb72899",
+    "bytes": 5140821,
+    "local_path": "research/character_source_probe/sources/cb2bea1941d74198815c.bin",
+    "manifest": {
+      "request_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+      "final_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/bd87e6512c92b868542eddfb1ba4ea8b6dc2da36/data.json",
+      "collected_at": "2026-09-16T22:51:32.370314+00:00",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 5140821,
+      "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642",
+      "path": "sources/cb2bea1941d74198815c.bin",
+      "source_kind": "official_repository",
+      "version_status": "commit_labeled_0.5.5"
+    }
+  },
+  "limitations": [
+    "식별 문자열 대응은 효과·버전 동일성이나 인게임 인증이 아님",
+    "stats는 출처 표시 문자열이며 내부 stat ID/수치 모델이 아님",
+    "공식 대체 레이어를 적용하지 않음",
+    "root·빈 효과·DNT를 사용 가능 노드나 효과 0으로 해석하지 않음"
+  ],
+  "results": [
+    {
+      "source_row_id": "ko-tree:20260918:1200",
+      "pointer": "/nodes/1200",
+      "source_key": "1200",
+      "raw": {
+        "skill": 1200,
+        "group": 102,
+        "orbit": 4,
+        "orbitIndex": 36,
+        "out": [],
+        "connections": [
+          {
+            "id": "53822",
+            "orbit": -5
+          },
+          {
+            "id": "55190",
+            "orbit": 0
+          },
+          {
+            "id": "62313",
+            "orbit": 0
+          },
+          {
+            "id": "18353",
+            "orbit": 0
+          }
+        ],
+        "in": [],
+        "id": "attributes70",
+        "name": "능력치",
+        "icon": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/plusattribute.webp",
+        "stats": [
+          "아무 [Attributes|능력치]나 +5",
+          "\nbase strength [5]\nbase dexterity [5]\nbase intelligence [5]"
+        ]
+      },
+      "name": "능력치",
+      "effects": [
+        {
+          "index": 0,
+          "pointer": "/nodes/1200/stats/0",
+          "raw": "아무 [Attributes|능력치]나 +5",
+          "display": "아무 능력치나 +5"
+        },
+        {
+          "index": 1,
+          "pointer": "/nodes/1200/stats/1",
+          "raw": "\nbase strength [5]\nbase dexterity [5]\nbase intelligence [5]",
+          "display": "\nbase strength [5]\nbase dexterity [5]\nbase intelligence [5]"
+        }
+      ],
+      "stats_state": "display_strings",
+      "source_scope": "general",
+      "korean_name_observed": true,
+      "placeholder_observed": false,
+      "effect_attribution": "same_source_node_stats",
+      "official_match_status": "id_and_skill_match",
+      "official_candidates": [
+        {
+          "space": "nodes",
+          "pointer": "/nodes/1200",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/1200",
+          "evidence": [
+            {
+              "source_field": "id",
+              "source_value": "attributes70",
+              "official_field": "id",
+              "comparison": "identifier_string_match"
+            },
+            {
+              "source_field": "skill",
+              "source_value": 1200,
+              "official_field": "skill",
+              "comparison": "identifier_string_match"
+            }
+          ],
+          "effect_version_identity": "unconfirmed",
+          "in_game_validation": "unverified"
+        }
+      ],
+      "search_evidence": [
+        {
+          "field": "name",
+          "raw": "능력치",
+          "mode": "exact_casefold"
+        },
+        {
+          "field": "stats",
+          "index": 0,
+          "raw": "아무 [Attributes|능력치]나 +5",
+          "mode": "substring_casefold_raw_or_display",
+          "pointer": "/nodes/1200/stats/0"
+        }
+      ]
+    },
+    {
+      "source_row_id": "ko-tree:20260918:28982",
+      "pointer": "/nodes/28982",
+      "source_key": "28982",
+      "raw": {
+        "skill": 28982,
+        "group": 105,
+        "orbit": 0,
+        "orbitIndex": 0,
+        "out": [],
+        "connections": [
+          {
+            "id": "31295",
+            "orbit": 0
+          },
+          {
+            "id": "55190",
+            "orbit": 0
+          },
+          {
+            "id": "32845",
+            "orbit": 0
+          },
+          {
+            "id": "45226",
+            "orbit": 0
+          }
+        ],
+        "in": [],
+        "id": "strength48",
+        "name": "능력치",
+        "icon": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/plusattribute.webp",
+        "stats": [
+          "아무 [Attributes|능력치]나 +5",
+          "\nbase strength [5]\nbase dexterity [5]\nbase intelligence [5]"
+        ]
+      },
+      "name": "능력치",
+      "effects": [
+        {
+          "index": 0,
+          "pointer": "/nodes/28982/stats/0",
+          "raw": "아무 [Attributes|능력치]나 +5",
+          "display": "아무 능력치나 +5"
+        },
+        {
+          "index": 1,
+          "pointer": "/nodes/28982/stats/1",
+          "raw": "\nbase strength [5]\nbase dexterity [5]\nbase intelligence [5]",
+          "display": "\nbase strength [5]\nbase dexterity [5]\nbase intelligence [5]"
+        }
+      ],
+      "stats_state": "display_strings",
+      "source_scope": "general",
+      "korean_name_observed": true,
+      "placeholder_observed": false,
+      "effect_attribution": "same_source_node_stats",
+      "official_match_status": "id_and_skill_match",
+      "official_candidates": [
+        {
+          "space": "nodes",
+          "pointer": "/nodes/28982",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/28982",
+          "evidence": [
+            {
+              "source_field": "id",
+              "source_value": "strength48",
+              "official_field": "id",
+              "comparison": "identifier_string_match"
+            },
+            {
+              "source_field": "skill",
+              "source_value": 28982,
+              "official_field": "skill",
+              "comparison": "identifier_string_match"
+            }
+          ],
+          "effect_version_identity": "unconfirmed",
+          "in_game_validation": "unverified"
+        }
+      ],
+      "search_evidence": [
+        {
+          "field": "name",
+          "raw": "능력치",
+          "mode": "exact_casefold"
+        },
+        {
+          "field": "stats",
+          "index": 0,
+          "raw": "아무 [Attributes|능력치]나 +5",
+          "mode": "substring_casefold_raw_or_display",
+          "pointer": "/nodes/28982/stats/0"
+        }
+      ]
+    },
+    {
+      "source_row_id": "ko-tree:20260918:41768",
+      "pointer": "/nodes/41768",
+      "source_key": "41768",
+      "raw": {
+        "skill": 41768,
+        "group": 123,
+        "orbit": 0,
+        "orbitIndex": 0,
+        "out": [],
+        "connections": [
+          {
+            "id": "28982",
+            "orbit": 0
+          },
+          {
+            "id": "53123",
+            "orbit": 0
+          },
+          {
+            "id": "46399",
+            "orbit": 0
+          },
+          {
+            "id": "37484",
+            "orbit": 0
+          }
+        ],
+        "in": [],
+        "id": "strength47",
+        "name": "능력치",
+        "icon": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/plusattribute.webp",
+        "stats": [
+          "아무 [Attributes|능력치]나 +5",
+          "\nbase strength [5]\nbase dexterity [5]\nbase intelligence [5]"
+        ]
+      },
+      "name": "능력치",
+      "effects": [
+        {
+          "index": 0,
+          "pointer": "/nodes/41768/stats/0",
+          "raw": "아무 [Attributes|능력치]나 +5",
+          "display": "아무 능력치나 +5"
+        },
+        {
+          "index": 1,
+          "pointer": "/nodes/41768/stats/1",
+          "raw": "\nbase strength [5]\nbase dexterity [5]\nbase intelligence [5]",
+          "display": "\nbase strength [5]\nbase dexterity [5]\nbase intelligence [5]"
+        }
+      ],
+      "stats_state": "display_strings",
+      "source_scope": "general",
+      "korean_name_observed": true,
+      "placeholder_observed": false,
+      "effect_attribution": "same_source_node_stats",
+      "official_match_status": "id_and_skill_match",
+      "official_candidates": [
+        {
+          "space": "nodes",
+          "pointer": "/nodes/41768",
+          "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/41768",
+          "evidence": [
+            {
+              "source_field": "id",
+              "source_value": "strength47",
+              "official_field": "id",
+              "comparison": "identifier_string_match"
+            },
+            {
+              "source_field": "skill",
+              "source_value": 41768,
+              "official_field": "skill",
+              "comparison": "identifier_string_match"
+            }
+          ],
+          "effect_version_identity": "unconfirmed",
+          "in_game_validation": "unverified"
+        }
+      ],
+      "search_evidence": [
+        {
+          "field": "name",
+          "raw": "능력치",
+          "mode": "exact_casefold"
+        },
+        {
+          "field": "stats",
+          "index": 0,
+          "raw": "아무 [Attributes|능력치]나 +5",
+          "mode": "substring_casefold_raw_or_display",
+          "pointer": "/nodes/41768/stats/0"
+        }
+      ]
+    }
+  ]
+}

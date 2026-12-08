@@ -1,0 +1,122 @@
+[
+  {
+    "case": "table_expression",
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/verify_ascendancy_details.py",
+      "--pages",
+      "C:\\Users\\gonyh\\AppData\\Local\\Temp\\tmpq0nlxrh0\\pages.json"
+    ],
+    "exit_code": 1,
+    "stdout": "{\"status\": \"FAIL\", \"error\": \"table_expression_id_mismatch\"}\n",
+    "stderr": ""
+  },
+  {
+    "case": "link_expression",
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/verify_ascendancy_details.py",
+      "--pages",
+      "C:\\Users\\gonyh\\AppData\\Local\\Temp\\tmpfe4x6ua0\\pages.json"
+    ],
+    "exit_code": 1,
+    "stdout": "{\"status\": \"FAIL\", \"error\": \"link_expression_id_mismatch\"}\n",
+    "stderr": ""
+  },
+  {
+    "case": "effect_text",
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/verify_ascendancy_details.py",
+      "--pages",
+      "C:\\Users\\gonyh\\AppData\\Local\\Temp\\tmp201tgtsp\\pages.json"
+    ],
+    "exit_code": 1,
+    "stdout": "{\"status\": \"FAIL\", \"error\": \"effect_text_mismatch:0\"}\n",
+    "stderr": ""
+  },
+  {
+    "case": "effect_html",
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/verify_ascendancy_details.py",
+      "--pages",
+      "C:\\Users\\gonyh\\AppData\\Local\\Temp\\tmpaoh9ml9o\\pages.json"
+    ],
+    "exit_code": 1,
+    "stdout": "{\"status\": \"FAIL\", \"error\": \"effect_html_mismatch:0\"}\n",
+    "stderr": ""
+  },
+  {
+    "case": "effect_offset",
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/verify_ascendancy_details.py",
+      "--pages",
+      "C:\\Users\\gonyh\\AppData\\Local\\Temp\\tmpvh356i5x\\pages.json"
+    ],
+    "exit_code": 1,
+    "stdout": "{\"status\": \"FAIL\", \"error\": \"effect_offset_mismatch:0\"}\n",
+    "stderr": ""
+  },
+  {
+    "case": "other_effect_text",
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/verify_ascendancy_details.py",
+      "--pages",
+      "C:\\Users\\gonyh\\AppData\\Local\\Temp\\tmpbbq94dna\\pages.json"
+    ],
+    "exit_code": 1,
+    "stdout": "{\"status\": \"FAIL\", \"error\": \"effect_text_mismatch:0\"}\n",
+    "stderr": ""
+  },
+  {
+    "case": "other_effect_block",
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/verify_ascendancy_details.py",
+      "--pages",
+      "C:\\Users\\gonyh\\AppData\\Local\\Temp\\tmpyyznjjs2\\pages.json"
+    ],
+    "exit_code": 1,
+    "stdout": "{\"status\": \"FAIL\", \"error\": \"effect_offset_mismatch:0\"}\n",
+    "stderr": ""
+  },
+  {
+    "case": "other_page_table",
+    "command": [
+      "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/verify_ascendancy_details.py",
+      "--pages",
+      "C:\\Users\\gonyh\\AppData\\Local\\Temp\\tmp6q134wcs\\pages.json"
+    ],
+    "exit_code": 1,
+    "stdout": "{\"status\": \"FAIL\", \"error\": \"table_expression_id_mismatch\"}\n",
+    "stderr": ""
+  }
+]

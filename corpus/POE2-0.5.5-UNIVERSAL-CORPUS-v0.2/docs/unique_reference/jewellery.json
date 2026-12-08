@@ -1,0 +1,314 @@
+{
+  "query": "Astramentis",
+  "status": "AUDITED_PARTIAL",
+  "version": "version_unconfirmed",
+  "total_matches": 1,
+  "returned": 1,
+  "count_notice_ko": "조회 그룹·표현 변형·문서 수는 고유 게임 아이템 수가 아닙니다.",
+  "results": [
+    {
+      "current_snapshot": {
+        "group_id": "8010a3ae8057bba9c28d",
+        "page_url": "https://poe2db.tw/kr/Astramentis",
+        "slug": "Astramentis",
+        "names_ko": [
+          "별의 보석"
+        ],
+        "english_name_candidates": [
+          {
+            "name": "Astramentis",
+            "source_path": "raw/gemling_table/uniques.json",
+            "pointer": "/items/14",
+            "version": "0.5",
+            "status": "link_unconfirmed",
+            "basis_ko": "영문명과 페이지 slug 정규화 일치; 검색 후보이며 효과/변형 동일성 미확정"
+          }
+        ],
+        "categories": [
+          "other"
+        ],
+        "variant_ids": [
+          "other:42"
+        ],
+        "source_row_ids": [
+          "other:42"
+        ],
+        "identity_scope": "source_page",
+        "game_item_link": "link_unconfirmed"
+      },
+      "variants": [
+        {
+          "variant_id": "other:42",
+          "representation": "standard_listing",
+          "game_variant_status": "link_unconfirmed",
+          "source_row_id": "other:42",
+          "source": {
+            "path": "raw/poe2db_kr/unique_items.html",
+            "url": "https://poe2db.tw/kr/Unique_item",
+            "collected_at": "2026-09-08T04:55:28.942837+00:00",
+            "sha256": "ce1a85fe1d2097dac7549958cf4c9c090eab722fd73a391b7823d59c5263e35f",
+            "version": "version_unconfirmed",
+            "snapshot_target": "0.5.5"
+          },
+          "line": 244,
+          "page_url": "https://poe2db.tw/kr/Astramentis",
+          "hover_url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/ae8b1b7c900fb7a2ebf34a8dce658d901a1db4ed07714c352d26c5e1b3f08f83",
+          "fields": {
+            "name": [
+              {
+                "order": 0,
+                "field": "name",
+                "text": "별의 보석",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[0]",
+                "classes": "uniqueName",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "base": [
+              {
+                "order": 1,
+                "field": "base",
+                "text": "별의 목걸이",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[2]",
+                "classes": "uniqueTypeLine",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "requirements": [
+              {
+                "order": 2,
+                "field": "requirements",
+                "text": "요구 사항: 레벨 24",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[1]",
+                "classes": "requirements",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "implicit": [
+              {
+                "order": 3,
+                "field": "implicit",
+                "text": "모든 능력치 +(5 — 7)",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[2]",
+                "classes": "implicitMod",
+                "numeric_tokens": [
+                  "+(5 — 7)"
+                ],
+                "range_tokens": [
+                  "(5 — 7)"
+                ],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "능력치",
+                    "href": "Attributes",
+                    "keyword": "Attributes"
+                  }
+                ]
+              }
+            ],
+            "explicit": [
+              {
+                "order": 4,
+                "field": "explicit",
+                "text": "모든 능력치 +(50 — 100)",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[4]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "+(50 — 100)"
+                ],
+                "range_tokens": [
+                  "(50 — 100)"
+                ],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "능력치",
+                    "href": "Attributes",
+                    "keyword": "Attributes"
+                  }
+                ]
+              },
+              {
+                "order": 5,
+                "field": "explicit",
+                "text": "공격 명중 시 받는 물리 피해 -4",
+                "line": 244,
+                "dom_path": "row/div[0]/div[1]/div[5]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "-4"
+                ],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "공격",
+                    "href": "Attacks",
+                    "keyword": "Attack"
+                  },
+                  {
+                    "text": "물리",
+                    "href": "Physical_Damage",
+                    "keyword": "Physical"
+                  }
+                ]
+              }
+            ],
+            "cultivated_options": [],
+            "base_stats": [],
+            "corruption": [],
+            "unclassified": []
+          },
+          "field_status": {
+            "name": "available",
+            "base": "available",
+            "requirements": "available",
+            "implicit": "available",
+            "explicit": "available",
+            "cultivated_options": "not_stated",
+            "base_stats": "not_stated",
+            "corruption": "not_stated",
+            "unclassified": "not_stated"
+          },
+          "ordered_blocks": [
+            {
+              "order": 0,
+              "field": "name",
+              "text": "별의 보석",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[0]",
+              "classes": "uniqueName",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 1,
+              "field": "base",
+              "text": "별의 목걸이",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[2]",
+              "classes": "uniqueTypeLine",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 2,
+              "field": "requirements",
+              "text": "요구 사항: 레벨 24",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[1]",
+              "classes": "requirements",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 3,
+              "field": "implicit",
+              "text": "모든 능력치 +(5 — 7)",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[2]",
+              "classes": "implicitMod",
+              "numeric_tokens": [
+                "+(5 — 7)"
+              ],
+              "range_tokens": [
+                "(5 — 7)"
+              ],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "능력치",
+                  "href": "Attributes",
+                  "keyword": "Attributes"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "field": "explicit",
+              "text": "모든 능력치 +(50 — 100)",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[4]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "+(50 — 100)"
+              ],
+              "range_tokens": [
+                "(50 — 100)"
+              ],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "능력치",
+                  "href": "Attributes",
+                  "keyword": "Attributes"
+                }
+              ]
+            },
+            {
+              "order": 5,
+              "field": "explicit",
+              "text": "공격 명중 시 받는 물리 피해 -4",
+              "line": 244,
+              "dom_path": "row/div[0]/div[1]/div[5]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "-4"
+              ],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "공격",
+                  "href": "Attacks",
+                  "keyword": "Attack"
+                },
+                {
+                  "text": "물리",
+                  "href": "Physical_Damage",
+                  "keyword": "Physical"
+                }
+              ]
+            }
+          ],
+          "requirements": {
+            "raw": "요구 사항: 레벨 24",
+            "level": 24,
+            "attributes": {},
+            "status": "available",
+            "level_status": "available",
+            "attribute_status": "not_stated",
+            "notice_ko": "원문 숫자만 보존합니다. 표기 없음은 요구치 0이 아니며 소수값의 인게임 반올림 규칙은 미검증입니다.",
+            "unparsed": ""
+          },
+          "internal_id": {
+            "status": "not_stated",
+            "value": null
+          },
+          "baseline_link_status": "link_unconfirmed"
+        }
+      ]
+    }
+  ]
+}

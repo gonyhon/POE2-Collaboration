@@ -1,0 +1,84 @@
+{
+  "items": [
+    {
+      "url": "https://poe2db.tw/kr/Devotion_to_the_King",
+      "link": {
+        "expression_id": "59d8dd8e66f51da2:table:25934",
+        "ids": [
+          "AscendancyHuntress3Notable8"
+        ],
+        "hashes": [
+          "38813"
+        ],
+        "status": "hash_only_match",
+        "candidate_space": "nodes_candidate",
+        "candidates": [
+          {
+            "area": "nodes",
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/nodes/38813",
+            "pointer": "/nodes/38813",
+            "object_key": "38813",
+            "internal_id": null,
+            "skill": 38813,
+            "name": "",
+            "id_match": false,
+            "hash_match": true,
+            "key_string_also_matches": true
+          }
+        ],
+        "site_listed": true,
+        "identifier_match_only": true,
+        "effect_version_equivalence": "unconfirmed",
+        "in_game_verification": "unverified",
+        "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님"
+      }
+    },
+    {
+      "url": "https://poe2db.tw/kr/Abyssal_Lich",
+      "kind": "structure_unconfirmed"
+    },
+    {
+      "url": "https://poe2db.tw/kr/Abyssal_Lich",
+      "kind": "insufficient_evidence"
+    },
+    {
+      "url": "https://poe2db.tw/kr/Rupture_the_Flesh",
+      "link": {
+        "expression_id": "e5abcc729e0f7d37:table:26532",
+        "ids": [
+          "AscendancyAltWitch1Notable1"
+        ],
+        "hashes": [
+          "390"
+        ],
+        "status": "id_hash_match",
+        "candidate_space": "skillOverrides_candidate",
+        "candidates": [
+          {
+            "area": "skillOverrides",
+            "record_id": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36:/skillOverrides/390",
+            "pointer": "/skillOverrides/390",
+            "object_key": "390",
+            "internal_id": "AscendancyAltWitch1Notable1",
+            "skill": 390,
+            "name": "Rupture the Flesh",
+            "id_match": true,
+            "hash_match": true,
+            "key_string_also_matches": true
+          }
+        ],
+        "site_listed": true,
+        "identifier_match_only": true,
+        "effect_version_equivalence": "unconfirmed",
+        "in_game_verification": "unverified",
+        "hash_semantics": "공식 skill 숫자의 문자열과 관측 비교; 의미 동일성/게임 적용 확정 아님"
+      }
+    }
+  ],
+  "english_not_collected": 212,
+  "global_gaps": [
+    "live 버전 미확정",
+    "효과/버전 동일성 및 인게임 미검증",
+    "한국어 전수 정규화/조회 연결 미실시"
+  ]
+}

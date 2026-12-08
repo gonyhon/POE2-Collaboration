@@ -1,0 +1,12 @@
+{
+  "python": "C:/Users/gonyh/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "flags": ["-X", "utf8", "-B"],
+  "runs": [
+    {"arguments": ["scripts/test_character_store_refresh.py", "before"], "exit_code": 0, "output": "before 동일 Store 재현 기록 완료"},
+    {"arguments": ["scripts/test_character_store_refresh.py", "after"], "exit_code": 0, "output": "after 동일 Store 재현 기록 완료"},
+    {"arguments": ["scripts/test_character_store_refresh.py"], "exit_code": 0,
+     "tests": {"test_current_search_terms_and_owners": "ok", "test_normal_output_unchanged": "ok", "test_same_store_mutations_and_restore": "ok"},
+     "output": "Ran 3 tests in 130.166s\nOK"}
+  ],
+  "recording": "실제 exec 출력과 종료 코드에서 기록. 입력/파생 색인 검사는 동일 Store 객체를 재사용함."
+}

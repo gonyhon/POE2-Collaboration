@@ -1,0 +1,367 @@
+{
+  "query": "Bramblejack",
+  "status": "AUDITED_PARTIAL",
+  "version": "version_unconfirmed",
+  "total_matches": 1,
+  "returned": 1,
+  "count_notice_ko": "조회 그룹·표현 변형·문서 수는 고유 게임 아이템 수가 아닙니다.",
+  "results": [
+    {
+      "current_snapshot": {
+        "group_id": "b7d1fb9e22a912b09147",
+        "page_url": "https://poe2db.tw/kr/Bramblejack",
+        "slug": "Bramblejack",
+        "names_ko": [
+          "가시나무 갑옷"
+        ],
+        "english_name_candidates": [
+          {
+            "name": "Bramblejack",
+            "source_path": "raw/gemling_table/uniques.json",
+            "pointer": "/items/45",
+            "version": "0.5",
+            "status": "link_unconfirmed",
+            "basis_ko": "영문명과 페이지 slug 정규화 일치; 검색 후보이며 효과/변형 동일성 미확정"
+          }
+        ],
+        "categories": [
+          "armour"
+        ],
+        "variant_ids": [
+          "armour:0"
+        ],
+        "source_row_ids": [
+          "armour:0"
+        ],
+        "identity_scope": "source_page",
+        "game_item_link": "link_unconfirmed"
+      },
+      "variants": [
+        {
+          "variant_id": "armour:0",
+          "representation": "standard_listing",
+          "game_variant_status": "link_unconfirmed",
+          "source_row_id": "armour:0",
+          "source": {
+            "path": "raw/poe2db_kr/unique_items.html",
+            "url": "https://poe2db.tw/kr/Unique_item",
+            "collected_at": "2026-09-08T04:55:28.942837+00:00",
+            "sha256": "ce1a85fe1d2097dac7549958cf4c9c090eab722fd73a391b7823d59c5263e35f",
+            "version": "version_unconfirmed",
+            "snapshot_target": "0.5.5"
+          },
+          "line": 232,
+          "page_url": "https://poe2db.tw/kr/Bramblejack",
+          "hover_url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/5fd0887969a8a24e43eeca717888670024b49b5e611a5302cc05dd51d1f299eb",
+          "fields": {
+            "name": [
+              {
+                "order": 0,
+                "field": "name",
+                "text": "가시나무 갑옷",
+                "line": 232,
+                "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[0]",
+                "classes": "uniqueName",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "base": [
+              {
+                "order": 1,
+                "field": "base",
+                "text": "녹슨 흉갑",
+                "line": 232,
+                "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[2]",
+                "classes": "uniqueTypeLine",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "requirements": [
+              {
+                "order": 2,
+                "field": "requirements",
+                "text": "요구 사항: 레벨 1",
+                "line": 232,
+                "dom_path": "row/div[0]/div[1]/div[1]",
+                "classes": "requirements",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              }
+            ],
+            "implicit": [],
+            "explicit": [
+              {
+                "order": 3,
+                "field": "explicit",
+                "text": "생명력 최대치 +(60 — 100)",
+                "line": 232,
+                "dom_path": "row/div[0]/div[1]/div[2]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "+(60 — 100)"
+                ],
+                "range_tokens": [
+                  "(60 — 100)"
+                ],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": []
+              },
+              {
+                "order": 4,
+                "field": "explicit",
+                "text": "기절 한계치 +(60 — 100)",
+                "line": 232,
+                "dom_path": "row/div[0]/div[1]/div[3]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "+(60 — 100)"
+                ],
+                "range_tokens": [
+                  "(60 — 100)"
+                ],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "기절 한계치",
+                    "href": "Player_Stun_Threshold",
+                    "keyword": "StunThreshold"
+                  }
+                ]
+              },
+              {
+                "order": 5,
+                "field": "explicit",
+                "text": "적 공격 을 회피할 수 없음",
+                "line": 232,
+                "dom_path": "row/div[0]/div[1]/div[4]",
+                "classes": "explicitMod",
+                "numeric_tokens": [],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "공격",
+                    "href": "Attacks",
+                    "keyword": "Attack"
+                  }
+                ]
+              },
+              {
+                "order": 6,
+                "field": "explicit",
+                "text": "받은 근접 물리 피해의 250 %를 공격자에게 반사",
+                "line": 232,
+                "dom_path": "row/div[0]/div[1]/div[5]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "250"
+                ],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "근접",
+                    "href": "Melee",
+                    "keyword": "Melee"
+                  }
+                ]
+              },
+              {
+                "order": 7,
+                "field": "explicit",
+                "text": "포위 당한 동안 1초마다 생명력의 5 % 재생",
+                "line": 232,
+                "dom_path": "row/div[0]/div[1]/div[6]",
+                "classes": "explicitMod",
+                "numeric_tokens": [
+                  "5"
+                ],
+                "range_tokens": [],
+                "numeric_interpretation": "extraction_unsupported",
+                "links": [
+                  {
+                    "text": "포위",
+                    "href": "Surrounded",
+                    "keyword": "Surrounded"
+                  }
+                ]
+              }
+            ],
+            "cultivated_options": [],
+            "base_stats": [],
+            "corruption": [],
+            "unclassified": []
+          },
+          "field_status": {
+            "name": "available",
+            "base": "available",
+            "requirements": "available",
+            "implicit": "not_stated",
+            "explicit": "available",
+            "cultivated_options": "not_stated",
+            "base_stats": "not_stated",
+            "corruption": "not_stated",
+            "unclassified": "not_stated"
+          },
+          "ordered_blocks": [
+            {
+              "order": 0,
+              "field": "name",
+              "text": "가시나무 갑옷",
+              "line": 232,
+              "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[0]",
+              "classes": "uniqueName",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 1,
+              "field": "base",
+              "text": "녹슨 흉갑",
+              "line": 232,
+              "dom_path": "row/div[0]/div[1]/div[0]/a[0]/span[2]",
+              "classes": "uniqueTypeLine",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 2,
+              "field": "requirements",
+              "text": "요구 사항: 레벨 1",
+              "line": 232,
+              "dom_path": "row/div[0]/div[1]/div[1]",
+              "classes": "requirements",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 3,
+              "field": "explicit",
+              "text": "생명력 최대치 +(60 — 100)",
+              "line": 232,
+              "dom_path": "row/div[0]/div[1]/div[2]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "+(60 — 100)"
+              ],
+              "range_tokens": [
+                "(60 — 100)"
+              ],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": []
+            },
+            {
+              "order": 4,
+              "field": "explicit",
+              "text": "기절 한계치 +(60 — 100)",
+              "line": 232,
+              "dom_path": "row/div[0]/div[1]/div[3]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "+(60 — 100)"
+              ],
+              "range_tokens": [
+                "(60 — 100)"
+              ],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "기절 한계치",
+                  "href": "Player_Stun_Threshold",
+                  "keyword": "StunThreshold"
+                }
+              ]
+            },
+            {
+              "order": 5,
+              "field": "explicit",
+              "text": "적 공격 을 회피할 수 없음",
+              "line": 232,
+              "dom_path": "row/div[0]/div[1]/div[4]",
+              "classes": "explicitMod",
+              "numeric_tokens": [],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "공격",
+                  "href": "Attacks",
+                  "keyword": "Attack"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "field": "explicit",
+              "text": "받은 근접 물리 피해의 250 %를 공격자에게 반사",
+              "line": 232,
+              "dom_path": "row/div[0]/div[1]/div[5]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "250"
+              ],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "근접",
+                  "href": "Melee",
+                  "keyword": "Melee"
+                }
+              ]
+            },
+            {
+              "order": 7,
+              "field": "explicit",
+              "text": "포위 당한 동안 1초마다 생명력의 5 % 재생",
+              "line": 232,
+              "dom_path": "row/div[0]/div[1]/div[6]",
+              "classes": "explicitMod",
+              "numeric_tokens": [
+                "5"
+              ],
+              "range_tokens": [],
+              "numeric_interpretation": "extraction_unsupported",
+              "links": [
+                {
+                  "text": "포위",
+                  "href": "Surrounded",
+                  "keyword": "Surrounded"
+                }
+              ]
+            }
+          ],
+          "requirements": {
+            "raw": "요구 사항: 레벨 1",
+            "level": 1,
+            "attributes": {},
+            "status": "available",
+            "level_status": "available",
+            "attribute_status": "not_stated",
+            "notice_ko": "원문 숫자만 보존합니다. 표기 없음은 요구치 0이 아니며 소수값의 인게임 반올림 규칙은 미검증입니다.",
+            "unparsed": ""
+          },
+          "internal_id": {
+            "status": "not_stated",
+            "value": null
+          },
+          "baseline_link_status": "link_unconfirmed"
+        }
+      ]
+    }
+  ]
+}

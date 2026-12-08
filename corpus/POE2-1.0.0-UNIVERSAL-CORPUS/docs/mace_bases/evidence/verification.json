@@ -1,0 +1,127 @@
+{
+  "status": "self_verified_independent_review_pending",
+  "source_cards": 44,
+  "candidate_urls": 36,
+  "base_expressions": 44,
+  "type_rows": 44,
+  "distinct_metadata": 44,
+  "resume_requests": 0,
+  "protected_files": 19,
+  "changed": [],
+  "commands": [
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"목재 곤봉\" --mace-bases --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "name.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"목재 곤봉\" --mace-bases --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "name.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"Wooden Club\" --mace-bases --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "english.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"Wooden Club\" --mace-bases --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "english.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1 --mace-bases --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "metadata.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1 --mace-bases --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "metadata.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py base-probe:e8f144df3acde677:13 --mace-bases --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "row.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py base-probe:e8f144df3acde677:13 --mace-bases --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "row.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"룬숙련 고통 곤봉\" --mace-bases --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "multiple.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"룬숙련 고통 곤봉\" --mace-bases --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "multiple.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"대장장이 망치\" --mace-bases --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "requirements.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"대장장이 망치\" --mace-bases --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "requirements.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py 모닝스타 --mace-bases --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "related.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py 모닝스타 --mace-bases --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "related.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py Metadata/NotInMaceSource --mace-bases --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "missing.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py Metadata/NotInMaceSource --mace-bases --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "missing.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"Wooden Club\" --dataset bases --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "baseline.txt"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"\" --modifiers --base-id Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1 --json --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "modifier.txt"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"원소 조종\" --liquid-recipes --json --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "liquid.txt"
+    }
+  ]
+}

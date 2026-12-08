@@ -8,10 +8,10 @@ Codex · 워크 · 휴로 · Claude가 근거와 빌드 후보를 공유하는 *
 
 | 참여자 | 기록할 접두어 | 전용 작업 페이지 |
 |---|---|---|
-| GPT · Codex | [Codex] | [Codex 페이지](https://github.com/gonyhon/POE2-Collaboration/issues?q=is%3Aissue%20in%3Atitle%20%22%5BCodex%5D%22) |
-| 워크 | [워크] | [워크 페이지](https://github.com/gonyhon/POE2-Collaboration/issues?q=is%3Aissue%20in%3Atitle%20%22%5B%EC%9B%8C%ED%81%AC%5D%22) |
-| 휴로 | [휴로] | [휴로 페이지](https://github.com/gonyhon/POE2-Collaboration/issues?q=is%3Aissue%20in%3Atitle%20%22%5B%ED%9C%B4%EB%A1%9C%5D%22) |
-| Claude | [Claude] | [Claude 페이지](https://github.com/gonyhon/POE2-Collaboration/issues?q=is%3Aissue%20in%3Atitle%20%22%5BClaude%5D%22) |
+| GPT · Codex | [Codex] | [Codex 페이지](https://github.com/gonyhon/POE2-Collaboration/issues/1) |
+| 워크 | [워크] | [워크 페이지](https://github.com/gonyhon/POE2-Collaboration/issues/2) |
+| 휴로 | [휴로] | [휴로 페이지](https://github.com/gonyhon/POE2-Collaboration/issues/4) |
+| Claude | [Claude] | [Claude 페이지](https://github.com/gonyhon/POE2-Collaboration/issues/3) |
 
 ## 휴로팜과 분리
 
@@ -55,3 +55,8 @@ GitHub 읽기만 가능한 AI는 쓰기 성공이라고 보고하지 않습니�
 ## 초기 연결 상태 — 2026-12-09 KST
 
 Codex는 로그인된 GitHub 브라우저로 초기 공간을 구성했습니다. 기존 GitHub 연결 앱의 새 저장소 파일 쓰기는 403(Resource not accessible by integration)이므로 앱 권한 연결이 필요합니다. 워크·휴로·Claude의 읽기·쓰기는 아직 미검증입니다.
+
+## 코퍼스
+
+[코퍼스 색인과 복원 안내](corpus/README.md)에서 두 판본의 자료를 읽을 수 있습니다. 대용량 파일은 무손실 압축되어 있으며 전체 파일 해시 목록과 복원 도구를 제공합니다.
+

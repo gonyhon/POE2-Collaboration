@@ -1,0 +1,1018 @@
+{
+  "record_id": "912090ad044eee5a:page",
+  "url": "https://poe2db.tw/kr/Vaal_Greaves",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Vaal_Greaves",
+    "origin": "new",
+    "collected_at": "2026-09-19T03:21:04.500952+00:00",
+    "version_status": "version_unconfirmed",
+    "final_url": "https://poe2db.tw/kr/Vaal_Greaves",
+    "http_status": 200,
+    "bytes": 34850,
+    "sha256": "a741ee067319565f0f950d02a99ce1d2e66a159ee1b843f5be50b486b65c7c29",
+    "local_path": "collections/poe2db_base_items/20260919/html/912090ad044eee5a.html",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:12a3cf7466d5ba0c:card:14",
+      "ordinal": 14,
+      "category": "Boots",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Boots_str",
+        "final_url": "https://poe2db.tw/kr/Boots_str",
+        "http_status": 200,
+        "collected_at": "2026-09-14T12:20:02.446131+00:00",
+        "bytes": 476627,
+        "sha256": "e5901e1ccd0b7e6aa0464e7502580fad1699db1ce271a769206387248a94b3f2",
+        "local_path": "collections/poe2db_modifier_pages/html/12a3cf7466d5ba0c.html",
+        "origin": "reused",
+        "original_manifest": "collections/poe2db_modifier_pages/manifest.json",
+        "version_status": "version_unconfirmed",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 414917,
+        "character_end": 456524
+      },
+      "links": [
+        {
+          "name": "바알 각반",
+          "href": "Vaal_Greaves",
+          "url": "https://poe2db.tw/kr/Vaal_Greaves",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/c15dd10f11bdc04705f56b799a873cad12f15c66b03b78be8d89610c6ed4b1bc",
+          "location": {
+            "character_start": 430660,
+            "character_end": 430855
+          },
+          "classes": [
+            "whiteitem",
+            "Boots"
+          ]
+        }
+      ],
+      "text": "바알 각반\n\n방어도: 268\n\n\n\n요구 사항:  레벨 75, 101 힘",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem Boots\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/c15dd10f11bdc04705f56b799a873cad12f15c66b03b78be8d89610c6ed4b1bc\" href=\"Vaal_Greaves\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr05.webp\" alt=\"BootsStr05\" class=\"w2\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem Boots\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/c15dd10f11bdc04705f56b799a873cad12f15c66b03b78be8d89610c6ed4b1bc\" href=\"Vaal_Greaves\">바알 각반</a><div><div class=\"property\"><a data-keyword=\"Armour\" href=\"Armour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d819a650ab65114850089c55d36532e3cafb0903e79146fd086d6b92e66d21ad\">방어도</a>: <span class='colourDefault'>268</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 75</span>, <span class=\"colourDefault\">101 힘</span></div></div></div></div></div>",
+      "location": {
+        "character_start": 430215,
+        "character_end": 431310
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "방어도: 268",
+            "raw_html": "<div class=\"property\"><a data-keyword=\"Armour\" href=\"Armour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d819a650ab65114850089c55d36532e3cafb0903e79146fd086d6b92e66d21ad\">방어도</a>: <span class='colourDefault'>268</span></div>",
+            "location": {
+              "character_start": 430860,
+              "character_end": 431135
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 75, 101 힘",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 75</span>, <span class=\"colourDefault\">101 힘</span></div>",
+            "location": {
+              "character_start": 431164,
+              "character_end": 431286
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "장화BaseItem",
+        "location": {
+          "character_start": 414450,
+          "character_end": 456538
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "912090ad044eee5a:popup:0",
+      "role": "base_expression",
+      "names": [
+        "바알 각반"
+      ],
+      "tab_context": {
+        "id": "바알각반FourBootsStr5Endgame",
+        "location": {
+          "character_start": 24276,
+          "character_end": 29452
+        }
+      },
+      "text": "바알 각반\n        \n\n    \n\n    \n\n        \n\n            \n장화\n\n방어도: 268\n\n\n\n요구 사항:  레벨 75, 101 힘\n\n        \n\n\n\n\n        \n\n            Vaal Greaves",
+      "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">바알 각반</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">장화</div><div class=\"property\"><a data-keyword=\"Armour\" href=\"Armour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f1ab1c4f26afe32f35ba8c570de40a04dfb871a4472c4decf7c24ea41ad028a6\">방어도</a>: <span class='colourDefault'>268</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 75</span>, <span class=\"colourDefault\">101 힘</span></div>\n        </div>\n\n\n\n        <div>\n            Vaal Greaves\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 24465,
+        "character_end": 25284
+      },
+      "attributes": {
+        "class": "newItemPopup NormalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "장화",
+            "raw_html": "<div class=\"property\">장화</div>",
+            "location": {
+              "character_start": 24738,
+              "character_end": 24768
+            },
+            "attributes": {
+              "class": "property"
+            }
+          },
+          {
+            "text": "방어도: 268",
+            "raw_html": "<div class=\"property\"><a data-keyword=\"Armour\" href=\"Armour\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f1ab1c4f26afe32f35ba8c570de40a04dfb871a4472c4decf7c24ea41ad028a6\">방어도</a>: <span class='colourDefault'>268</span></div>",
+            "location": {
+              "character_start": 24768,
+              "character_end": 25043
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 75, 101 힘",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 75</span>, <span class=\"colourDefault\">101 힘</span></div>",
+            "location": {
+              "character_start": 25072,
+              "character_end": 25194
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "912090ad044eee5a:table:0",
+      "role": "identity_table",
+      "tab_context": {
+        "id": "바알각반FourBootsStr5Endgame",
+        "location": {
+          "character_start": 24276,
+          "character_end": 29452
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 27484,
+                "character_end": 27495
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 27495,
+                "character_end": 27512
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 27480,
+            "character_end": 27517
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "75"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 27537,
+                "character_end": 27641
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "75",
+              "raw_html": "<td>75</td>",
+              "location": {
+                "character_start": 27641,
+                "character_end": 27652
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 75",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>75</td></tr>",
+          "location": {
+            "character_start": 27533,
+            "character_end": 27657
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Vaal Greaves"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 27662,
+                "character_end": 27765
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Vaal Greaves",
+              "raw_html": "<td>Vaal Greaves</td>",
+              "location": {
+                "character_start": 27765,
+                "character_end": 27786
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Vaal Greaves",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Vaal Greaves</td></tr>",
+          "location": {
+            "character_start": 27658,
+            "character_end": 27791
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "바알 각반"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 27796,
+                "character_end": 27899
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "바알 각반",
+              "raw_html": "<td>바알 각반</td>",
+              "location": {
+                "character_start": 27899,
+                "character_end": 27913
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 바알 각반",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>바알 각반</td></tr>",
+          "location": {
+            "character_start": 27792,
+            "character_end": 27918
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "장화"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 27923,
+                "character_end": 28023
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "장화",
+              "raw_html": "<td><a class=\"ItemClasses \" href=\"Boots\">장화</a></td>",
+              "location": {
+                "character_start": 28023,
+                "character_end": 28075
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 장화",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Boots\">장화</a></td></tr>",
+          "location": {
+            "character_start": 27919,
+            "character_end": 28080
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 28085,
+                "character_end": 28099
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+              "raw_html": "<td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td>",
+              "location": {
+                "character_start": 28099,
+                "character_end": 28319
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+          "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>",
+          "location": {
+            "character_start": 28081,
+            "character_end": 28324
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/Armours/Boots/FourBootsStr5Endgame"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 28329,
+                "character_end": 28342
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/Armours/Boots/FourBootsStr5Endgame",
+              "raw_html": "<td>Metadata/Items/Armours/Boots/FourBootsStr5Endgame</td>",
+              "location": {
+                "character_start": 28342,
+                "character_end": 28400
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/Armours/Boots/FourBootsStr5Endgame",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/Armours/Boots/FourBootsStr5Endgame</td></tr>",
+          "location": {
+            "character_start": 28325,
+            "character_end": 28405
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "str_armour, boots, armour"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 28410,
+                "character_end": 28423
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "str_armour, boots, armour",
+              "raw_html": "<td>str_armour, boots, armour</td>",
+              "location": {
+                "character_start": 28423,
+                "character_end": 28457
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagsstr_armour, boots, armour",
+          "raw_html": "<tr><td>Tags</td><td>str_armour, boots, armour</td></tr>",
+          "location": {
+            "character_start": 28406,
+            "character_end": 28462
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Armours/Boots/Basetypes/BootsStr05"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 28467,
+                "character_end": 28480
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Armours/Boots/Basetypes/BootsStr05",
+              "raw_html": "<td>Art/2DItems/Armours/Boots/Basetypes/BootsStr05</td>",
+              "location": {
+                "character_start": 28480,
+                "character_end": 28535
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Armours/Boots/Basetypes/BootsStr05",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Armours/Boots/Basetypes/BootsStr05</td></tr>",
+          "location": {
+            "character_start": 28463,
+            "character_end": 28540
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 75\n\n\nBaseType Vaal Greaves\n\n\nBaseType 바알 각반\n\n\nClass 장화\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge\n\n\nTypeMetadata/Items/Armours/Boots/FourBootsStr5Endgame\n\n\nTagsstr_armour, boots, armour\n\n\nIconArt/2DItems/Armours/Boots/Basetypes/BootsStr05",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>75</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Vaal Greaves</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>바알 각반</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Boots\">장화</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Armours/Boots/FourBootsStr5Endgame</td></tr>\n<tr><td>Tags</td><td>str_armour, boots, armour</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Armours/Boots/Basetypes/BootsStr05</td></tr></tbody></table>",
+      "location": {
+        "character_start": 27404,
+        "character_end": 28556
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "912090ad044eee5a:table:1",
+      "role": "inheritance_parameters",
+      "tab_context": {
+        "id": "바알각반FourBootsStr5Endgame",
+        "location": {
+          "character_start": 24276,
+          "character_end": 29452
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 28745,
+                "character_end": 28757
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 28757,
+                "character_end": 28769
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 28741,
+            "character_end": 28774
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 28809,
+                "character_end": 28833
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 28833,
+                "character_end": 28843
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 28805,
+            "character_end": 28848
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default, armour, boots"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 28852,
+                "character_end": 28869
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default, armour, boots",
+              "raw_html": "<td>default, armour, boots</td>",
+              "location": {
+                "character_start": 28869,
+                "character_end": 28900
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault, armour, boots",
+          "raw_html": "<tr><td>Base.tag</td><td>default, armour, boots</td></tr>",
+          "location": {
+            "character_start": 28848,
+            "character_end": 28905
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Base.x_size",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.x_size",
+              "raw_html": "<td>Base.x_size</td>",
+              "location": {
+                "character_start": 28909,
+                "character_end": 28929
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 28929,
+                "character_end": 28939
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.x_size2",
+          "raw_html": "<tr><td>Base.x_size</td><td>2</td></tr>",
+          "location": {
+            "character_start": 28905,
+            "character_end": 28944
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Base.y_size",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.y_size",
+              "raw_html": "<td>Base.y_size</td>",
+              "location": {
+                "character_start": 28948,
+                "character_end": 28968
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 28968,
+                "character_end": 28978
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.y_size2",
+          "raw_html": "<tr><td>Base.y_size</td><td>2</td></tr>",
+          "location": {
+            "character_start": 28944,
+            "character_end": 28983
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 28987,
+                "character_end": 29022
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 29022,
+                "character_end": 29074
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 28983,
+            "character_end": 29079
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Mods.mod_stat_description_list",
+            "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.mod_stat_description_list",
+              "raw_html": "<td>Mods.mod_stat_description_list</td>",
+              "location": {
+                "character_start": 29083,
+                "character_end": 29122
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 29122,
+                "character_end": 29187
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 29079,
+            "character_end": 29192
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Mods.enable_rarity",
+            "normal, magic, rare, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 29196,
+                "character_end": 29223
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "normal, magic, rare, unique",
+              "raw_html": "<td>normal, magic, rare, unique</td>",
+              "location": {
+                "character_start": 29223,
+                "character_end": 29259
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritynormal, magic, rare, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+          "location": {
+            "character_start": 29192,
+            "character_end": 29264
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Mods.inventory_type",
+            "Boots"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.inventory_type",
+              "raw_html": "<td>Mods.inventory_type</td>",
+              "location": {
+                "character_start": 29268,
+                "character_end": 29296
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Boots",
+              "raw_html": "<td>Boots</td>",
+              "location": {
+                "character_start": 29296,
+                "character_end": 29310
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.inventory_typeBoots",
+          "raw_html": "<tr><td>Mods.inventory_type</td><td>Boots</td></tr>",
+          "location": {
+            "character_start": 29264,
+            "character_end": 29315
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 9,
+          "cells": [
+            "Quality.max_quality",
+            "20"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Quality.max_quality",
+              "raw_html": "<td>Quality.max_quality</td>",
+              "location": {
+                "character_start": 29319,
+                "character_end": 29347
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "20",
+              "raw_html": "<td>20</td>",
+              "location": {
+                "character_start": 29347,
+                "character_end": 29358
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Quality.max_quality20",
+          "raw_html": "<tr><td>Quality.max_quality</td><td>20</td></tr>",
+          "location": {
+            "character_start": 29315,
+            "character_end": 29363
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 10,
+          "cells": [
+            "Sockets.socket_info",
+            "1:5:100"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Sockets.socket_info",
+              "raw_html": "<td>Sockets.socket_info</td>",
+              "location": {
+                "character_start": 29367,
+                "character_end": 29395
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1:5:100",
+              "raw_html": "<td>1:5:100</td>",
+              "location": {
+                "character_start": 29395,
+                "character_end": 29411
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Sockets.socket_info1:5:100",
+          "raw_html": "<tr><td>Sockets.socket_info</td><td>1:5:100</td></tr>",
+          "location": {
+            "character_start": 29363,
+            "character_end": 29416
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, armour, boots\n\nBase.x_size2\n\nBase.y_size2\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeBoots\n\nQuality.max_quality20\n\nSockets.socket_info1:5:100",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"Nvw3U4cW61\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, armour, boots</td></tr><tr><td>Base.x_size</td><td>2</td></tr><tr><td>Base.y_size</td><td>2</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Boots</td></tr><tr><td>Quality.max_quality</td><td>20</td></tr><tr><td>Sockets.socket_info</td><td>1:5:100</td></tr></tbody></table>",
+      "location": {
+        "character_start": 28665,
+        "character_end": 29432
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/Armours/Boots/FourBootsStr5Endgame",
+      "table_id": "912090ad044eee5a:table:0",
+      "row_index": 6,
+      "location": {
+        "character_start": 28325,
+        "character_end": 28405
+      },
+      "tab_context": {
+        "id": "바알각반FourBootsStr5Endgame",
+        "location": {
+          "character_start": 24276,
+          "character_end": 29452
+        }
+      },
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/Armours/Boots/FourBootsStr5Endgame",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1Armours~1Boots~1FourBootsStr5Endgame",
+      "raw_value": {
+        "domain": "item",
+        "drop_level": 75,
+        "implicits": [],
+        "inventory_height": 2,
+        "inventory_width": 2,
+        "inherits_from": "Metadata/Items/Armours/Boots/AbstractBoots",
+        "item_class": "Boots",
+        "name": "Vaal Greaves",
+        "properties": {
+          "armour": {
+            "max": 268,
+            "min": 268
+          }
+        },
+        "release_state": "released",
+        "tags": [
+          "str_armour",
+          "boots",
+          "armour",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsStr05.dds",
+          "id": "FourBootsStr5"
+        },
+        "requirements": {
+          "dexterity": 0,
+          "intelligence": 0,
+          "level": 75,
+          "strength": 101
+        }
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "바알 각반 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

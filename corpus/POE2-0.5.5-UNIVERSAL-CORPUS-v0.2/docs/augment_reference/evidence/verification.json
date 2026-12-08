@@ -1,0 +1,141 @@
+{
+  "status": "self_verified_independent_review_pending",
+  "record_count": 313,
+  "category_count": 526,
+  "present_channels": 897,
+  "target_types": {
+    "list": 238,
+    "str": 288
+  },
+  "internal_stat_only": [
+    [
+      "Metadata/Items/SoulCores/IdolSpecial7",
+      "Buckler",
+      "ordinary"
+    ],
+    [
+      "Metadata/Items/SoulCores/RuneOfTheAncients26",
+      "Quarterstaff or Spear",
+      "bonded"
+    ]
+  ],
+  "duplicate_english_name_groups": {},
+  "preserved_source_rows": 98,
+  "representative_html_rows": [
+    "ff9e5221b826066e:view:0:/socketable/13",
+    "ff9e5221b826066e:view:0:/bonded/13",
+    "8621ce4dcc8150d9:view:0:/socketable/77"
+  ],
+  "rebuild_identical": true,
+  "protected_files": 221,
+  "commands": [
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py Metadata/Items/SoulCores/RuneEnhance --augments --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/augment_reference/evidence/metadata.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py Metadata/Items/SoulCores/RuneEnhance --augments --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/augment_reference/evidence/metadata.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"Iron Rune\" --augments --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/augment_reference/evidence/english.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"Iron Rune\" --augments --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/augment_reference/evidence/english.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"철 룬\" --augments --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/augment_reference/evidence/korean.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"철 룬\" --augments --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/augment_reference/evidence/korean.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py Metadata/Items/SoulCores/SoulCoreSpecial5 --augments --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/augment_reference/evidence/multi_target.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py Metadata/Items/SoulCores/SoulCoreSpecial5 --augments --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/augment_reference/evidence/multi_target.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"Amanamu's Gaze\" --augments --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/augment_reference/evidence/unlinked.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"Amanamu's Gaze\" --augments --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/augment_reference/evidence/unlinked.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py Metadata/Items/SoulCores/IdolSpecial7 --augments --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/augment_reference/evidence/stats_only.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py Metadata/Items/SoulCores/IdolSpecial7 --augments --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/augment_reference/evidence/stats_only.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py Metadata/Items/SoulCores/RuneOfTheAncients26 --augments --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/augment_reference/evidence/bonded_stats_only.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py Metadata/Items/SoulCores/RuneOfTheAncients26 --augments --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/augment_reference/evidence/bonded_stats_only.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py Metadata/Items/NotInStoredAugments --augments --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/augment_reference/evidence/missing.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py Metadata/Items/NotInStoredAugments --augments --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/augment_reference/evidence/missing.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"Iron Rune\" --dataset runes --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/augment_reference/evidence/baseline.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"철 룬\" --modifiers --korean-pages --json --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/augment_reference/evidence/korean_modifiers.json"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "command": "C:/Users/gonyh/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe -X utf8 -B scripts/verify_augment_reference.py",
+  "record_type": "실제 실행 도구 출력의 요약; 전체 stderr 원본은 아님",
+  "attempts": [
+    {
+      "exit_code": 1,
+      "error": "FileNotFoundError",
+      "path": "db/poe2_0_5_5_reference.sqlite-shm",
+      "stage": "대표 CLI 후 보호 비교"
+    },
+    {
+      "exit_code": 1,
+      "error": "KeyError: channel",
+      "stage": "추가한 대표 HTML 대조 검사",
+      "fix": "실제 키 effect_channel 사용"
+    }
+  ]
+}

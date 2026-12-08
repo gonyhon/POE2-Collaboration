@@ -1,0 +1,16 @@
+{
+  "version": "historical_mixed_sources",
+  "status": "HISTORICAL_NOT_1_0",
+  "meaning": "보존된 기존 자료. baseline 0.5·공식 고정 커밋·PoE2DB snapshot을 개별 출처로 구분한다. 공지 미언급은 1.0 동일 확인이 아니다.",
+  "rows": [
+    {
+      "dataset": "skill_gems",
+      "entity_id": "Metadata/Items/Gems/SkillGemArtilleryBallista",
+      "name": "Artillery Ballista",
+      "category": "Attack",
+      "tier": 7,
+      "attribute": "str/dex",
+      "source_layer": "gemling_table_0_5"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "status": "found",
+  "notice": "저장 사이트 기재 목걸이 주입 레시피 · AUDITED_PARTIAL · version_unconfirmed. 표시 순서는 게임 필수 순서 인증이 아니며 효과·0.5.5 동일성·인게임 적용은 미검증입니다.",
+  "query": "https://poe2db.tw/kr/Harness_the_Elements",
+  "search_mode": "exact_result_url",
+  "source": {
+    "url": "https://poe2db.tw/kr/Liquid_Emotions",
+    "collected_at": "2026-09-19T01:25:17.444226+00:00",
+    "version_status": "version_unconfirmed",
+    "status": 200,
+    "final_url": "https://poe2db.tw/kr/Liquid_Emotions",
+    "sha256": "6b57004088ec088a6ff362ba3e2a85c5808334d8ba85232888da17c4e52fa266",
+    "bytes": 2362443,
+    "path": "sources/42acac33b9fb0afb.bin",
+    "content_type": "text/html; charset=utf-8",
+    "local_path": "research/enchantment_scope_probe/sources/42acac33b9fb0afb.bin"
+  },
+  "total": 1,
+  "shown": 1,
+  "omitted": 0,
+  "results": [
+    {
+      "source_row_id": "liquid:6b57004088ec088a:액체감정Passives:716",
+      "container": "액체감정Passives",
+      "card_index": 716,
+      "location": {
+        "character_start": 1853051,
+        "character_end": 1855070
+      },
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\">  <div class=\"passive-icon-container passive-icon-type__notable \">\n    <div class=\"passive-icon-frame\"></div>\n    <a href=\"/kr/Harness_the_Elements\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/f79d6f37b583aba117a8505ff98ea766ed29de173d1b037a4a07a4973f213d4a\">\n      <img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/elementaldamage.webp\">\n    </a>\n  </div></div><div class=\"flex-grow-1 ms-2\"><div><a class=\"PassiveSkills\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/f79d6f37b583aba117a8505ff98ea766ed29de173d1b037a4a07a4973f213d4a\" href=\"Harness_the_Elements\">원소 조종</a></div><div class=\"property\"><a data-keyword=\"DistilledEmotion\" href=\"Liquid_Emotions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/5a56b352c6b3bc4c0c5d4d282644482c64644e943d3f090fb436e4e8645dd9c8\">액체 감정</a>: <span class='text-type'><a class=\"BlightCraftingItems\" href=\"Liquid_Disgust\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/32e7cc102650c29e3d5e7e6829135276cd78a0c7d70cdec6afaf31fbab7ba8da\">혐오</a>, <a class=\"BlightCraftingItems\" href=\"Liquid_Disgust\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/32e7cc102650c29e3d5e7e6829135276cd78a0c7d70cdec6afaf31fbab7ba8da\">혐오</a>, <a class=\"BlightCraftingItems\" href=\"Concentrated_Liquid_Isolation\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/7d0878b94ec2d77e792bf261fa3b26665ee996a4a74b658fd9ea3ef0a79f9dbe\">고립</a></span></div><div class=\"separator\"></div><div class=\"implicitMod\">적에게 걸린 <a data-keyword=\"ElementalAilments\" href=\"Elemental_Ailments\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4b9868b105ecf78dcd09567d8ca9ce07841e7268dc3361ceb4d576ebbaf72b10\">원소 상태 이상</a> 유형 하나당 피해 <span class='mod-value'>20</span>% 증가</div></div></div></div>",
+      "result_passives": [
+        {
+          "name": "원소 조종",
+          "href": "Harness_the_Elements",
+          "url": "https://poe2db.tw/kr/Harness_the_Elements",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/f79d6f37b583aba117a8505ff98ea766ed29de173d1b037a4a07a4973f213d4a",
+          "attributes": {
+            "class": "PassiveSkills",
+            "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/f79d6f37b583aba117a8505ff98ea766ed29de173d1b037a4a07a4973f213d4a",
+            "href": "Harness_the_Elements"
+          },
+          "html": "<a class=\"PassiveSkills\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/f79d6f37b583aba117a8505ff98ea766ed29de173d1b037a4a07a4973f213d4a\" href=\"Harness_the_Elements\">원소 조종</a>",
+          "location": {
+            "character_start": 1853593,
+            "character_end": 1853794
+          },
+          "metadata_status": "identifier_not_provided_not_inferred"
+        }
+      ],
+      "materials": [
+        {
+          "name": "혐오",
+          "href": "Liquid_Disgust",
+          "url": "https://poe2db.tw/kr/Liquid_Disgust",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/32e7cc102650c29e3d5e7e6829135276cd78a0c7d70cdec6afaf31fbab7ba8da",
+          "attributes": {
+            "class": "BlightCraftingItems",
+            "href": "Liquid_Disgust",
+            "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/32e7cc102650c29e3d5e7e6829135276cd78a0c7d70cdec6afaf31fbab7ba8da"
+          },
+          "html": "<a class=\"BlightCraftingItems\" href=\"Liquid_Disgust\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/32e7cc102650c29e3d5e7e6829135276cd78a0c7d70cdec6afaf31fbab7ba8da\">혐오</a>",
+          "location": {
+            "character_start": 1854076,
+            "character_end": 1854274
+          },
+          "metadata_status": "identifier_not_provided_not_inferred",
+          "display_index": 0
+        },
+        {
+          "name": "혐오",
+          "href": "Liquid_Disgust",
+          "url": "https://poe2db.tw/kr/Liquid_Disgust",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/32e7cc102650c29e3d5e7e6829135276cd78a0c7d70cdec6afaf31fbab7ba8da",
+          "attributes": {
+            "class": "BlightCraftingItems",
+            "href": "Liquid_Disgust",
+            "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/32e7cc102650c29e3d5e7e6829135276cd78a0c7d70cdec6afaf31fbab7ba8da"
+          },
+          "html": "<a class=\"BlightCraftingItems\" href=\"Liquid_Disgust\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/32e7cc102650c29e3d5e7e6829135276cd78a0c7d70cdec6afaf31fbab7ba8da\">혐오</a>",
+          "location": {
+            "character_start": 1854276,
+            "character_end": 1854474
+          },
+          "metadata_status": "identifier_not_provided_not_inferred",
+          "display_index": 1
+        },
+        {
+          "name": "고립",
+          "href": "Concentrated_Liquid_Isolation",
+          "url": "https://poe2db.tw/kr/Concentrated_Liquid_Isolation",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/7d0878b94ec2d77e792bf261fa3b26665ee996a4a74b658fd9ea3ef0a79f9dbe",
+          "attributes": {
+            "class": "BlightCraftingItems",
+            "href": "Concentrated_Liquid_Isolation",
+            "data-hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/7d0878b94ec2d77e792bf261fa3b26665ee996a4a74b658fd9ea3ef0a79f9dbe"
+          },
+          "html": "<a class=\"BlightCraftingItems\" href=\"Concentrated_Liquid_Isolation\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/7d0878b94ec2d77e792bf261fa3b26665ee996a4a74b658fd9ea3ef0a79f9dbe\">고립</a>",
+          "location": {
+            "character_start": 1854476,
+            "character_end": 1854689
+          },
+          "metadata_status": "identifier_not_provided_not_inferred",
+          "display_index": 2
+        }
+      ],
+      "blocks": [
+        {
+          "index": 0,
+          "role": "result_title",
+          "text": "원소 조종",
+          "html": "<div><a class=\"PassiveSkills\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_PassiveSkills_hover/f79d6f37b583aba117a8505ff98ea766ed29de173d1b037a4a07a4973f213d4a\" href=\"Harness_the_Elements\">원소 조종</a></div>",
+          "location": {
+            "character_start": 1853588,
+            "character_end": 1853800
+          },
+          "attributes": {}
+        },
+        {
+          "index": 1,
+          "role": "recipe",
+          "text": "액체 감정: 혐오, 혐오, 고립",
+          "html": "<div class=\"property\"><a data-keyword=\"DistilledEmotion\" href=\"Liquid_Emotions\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/5a56b352c6b3bc4c0c5d4d282644482c64644e943d3f090fb436e4e8645dd9c8\">액체 감정</a>: <span class='text-type'><a class=\"BlightCraftingItems\" href=\"Liquid_Disgust\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/32e7cc102650c29e3d5e7e6829135276cd78a0c7d70cdec6afaf31fbab7ba8da\">혐오</a>, <a class=\"BlightCraftingItems\" href=\"Liquid_Disgust\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/32e7cc102650c29e3d5e7e6829135276cd78a0c7d70cdec6afaf31fbab7ba8da\">혐오</a>, <a class=\"BlightCraftingItems\" href=\"Concentrated_Liquid_Isolation\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/7d0878b94ec2d77e792bf261fa3b26665ee996a4a74b658fd9ea3ef0a79f9dbe\">고립</a></span></div>",
+          "location": {
+            "character_start": 1853800,
+            "character_end": 1854702
+          },
+          "attributes": {
+            "class": "property"
+          }
+        },
+        {
+          "index": 2,
+          "role": "separator",
+          "text": "",
+          "html": "<div class=\"separator\"></div>",
+          "location": {
+            "character_start": 1854702,
+            "character_end": 1854731
+          },
+          "attributes": {
+            "class": "separator"
+          }
+        },
+        {
+          "index": 3,
+          "role": "effect",
+          "text": "적에게 걸린 원소 상태 이상 유형 하나당 피해 20% 증가",
+          "html": "<div class=\"implicitMod\">적에게 걸린 <a data-keyword=\"ElementalAilments\" href=\"Elemental_Ailments\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4b9868b105ecf78dcd09567d8ca9ce07841e7268dc3361ceb4d576ebbaf72b10\">원소 상태 이상</a> 유형 하나당 피해 <span class='mod-value'>20</span>% 증가</div>",
+          "location": {
+            "character_start": 1854731,
+            "character_end": 1855052
+          },
+          "attributes": {
+            "class": "implicitMod"
+          }
+        }
+      ],
+      "status": "source_card",
+      "issues": [],
+      "identity_link": {
+        "status": "page_link_only",
+        "explicit_node_identifiers": [],
+        "korean_tree_candidates": [],
+        "official_candidates": [],
+        "reason": "카드에는 표시명·URL·hover만 확보. 명시 id/skill/hash 없음; slug·이름·cache hash로 연결하지 않음"
+      },
+      "detail_status": "not_acquired_in_this_recipe_layer",
+      "detail_note": "목록 카드만 사용. 연결된 페이지·hover 상세를 확보한 것으로 간주하지 않음; 다른 collection의 전체 보유 여부는 미조사"
+    }
+  ]
+}

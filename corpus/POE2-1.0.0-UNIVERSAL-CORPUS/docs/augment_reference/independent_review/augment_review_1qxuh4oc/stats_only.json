@@ -1,0 +1,384 @@
+{
+  "status": "found",
+  "notice": "AUDITED_PARTIAL · version_unconfirmed. 기재 대상은 실제 장착 가능성이 아닙니다. Metadata 문자열 일치는 효과·버전 동일성 인증이 아닙니다. 한국어 문장별 stat 대응·인게임 검증 미확정. baseline 0.5 보충·수치 역산 없음.",
+  "query": "Metadata/Items/SoulCores/IdolSpecial7",
+  "search_mode": "exact_metadata",
+  "total": 1,
+  "shown": 1,
+  "omitted": 0,
+  "sources": {
+    "augment": {
+      "url": "https://repoe-fork.github.io/poe2/augments.min.json",
+      "final_url": "https://repoe-fork.github.io/poe2/augments.min.json",
+      "local_path": "research/modifier_source_probe/sources/a17f3a4f283e71aa.bin",
+      "collected_at": "2026-09-12T13:17:07.951952+00:00",
+      "collection_time_status": "recorded",
+      "version_status": "version_unconfirmed",
+      "sha256": "8f39db1eec0f927c30bd944a3a5bf62d6ce74d9d4a655161a91fce3e85d76977",
+      "http_status": 200,
+      "bytes": 206170,
+      "recording_status": {
+        "url": "recorded",
+        "final_url": "recorded",
+        "local_path": "recorded",
+        "collected_at": "recorded",
+        "sha256": "recorded",
+        "http_status": "recorded",
+        "bytes": "recorded"
+      },
+      "version_basis": "source_manifest"
+    },
+    "base": {
+      "url": "https://repoe-fork.github.io/poe2/base_items.min.json",
+      "final_url": null,
+      "local_path": "raw/repoe/base_items.min.json",
+      "collected_at": "2026-09-08T04:55:06.386702+00:00",
+      "collection_time_status": "recorded",
+      "version_status": "version_unconfirmed",
+      "sha256": "c95315f5198e37c162b154c167a4c2c7deed98d751c628e7fd4327286e430a9f",
+      "http_status": null,
+      "bytes": 3097514,
+      "recording_status": {
+        "url": "recorded",
+        "final_url": "not_recorded",
+        "local_path": "recorded",
+        "collected_at": "recorded",
+        "sha256": "recorded",
+        "http_status": "not_recorded",
+        "bytes": "recorded"
+      },
+      "version_basis": "버전 인증 근거 미기록; version_unconfirmed로 분리"
+    }
+  },
+  "results": [
+    {
+      "record_id": "8f39db1eec0f927c:/Metadata~1Items~1SoulCores~1IdolSpecial7",
+      "metadata": "Metadata/Items/SoulCores/IdolSpecial7",
+      "source": {
+        "source_id": "augment",
+        "json_pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7"
+      },
+      "raw_value": {
+        "categories": {
+          "Buckler": {
+            "bonded_stat_text": [
+              "30% increased [Parry] Range"
+            ],
+            "bonded_stats": [
+              {
+                "id": "active_block_maximum_distance_+%",
+                "local": false
+              }
+            ],
+            "stats": [
+              {
+                "id": "companions_gain_onslaught_when_you_parry",
+                "local": false
+              }
+            ],
+            "target": [
+              "Bucklers"
+            ]
+          },
+          "Sceptre": {
+            "bonded_stat_text": [
+              "[Companion|Companions] have 30% increased Area of Effect"
+            ],
+            "bonded_stats": [
+              {
+                "id": "companion_area_of_effect_+%",
+                "local": false
+              }
+            ],
+            "stat_text": [
+              "[Companion|Companions] in your [Presence] gain 1 [Rage] on hit"
+            ],
+            "stats": [
+              {
+                "id": "companions_in_presence_gain_x_rage_on_hit",
+                "local": false
+              }
+            ],
+            "target": [
+              "Sceptres"
+            ]
+          },
+          "Shield": {
+            "bonded_stat_text": [
+              "+3% to maximum [Block] chance"
+            ],
+            "bonded_stats": [
+              {
+                "id": "additional_maximum_block_%",
+                "local": false
+              }
+            ],
+            "stat_text": [
+              "15% increased [Block] chance while your [Companion] is in your [Presence]"
+            ],
+            "stats": [
+              {
+                "id": "block_chance_+%_while_companion_in_presence",
+                "local": false
+              }
+            ],
+            "target": "Shields"
+          }
+        },
+        "limit": "1",
+        "required_level": 50,
+        "type_id": "Idol",
+        "type_name": "[Idol]"
+      },
+      "categories": [
+        {
+          "category": "Buckler",
+          "pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Buckler",
+          "target": [
+            "Bucklers"
+          ],
+          "target_state": "source_present",
+          "channels": [
+            {
+              "channel": "ordinary",
+              "pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Buckler",
+              "stats": [
+                {
+                  "id": "companions_gain_onslaught_when_you_parry",
+                  "local": false
+                }
+              ],
+              "stats_state": "source_present",
+              "stats_pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Buckler/stats",
+              "stat_text": null,
+              "stat_text_state": "field_absent",
+              "stat_text_pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Buckler/stat_text",
+              "sentence_stat_mapping": "unconfirmed",
+              "raw_numeric_values_status": "field_absent",
+              "interpretation": "internal_stat_only"
+            },
+            {
+              "channel": "bonded",
+              "pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Buckler",
+              "stats": [
+                {
+                  "id": "active_block_maximum_distance_+%",
+                  "local": false
+                }
+              ],
+              "stats_state": "source_present",
+              "stats_pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Buckler/bonded_stats",
+              "stat_text": [
+                "30% increased [Parry] Range"
+              ],
+              "stat_text_state": "source_present",
+              "stat_text_pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Buckler/bonded_stat_text",
+              "sentence_stat_mapping": "unconfirmed",
+              "raw_numeric_values_status": "field_absent",
+              "interpretation": "source_display_uninterpreted"
+            }
+          ],
+          "uninterpreted_fields": {},
+          "raw_value": {
+            "bonded_stat_text": [
+              "30% increased [Parry] Range"
+            ],
+            "bonded_stats": [
+              {
+                "id": "active_block_maximum_distance_+%",
+                "local": false
+              }
+            ],
+            "stats": [
+              {
+                "id": "companions_gain_onslaught_when_you_parry",
+                "local": false
+              }
+            ],
+            "target": [
+              "Bucklers"
+            ]
+          }
+        },
+        {
+          "category": "Sceptre",
+          "pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Sceptre",
+          "target": [
+            "Sceptres"
+          ],
+          "target_state": "source_present",
+          "channels": [
+            {
+              "channel": "ordinary",
+              "pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Sceptre",
+              "stats": [
+                {
+                  "id": "companions_in_presence_gain_x_rage_on_hit",
+                  "local": false
+                }
+              ],
+              "stats_state": "source_present",
+              "stats_pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Sceptre/stats",
+              "stat_text": [
+                "[Companion|Companions] in your [Presence] gain 1 [Rage] on hit"
+              ],
+              "stat_text_state": "source_present",
+              "stat_text_pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Sceptre/stat_text",
+              "sentence_stat_mapping": "unconfirmed",
+              "raw_numeric_values_status": "field_absent",
+              "interpretation": "source_display_uninterpreted"
+            },
+            {
+              "channel": "bonded",
+              "pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Sceptre",
+              "stats": [
+                {
+                  "id": "companion_area_of_effect_+%",
+                  "local": false
+                }
+              ],
+              "stats_state": "source_present",
+              "stats_pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Sceptre/bonded_stats",
+              "stat_text": [
+                "[Companion|Companions] have 30% increased Area of Effect"
+              ],
+              "stat_text_state": "source_present",
+              "stat_text_pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Sceptre/bonded_stat_text",
+              "sentence_stat_mapping": "unconfirmed",
+              "raw_numeric_values_status": "field_absent",
+              "interpretation": "source_display_uninterpreted"
+            }
+          ],
+          "uninterpreted_fields": {},
+          "raw_value": {
+            "bonded_stat_text": [
+              "[Companion|Companions] have 30% increased Area of Effect"
+            ],
+            "bonded_stats": [
+              {
+                "id": "companion_area_of_effect_+%",
+                "local": false
+              }
+            ],
+            "stat_text": [
+              "[Companion|Companions] in your [Presence] gain 1 [Rage] on hit"
+            ],
+            "stats": [
+              {
+                "id": "companions_in_presence_gain_x_rage_on_hit",
+                "local": false
+              }
+            ],
+            "target": [
+              "Sceptres"
+            ]
+          }
+        },
+        {
+          "category": "Shield",
+          "pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Shield",
+          "target": "Shields",
+          "target_state": "source_present",
+          "channels": [
+            {
+              "channel": "ordinary",
+              "pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Shield",
+              "stats": [
+                {
+                  "id": "block_chance_+%_while_companion_in_presence",
+                  "local": false
+                }
+              ],
+              "stats_state": "source_present",
+              "stats_pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Shield/stats",
+              "stat_text": [
+                "15% increased [Block] chance while your [Companion] is in your [Presence]"
+              ],
+              "stat_text_state": "source_present",
+              "stat_text_pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Shield/stat_text",
+              "sentence_stat_mapping": "unconfirmed",
+              "raw_numeric_values_status": "field_absent",
+              "interpretation": "source_display_uninterpreted"
+            },
+            {
+              "channel": "bonded",
+              "pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Shield",
+              "stats": [
+                {
+                  "id": "additional_maximum_block_%",
+                  "local": false
+                }
+              ],
+              "stats_state": "source_present",
+              "stats_pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Shield/bonded_stats",
+              "stat_text": [
+                "+3% to maximum [Block] chance"
+              ],
+              "stat_text_state": "source_present",
+              "stat_text_pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Shield/bonded_stat_text",
+              "sentence_stat_mapping": "unconfirmed",
+              "raw_numeric_values_status": "field_absent",
+              "interpretation": "source_display_uninterpreted"
+            }
+          ],
+          "uninterpreted_fields": {},
+          "raw_value": {
+            "bonded_stat_text": [
+              "+3% to maximum [Block] chance"
+            ],
+            "bonded_stats": [
+              {
+                "id": "additional_maximum_block_%",
+                "local": false
+              }
+            ],
+            "stat_text": [
+              "15% increased [Block] chance while your [Companion] is in your [Presence]"
+            ],
+            "stats": [
+              {
+                "id": "block_chance_+%_while_companion_in_presence",
+                "local": false
+              }
+            ],
+            "target": "Shields"
+          }
+        }
+      ],
+      "names": [
+        {
+          "value": "Idol of Silk",
+          "language": "en",
+          "source_id": "base",
+          "pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/name",
+          "status": "metadata_string_match",
+          "evidence": {
+            "augment_metadata": "Metadata/Items/SoulCores/IdolSpecial7",
+            "base_metadata": "Metadata/Items/SoulCores/IdolSpecial7"
+          },
+          "effect_version_equivalence": "unconfirmed"
+        }
+      ],
+      "name_status": "source_names",
+      "required_level_state": "source_present",
+      "limit_state": "source_present",
+      "uninterpreted_fields": {},
+      "korean": {
+        "status": "no_confirmed_identity_bridge",
+        "rows": []
+      },
+      "diagnostics": [
+        {
+          "status": "no_confirmed_identity_bridge",
+          "note": "한국어 class 행이 없다는 뜻이 아니라 Metadata 연결 근거 미확보"
+        },
+        {
+          "status": "display_text_absent_internal_stat_only",
+          "pointer": "/Metadata~1Items~1SoulCores~1IdolSpecial7/categories/Buckler/stats"
+        }
+      ],
+      "raw_numeric_values_status": "field_absent",
+      "in_game_validation": "unverified"
+    }
+  ]
+}

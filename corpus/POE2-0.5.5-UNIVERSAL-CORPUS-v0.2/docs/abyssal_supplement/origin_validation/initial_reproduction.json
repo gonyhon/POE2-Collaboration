@@ -1,0 +1,1 @@
+{"exit_code":1,"phase":"수정 전 재현의 복원 단계","error":"시험 코드가 링크 dict를 clear한 뒤 expression_id로 다시 찾음","resolution":"dict 참조를 먼저 유지한 채 복원. 생산 코드는 아직 수정하지 않음. 정상/변조 CLI 출력은 attempt1_ 접두부로 보존."}

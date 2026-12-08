@@ -1,0 +1,962 @@
+{
+  "record_id": "3b46ecef34550121:page",
+  "url": "https://poe2db.tw/kr/Dark_Staff",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Dark_Staff",
+    "origin": "new",
+    "collected_at": "2026-09-19T03:09:39.037088+00:00",
+    "version_status": "version_unconfirmed",
+    "final_url": "https://poe2db.tw/kr/Dark_Staff",
+    "http_status": 200,
+    "bytes": 30808,
+    "sha256": "9bdbd64ff34ee0b3b67a00dcbc40bc640c336c6403ebae5c7b82d3d97f301e22",
+    "local_path": "collections/poe2db_base_items/20260919/html/3b46ecef34550121.html",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:db60bf6cb55454a6:card:12",
+      "ordinal": 12,
+      "category": "Staves",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Staves",
+        "final_url": "https://poe2db.tw/kr/Staves",
+        "http_status": 200,
+        "collected_at": "2026-09-14T12:21:14.517344+00:00",
+        "bytes": 591668,
+        "sha256": "c11c64f7483a747396e64e739aa8436edd390ad5080e5a4268aab1258155a0fe",
+        "local_path": "collections/poe2db_modifier_pages/html/db60bf6cb55454a6.html",
+        "origin": "reused",
+        "original_manifest": "collections/poe2db_modifier_pages/manifest.json",
+        "version_status": "version_unconfirmed",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 55172,
+        "character_end": 75087
+      },
+      "links": [
+        {
+          "name": "어둠의 지팡이",
+          "href": "Dark_Staff",
+          "url": "https://poe2db.tw/kr/Dark_Staff",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/493615ef3fefa8d98a7011e88ab789e458ceb759fcee9df17826a474c56d4390",
+          "location": {
+            "character_start": 69595,
+            "character_end": 69790
+          },
+          "classes": [
+            "whiteitem",
+            "Staff"
+          ]
+        }
+      ],
+      "text": "어둠의 지팡이\n\n요구 사항:  레벨 65, 114 지능\n\n\n\n 스킬 부여: 어둠의 서약",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem Staff\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/493615ef3fefa8d98a7011e88ab789e458ceb759fcee9df17826a474c56d4390\" href=\"Dark_Staff\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff13.webp\" alt=\"Staff13\" class=\"w1\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem Staff\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/493615ef3fefa8d98a7011e88ab789e458ceb759fcee9df17826a474c56d4390\" href=\"Dark_Staff\">어둠의 지팡이</a><div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 65</span>, <span class=\"colourDefault\">114 지능</span></div><div class=\"separator\"></div><div class=\"implicitMod\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DeathPactSkill.webp\" class=\"grantsSkill\"> 스킬 부여: <a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/27b8f5fd77fd5c1a2f5b3fcc3d9f03e8c648c517dd36005d2c67ab14e4bf4f18\" href=\"/kr/Dark_Pact\">어둠의 서약</a></div></div></div></div></div>",
+      "location": {
+        "character_start": 69142,
+        "character_end": 70312
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 65, 114 지능",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 65</span>, <span class=\"colourDefault\">114 지능</span></div>",
+            "location": {
+              "character_start": 69795,
+              "character_end": 69918
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [
+          {
+            "text": "스킬 부여: 어둠의 서약",
+            "raw_html": "<div class=\"implicitMod\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DeathPactSkill.webp\" class=\"grantsSkill\"> 스킬 부여: <a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/27b8f5fd77fd5c1a2f5b3fcc3d9f03e8c648c517dd36005d2c67ab14e4bf4f18\" href=\"/kr/Dark_Pact\">어둠의 서약</a></div>",
+            "location": {
+              "character_start": 69947,
+              "character_end": 70288
+            },
+            "attributes": {
+              "class": "implicitMod"
+            }
+          }
+        ],
+        "granted_skills": [
+          {
+            "text": "스킬 부여: 어둠의 서약",
+            "raw_html": "<div class=\"implicitMod\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DeathPactSkill.webp\" class=\"grantsSkill\"> 스킬 부여: <a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/27b8f5fd77fd5c1a2f5b3fcc3d9f03e8c648c517dd36005d2c67ab14e4bf4f18\" href=\"/kr/Dark_Pact\">어둠의 서약</a></div>",
+            "location": {
+              "character_start": 69947,
+              "character_end": 70288
+            },
+            "attributes": {
+              "class": "implicitMod"
+            },
+            "links": [
+              {
+                "href": "/kr/Dark_Pact",
+                "url": "https://poe2db.tw/kr/Dark_Pact",
+                "name": "어둠의 서약",
+                "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/27b8f5fd77fd5c1a2f5b3fcc3d9f03e8c648c517dd36005d2c67ab14e4bf4f18"
+              }
+            ],
+            "corpus_link": "not_asserted"
+          }
+        ],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "지팡이아이템",
+        "location": {
+          "character_start": 53653,
+          "character_end": 75101
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "3b46ecef34550121:popup:0",
+      "role": "base_expression",
+      "names": [
+        "어둠의 지팡이"
+      ],
+      "tab_context": null,
+      "text": "어둠의 지팡이\n        \n\n    \n\n    \n\n        \n\n            \n지팡이\n\n\n\n요구 사항:  레벨 65, 114 지능\n\n\n\n 스킬 부여: 어둠의 서약\n\n        \n\n\n\n\n        \n\n            Dark Staff",
+      "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">어둠의 지팡이</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">지팡이</div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 65</span>, <span class=\"colourDefault\">114 지능</span></div><div class=\"separator\"></div><div class=\"implicitMod\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DeathPactSkill.webp\" class=\"grantsSkill\"> 스킬 부여: <a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/27b8f5fd77fd5c1a2f5b3fcc3d9f03e8c648c517dd36005d2c67ab14e4bf4f18\" href=\"/kr/Dark_Pact\">어둠의 서약</a></div>\n        </div>\n\n\n\n        <div>\n            Dark Staff\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 23992,
+        "character_end": 24908
+      },
+      "attributes": {
+        "class": "newItemPopup NormalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "지팡이",
+            "raw_html": "<div class=\"property\">지팡이</div>",
+            "location": {
+              "character_start": 24267,
+              "character_end": 24298
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 65, 114 지능",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 65</span>, <span class=\"colourDefault\">114 지능</span></div>",
+            "location": {
+              "character_start": 24327,
+              "character_end": 24450
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [
+          {
+            "text": "스킬 부여: 어둠의 서약",
+            "raw_html": "<div class=\"implicitMod\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DeathPactSkill.webp\" class=\"grantsSkill\"> 스킬 부여: <a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/27b8f5fd77fd5c1a2f5b3fcc3d9f03e8c648c517dd36005d2c67ab14e4bf4f18\" href=\"/kr/Dark_Pact\">어둠의 서약</a></div>",
+            "location": {
+              "character_start": 24479,
+              "character_end": 24820
+            },
+            "attributes": {
+              "class": "implicitMod"
+            }
+          }
+        ],
+        "granted_skills": [
+          {
+            "text": "스킬 부여: 어둠의 서약",
+            "raw_html": "<div class=\"implicitMod\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DeathPactSkill.webp\" class=\"grantsSkill\"> 스킬 부여: <a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/27b8f5fd77fd5c1a2f5b3fcc3d9f03e8c648c517dd36005d2c67ab14e4bf4f18\" href=\"/kr/Dark_Pact\">어둠의 서약</a></div>",
+            "location": {
+              "character_start": 24479,
+              "character_end": 24820
+            },
+            "attributes": {
+              "class": "implicitMod"
+            },
+            "links": [
+              {
+                "href": "/kr/Dark_Pact",
+                "url": "https://poe2db.tw/kr/Dark_Pact",
+                "name": "어둠의 서약",
+                "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/27b8f5fd77fd5c1a2f5b3fcc3d9f03e8c648c517dd36005d2c67ab14e4bf4f18"
+              }
+            ],
+            "corpus_link": "not_asserted"
+          }
+        ],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "3b46ecef34550121:table:0",
+      "role": "identity_table",
+      "tab_context": null,
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 25320,
+                "character_end": 25331
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 25331,
+                "character_end": 25348
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 25316,
+            "character_end": 25353
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "65"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25373,
+                "character_end": 25477
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "65",
+              "raw_html": "<td>65</td>",
+              "location": {
+                "character_start": 25477,
+                "character_end": 25488
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 65",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>65</td></tr>",
+          "location": {
+            "character_start": 25369,
+            "character_end": 25493
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Dark Staff"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25498,
+                "character_end": 25601
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Dark Staff",
+              "raw_html": "<td>Dark Staff</td>",
+              "location": {
+                "character_start": 25601,
+                "character_end": 25620
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Dark Staff",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Dark Staff</td></tr>",
+          "location": {
+            "character_start": 25494,
+            "character_end": 25625
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "어둠의 지팡이"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25630,
+                "character_end": 25733
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "어둠의 지팡이",
+              "raw_html": "<td>어둠의 지팡이</td>",
+              "location": {
+                "character_start": 25733,
+                "character_end": 25749
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 어둠의 지팡이",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>어둠의 지팡이</td></tr>",
+          "location": {
+            "character_start": 25626,
+            "character_end": 25754
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "지팡이"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25759,
+                "character_end": 25859
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "지팡이",
+              "raw_html": "<td><a class=\"ItemClasses  KeywordPopups\" href=\"Staves\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/3701c390d1b1697ece7196152a2f31dc9720ef8bf01dcf0c1eb017b7eda7f074\">지팡이</a></td>",
+              "location": {
+                "character_start": 25859,
+                "character_end": 26066
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 지팡이",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"Staves\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/3701c390d1b1697ece7196152a2f31dc9720ef8bf01dcf0c1eb017b7eda7f074\">지팡이</a></td></tr>",
+          "location": {
+            "character_start": 25755,
+            "character_end": 26071
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 26076,
+                "character_end": 26090
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+              "raw_html": "<td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td>",
+              "location": {
+                "character_start": 26090,
+                "character_end": 26310
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+          "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>",
+          "location": {
+            "character_start": 26072,
+            "character_end": 26315
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 26320,
+                "character_end": 26333
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13",
+              "raw_html": "<td>Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13</td>",
+              "location": {
+                "character_start": 26333,
+                "character_end": 26398
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13</td></tr>",
+          "location": {
+            "character_start": 26316,
+            "character_end": 26403
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "staff, twohand"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 26408,
+                "character_end": 26421
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "staff, twohand",
+              "raw_html": "<td>staff, twohand</td>",
+              "location": {
+                "character_start": 26421,
+                "character_end": 26444
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagsstaff, twohand",
+          "raw_html": "<tr><td>Tags</td><td>staff, twohand</td></tr>",
+          "location": {
+            "character_start": 26404,
+            "character_end": 26449
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff13"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 26454,
+                "character_end": 26467
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff13",
+              "raw_html": "<td>Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff13</td>",
+              "location": {
+                "character_start": 26467,
+                "character_end": 26535
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff13",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff13</td></tr>",
+          "location": {
+            "character_start": 26450,
+            "character_end": 26540
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 65\n\n\nBaseType Dark Staff\n\n\nBaseType 어둠의 지팡이\n\n\nClass 지팡이\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge\n\n\nTypeMetadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13\n\n\nTagsstaff, twohand\n\n\nIconArt/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff13",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>65</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Dark Staff</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>어둠의 지팡이</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses  KeywordPopups\" href=\"Staves\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/3701c390d1b1697ece7196152a2f31dc9720ef8bf01dcf0c1eb017b7eda7f074\">지팡이</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13</td></tr>\n<tr><td>Tags</td><td>staff, twohand</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff13</td></tr></tbody></table>",
+      "location": {
+        "character_start": 25240,
+        "character_end": 26556
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "3b46ecef34550121:table:1",
+      "role": "inheritance_parameters",
+      "tab_context": null,
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 26745,
+                "character_end": 26757
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 26757,
+                "character_end": 26769
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 26741,
+            "character_end": 26774
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 26809,
+                "character_end": 26833
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 26833,
+                "character_end": 26843
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 26805,
+            "character_end": 26848
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default, staff, twohand"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 26852,
+                "character_end": 26869
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default, staff, twohand",
+              "raw_html": "<td>default, staff, twohand</td>",
+              "location": {
+                "character_start": 26869,
+                "character_end": 26901
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault, staff, twohand",
+          "raw_html": "<tr><td>Base.tag</td><td>default, staff, twohand</td></tr>",
+          "location": {
+            "character_start": 26848,
+            "character_end": 26906
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 26910,
+                "character_end": 26945
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 26945,
+                "character_end": 26997
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 26906,
+            "character_end": 27002
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Mods.mod_stat_description_list",
+            "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.mod_stat_description_list",
+              "raw_html": "<td>Mods.mod_stat_description_list</td>",
+              "location": {
+                "character_start": 27006,
+                "character_end": 27045
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 27045,
+                "character_end": 27110
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 27002,
+            "character_end": 27115
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Mods.enable_rarity",
+            "normal, magic, rare, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 27119,
+                "character_end": 27146
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "normal, magic, rare, unique",
+              "raw_html": "<td>normal, magic, rare, unique</td>",
+              "location": {
+                "character_start": 27146,
+                "character_end": 27182
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritynormal, magic, rare, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+          "location": {
+            "character_start": 27115,
+            "character_end": 27187
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Mods.inventory_type",
+            "Weapon"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.inventory_type",
+              "raw_html": "<td>Mods.inventory_type</td>",
+              "location": {
+                "character_start": 27191,
+                "character_end": 27219
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Weapon",
+              "raw_html": "<td>Weapon</td>",
+              "location": {
+                "character_start": 27219,
+                "character_end": 27234
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.inventory_typeWeapon",
+          "raw_html": "<tr><td>Mods.inventory_type</td><td>Weapon</td></tr>",
+          "location": {
+            "character_start": 27187,
+            "character_end": 27239
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Quality.max_quality",
+            "20"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Quality.max_quality",
+              "raw_html": "<td>Quality.max_quality</td>",
+              "location": {
+                "character_start": 27243,
+                "character_end": 27271
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "20",
+              "raw_html": "<td>20</td>",
+              "location": {
+                "character_start": 27271,
+                "character_end": 27282
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Quality.max_quality20",
+          "raw_html": "<tr><td>Quality.max_quality</td><td>20</td></tr>",
+          "location": {
+            "character_start": 27239,
+            "character_end": 27287
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Sockets.socket_info",
+            "1:5:100 2:5:100"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Sockets.socket_info",
+              "raw_html": "<td>Sockets.socket_info</td>",
+              "location": {
+                "character_start": 27291,
+                "character_end": 27319
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1:5:100 2:5:100",
+              "raw_html": "<td>1:5:100 2:5:100</td>",
+              "location": {
+                "character_start": 27319,
+                "character_end": 27343
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Sockets.socket_info1:5:100 2:5:100",
+          "raw_html": "<tr><td>Sockets.socket_info</td><td>1:5:100 2:5:100</td></tr>",
+          "location": {
+            "character_start": 27287,
+            "character_end": 27348
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, staff, twohand\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeWeapon\n\nQuality.max_quality20\n\nSockets.socket_info1:5:100 2:5:100",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"NNewR5Mdze\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, staff, twohand</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Weapon</td></tr><tr><td>Quality.max_quality</td><td>20</td></tr><tr><td>Sockets.socket_info</td><td>1:5:100 2:5:100</td></tr></tbody></table>",
+      "location": {
+        "character_start": 26665,
+        "character_end": 27364
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13",
+      "table_id": "3b46ecef34550121:table:0",
+      "row_index": 6,
+      "location": {
+        "character_start": 26316,
+        "character_end": 26403
+      },
+      "tab_context": null,
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1Weapons~1TwoHandWeapons~1Staves~1FourStaff13",
+      "raw_value": {
+        "domain": "item",
+        "drop_level": 65,
+        "implicits": [],
+        "inventory_height": 4,
+        "inventory_width": 1,
+        "inherits_from": "Metadata/Items/Staves/AbstractStaff",
+        "item_class": "Staff",
+        "name": "Dark Staff",
+        "properties": {},
+        "release_state": "released",
+        "tags": [
+          "staff",
+          "twohand",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff13.dds",
+          "id": "FourStaff13"
+        },
+        "requirements": {
+          "dexterity": 0,
+          "intelligence": 114,
+          "level": 65,
+          "strength": 0
+        },
+        "skills_granted": [
+          "Metadata/Items/Gems/SkillGemDarkPact"
+        ]
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "어둠의 지팡이 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

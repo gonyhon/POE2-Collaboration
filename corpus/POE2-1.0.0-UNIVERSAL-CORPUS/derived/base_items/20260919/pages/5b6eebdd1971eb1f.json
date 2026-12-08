@@ -1,0 +1,1186 @@
+{
+  "record_id": "5b6eebdd1971eb1f:page",
+  "url": "https://poe2db.tw/kr/Iron_Ring",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Iron_Ring",
+    "origin": "new",
+    "collected_at": "2026-09-19T03:31:29.398938+00:00",
+    "version_status": "version_unconfirmed",
+    "final_url": "https://poe2db.tw/kr/Iron_Ring",
+    "http_status": 200,
+    "bytes": 51528,
+    "sha256": "09ec72daa34b827ad292b25ff20da51e1e727e9a9882c938731d782e0757c7e9",
+    "local_path": "collections/poe2db_base_items/20260919/html/5b6eebdd1971eb1f.html",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:03b9f1b29baf1673:card:1",
+      "ordinal": 1,
+      "category": "Rings",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Rings",
+        "final_url": "https://poe2db.tw/kr/Rings",
+        "http_status": 200,
+        "collected_at": "2026-09-12T13:16:07.864512+00:00",
+        "bytes": 613828,
+        "sha256": "8ee253f1d66d193a579ff2be5e741049934254e3f28d97815f1ba5bfcc070244",
+        "local_path": "research/modifier_source_probe/sources/03b9f1b29baf1673.bin",
+        "origin": "reused",
+        "original_manifest": "research/modifier_source_probe/manifest.json",
+        "version_status": "version_unconfirmed",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 146754,
+        "character_end": 174839
+      },
+      "links": [
+        {
+          "name": "철제 반지",
+          "href": "Iron_Ring",
+          "url": "https://poe2db.tw/kr/Iron_Ring",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/b77f0f9cab4d60865013147c7120f9626b05a55e286ce8f589ed44e815924b1f",
+          "location": {
+            "character_start": 148312,
+            "character_end": 148503
+          },
+          "classes": [
+            "whiteitem",
+            "Ring"
+          ]
+        }
+      ],
+      "text": "철제 반지\n\n공격 시 물리 피해 1~4 추가",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem Ring\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/b77f0f9cab4d60865013147c7120f9626b05a55e286ce8f589ed44e815924b1f\" href=\"Iron_Ring\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/IronRing.webp\" alt=\"IronRing\" class=\"w1\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem Ring\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/b77f0f9cab4d60865013147c7120f9626b05a55e286ce8f589ed44e815924b1f\" href=\"Iron_Ring\">철제 반지</a><div><div class=\"implicitMod\"><a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d5f235e93ac232f7ca62b44cc4a7ef8ef2c50d93f3d4b5cc16370d935006c23c\">공격</a> 시 <a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/21a9e510d447cc439c7a6f61314592cd4d45f4b1b2f170f22ba163dae05fdcd0\">물리</a> 피해 <span class='mod-value'>1</span>~<span class='mod-value'>4</span> 추가</div></div></div></div></div>",
+      "location": {
+        "character_start": 147883,
+        "character_end": 149062
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [],
+        "wear_requirements": [],
+        "fixed_effects": [
+          {
+            "text": "공격 시 물리 피해 1~4 추가",
+            "raw_html": "<div class=\"implicitMod\"><a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d5f235e93ac232f7ca62b44cc4a7ef8ef2c50d93f3d4b5cc16370d935006c23c\">공격</a> 시 <a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/21a9e510d447cc439c7a6f61314592cd4d45f4b1b2f170f22ba163dae05fdcd0\">물리</a> 피해 <span class='mod-value'>1</span>~<span class='mod-value'>4</span> 추가</div>",
+            "location": {
+              "character_start": 148508,
+              "character_end": 149038
+            },
+            "attributes": {
+              "class": "implicitMod"
+            }
+          }
+        ],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "not_recorded",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "반지아이템",
+        "location": {
+          "character_start": 146297,
+          "character_end": 174853
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "5b6eebdd1971eb1f:popup:0",
+      "role": "base_expression",
+      "names": [
+        "철제 반지"
+      ],
+      "tab_context": {
+        "id": "철제반지FourRing1",
+        "location": {
+          "character_start": 24206,
+          "character_end": 28970
+        }
+      },
+      "text": "철제 반지\n        \n\n    \n\n    \n\n        \n\n            \n반지\n\n\n\n공격 시 물리 피해 1~4 추가\n\n        \n\n\n\n\n        \n\n            Iron Ring",
+      "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">철제 반지</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">반지</div><div class=\"separator\"></div><div class=\"implicitMod\"><a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f0417cc1244986b8ff045d649792b8afbc512893e892d0c0baad82ceb3d54f31\">공격</a> 시 <a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d25f7df2ee8b7becfbff177402e14a4121b97bba3bb7215099c04f58588080bf\">물리</a> 피해 <span class='mod-value'>1</span>~<span class='mod-value'>4</span> 추가</div>\n        </div>\n\n\n\n        <div>\n            Iron Ring\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 24373,
+        "character_end": 25322
+      },
+      "attributes": {
+        "class": "newItemPopup NormalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "반지",
+            "raw_html": "<div class=\"property\">반지</div>",
+            "location": {
+              "character_start": 24646,
+              "character_end": 24676
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [],
+        "fixed_effects": [
+          {
+            "text": "공격 시 물리 피해 1~4 추가",
+            "raw_html": "<div class=\"implicitMod\"><a data-keyword=\"Attack\" href=\"Attacks\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/f0417cc1244986b8ff045d649792b8afbc512893e892d0c0baad82ceb3d54f31\">공격</a> 시 <a data-keyword=\"Physical\" href=\"Physical_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d25f7df2ee8b7becfbff177402e14a4121b97bba3bb7215099c04f58588080bf\">물리</a> 피해 <span class='mod-value'>1</span>~<span class='mod-value'>4</span> 추가</div>",
+            "location": {
+              "character_start": 24705,
+              "character_end": 25235
+            },
+            "attributes": {
+              "class": "implicitMod"
+            }
+          }
+        ],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "not_recorded",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "5b6eebdd1971eb1f:table:0",
+      "role": "identity_table",
+      "tab_context": {
+        "id": "철제반지FourRing1",
+        "location": {
+          "character_start": 24206,
+          "character_end": 28970
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 25707,
+                "character_end": 25718
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 25718,
+                "character_end": 25735
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 25703,
+            "character_end": 25740
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25760,
+                "character_end": 25864
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 25864,
+                "character_end": 25874
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 1",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>1</td></tr>",
+          "location": {
+            "character_start": 25756,
+            "character_end": 25879
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Iron Ring"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25884,
+                "character_end": 25987
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Iron Ring",
+              "raw_html": "<td>Iron Ring</td>",
+              "location": {
+                "character_start": 25987,
+                "character_end": 26005
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Iron Ring",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Iron Ring</td></tr>",
+          "location": {
+            "character_start": 25880,
+            "character_end": 26010
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "철제 반지"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 26015,
+                "character_end": 26118
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "철제 반지",
+              "raw_html": "<td>철제 반지</td>",
+              "location": {
+                "character_start": 26118,
+                "character_end": 26132
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 철제 반지",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>철제 반지</td></tr>",
+          "location": {
+            "character_start": 26011,
+            "character_end": 26137
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "반지"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 26142,
+                "character_end": 26242
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "반지",
+              "raw_html": "<td><a class=\"ItemClasses \" href=\"Rings\">반지</a></td>",
+              "location": {
+                "character_start": 26242,
+                "character_end": 26294
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 반지",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Rings\">반지</a></td></tr>",
+          "location": {
+            "character_start": 26138,
+            "character_end": 26299
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 26304,
+                "character_end": 26318
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+              "raw_html": "<td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td>",
+              "location": {
+                "character_start": 26318,
+                "character_end": 26538
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+          "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>",
+          "location": {
+            "character_start": 26300,
+            "character_end": 26543
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/Rings/FourRing1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 26548,
+                "character_end": 26561
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/Rings/FourRing1",
+              "raw_html": "<td>Metadata/Items/Rings/FourRing1</td>",
+              "location": {
+                "character_start": 26561,
+                "character_end": 26600
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/Rings/FourRing1",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/Rings/FourRing1</td></tr>",
+          "location": {
+            "character_start": 26544,
+            "character_end": 26605
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "ring"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 26610,
+                "character_end": 26623
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "ring",
+              "raw_html": "<td>ring</td>",
+              "location": {
+                "character_start": 26623,
+                "character_end": 26636
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagsring",
+          "raw_html": "<tr><td>Tags</td><td>ring</td></tr>",
+          "location": {
+            "character_start": 26606,
+            "character_end": 26641
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Rings/Basetypes/IronRing"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 26646,
+                "character_end": 26659
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Rings/Basetypes/IronRing",
+              "raw_html": "<td>Art/2DItems/Rings/Basetypes/IronRing</td>",
+              "location": {
+                "character_start": 26659,
+                "character_end": 26704
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Rings/Basetypes/IronRing",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Rings/Basetypes/IronRing</td></tr>",
+          "location": {
+            "character_start": 26642,
+            "character_end": 26709
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 1\n\n\nBaseType Iron Ring\n\n\nBaseType 철제 반지\n\n\nClass 반지\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge\n\n\nTypeMetadata/Items/Rings/FourRing1\n\n\nTagsring\n\n\nIconArt/2DItems/Rings/Basetypes/IronRing",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>1</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Iron Ring</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>철제 반지</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Rings\">반지</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Rings/FourRing1</td></tr>\n<tr><td>Tags</td><td>ring</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Rings/Basetypes/IronRing</td></tr></tbody></table>",
+      "location": {
+        "character_start": 25627,
+        "character_end": 26725
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "5b6eebdd1971eb1f:table:1",
+      "role": "modifier_or_other_context",
+      "tab_context": {
+        "id": "철제반지FourRing1",
+        "location": {
+          "character_start": 24206,
+          "character_end": 28970
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "Family",
+            "PhysicalDamage"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Family",
+              "raw_html": "<th>Family",
+              "location": {
+                "character_start": 27429,
+                "character_end": 27439
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "PhysicalDamage",
+              "raw_html": "<td>PhysicalDamage\n",
+              "location": {
+                "character_start": 27439,
+                "character_end": 27458
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FamilyPhysicalDamage",
+          "raw_html": "<tr><th>Family<td>PhysicalDamage\n",
+          "location": {
+            "character_start": 27425,
+            "character_end": 27458
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Domains",
+            "아이템 (1)"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Domains",
+              "raw_html": "<th>Domains",
+              "location": {
+                "character_start": 27462,
+                "character_end": 27473
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "아이템 (1)",
+              "raw_html": "<td>아이템 (1)\n",
+              "location": {
+                "character_start": 27473,
+                "character_end": 27485
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Domains아이템 (1)",
+          "raw_html": "<tr><th>Domains<td>아이템 (1)\n",
+          "location": {
+            "character_start": 27458,
+            "character_end": 27485
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "GenerationType",
+            "고유 (3)"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "GenerationType",
+              "raw_html": "<th>GenerationType",
+              "location": {
+                "character_start": 27489,
+                "character_end": 27507
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "고유 (3)",
+              "raw_html": "<td>고유 (3)\n",
+              "location": {
+                "character_start": 27507,
+                "character_end": 27518
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "GenerationType고유 (3)",
+          "raw_html": "<tr><th>GenerationType<td>고유 (3)\n",
+          "location": {
+            "character_start": 27485,
+            "character_end": 27518
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Req. level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Req. level",
+              "raw_html": "<th>Req. level",
+              "location": {
+                "character_start": 27522,
+                "character_end": 27536
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1\n",
+              "location": {
+                "character_start": 27536,
+                "character_end": 27542
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Req. level1",
+          "raw_html": "<tr><th>Req. level<td>1\n",
+          "location": {
+            "character_start": 27518,
+            "character_end": 27542
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Stats",
+            "attack maximum added physical damage 4 — 4 Global\n\nattack minimum added physical damage 1 — 1 Global"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Stats",
+              "raw_html": "<th>Stats",
+              "location": {
+                "character_start": 27546,
+                "character_end": 27555
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "attack maximum added physical damage 4 — 4 Global\n\nattack minimum added physical damage 1 — 1 Global",
+              "raw_html": "<td><li>attack maximum added physical damage <span class=\"badge bg-primary\">4 <span class=\"ndash\">—</span> 4</span> <span class=\"badge bg-secondary\">Global</span></li><li>attack minimum added physical damage <span class=\"badge bg-primary\">1 <span class=\"ndash\">—</span> 1</span> <span class=\"badge bg-secondary\">Global</span></li>\n",
+              "location": {
+                "character_start": 27555,
+                "character_end": 27886
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Stats\nattack maximum added physical damage 4 — 4 Global\n\nattack minimum added physical damage 1 — 1 Global",
+          "raw_html": "<tr><th>Stats<td><li>attack maximum added physical damage <span class=\"badge bg-primary\">4 <span class=\"ndash\">—</span> 4</span> <span class=\"badge bg-secondary\">Global</span></li><li>attack minimum added physical damage <span class=\"badge bg-primary\">1 <span class=\"ndash\">—</span> 1</span> <span class=\"badge bg-secondary\">Global</span></li>\n",
+          "location": {
+            "character_start": 27542,
+            "character_end": 27886
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Craft Tags",
+            "physical_damage 피해 물리 공격"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Craft Tags",
+              "raw_html": "<th>Craft Tags",
+              "location": {
+                "character_start": 27890,
+                "character_end": 27904
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "physical_damage 피해 물리 공격",
+              "raw_html": "<td><span class='badge bg-primary'><i>physical_damage</i></span> <span class='badge bg-primary'>피해</span> <span class='badge bg-primary'>물리</span> <span class='badge bg-primary'>공격</span> ",
+              "location": {
+                "character_start": 27904,
+                "character_end": 28092
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Craft Tagsphysical_damage 피해 물리 공격",
+          "raw_html": "<tr><th>Craft Tags<td><span class='badge bg-primary'><i>physical_damage</i></span> <span class='badge bg-primary'>피해</span> <span class='badge bg-primary'>물리</span> <span class='badge bg-primary'>공격</span> ",
+          "location": {
+            "character_start": 27886,
+            "character_end": 28092
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "FamilyPhysicalDamage\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nattack maximum added physical damage 4 — 4 Global\n\nattack minimum added physical damage 1 — 1 Global\n\n\nCraft Tagsphysical_damage 피해 물리 공격",
+      "raw_html": "<table class='table table-hover table-striped mb-0'>\n<tr><th>Family<td>PhysicalDamage\n<tr><th>Domains<td>아이템 (1)\n<tr><th>GenerationType<td>고유 (3)\n<tr><th>Req. level<td>1\n<tr><th>Stats<td><li>attack maximum added physical damage <span class=\"badge bg-primary\">4 <span class=\"ndash\">—</span> 4</span> <span class=\"badge bg-secondary\">Global</span></li><li>attack minimum added physical damage <span class=\"badge bg-primary\">1 <span class=\"ndash\">—</span> 1</span> <span class=\"badge bg-secondary\">Global</span></li>\n<tr><th>Craft Tags<td><span class='badge bg-primary'><i>physical_damage</i></span> <span class='badge bg-primary'>피해</span> <span class='badge bg-primary'>물리</span> <span class='badge bg-primary'>공격</span> </table>",
+      "location": {
+        "character_start": 27372,
+        "character_end": 28100
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0"
+      }
+    },
+    {
+      "record_id": "5b6eebdd1971eb1f:table:2",
+      "role": "inheritance_parameters",
+      "tab_context": {
+        "id": "철제반지FourRing1",
+        "location": {
+          "character_start": 24206,
+          "character_end": 28970
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 28263,
+                "character_end": 28275
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 28275,
+                "character_end": 28287
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 28259,
+            "character_end": 28292
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 28327,
+                "character_end": 28351
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 28351,
+                "character_end": 28361
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 28323,
+            "character_end": 28366
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default, ring"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 28370,
+                "character_end": 28387
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default, ring",
+              "raw_html": "<td>default, ring</td>",
+              "location": {
+                "character_start": 28387,
+                "character_end": 28409
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault, ring",
+          "raw_html": "<tr><td>Base.tag</td><td>default, ring</td></tr>",
+          "location": {
+            "character_start": 28366,
+            "character_end": 28414
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Base.x_size",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.x_size",
+              "raw_html": "<td>Base.x_size</td>",
+              "location": {
+                "character_start": 28418,
+                "character_end": 28438
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 28438,
+                "character_end": 28448
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.x_size1",
+          "raw_html": "<tr><td>Base.x_size</td><td>1</td></tr>",
+          "location": {
+            "character_start": 28414,
+            "character_end": 28453
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Base.y_size",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.y_size",
+              "raw_html": "<td>Base.y_size</td>",
+              "location": {
+                "character_start": 28457,
+                "character_end": 28477
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 28477,
+                "character_end": 28487
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.y_size1",
+          "raw_html": "<tr><td>Base.y_size</td><td>1</td></tr>",
+          "location": {
+            "character_start": 28453,
+            "character_end": 28492
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 28496,
+                "character_end": 28531
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 28531,
+                "character_end": 28583
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 28492,
+            "character_end": 28588
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Mods.mod_stat_description_list",
+            "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.mod_stat_description_list",
+              "raw_html": "<td>Mods.mod_stat_description_list</td>",
+              "location": {
+                "character_start": 28592,
+                "character_end": 28631
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 28631,
+                "character_end": 28696
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 28588,
+            "character_end": 28701
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Mods.enable_rarity",
+            "normal, magic, rare, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 28705,
+                "character_end": 28732
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "normal, magic, rare, unique",
+              "raw_html": "<td>normal, magic, rare, unique</td>",
+              "location": {
+                "character_start": 28732,
+                "character_end": 28768
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritynormal, magic, rare, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+          "location": {
+            "character_start": 28701,
+            "character_end": 28773
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Mods.inventory_type",
+            "Ring"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.inventory_type",
+              "raw_html": "<td>Mods.inventory_type</td>",
+              "location": {
+                "character_start": 28777,
+                "character_end": 28805
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Ring",
+              "raw_html": "<td>Ring</td>",
+              "location": {
+                "character_start": 28805,
+                "character_end": 28818
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.inventory_typeRing",
+          "raw_html": "<tr><td>Mods.inventory_type</td><td>Ring</td></tr>",
+          "location": {
+            "character_start": 28773,
+            "character_end": 28823
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 9,
+          "cells": [
+            "Sockets.socket_info",
+            "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Sockets.socket_info",
+              "raw_html": "<td>Sockets.socket_info</td>",
+              "location": {
+                "character_start": 28827,
+                "character_end": 28855
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5",
+              "raw_html": "<td>0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5</td>",
+              "location": {
+                "character_start": 28855,
+                "character_end": 28929
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Sockets.socket_info0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5",
+          "raw_html": "<tr><td>Sockets.socket_info</td><td>0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5</td></tr>",
+          "location": {
+            "character_start": 28823,
+            "character_end": 28934
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, ring\n\nBase.x_size1\n\nBase.y_size1\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeRing\n\nSockets.socket_info0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"XCa7JR8q0j\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, ring</td></tr><tr><td>Base.x_size</td><td>1</td></tr><tr><td>Base.y_size</td><td>1</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Ring</td></tr><tr><td>Sockets.socket_info</td><td>0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5</td></tr></tbody></table>",
+      "location": {
+        "character_start": 28183,
+        "character_end": 28950
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/Rings/FourRing1",
+      "table_id": "5b6eebdd1971eb1f:table:0",
+      "row_index": 6,
+      "location": {
+        "character_start": 26544,
+        "character_end": 26605
+      },
+      "tab_context": {
+        "id": "철제반지FourRing1",
+        "location": {
+          "character_start": 24206,
+          "character_end": 28970
+        }
+      },
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/Rings/FourRing1",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1Rings~1FourRing1",
+      "raw_value": {
+        "domain": "item",
+        "drop_level": 1,
+        "implicits": [
+          "RingImplicitPhysicalDamage1"
+        ],
+        "inventory_height": 1,
+        "inventory_width": 1,
+        "inherits_from": "Metadata/Items/Rings/AbstractRing",
+        "item_class": "Ring",
+        "name": "Iron Ring",
+        "properties": {},
+        "release_state": "released",
+        "tags": [
+          "ring",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Rings/Basetypes/IronRing.dds",
+          "id": "FourRing1"
+        }
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "철제 반지 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

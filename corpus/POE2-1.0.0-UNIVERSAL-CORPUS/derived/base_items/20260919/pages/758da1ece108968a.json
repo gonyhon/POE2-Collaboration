@@ -1,0 +1,1174 @@
+{
+  "record_id": "758da1ece108968a:page",
+  "url": "https://poe2db.tw/kr/Abyssal_Signet",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Abyssal_Signet",
+    "origin": "new",
+    "collected_at": "2026-09-19T03:31:39.640115+00:00",
+    "version_status": "version_unconfirmed",
+    "final_url": "https://poe2db.tw/kr/Abyssal_Signet",
+    "http_status": 200,
+    "bytes": 56361,
+    "sha256": "73afb6edc0d0b2a43514b688df9f34f38be61fcb748b66d24795c3d9144dd05a",
+    "local_path": "collections/poe2db_base_items/20260919/html/758da1ece108968a.html",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:03b9f1b29baf1673:card:12",
+      "ordinal": 12,
+      "category": "Rings",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Rings",
+        "final_url": "https://poe2db.tw/kr/Rings",
+        "http_status": 200,
+        "collected_at": "2026-09-12T13:16:07.864512+00:00",
+        "bytes": 613828,
+        "sha256": "8ee253f1d66d193a579ff2be5e741049934254e3f28d97815f1ba5bfcc070244",
+        "local_path": "research/modifier_source_probe/sources/03b9f1b29baf1673.bin",
+        "origin": "reused",
+        "original_manifest": "research/modifier_source_probe/manifest.json",
+        "version_status": "version_unconfirmed",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 146754,
+        "character_end": 174839
+      },
+      "links": [
+        {
+          "name": "심연의 인장",
+          "href": "Abyssal_Signet",
+          "url": "https://poe2db.tw/kr/Abyssal_Signet",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/4b8cf5a18dc5e62b92e739ca287ce2465e261a239faf503ef7bb5edf7ae55a51",
+          "location": {
+            "character_start": 159583,
+            "character_end": 159780
+          },
+          "classes": [
+            "whiteitem",
+            "Ring"
+          ]
+        }
+      ],
+      "text": "심연의 인장\n\n요구 사항:  레벨 40\n\n\n\n명중 시 심연의 소진 유발",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem Ring\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/4b8cf5a18dc5e62b92e739ca287ce2465e261a239faf503ef7bb5edf7ae55a51\" href=\"Abyssal_Signet\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/IronRing.webp\" alt=\"IronRing\" class=\"w1\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem Ring\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/4b8cf5a18dc5e62b92e739ca287ce2465e261a239faf503ef7bb5edf7ae55a51\" href=\"Abyssal_Signet\">심연의 인장</a><div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 40</span></div><div class=\"separator\"></div><div class=\"implicitMod\"><a data-keyword=\"Hit\" href=\"Hit_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/23236a085c25e9ecfb543145d6072df4a2195628dbe443ebadd8bcc47044c0d5\">명중</a> 시 <a data-keyword=\"AbyssalWasting\" href=\"Abyssal_Wasting\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/1cd350ed62deae312425130b7dbbdbb6ad2206c79a9aa655bd854d2da94af09f\">심연의 소진</a> 유발</div></div></div></div></div>",
+      "location": {
+        "character_start": 159149,
+        "character_end": 160389
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 40",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 40</span></div>",
+            "location": {
+              "character_start": 159785,
+              "character_end": 159865
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [
+          {
+            "text": "명중 시 심연의 소진 유발",
+            "raw_html": "<div class=\"implicitMod\"><a data-keyword=\"Hit\" href=\"Hit_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/23236a085c25e9ecfb543145d6072df4a2195628dbe443ebadd8bcc47044c0d5\">명중</a> 시 <a data-keyword=\"AbyssalWasting\" href=\"Abyssal_Wasting\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/1cd350ed62deae312425130b7dbbdbb6ad2206c79a9aa655bd854d2da94af09f\">심연의 소진</a> 유발</div>",
+            "location": {
+              "character_start": 159894,
+              "character_end": 160365
+            },
+            "attributes": {
+              "class": "implicitMod"
+            }
+          }
+        ],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "반지아이템",
+        "location": {
+          "character_start": 146297,
+          "character_end": 174853
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "758da1ece108968a:popup:0",
+      "role": "base_expression",
+      "names": [
+        "심연의 인장"
+      ],
+      "tab_context": {
+        "id": "심연의인장FourRing12",
+        "location": {
+          "character_start": 24258,
+          "character_end": 28649
+        }
+      },
+      "text": "심연의 인장\n        \n\n    \n\n    \n\n        \n\n            \n반지\n\n\n\n요구 사항:  레벨 40\n\n\n\n명중 시 심연의 소진 유발\n\n        \n\n\n\n\n        \n\n            Abyssal Signet",
+      "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">심연의 인장</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">반지</div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 40</span></div><div class=\"separator\"></div><div class=\"implicitMod\"><a data-keyword=\"Hit\" href=\"Hit_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/23236a085c25e9ecfb543145d6072df4a2195628dbe443ebadd8bcc47044c0d5\">명중</a> 시 <a data-keyword=\"AbyssalWasting\" href=\"Abyssal_Wasting\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/1cd350ed62deae312425130b7dbbdbb6ad2206c79a9aa655bd854d2da94af09f\">심연의 소진</a> 유발</div>\n        </div>\n\n\n\n        <div>\n            Abyssal Signet\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 24429,
+        "character_end": 25434
+      },
+      "attributes": {
+        "class": "newItemPopup NormalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "반지",
+            "raw_html": "<div class=\"property\">반지</div>",
+            "location": {
+              "character_start": 24703,
+              "character_end": 24733
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 40",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 40</span></div>",
+            "location": {
+              "character_start": 24762,
+              "character_end": 24842
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [
+          {
+            "text": "명중 시 심연의 소진 유발",
+            "raw_html": "<div class=\"implicitMod\"><a data-keyword=\"Hit\" href=\"Hit_Damage\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/23236a085c25e9ecfb543145d6072df4a2195628dbe443ebadd8bcc47044c0d5\">명중</a> 시 <a data-keyword=\"AbyssalWasting\" href=\"Abyssal_Wasting\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/1cd350ed62deae312425130b7dbbdbb6ad2206c79a9aa655bd854d2da94af09f\">심연의 소진</a> 유발</div>",
+            "location": {
+              "character_start": 24871,
+              "character_end": 25342
+            },
+            "attributes": {
+              "class": "implicitMod"
+            }
+          }
+        ],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "758da1ece108968a:table:0",
+      "role": "identity_table",
+      "tab_context": {
+        "id": "심연의인장FourRing12",
+        "location": {
+          "character_start": 24258,
+          "character_end": 28649
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 25821,
+                "character_end": 25832
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 25832,
+                "character_end": 25849
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 25817,
+            "character_end": 25854
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "40"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25874,
+                "character_end": 25978
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "40",
+              "raw_html": "<td>40</td>",
+              "location": {
+                "character_start": 25978,
+                "character_end": 25989
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 40",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>40</td></tr>",
+          "location": {
+            "character_start": 25870,
+            "character_end": 25994
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Abyssal Signet"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 25999,
+                "character_end": 26102
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Abyssal Signet",
+              "raw_html": "<td>Abyssal Signet</td>",
+              "location": {
+                "character_start": 26102,
+                "character_end": 26125
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Abyssal Signet",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Abyssal Signet</td></tr>",
+          "location": {
+            "character_start": 25995,
+            "character_end": 26130
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "심연의 인장"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 26135,
+                "character_end": 26238
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "심연의 인장",
+              "raw_html": "<td>심연의 인장</td>",
+              "location": {
+                "character_start": 26238,
+                "character_end": 26253
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 심연의 인장",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>심연의 인장</td></tr>",
+          "location": {
+            "character_start": 26131,
+            "character_end": 26258
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "반지"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 26263,
+                "character_end": 26363
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "반지",
+              "raw_html": "<td><a class=\"ItemClasses \" href=\"Rings\">반지</a></td>",
+              "location": {
+                "character_start": 26363,
+                "character_end": 26415
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 반지",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Rings\">반지</a></td></tr>",
+          "location": {
+            "character_start": 26259,
+            "character_end": 26420
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 26425,
+                "character_end": 26439
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+              "raw_html": "<td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td>",
+              "location": {
+                "character_start": 26439,
+                "character_end": 26659
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+          "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>",
+          "location": {
+            "character_start": 26421,
+            "character_end": 26664
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/Rings/FourRing12"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 26669,
+                "character_end": 26682
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/Rings/FourRing12",
+              "raw_html": "<td>Metadata/Items/Rings/FourRing12</td>",
+              "location": {
+                "character_start": 26682,
+                "character_end": 26722
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/Rings/FourRing12",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/Rings/FourRing12</td></tr>",
+          "location": {
+            "character_start": 26665,
+            "character_end": 26727
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "ring"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 26732,
+                "character_end": 26745
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "ring",
+              "raw_html": "<td>ring</td>",
+              "location": {
+                "character_start": 26745,
+                "character_end": 26758
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagsring",
+          "raw_html": "<tr><td>Tags</td><td>ring</td></tr>",
+          "location": {
+            "character_start": 26728,
+            "character_end": 26763
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Rings/Basetypes/IronRing"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 26768,
+                "character_end": 26781
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Rings/Basetypes/IronRing",
+              "raw_html": "<td>Art/2DItems/Rings/Basetypes/IronRing</td>",
+              "location": {
+                "character_start": 26781,
+                "character_end": 26826
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Rings/Basetypes/IronRing",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Rings/Basetypes/IronRing</td></tr>",
+          "location": {
+            "character_start": 26764,
+            "character_end": 26831
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 40\n\n\nBaseType Abyssal Signet\n\n\nBaseType 심연의 인장\n\n\nClass 반지\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge\n\n\nTypeMetadata/Items/Rings/FourRing12\n\n\nTagsring\n\n\nIconArt/2DItems/Rings/Basetypes/IronRing",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>40</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Abyssal Signet</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>심연의 인장</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Rings\">반지</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Rings/FourRing12</td></tr>\n<tr><td>Tags</td><td>ring</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Rings/Basetypes/IronRing</td></tr></tbody></table>",
+      "location": {
+        "character_start": 25741,
+        "character_end": 26847
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "758da1ece108968a:table:1",
+      "role": "modifier_or_other_context",
+      "tab_context": {
+        "id": "심연의인장FourRing12",
+        "location": {
+          "character_start": 24258,
+          "character_end": 28649
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "Family",
+            "AbyssalWasting"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Family",
+              "raw_html": "<th>Family",
+              "location": {
+                "character_start": 27492,
+                "character_end": 27502
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "AbyssalWasting",
+              "raw_html": "<td>AbyssalWasting\n",
+              "location": {
+                "character_start": 27502,
+                "character_end": 27521
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FamilyAbyssalWasting",
+          "raw_html": "<tr><th>Family<td>AbyssalWasting\n",
+          "location": {
+            "character_start": 27488,
+            "character_end": 27521
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Domains",
+            "아이템 (1)"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Domains",
+              "raw_html": "<th>Domains",
+              "location": {
+                "character_start": 27525,
+                "character_end": 27536
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "아이템 (1)",
+              "raw_html": "<td>아이템 (1)\n",
+              "location": {
+                "character_start": 27536,
+                "character_end": 27548
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Domains아이템 (1)",
+          "raw_html": "<tr><th>Domains<td>아이템 (1)\n",
+          "location": {
+            "character_start": 27521,
+            "character_end": 27548
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "GenerationType",
+            "고유 (3)"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "GenerationType",
+              "raw_html": "<th>GenerationType",
+              "location": {
+                "character_start": 27552,
+                "character_end": 27570
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "고유 (3)",
+              "raw_html": "<td>고유 (3)\n",
+              "location": {
+                "character_start": 27570,
+                "character_end": 27581
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "GenerationType고유 (3)",
+          "raw_html": "<tr><th>GenerationType<td>고유 (3)\n",
+          "location": {
+            "character_start": 27548,
+            "character_end": 27581
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Req. level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Req. level",
+              "raw_html": "<th>Req. level",
+              "location": {
+                "character_start": 27585,
+                "character_end": 27599
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1\n",
+              "location": {
+                "character_start": 27599,
+                "character_end": 27605
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Req. level1",
+          "raw_html": "<tr><th>Req. level<td>1\n",
+          "location": {
+            "character_start": 27581,
+            "character_end": 27605
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Stats",
+            "abyssal wasting on hit 1 — 1 Global"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "Stats",
+              "raw_html": "<th>Stats",
+              "location": {
+                "character_start": 27609,
+                "character_end": 27618
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "abyssal wasting on hit 1 — 1 Global",
+              "raw_html": "<td><li>abyssal wasting on hit <span class=\"badge bg-primary\">1 <span class=\"ndash\">—</span> 1</span> <span class=\"badge bg-secondary\">Global</span></li>",
+              "location": {
+                "character_start": 27618,
+                "character_end": 27771
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Stats\nabyssal wasting on hit 1 — 1 Global",
+          "raw_html": "<tr><th>Stats<td><li>abyssal wasting on hit <span class=\"badge bg-primary\">1 <span class=\"ndash\">—</span> 1</span> <span class=\"badge bg-secondary\">Global</span></li>",
+          "location": {
+            "character_start": 27605,
+            "character_end": 27771
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "FamilyAbyssalWasting\n\nDomains아이템 (1)\n\nGenerationType고유 (3)\n\nReq. level1\n\nStats\nabyssal wasting on hit 1 — 1 Global",
+      "raw_html": "<table class='table table-hover table-striped mb-0'>\n<tr><th>Family<td>AbyssalWasting\n<tr><th>Domains<td>아이템 (1)\n<tr><th>GenerationType<td>고유 (3)\n<tr><th>Req. level<td>1\n<tr><th>Stats<td><li>abyssal wasting on hit <span class=\"badge bg-primary\">1 <span class=\"ndash\">—</span> 1</span> <span class=\"badge bg-secondary\">Global</span></li></table>",
+      "location": {
+        "character_start": 27435,
+        "character_end": 27779
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0"
+      }
+    },
+    {
+      "record_id": "758da1ece108968a:table:2",
+      "role": "inheritance_parameters",
+      "tab_context": {
+        "id": "심연의인장FourRing12",
+        "location": {
+          "character_start": 24258,
+          "character_end": 28649
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 27942,
+                "character_end": 27954
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 27954,
+                "character_end": 27966
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 27938,
+            "character_end": 27971
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 28006,
+                "character_end": 28030
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 28030,
+                "character_end": 28040
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 28002,
+            "character_end": 28045
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default, ring"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 28049,
+                "character_end": 28066
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default, ring",
+              "raw_html": "<td>default, ring</td>",
+              "location": {
+                "character_start": 28066,
+                "character_end": 28088
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault, ring",
+          "raw_html": "<tr><td>Base.tag</td><td>default, ring</td></tr>",
+          "location": {
+            "character_start": 28045,
+            "character_end": 28093
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Base.x_size",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.x_size",
+              "raw_html": "<td>Base.x_size</td>",
+              "location": {
+                "character_start": 28097,
+                "character_end": 28117
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 28117,
+                "character_end": 28127
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.x_size1",
+          "raw_html": "<tr><td>Base.x_size</td><td>1</td></tr>",
+          "location": {
+            "character_start": 28093,
+            "character_end": 28132
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Base.y_size",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.y_size",
+              "raw_html": "<td>Base.y_size</td>",
+              "location": {
+                "character_start": 28136,
+                "character_end": 28156
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 28156,
+                "character_end": 28166
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.y_size1",
+          "raw_html": "<tr><td>Base.y_size</td><td>1</td></tr>",
+          "location": {
+            "character_start": 28132,
+            "character_end": 28171
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 28175,
+                "character_end": 28210
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 28210,
+                "character_end": 28262
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 28171,
+            "character_end": 28267
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Mods.mod_stat_description_list",
+            "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.mod_stat_description_list",
+              "raw_html": "<td>Mods.mod_stat_description_list</td>",
+              "location": {
+                "character_start": 28271,
+                "character_end": 28310
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 28310,
+                "character_end": 28375
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 28267,
+            "character_end": 28380
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Mods.enable_rarity",
+            "normal, magic, rare, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 28384,
+                "character_end": 28411
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "normal, magic, rare, unique",
+              "raw_html": "<td>normal, magic, rare, unique</td>",
+              "location": {
+                "character_start": 28411,
+                "character_end": 28447
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritynormal, magic, rare, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+          "location": {
+            "character_start": 28380,
+            "character_end": 28452
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Mods.inventory_type",
+            "Ring"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.inventory_type",
+              "raw_html": "<td>Mods.inventory_type</td>",
+              "location": {
+                "character_start": 28456,
+                "character_end": 28484
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Ring",
+              "raw_html": "<td>Ring</td>",
+              "location": {
+                "character_start": 28484,
+                "character_end": 28497
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.inventory_typeRing",
+          "raw_html": "<tr><td>Mods.inventory_type</td><td>Ring</td></tr>",
+          "location": {
+            "character_start": 28452,
+            "character_end": 28502
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 9,
+          "cells": [
+            "Sockets.socket_info",
+            "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Sockets.socket_info",
+              "raw_html": "<td>Sockets.socket_info</td>",
+              "location": {
+                "character_start": 28506,
+                "character_end": 28534
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5",
+              "raw_html": "<td>0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5</td>",
+              "location": {
+                "character_start": 28534,
+                "character_end": 28608
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Sockets.socket_info0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5",
+          "raw_html": "<tr><td>Sockets.socket_info</td><td>0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5</td></tr>",
+          "location": {
+            "character_start": 28502,
+            "character_end": 28613
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, ring\n\nBase.x_size1\n\nBase.y_size1\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeRing\n\nSockets.socket_info0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"Nfc5RaLgvg\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, ring</td></tr><tr><td>Base.x_size</td><td>1</td></tr><tr><td>Base.y_size</td><td>1</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Ring</td></tr><tr><td>Sockets.socket_info</td><td>0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5</td></tr></tbody></table>",
+      "location": {
+        "character_start": 27862,
+        "character_end": 28629
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/Rings/FourRing12",
+      "table_id": "758da1ece108968a:table:0",
+      "row_index": 6,
+      "location": {
+        "character_start": 26665,
+        "character_end": 26727
+      },
+      "tab_context": {
+        "id": "심연의인장FourRing12",
+        "location": {
+          "character_start": 24258,
+          "character_end": 28649
+        }
+      },
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/Rings/FourRing12",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1Rings~1FourRing12",
+      "raw_value": {
+        "domain": "item",
+        "drop_level": 40,
+        "implicits": [
+          "AbyssalWastingOnHit"
+        ],
+        "inventory_height": 1,
+        "inventory_width": 1,
+        "inherits_from": "Metadata/Items/Rings/AbstractRing",
+        "item_class": "Ring",
+        "name": "Abyssal Signet",
+        "properties": {},
+        "release_state": "released",
+        "tags": [
+          "ring",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Rings/Basetypes/IronRing.dds",
+          "id": "FourRing1"
+        }
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "심연의 인장 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

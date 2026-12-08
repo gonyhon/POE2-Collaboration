@@ -1,0 +1,1019 @@
+{
+  "record_id": "71218b15b22be151:page",
+  "url": "https://poe2db.tw/kr/Fine_Bracers",
+  "source": {
+    "request_url": "https://poe2db.tw/kr/Fine_Bracers",
+    "origin": "new",
+    "collected_at": "2026-09-19T03:16:33.058987+00:00",
+    "version_status": "version_unconfirmed",
+    "final_url": "https://poe2db.tw/kr/Fine_Bracers",
+    "http_status": 200,
+    "bytes": 43825,
+    "sha256": "58238cf592eeae6e8105e2d7b6e0d0432ca682ee6d6ecb87430e6c5fe8012005",
+    "local_path": "collections/poe2db_base_items/20260919/html/71218b15b22be151.html",
+    "status": "html_observed"
+  },
+  "list_cards": [
+    {
+      "source_row_id": "base:88509f1d2304a67f:card:5",
+      "ordinal": 5,
+      "category": "Gloves",
+      "source": {
+        "request_url": "https://poe2db.tw/kr/Gloves_dex",
+        "final_url": "https://poe2db.tw/kr/Gloves_dex",
+        "http_status": 200,
+        "collected_at": "2026-09-14T12:20:27.943899+00:00",
+        "bytes": 580582,
+        "sha256": "78da930c8f8e1aea8b6a2b9d2775ebdfe032d7775dca14dcdd7974e7edbc1bdd",
+        "local_path": "collections/poe2db_modifier_pages/html/88509f1d2304a67f.html",
+        "origin": "reused",
+        "original_manifest": "collections/poe2db_modifier_pages/manifest.json",
+        "version_status": "version_unconfirmed",
+        "status": "html_observed"
+      },
+      "container_location": {
+        "character_start": 514335,
+        "character_end": 557246
+      },
+      "links": [
+        {
+          "name": "섬세한 팔보호구",
+          "href": "Fine_Bracers",
+          "url": "https://poe2db.tw/kr/Fine_Bracers",
+          "hover": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/24dd0b7ee49b7db2da4f2ac0f14a43832aa59752657e3c04678b7c807e8d9728",
+          "location": {
+            "character_start": 520219,
+            "character_end": 520418
+          },
+          "classes": [
+            "whiteitem",
+            "Gloves"
+          ]
+        }
+      ],
+      "text": "섬세한 팔보호구\n\n회피: 105\n\n\n\n요구 사항:  레벨 45, 56 민첩",
+      "raw_html": "<div class=\"col\"><div class=\"d-flex border-top rounded\"><div class=\"flex-shrink-0\"><a class=\"whiteitem Gloves\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/24dd0b7ee49b7db2da4f2ac0f14a43832aa59752657e3c04678b7c807e8d9728\" href=\"Fine_Bracers\"><img loading=\"lazy\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06.webp\" alt=\"GlovesDex06\" class=\"w2\" /></a></div><div class=\"flex-grow-1 ms-2\"><a class=\"whiteitem Gloves\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/24dd0b7ee49b7db2da4f2ac0f14a43832aa59752657e3c04678b7c807e8d9728\" href=\"Fine_Bracers\">섬세한 팔보호구</a><div><div class=\"property\"><a data-keyword=\"Evasion\" href=\"Evasion\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e85b02599c727d8e1b2b5a0dac11582a68188805e7c4da3e2d9732b0340f8af0\">회피</a>: <span class='colourDefault'>105</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 45</span>, <span class=\"colourDefault\">56 민첩</span></div></div></div></div></div>",
+      "location": {
+        "character_start": 519770,
+        "character_end": 520874
+      },
+      "attributes": {
+        "class": "col"
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "회피: 105",
+            "raw_html": "<div class=\"property\"><a data-keyword=\"Evasion\" href=\"Evasion\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e85b02599c727d8e1b2b5a0dac11582a68188805e7c4da3e2d9732b0340f8af0\">회피</a>: <span class='colourDefault'>105</span></div>",
+            "location": {
+              "character_start": 520423,
+              "character_end": 520699
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 45, 56 민첩",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 45</span>, <span class=\"colourDefault\">56 민첩</span></div>",
+            "location": {
+              "character_start": 520728,
+              "character_end": 520850
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "container_context": {
+        "id": "장갑BaseItem",
+        "location": {
+          "character_start": 513868,
+          "character_end": 557260
+        }
+      },
+      "role": "base_list_card",
+      "detail_link_status": "exact_source_url_page_candidate",
+      "expression_link_status": "unconfirmed_not_matched_by_name_order_or_values"
+    }
+  ],
+  "detail_expressions": [
+    {
+      "record_id": "71218b15b22be151:popup:0",
+      "role": "base_expression",
+      "names": [
+        "섬세한 팔보호구"
+      ],
+      "tab_context": {
+        "id": "섬세한팔보호구FourGlovesDex6",
+        "location": {
+          "character_start": 24388,
+          "character_end": 32239
+        }
+      },
+      "text": "섬세한 팔보호구\n        \n\n    \n\n    \n\n        \n\n            \n장갑\n\n회피: 105\n\n\n\n요구 사항:  레벨 45, 56 민첩\n\n        \n\n\n\n\n        \n\n            Fine Bracers",
+      "raw_html": "<div class=\"newItemPopup NormalPopup item-popup--poe2 \"\n>\n    <div class=\"itemHeader singleLine\">\n\n        <div class=\"itemName typeLine\">\n            <span class=\"lc\">섬세한 팔보호구</span>\n        </div>\n    </div>\n    <div class=\"content\">\n        <div class=\"Stats\">\n            <div class=\"property\">장갑</div><div class=\"property\"><a data-keyword=\"Evasion\" href=\"Evasion\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e85b02599c727d8e1b2b5a0dac11582a68188805e7c4da3e2d9732b0340f8af0\">회피</a>: <span class='colourDefault'>105</span></div><div class=\"separator\"></div><div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 45</span>, <span class=\"colourDefault\">56 민첩</span></div>\n        </div>\n\n\n\n        <div>\n            Fine Bracers\n        </div>\n    </div>\n</div>",
+      "location": {
+        "character_start": 24571,
+        "character_end": 25394
+      },
+      "attributes": {
+        "class": "newItemPopup NormalPopup item-popup--poe2 "
+      },
+      "fields": {
+        "display_properties": [
+          {
+            "text": "장갑",
+            "raw_html": "<div class=\"property\">장갑</div>",
+            "location": {
+              "character_start": 24847,
+              "character_end": 24877
+            },
+            "attributes": {
+              "class": "property"
+            }
+          },
+          {
+            "text": "회피: 105",
+            "raw_html": "<div class=\"property\"><a data-keyword=\"Evasion\" href=\"Evasion\" class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e85b02599c727d8e1b2b5a0dac11582a68188805e7c4da3e2d9732b0340f8af0\">회피</a>: <span class='colourDefault'>105</span></div>",
+            "location": {
+              "character_start": 24877,
+              "character_end": 25153
+            },
+            "attributes": {
+              "class": "property"
+            }
+          }
+        ],
+        "wear_requirements": [
+          {
+            "text": "요구 사항:  레벨 45, 56 민첩",
+            "raw_html": "<div class=\"requirements\">요구 사항:  <span class=\"colourDefault\">레벨 45</span>, <span class=\"colourDefault\">56 민첩</span></div>",
+            "location": {
+              "character_start": 25182,
+              "character_end": 25304
+            },
+            "attributes": {
+              "class": "requirements"
+            }
+          }
+        ],
+        "fixed_effects": [],
+        "granted_skills": [],
+        "unclassified_blocks": [],
+        "requirements_state": "source_present",
+        "calculation_conditions": "unconfirmed; 품질·아이템레벨 등의 명시 문구가 있으면 원문 필드 그대로 읽음. 미표기를 0으로 바꾸지 않음",
+        "utility_effects": [],
+        "source_notices": []
+      },
+      "metadata_attribution": "page_candidate_only; 표현 귀속 미확정"
+    }
+  ],
+  "context_tables": [
+    {
+      "record_id": "71218b15b22be151:table:0",
+      "role": "identity_table",
+      "tab_context": {
+        "id": "섬세한팔보호구FourGlovesDex6",
+        "location": {
+          "character_start": 24388,
+          "character_end": 32239
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "이름",
+            "상세 설명 표시"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "이름",
+              "raw_html": "<th>이름</th>",
+              "location": {
+                "character_start": 30251,
+                "character_end": 30262
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "상세 설명 표시",
+              "raw_html": "<th>상세 설명 표시</th>",
+              "location": {
+                "character_start": 30262,
+                "character_end": 30279
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "이름상세 설명 표시",
+          "raw_html": "<tr><th>이름</th><th>상세 설명 표시</th></tr>",
+          "location": {
+            "character_start": 30247,
+            "character_end": 30284
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "DropLevel",
+            "45"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "DropLevel",
+              "raw_html": "<td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 30304,
+                "character_end": 30408
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "45",
+              "raw_html": "<td>45</td>",
+              "location": {
+                "character_start": 30408,
+                "character_end": 30419
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "DropLevel 45",
+          "raw_html": "<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>45</td></tr>",
+          "location": {
+            "character_start": 30300,
+            "character_end": 30424
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "BaseType",
+            "Fine Bracers"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 30429,
+                "character_end": 30532
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Fine Bracers",
+              "raw_html": "<td>Fine Bracers</td>",
+              "location": {
+                "character_start": 30532,
+                "character_end": 30553
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType Fine Bracers",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Fine Bracers</td></tr>",
+          "location": {
+            "character_start": 30425,
+            "character_end": 30558
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "BaseType",
+            "섬세한 팔보호구"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "BaseType",
+              "raw_html": "<td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 30563,
+                "character_end": 30666
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "섬세한 팔보호구",
+              "raw_html": "<td>섬세한 팔보호구</td>",
+              "location": {
+                "character_start": 30666,
+                "character_end": 30683
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "BaseType 섬세한 팔보호구",
+          "raw_html": "<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>섬세한 팔보호구</td></tr>",
+          "location": {
+            "character_start": 30559,
+            "character_end": 30688
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Class",
+            "장갑"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Class",
+              "raw_html": "<td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td>",
+              "location": {
+                "character_start": 30693,
+                "character_end": 30793
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "장갑",
+              "raw_html": "<td><a class=\"ItemClasses \" href=\"Gloves\">장갑</a></td>",
+              "location": {
+                "character_start": 30793,
+                "character_end": 30846
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Class 장갑",
+          "raw_html": "<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Gloves\">장갑</a></td></tr>",
+          "location": {
+            "character_start": 30689,
+            "character_end": 30851
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Flags",
+            "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Flags",
+              "raw_html": "<td>Flags</td>",
+              "location": {
+                "character_start": 30856,
+                "character_end": 30870
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+              "raw_html": "<td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td>",
+              "location": {
+                "character_start": 30870,
+                "character_end": 31090
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "FlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+          "raw_html": "<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>",
+          "location": {
+            "character_start": 30852,
+            "character_end": 31095
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Type",
+            "Metadata/Items/Armours/Gloves/FourGlovesDex6"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Type",
+              "raw_html": "<td>Type</td>",
+              "location": {
+                "character_start": 31100,
+                "character_end": 31113
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Metadata/Items/Armours/Gloves/FourGlovesDex6",
+              "raw_html": "<td>Metadata/Items/Armours/Gloves/FourGlovesDex6</td>",
+              "location": {
+                "character_start": 31113,
+                "character_end": 31166
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "TypeMetadata/Items/Armours/Gloves/FourGlovesDex6",
+          "raw_html": "<tr><td>Type</td><td>Metadata/Items/Armours/Gloves/FourGlovesDex6</td></tr>",
+          "location": {
+            "character_start": 31096,
+            "character_end": 31171
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Tags",
+            "dex_armour, karui_basetype, gloves, armour"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Tags",
+              "raw_html": "<td>Tags</td>",
+              "location": {
+                "character_start": 31176,
+                "character_end": 31189
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "dex_armour, karui_basetype, gloves, armour",
+              "raw_html": "<td>dex_armour, karui_basetype, gloves, armour</td>",
+              "location": {
+                "character_start": 31189,
+                "character_end": 31240
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Tagsdex_armour, karui_basetype, gloves, armour",
+          "raw_html": "<tr><td>Tags</td><td>dex_armour, karui_basetype, gloves, armour</td></tr>",
+          "location": {
+            "character_start": 31172,
+            "character_end": 31245
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Icon",
+            "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Icon",
+              "raw_html": "<td>Icon</td>",
+              "location": {
+                "character_start": 31250,
+                "character_end": 31263
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06",
+              "raw_html": "<td>Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06</td>",
+              "location": {
+                "character_start": 31263,
+                "character_end": 31320
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "IconArt/2DItems/Armours/Gloves/Basetypes/GlovesDex06",
+          "raw_html": "<tr><td>Icon</td><td>Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06</td></tr>",
+          "location": {
+            "character_start": 31246,
+            "character_end": 31325
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "이름상세 설명 표시\n\n\nDropLevel 45\n\n\nBaseType Fine Bracers\n\n\nBaseType 섬세한 팔보호구\n\n\nClass 장갑\n\n\nFlagsCanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge\n\n\nTypeMetadata/Items/Armours/Gloves/FourGlovesDex6\n\n\nTagsdex_armour, karui_basetype, gloves, armour\n\n\nIconArt/2DItems/Armours/Gloves/Basetypes/GlovesDex06",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>\n<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>45</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Fine Bracers</td></tr>\n<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>섬세한 팔보호구</td></tr>\n<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class=\"ItemClasses \" href=\"Gloves\">장갑</a></td></tr>\n<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>\n<tr><td>Type</td><td>Metadata/Items/Armours/Gloves/FourGlovesDex6</td></tr>\n<tr><td>Tags</td><td>dex_armour, karui_basetype, gloves, armour</td></tr>\n<tr><td>Icon</td><td>Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06</td></tr></tbody></table>",
+      "location": {
+        "character_start": 30171,
+        "character_end": 31341
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    },
+    {
+      "record_id": "71218b15b22be151:table:1",
+      "role": "inheritance_parameters",
+      "tab_context": {
+        "id": "섬세한팔보호구FourGlovesDex6",
+        "location": {
+          "character_start": 24388,
+          "character_end": 32239
+        }
+      },
+      "rows": [
+        {
+          "ordinal": 0,
+          "cells": [
+            "key",
+            "val"
+          ],
+          "cell_sources": [
+            {
+              "tag": "th",
+              "text": "key",
+              "raw_html": "<th>key</th>",
+              "location": {
+                "character_start": 31530,
+                "character_end": 31542
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "th",
+              "text": "val",
+              "raw_html": "<th>val</th>",
+              "location": {
+                "character_start": 31542,
+                "character_end": 31554
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "keyval",
+          "raw_html": "<tr><th>key</th><th>val</th></tr>",
+          "location": {
+            "character_start": 31526,
+            "character_end": 31559
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 1,
+          "cells": [
+            "Base.base_level",
+            "1"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.base_level",
+              "raw_html": "<td>Base.base_level</td>",
+              "location": {
+                "character_start": 31594,
+                "character_end": 31618
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1",
+              "raw_html": "<td>1</td>",
+              "location": {
+                "character_start": 31618,
+                "character_end": 31628
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.base_level1",
+          "raw_html": "<tr><td>Base.base_level</td><td>1</td></tr>",
+          "location": {
+            "character_start": 31590,
+            "character_end": 31633
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 2,
+          "cells": [
+            "Base.tag",
+            "default, armour, gloves"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.tag",
+              "raw_html": "<td>Base.tag</td>",
+              "location": {
+                "character_start": 31637,
+                "character_end": 31654
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "default, armour, gloves",
+              "raw_html": "<td>default, armour, gloves</td>",
+              "location": {
+                "character_start": 31654,
+                "character_end": 31686
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.tagdefault, armour, gloves",
+          "raw_html": "<tr><td>Base.tag</td><td>default, armour, gloves</td></tr>",
+          "location": {
+            "character_start": 31633,
+            "character_end": 31691
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 3,
+          "cells": [
+            "Base.x_size",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.x_size",
+              "raw_html": "<td>Base.x_size</td>",
+              "location": {
+                "character_start": 31695,
+                "character_end": 31715
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 31715,
+                "character_end": 31725
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.x_size2",
+          "raw_html": "<tr><td>Base.x_size</td><td>2</td></tr>",
+          "location": {
+            "character_start": 31691,
+            "character_end": 31730
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 4,
+          "cells": [
+            "Base.y_size",
+            "2"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Base.y_size",
+              "raw_html": "<td>Base.y_size</td>",
+              "location": {
+                "character_start": 31734,
+                "character_end": 31754
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "2",
+              "raw_html": "<td>2</td>",
+              "location": {
+                "character_start": 31754,
+                "character_end": 31764
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Base.y_size2",
+          "raw_html": "<tr><td>Base.y_size</td><td>2</td></tr>",
+          "location": {
+            "character_start": 31730,
+            "character_end": 31769
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 5,
+          "cells": [
+            "Mods.stat_description_list",
+            "Data/StatDescriptions/stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.stat_description_list",
+              "raw_html": "<td>Mods.stat_description_list</td>",
+              "location": {
+                "character_start": 31773,
+                "character_end": 31808
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 31808,
+                "character_end": 31860
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.stat_description_listData/StatDescriptions/stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 31769,
+            "character_end": 31865
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 6,
+          "cells": [
+            "Mods.mod_stat_description_list",
+            "Data/StatDescriptions/advanced_mod_stat_descriptions.csd"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.mod_stat_description_list",
+              "raw_html": "<td>Mods.mod_stat_description_list</td>",
+              "location": {
+                "character_start": 31869,
+                "character_end": 31908
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+              "raw_html": "<td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td>",
+              "location": {
+                "character_start": 31908,
+                "character_end": 31973
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd",
+          "raw_html": "<tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr>",
+          "location": {
+            "character_start": 31865,
+            "character_end": 31978
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 7,
+          "cells": [
+            "Mods.enable_rarity",
+            "normal, magic, rare, unique"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.enable_rarity",
+              "raw_html": "<td>Mods.enable_rarity</td>",
+              "location": {
+                "character_start": 31982,
+                "character_end": 32009
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "normal, magic, rare, unique",
+              "raw_html": "<td>normal, magic, rare, unique</td>",
+              "location": {
+                "character_start": 32009,
+                "character_end": 32045
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.enable_raritynormal, magic, rare, unique",
+          "raw_html": "<tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr>",
+          "location": {
+            "character_start": 31978,
+            "character_end": 32050
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 8,
+          "cells": [
+            "Mods.inventory_type",
+            "Gloves"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Mods.inventory_type",
+              "raw_html": "<td>Mods.inventory_type</td>",
+              "location": {
+                "character_start": 32054,
+                "character_end": 32082
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "Gloves",
+              "raw_html": "<td>Gloves</td>",
+              "location": {
+                "character_start": 32082,
+                "character_end": 32097
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Mods.inventory_typeGloves",
+          "raw_html": "<tr><td>Mods.inventory_type</td><td>Gloves</td></tr>",
+          "location": {
+            "character_start": 32050,
+            "character_end": 32102
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 9,
+          "cells": [
+            "Quality.max_quality",
+            "20"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Quality.max_quality",
+              "raw_html": "<td>Quality.max_quality</td>",
+              "location": {
+                "character_start": 32106,
+                "character_end": 32134
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "20",
+              "raw_html": "<td>20</td>",
+              "location": {
+                "character_start": 32134,
+                "character_end": 32145
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Quality.max_quality20",
+          "raw_html": "<tr><td>Quality.max_quality</td><td>20</td></tr>",
+          "location": {
+            "character_start": 32102,
+            "character_end": 32150
+          },
+          "attributes": {}
+        },
+        {
+          "ordinal": 10,
+          "cells": [
+            "Sockets.socket_info",
+            "1:5:100"
+          ],
+          "cell_sources": [
+            {
+              "tag": "td",
+              "text": "Sockets.socket_info",
+              "raw_html": "<td>Sockets.socket_info</td>",
+              "location": {
+                "character_start": 32154,
+                "character_end": 32182
+              },
+              "attributes": {}
+            },
+            {
+              "tag": "td",
+              "text": "1:5:100",
+              "raw_html": "<td>1:5:100</td>",
+              "location": {
+                "character_start": 32182,
+                "character_end": 32198
+              },
+              "attributes": {}
+            }
+          ],
+          "text": "Sockets.socket_info1:5:100",
+          "raw_html": "<tr><td>Sockets.socket_info</td><td>1:5:100</td></tr>",
+          "location": {
+            "character_start": 32150,
+            "character_end": 32203
+          },
+          "attributes": {}
+        }
+      ],
+      "text": "keyval\n\nBase.base_level1\n\nBase.tagdefault, armour, gloves\n\nBase.x_size2\n\nBase.y_size2\n\nMods.stat_description_listData/StatDescriptions/stat_descriptions.csd\n\nMods.mod_stat_description_listData/StatDescriptions/advanced_mod_stat_descriptions.csd\n\nMods.enable_raritynormal, magic, rare, unique\n\nMods.inventory_typeGloves\n\nQuality.max_quality20\n\nSockets.socket_info1:5:100",
+      "raw_html": "<table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id=\"PVipkkgsHQ\"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, armour, gloves</td></tr><tr><td>Base.x_size</td><td>2</td></tr><tr><td>Base.y_size</td><td>2</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Gloves</td></tr><tr><td>Quality.max_quality</td><td>20</td></tr><tr><td>Sockets.socket_info</td><td>1:5:100</td></tr></tbody></table>",
+      "location": {
+        "character_start": 31450,
+        "character_end": 32219
+      },
+      "attributes": {
+        "class": "table table-hover table-striped mb-0 filters bg-dark "
+      }
+    }
+  ],
+  "metadata_evidence": [
+    {
+      "metadata": "Metadata/Items/Armours/Gloves/FourGlovesDex6",
+      "table_id": "71218b15b22be151:table:0",
+      "row_index": 6,
+      "location": {
+        "character_start": 31096,
+        "character_end": 31171
+      },
+      "tab_context": {
+        "id": "섬세한팔보호구FourGlovesDex6",
+        "location": {
+          "character_start": 24388,
+          "character_end": 32239
+        }
+      },
+      "basis": "explicit_Type_Metadata",
+      "level": "page_candidate",
+      "repoe_match": true
+    }
+  ],
+  "repoe_candidates": [
+    {
+      "metadata": "Metadata/Items/Armours/Gloves/FourGlovesDex6",
+      "status": "explicit_metadata_string_match_page_level",
+      "pointer": "/Metadata~1Items~1Armours~1Gloves~1FourGlovesDex6",
+      "raw_value": {
+        "domain": "item",
+        "drop_level": 45,
+        "implicits": [],
+        "inventory_height": 2,
+        "inventory_width": 2,
+        "inherits_from": "Metadata/Items/Armours/Gloves/AbstractGloves",
+        "item_class": "Gloves",
+        "name": "Fine Bracers",
+        "properties": {
+          "evasion": {
+            "max": 105,
+            "min": 105
+          }
+        },
+        "release_state": "released",
+        "tags": [
+          "dex_armour",
+          "karui_basetype",
+          "gloves",
+          "armour",
+          "default"
+        ],
+        "visual_identity": {
+          "dds_file": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06.dds",
+          "id": "FourGlovesDex6"
+        },
+        "requirements": {
+          "dexterity": 56,
+          "intelligence": 0,
+          "level": 45,
+          "strength": 0
+        }
+      }
+    }
+  ],
+  "unmatched_metadata": [],
+  "diagnostics": [],
+  "link_limit": "출처 카드와 상세는 URL 수준. 표의 명시 Type는 페이지 후보이며 모든 팝업에 배정하지 않음.",
+  "structure_evidence": {
+    "title": "섬세한 팔보호구 - PoE2DB, Path of Exile Wiki kr",
+    "base_popups": 1,
+    "Type_Metadata_rows": 1
+  },
+  "status": "base_detail_observed"
+}

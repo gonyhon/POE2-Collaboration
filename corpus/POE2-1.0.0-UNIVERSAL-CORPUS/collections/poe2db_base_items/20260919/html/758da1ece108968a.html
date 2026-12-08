@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="kr" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <title>심연의 인장 - PoE2DB, Path of Exile Wiki kr</title>
+    <meta name="description" content="path of exile is simply a tool to test your path of building creation">
+    <link rel="alternate" hreflang="en" href="https://poe2db.tw/us/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2db.tw/tw/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://poe2db.tw/cn/" />
+        <link href="/favicon2.png" rel="shortcut icon" >
+    
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css" integrity="sha512-aOG0c6nPNzGk+5zjwyJaoRUgCdOrfSDhmMID2u4+OIslr0GjpLKo7Xm0Ao3xmpM4T8AmIouRkqwj1nrdVsLKEQ==" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/datatables/1.10.21/css/jquery.dataTables.min.css" integrity="sha512-1k7mWiTNoyx2XtmI96o+hdjP8nn0f3Z2N4oF/9ZZRgijyV4omsKOXEnqL1gKQNPy2MTSP9rIEWGcH/CInulptA==" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/css/select2.min.css" integrity="sha512-nMNlpuaDPrqlEls3IX/Q56H36qvBASwb3ipuo3MxeWbsQB1881ox0cRv7UPTgBlriqoynt35KjEwgGUeUXIPnw==" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/select2-bootstrap-5-theme/1.3.0/select2-bootstrap-5-theme.min.css" integrity="sha512-z/90a5SWiu4MWVelb5+ny7sAayYUfMmdXKEAbpj27PfdkamNdyI3hcjxPxkOPbrXoKIm7r9V2mElt5f1OtVhqA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tippy.js/6.3.7/tippy.min.css" integrity="sha512-HbPh+j4V7pXprvQMt2dtmK/zCEsUeZWYXRln4sOwmoyHPQAPqy/k9lIquKUyKNpNbDGAY06UdiDHcEkBc72yCQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/11.2.1/sweetalert2.min.css" integrity="sha512-OkYLbkJ4DB7ewvcpNLF9DSFmhdmxFXQ1Cs+XyjMsMMC94LynFJaA9cPXOokugkmZo6O6lwZg+V5dwQMH4S5/3g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/modal-video@2.4.6/css/modal-video.min.css" integrity="sha256-nd8IBqNn9uqwZKfZcLIXQcNxk5TjqrxiLx7PzN5PFW0=" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.10.0/css/lightbox.min.css" integrity="sha256-auPoJwk/+RK6KSkib92Dkq1Y5hEkZvKtvSwucs15Skg=" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/video.js/8.19.1/video-js.min.css" integrity="sha512-J3tx4ssoARFr4U9VmZmQe2q672q0jUeYizJW3vglkOBTlQ/N6kF3eVqZZzaey/TdIXH69s3HYe2nQwyxK/Emzw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+        <link rel="stylesheet" href="https://cdn.poe2db.tw/css/stdtheme.c95173162973c580.css" />
+    
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.3/jquery.min.js" integrity="sha512-STof4xm1wgkfm7heWqFJVn58Hm3EtS31XFaagaa8VMReCXAkQnJZ+jEy8PCC/iT18dFy95WcExNHFTqLyp72eQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js" integrity="sha512-uto9mlQzrs59VwILcLiRYeLKPPbS/bT71da/OEBYEwcdNUk8jYIy+D176RYoop1Da+f9mvkYrmj5MCLZWEtQuA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js" integrity="sha512-HvOjJrdwNpDbkGJIG2ZNqDlVqMo77qbs4Me4cah0HoDrfhrbA+8SBlZn1KrvAQw7cILLPFJvdwIgphzQmMm+Pw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.tablesorter/2.31.3/js/jquery.tablesorter.min.js" integrity="sha512-qzgd5cYSZcosqpzpn7zF2ZId8f/8CHmFKZ8j7mU4OUXTNRd5g+ZHBPsgKEwoqxCtdQvExE5LprwwPAgoicguNg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.countdown/2.2.0/jquery.countdown.min.js" integrity="sha256-Ikk5myJowmDQaYVCUD0Wr+vIDkN8hGI58SGWdE671A8=" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/datatables/1.10.21/js/jquery.dataTables.min.js" integrity="sha512-BkpSL20WETFylMrcirBahHfSnY++H2O1W+UnEEO4yNIl+jI2+zowyoGJpbtk6bx97fBXf++WJHSSK2MV4ghPcg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/js/select2.full.min.js" integrity="sha512-RtZU3AyMVArmHLiW0suEZ9McadTdegwbgtiQl5Qqo9kunkVg1ofwueXD8/8wv3Af8jkME3DDe3yLfR8HSJfT2g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.6.0/umd/popper.min.js" integrity="sha512-BmM0/BQlqh02wuK5Gz9yrbe7VyIVwOzD1o40yi1IsTjriX/NGF37NyXHfmFzIlMmoSIBXgqDiG1VNU6kB5dBbA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/tippy.js/6.3.7/tippy-bundle.umd.min.js" integrity="sha512-gbruucq/Opx9jlHfqqZeAg2LNK3Y4BbpXHKDhRC88/tARL/izPOE4Zt2w6X9Sn1UeWaGbL38zW7nkL2jdn5JIw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/3.0.1/marked.min.js" integrity="sha512-VUuO/d6MS7hXmiFGEj7HtUa2FCI6Ll+xPvX9yX3bxn7ZqDWwleqXa8dtW13brbZ1ld2jiTrv8hWbpfp4B5mi4Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/11.2.1/sweetalert2.all.js" integrity="sha512-A7LzqKE/pm9ofgS0Lxu7qroQS5SkKJQaYJkJ/66nQiWZfEdeGlBq5zEXQ63VRmXZK8zPpCgFf2WQJIAljI0Vdw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdn.jsdelivr.net/npm/modal-video@2.4.6/js/modal-video.min.js" integrity="sha256-VqINwNxkS4VEDMq5O52YTckX+Mx84X6bafO8NxF21Xw=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.10.0/js/lightbox.min.js" integrity="sha256-DiHJ7hbvMejsMyP76bpVWacb5HSHQ2sQlrJV8n7KEvA=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/6.0.0/echarts.min.js" integrity="sha512-4/g9GAdOdTpUP2mKClpKsEzaK7FQNgMjq+No0rX8XZlfrCGtbi4r+T/p5fnacsEC3zIAmHKLJUL7sh3/yVA4OQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/6.0.0/theme/dark.min.js" integrity="sha512-3Zm64ayK7DflnnyO2pKkLJX3v9Sb90mvahbwPUuMzEf42HI6k8tquIx5VsNBjEWAcYJWzvimbqnTkLl2QdCUmw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/video.js/8.19.1/video.min.js" integrity="sha512-48NkCweTzA9u2sP4GgKcEDm6IScPIMga142ipKFNcHfz7feUJXDJxO1jwc2l+5MvWfwMj4BDfQv8WIMhrPxZLQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mustache.js/3.2.1/mustache.min.js" integrity="sha512-Qjrukx28QnvFWISw9y4wCB0kTB/ISnWXPz5/RME5o8OlZqllWygc1AB64dOBlngeTeStmYmNTNcM6kfEjUdnnQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.11/clipboard.min.js" integrity="sha512-7O5pXpc0oCRrxk8RUfDYFgn0nO1t+jLuIOQdOMRp4APB7uZ4vSjspzp5y6YDtDs4VzUSTbWzBFZ/LKJhnyFOKw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/masonry/4.2.2/masonry.pkgd.min.js" integrity="sha512-JRlcvSZAXT8+5SQQAvklXGJuxXTouyq8oIMaYERZQasB8SBDHZaUbeASsJWpk0UUrf89DP3/aefPPrlMR1h1yQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/pako/2.1.0/pako.min.js" integrity="sha512-g2TeAWw5GPnX7z0Kn8nFbYfeHcvAu/tx6d6mrLe/90mkCxO+RcptyYpksUz35EO337F83bZwcmUyHiHamspkfg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+        <script src="https://cdn.poe2db.tw/js/ModsView.f39fca410dd746d3.js"></script>
+        <script src="https://cdn.poe2db.tw/js/poedb_header.791f0b41a626fa76.js"></script>
+    
+    <script data-cfasync="false">window.nitroAds=window.nitroAds||{createAd:function(){return new Promise(e=>{window.nitroAds.queue.push(["createAd",arguments,e])})},addUserToken:function(){window.nitroAds.queue.push(["addUserToken",arguments])},queue:[]};</script>
+    <script data-cfasync="false" async src="https://s.nitropay.com/ads-2013.js"></script>
+
+    <meta property="og:site_name" content="poe2db.tw">
+<meta property="og:title" content="심연의 인장" />
+<meta property="og:image" content="https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/IronRing.webp" />
+
+  </head>
+
+  <body>
+
+    <div id="consent-box" style="display:none">
+      <button onclick="window.__cmp('showModal');">
+        Update cookie preferences
+      </button>
+    </div>
+    
+    <script>
+      if (window["nitroAds"] && window["nitroAds"].loaded) {
+        document.getElementById("consent-box").style.display = window["__tcfapi"]
+          ? ""
+          : "none";
+      } else {
+        document.addEventListener(
+          "nitroAds.loaded",
+          () =>
+            (document.getElementById("consent-box").style.display = window["__tcfapi"]
+              ? ""
+              : "none")
+        );
+      }
+    </script>
+
+
+    <div class="background-image item-popup--poe2"></div>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6598Z863E2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-6598Z863E2');
+</script>
+
+
+    <header>
+        <!-- Fixed navbar -->
+        <nav class="navbar navbar-expand-lg navbar-dark">
+          <div class="container">
+            <a class="navbar-brand fw-bold" href="/kr/">PoE2<span class='brand-suffix'>DB</span><sub></sub></a>
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target=".navbar-collapse"  aria-controls="navbarsExample07" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse">
+              <ul class="navbar-nav me-auto">
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span data-i18n="ClientStrings|UIOptionsSectionTitleItems|Name">아이템</span> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu" aria-labelledby="themes">
+                    <li><a class="dropdown-item" href="/kr/Items" data-i18n="ClientStrings|UIOptionsSectionTitleItems|Name">아이템</a></li>
+                    <li><a class="dropdown-item" href="/kr/Unique_item" data-i18n="ClientStrings|ItemDisplayStringUnique|Name"></a></li>
+                    <li><a class="dropdown-item" href="/kr/Reforging_Bench" data-i18n="ClientStrings|RecipeBenchTitle|Name"></a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="/kr/Gem" data-i18n="ClientStrings|ItemDisplayStringGem|Name">젬</a></li>
+                    <li><a class="dropdown-item" href="/kr/Skill_Gems" data-i18n="ItemClasses|Active Skill Gem|Name">스킬 젬</a></li>
+                    <li><a class="dropdown-item" href="/kr/Support_Gems" data-i18n="ItemClasses|Support Skill Gem|Name">보조 젬</a></li>
+                    <li><a class="dropdown-item" href="/kr/Spirit_Gems" data-i18n-tw="精神寶石">Spirit Gems</a></li>
+                    <li><a class="dropdown-item" href="/kr/Lineage_Supports" data-i18n="KeywordPopups|LineageSupports|Name">Lineage Supports</a></li>
+                  </ul>
+                </li>
+    
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span data-i18n="ClientStrings|ExpeditionModsTitle|Name">속성 부여</span> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu" aria-labelledby="themes">
+                    <li><a class="dropdown-item" href="/kr/Modifiers" data-i18n="ClientStrings|ExpeditionModsTitle|Name">속성 부여</a></li>
+                    <li><a class="dropdown-item" href="/kr/Keywords" data-i18n-tw="提示字">Keywords</a></li>
+                    <li><a class="dropdown-item" href="/kr/Desecrated_Modifiers" data-i18n="KeywordPopups|Abyssalify|Name">훼손된 속성</a></li>
+                    <li><a class="dropdown-item" href="/kr/Crafting" data-i18n="ClientStrings|CraftingWindowTitle|Name">제작</a></li>
+                    <li><a class="dropdown-item" href="/kr/Liquid_Emotions" data-i18n="KeywordPopups|DistilledEmotion|Name"></a></li>
+                  </ul>
+                </li>
+    
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span data-i18n="ClientStrings|ItemDisplayStringQuest|Name">퀘스트</span> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu">
+                    <li><a class="dropdown-item" href="/kr/Quest" data-i18n="ClientStrings|ItemDisplayStringQuest|Name">퀘스트</a></li>
+                    <li><a class="dropdown-item" href="/kr/Ascendancy_class" data-i18n="ClientStrings|TutorialPanelAscendancies|Name">전직 클래스</a></li>
+                    <li><a class="dropdown-item" href="/kr/passive-skill-tree/" data-i18n="ClientStrings|ActionOpenPassivePanel|Name">패시브 스킬 트리</a></li>
+                    <li><a class="dropdown-item" href="/kr/Act" data-i18n-tw="章節">Act</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="/kr/Waystones" data-i18n="ItemClasses|Map|Name">경로석</a></li>
+                    <li><a class="dropdown-item" href="/kr/EndGame" data-i18n="Acts|Endgame|Name"></a></li>
+                    <li><a class="dropdown-item" href="/kr/atlas-skill-tree/" data-i18n="ClientStrings|ActionOpenAtlasPassivesScreen|Name"></a></li>
+                  </ul>
+                </li>
+    
+                <li class="nav-item"><a class="nav-link" href="Economy" data-i18n-tw="經濟" data-i18n-cn="经济">Economy</a></li>
+    
+                <li class="nav-item"><a class="ms-4 nav-link  bg-warning rounded-circle" style="color: white" href="/kr/patreon">Patreon</a></li>
+              </ul>
+    
+    
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link fw-bold" aria-current="page" href="https://poedb.tw/kr/">PoE<span class="brand-suffix">DB</span></a>
+                </li>
+    
+                <li class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> <i class="fas fa-language fa-lg"></i> <span class="caret"></span></a>
+                  <ul class="dropdown-menu" role="menu">
+                    <li><a class="dropdown-item" href="/tw/Abyssal_Signet">TW 繁體中文</a></li>
+                    <li><a class="dropdown-item" href="/cn/Abyssal_Signet">CN 简体中文</a></li>
+                    <li><a class="dropdown-item" href="/us/Abyssal_Signet">US English</a></li>
+                    <li><a class="dropdown-item" href="/kr/Abyssal_Signet">KR 한국어</a></li>
+                    <li><a class="dropdown-item" href="/ru/Abyssal_Signet">RU Русский</a></li>
+                    <li><a class="dropdown-item" href="/jp/Abyssal_Signet">JP Japanese</a></li>
+                    <li><a class="dropdown-item" href="/fr/Abyssal_Signet">FR Français</a></li>
+                    <li><a class="dropdown-item" href="/de/Abyssal_Signet">DE Deutsch</a></li>
+                    <li><a class="dropdown-item" href="/th/Abyssal_Signet">TH ภาษาไทย</a></li>
+                    <li><a class="dropdown-item" href="/pt/Abyssal_Signet">PO Português</a></li>
+                    <li><a class="dropdown-item" href="/sp/Abyssal_Signet">ES Spanish</a></li>
+                  </ul>
+                </li>
+              </ul>
+    
+            <form class="form-inline my-2 my-lg-0" role="search" action="search">
+              <input type="hidden" name="token" value="5f5b6323fa0c10ed1694c810faad3f9c5453c7144376bd214e2a256475c5263777cf55">
+              <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search" name="q" id="navautosearch">
+            </form>
+    
+            </div><!--/.nav-collapse -->
+          </div><!--/.container-fluid -->
+        </nav>
+    </header>
+
+<script>sidebar160("leftside_banner", "left");</script>
+<script>sidebar160("rightside_banner", "right");</script>
+
+
+
+    <div class="page poe2">
+    <div class="page-content theme-showcase container" role="main">
+
+
+<div class="card mb-2" id="head_toolbar">
+  <div class="card-body p-1">
+    <div class="league_bar text-center">
+      <a href="Runes_of_Aldur_league" data-bs-toggle="tooltip" title="Runes of Aldur v0.5" ><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Expedition2RemnantActive.webp" alt="Expedition2RemnantActive" class="league_minimap" /></span></a><a href="Atziris_Temple" data-bs-toggle="tooltip" title="앗지리 v0.4" ><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/IncursionAtziriActive.webp" alt="IncursionAtziriActive" class="league_minimap" /></span></a><a href="Waystones" data-bs-toggle="tooltip" title="경로석" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c3d402b1eb6b0e25a05d03747bc154609ebc8c12a729deb245dad3cb127cb7b3"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2ditems/maps/endgamemaps/endgamemap1.webp" class="league_minimap"/></a><a href="Shrine" data-bs-toggle="tooltip" title="성소" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/404eefa3d14c0ee93bb17d0145ac496da504cc88fbaba669c3be2d0700379f84"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/ShrineActive.webp" alt="ShrineActive" class="league_minimap" /></span></a><a href="Strongbox" data-bs-toggle="tooltip" title="금고" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/9037539b2259a47ae93bec940c5fb9daf12228f50dde9e391ba3f98712fa068c"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Strongbox.webp" alt="Strongbox" class="league_minimap" /></span></a><a href="Essence" data-bs-toggle="tooltip" title="에센스" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/52fb2e24341a11dd096464b875bb903c72fb294528e9e3e5ae7b0c30c5f493c5"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/Essence.webp" alt="Essence" class="league_minimap" /></span></a><a href="Archnemesis" data-bs-toggle="tooltip" title="강적" ><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/RareMonsterAlive.webp" alt="RareMonsterAlive" class="league_minimap" /></span></a><a href="Azmeri_Spirit" data-bs-toggle="tooltip" title="아즈메리 혼백 v0.2" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/7dda450f3f9a919a04ed37767e5dcf1dd57757741ebc86f59d565ee098e0b30a"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/SpiritActivated.webp" alt="SpiritActivated" class="league_minimap" /></span></a><a href="Rogue_Exile" data-bs-toggle="tooltip" title="탈주 유배자" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/01651ae49daa99eb9a56e07017497cee76958e1159f5e138d40b8cd0dc57aab5"><span class="MinimapIcons"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/minimap/player/RogueExile.webp" alt="RogueExile" class="league_minimap" /></span></a><a href="Abyss" data-bs-toggle="tooltip" title="심연 v0.3" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/17a7a115bdbb83d37679761048b6e0dd51397e210afd87fe8c29205a219e7f69"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/textures/interface/2d/2dart/uiimages/ingame/worldmap/mapbuttonabysshub.webp" class="league_minimap"/></a><a href="Breach" data-bs-toggle="tooltip" title="균열" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/77b477e94889e02bdd2964f9412290d09cdadd424a4e99183f552ca13f2b2298"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentbreach.webp" class="league_minimap"/></a><a href="Ritual" data-bs-toggle="tooltip" title="의식" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/12c60c0c91fcaee44b185bf57a5ce2b9fe98bedfa600c5ca75566f5606d014d3"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentritual.webp" class="league_minimap"/></a><a href="Delirium" data-bs-toggle="tooltip" title="환영" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4ccbc34b5173089a3d246250e4d7d6cccbf20912404c0b8954065cad10528ae5"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentdelirium.webp" class="league_minimap"/></a><a href="Expedition" data-bs-toggle="tooltip" title="탐험" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/28dd20c201447a027221962af8f8394ab079753438b06e0aa544ce3a35374a12"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentexpedition.webp" class="league_minimap"/></a><a href="The_Burning_Monolith" data-bs-toggle="tooltip" title="불타는 거석" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/74846547ac28970ad2b8e9cc8e6d7fb68cdb9a309976306703b4f5a81134260e"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/maplegend/monolith.webp" class="league_minimap"/></a><a href="Trial_of_the_Sekhemas" data-bs-toggle="tooltip" title="세케마의 시련" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/170c67b6c7149dce21fc87bcf561191729e2fc47cd5ec081468b0f61e39940e3"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/WorldMap/MapButtonSanctum.webp" class="league_minimap"/></a><a href="The_Trial_of_Chaos" data-bs-toggle="tooltip" title="혼돈의 시련" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/170c67b6c7149dce21fc87bcf561191729e2fc47cd5ec081468b0f61e39940e3"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/WorldMap/MapButtonUltimatum.webp" class="league_minimap"/></a>
+    </div>
+  </div>
+</div>
+
+
+
+<div id="topbanner970"></div><script>topbanner970("topbanner970");</script>
+
+<ul class="nav nav-tabs d-flex flex-wrap" role="tablist"><li class="nav-item"><a class="nav-link active" data-bs-toggle="tab" role="tab" aria-selected="true" href="#심연의인장FourRing12">심연의 인장 FourRing12</a></li><li class="nav-item"><a class="nav-link" data-bs-toggle="tab" role="tab" aria-selected="false" href="#고유"> 고유 /5 </a></li></ul><div class="tab-content"><div id="심연의인장FourRing12" class="tab-pane fade show active"><span data-tabname="심연의 인장 <small>FourRing12</small>"></span><div class="py-2"><div class="d-flex flex-wrap">
+
+<div class="newItemPopup NormalPopup item-popup--poe2 "
+>
+    <div class="itemHeader singleLine">
+
+        <div class="itemName typeLine">
+            <span class="lc">심연의 인장</span>
+        </div>
+    </div>
+    <div class="content">
+        <div class="Stats">
+            <div class="property">반지</div><div class="separator"></div><div class="requirements">요구 사항:  <span class="colourDefault">레벨 40</span></div><div class="separator"></div><div class="implicitMod"><a data-keyword="Hit" href="Hit_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/23236a085c25e9ecfb543145d6072df4a2195628dbe443ebadd8bcc47044c0d5">명중</a> 시 <a data-keyword="AbyssalWasting" href="Abyssal_Wasting" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/1cd350ed62deae312425130b7dbbdbb6ad2206c79a9aa655bd854d2da94af09f">심연의 소진</a> 유발</div>
+        </div>
+
+
+
+        <div>
+            Abyssal Signet
+        </div>
+    </div>
+</div>
+
+
+        <div class="itemboximage">
+
+                <img loading="lazy" class="" src="https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/IronRing.webp"/>
+
+        </div>
+
+
+
+</div>
+</div><div   class="card mb-2 ">
+   <h5 class="card-header">심연의 인장 FourRing12 /8 </h5>   <div class='table-responsive'><table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>이름</th><th>상세 설명 표시</th></tr></thead><tbody>
+<tr><td>DropLevel <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>40</td></tr>
+<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>Abyssal Signet</td></tr>
+<tr><td>BaseType <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td>심연의 인장</td></tr>
+<tr><td>Class <span class='fas fa-info-circle' data-bs-toggle='tooltip' title='Item Filter'></span></td><td><a class="ItemClasses " href="Rings">반지</a></td></tr>
+<tr><td>Flags</td><td><span>CanHaveInfluence</span>, <span>CanBeCorrupted</span>, <span>CanBeDoubleCorrupted</span>, <span>CanHaveIncubators</span>, <span>CanHaveAspects</span>, <span>CanHaveVeiledMods</span>, <span>CanScourge</span></td></tr>
+<tr><td>Type</td><td>Metadata/Items/Rings/FourRing12</td></tr>
+<tr><td>Tags</td><td>ring</td></tr>
+<tr><td>Icon</td><td>Art/2DItems/Rings/Basetypes/IronRing</td></tr></tbody></table></div>  </div><div class='clearfix row'><div class=''><div   class="card mb-2 ">
+   <h5 class="card-header"><span class='item_magic'><a data-keyword="Hit" href="Hit_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/23236a085c25e9ecfb543145d6072df4a2195628dbe443ebadd8bcc47044c0d5">명중</a> 시 <a data-keyword="AbyssalWasting" href="Abyssal_Wasting" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/1cd350ed62deae312425130b7dbbdbb6ad2206c79a9aa655bd854d2da94af09f">심연의 소진</a> 유발</span></h5>   <table class='table table-hover table-striped mb-0'>
+<tr><th>Family<td>AbyssalWasting
+<tr><th>Domains<td>아이템 (1)
+<tr><th>GenerationType<td>고유 (3)
+<tr><th>Req. level<td>1
+<tr><th>Stats<td><li>abyssal wasting on hit <span class="badge bg-primary">1 <span class="ndash">—</span> 1</span> <span class="badge bg-secondary">Global</span></li></table>  </div></div></div><div   class="card mb-2 ">
+      <div class="table-responsive"><table class='table table-hover table-striped mb-0 filters bg-dark '><thead><tr><th>key</th><th>val</th></tr></thead><tbody id="Nfc5RaLgvg"><tr><td>Base.base_level</td><td>1</td></tr><tr><td>Base.tag</td><td>default, ring</td></tr><tr><td>Base.x_size</td><td>1</td></tr><tr><td>Base.y_size</td><td>1</td></tr><tr><td>Mods.stat_description_list</td><td>Data/StatDescriptions/stat_descriptions.csd</td></tr><tr><td>Mods.mod_stat_description_list</td><td>Data/StatDescriptions/advanced_mod_stat_descriptions.csd</td></tr><tr><td>Mods.enable_rarity</td><td>normal, magic, rare, unique</td></tr><tr><td>Mods.inventory_type</td><td>Ring</td></tr><tr><td>Sockets.socket_info</td><td>0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5</td></tr></tbody></table></div>  </div></div><div id="고유" class="tab-pane fade"><div   class="card mb-2 ">
+   <h5 class="card-header"> 고유 /5 </h5>   <div class="row row-cols-1 row-cols-lg-2 g-2 bg-dark"><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/128b570c3e4106ba047329c9a6050b62dc3754bf81e5049c27862c04774de4ea" href="Grip_of_Kulemak"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/TokenOfPassage01.webp" alt="TokenOfPassage01" class="w1" /></a></div><div class="flex-grow-1 ms-2"><div><a class="UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/128b570c3e4106ba047329c9a6050b62dc3754bf81e5049c27862c04774de4ea" href="/kr/Grip_of_Kulemak"><span class="uniqueName">쿨레막의 손아귀</span> <span class="uniqueTypeLine">심연의 인장</span></a></div><div class="requirements">요구 사항:  <span class="colourDefault">레벨 1</span></div><div class="implicitMod"><a data-keyword="Hit" href="Hit_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/23236a085c25e9ecfb543145d6072df4a2195628dbe443ebadd8bcc47044c0d5">명중</a> 시 <a data-keyword="AbyssalWasting" href="Abyssal_Wasting" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/1cd350ed62deae312425130b7dbbdbb6ad2206c79a9aa655bd854d2da94af09f">심연의 소진</a> 유발</div><div class="separator"></div><div class="explicitMod"><a data-keyword="Presence" href="Presence" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/78faf3639aba03bfa086142ee296d476d866824a5ad67b95f0c08f714243307c">접근</a> 효과 범위 <span class='mod-value'>(20<span class="ndash">—</span>30)</span>% 감소</div><div class="explicitMod"><a data-keyword="LightRadius" href="Light_Radius" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/10649d7ec3cef79297de27540b4c9d4c22d1f91ab578ec78fd44be745f14ee8d">시야 반경</a> <span class='mod-value'>(20<span class="ndash">—</span>30)</span>% 감소</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/128b570c3e4106ba047329c9a6050b62dc3754bf81e5049c27862c04774de4ea" href="Grip_of_Kulemak"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/TokenOfPassage01.webp" alt="TokenOfPassage01" class="w1" /></a></div><div class="flex-grow-1 ms-2"><div><a class="UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/128b570c3e4106ba047329c9a6050b62dc3754bf81e5049c27862c04774de4ea" href="/kr/Grip_of_Kulemak"><span class="uniqueName">쿨레막의 손아귀</span> <span class="uniqueTypeLine">심연의 인장</span></a></div><div class="requirements">요구 사항:  <span class="colourDefault">레벨 1</span></div><div class="implicitMod"><a data-keyword="Hit" href="Hit_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/23236a085c25e9ecfb543145d6072df4a2195628dbe443ebadd8bcc47044c0d5">명중</a> 시 <a data-keyword="AbyssalWasting" href="Abyssal_Wasting" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/1cd350ed62deae312425130b7dbbdbb6ad2206c79a9aa655bd854d2da94af09f">심연의 소진</a> 유발</div><div class="separator"></div><div class="explicitMod"><a data-keyword="Presence" href="Presence" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/78faf3639aba03bfa086142ee296d476d866824a5ad67b95f0c08f714243307c">접근</a> 효과 범위 <span class='mod-value'>(20<span class="ndash">—</span>30)</span>% 감소</div><div class="explicitMod"><a data-keyword="LightRadius" href="Light_Radius" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/10649d7ec3cef79297de27540b4c9d4c22d1f91ab578ec78fd44be745f14ee8d">시야 반경</a> <span class='mod-value'>(20<span class="ndash">—</span>30)</span>% 감소</div><div class="explicitMod">[Can gain 1 custom Desecrated Modifiers]</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/128b570c3e4106ba047329c9a6050b62dc3754bf81e5049c27862c04774de4ea" href="Grip_of_Kulemak"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/TokenOfPassage01.webp" alt="TokenOfPassage01" class="w1" /></a></div><div class="flex-grow-1 ms-2"><div><a class="UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/128b570c3e4106ba047329c9a6050b62dc3754bf81e5049c27862c04774de4ea" href="/kr/Grip_of_Kulemak"><span class="uniqueName">쿨레막의 손아귀</span> <span class="uniqueTypeLine">심연의 인장</span></a></div><div class="requirements">요구 사항:  <span class="colourDefault">레벨 1</span></div><div class="implicitMod"><a data-keyword="Hit" href="Hit_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/23236a085c25e9ecfb543145d6072df4a2195628dbe443ebadd8bcc47044c0d5">명중</a> 시 <a data-keyword="AbyssalWasting" href="Abyssal_Wasting" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/1cd350ed62deae312425130b7dbbdbb6ad2206c79a9aa655bd854d2da94af09f">심연의 소진</a> 유발</div><div class="separator"></div><div class="explicitMod"><a data-keyword="Presence" href="Presence" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/78faf3639aba03bfa086142ee296d476d866824a5ad67b95f0c08f714243307c">접근</a> 효과 범위 <span class='mod-value'>(20<span class="ndash">—</span>30)</span>% 감소</div><div class="explicitMod"><a data-keyword="LightRadius" href="Light_Radius" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/10649d7ec3cef79297de27540b4c9d4c22d1f91ab578ec78fd44be745f14ee8d">시야 반경</a> <span class='mod-value'>(20<span class="ndash">—</span>30)</span>% 감소</div><div class="explicitMod">[Can gain 2 custom Desecrated Modifiers]</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/128b570c3e4106ba047329c9a6050b62dc3754bf81e5049c27862c04774de4ea" href="Grip_of_Kulemak"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/TokenOfPassage01.webp" alt="TokenOfPassage01" class="w1" /></a></div><div class="flex-grow-1 ms-2"><div><a class="UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/128b570c3e4106ba047329c9a6050b62dc3754bf81e5049c27862c04774de4ea" href="/kr/Grip_of_Kulemak"><span class="uniqueName">쿨레막의 손아귀</span> <span class="uniqueTypeLine">심연의 인장</span></a></div><div class="requirements">요구 사항:  <span class="colourDefault">레벨 1</span></div><div class="implicitMod"><a data-keyword="Hit" href="Hit_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/23236a085c25e9ecfb543145d6072df4a2195628dbe443ebadd8bcc47044c0d5">명중</a> 시 <a data-keyword="AbyssalWasting" href="Abyssal_Wasting" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/1cd350ed62deae312425130b7dbbdbb6ad2206c79a9aa655bd854d2da94af09f">심연의 소진</a> 유발</div><div class="separator"></div><div class="explicitMod"><a data-keyword="Presence" href="Presence" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/78faf3639aba03bfa086142ee296d476d866824a5ad67b95f0c08f714243307c">접근</a> 효과 범위 <span class='mod-value'>(20<span class="ndash">—</span>30)</span>% 감소</div><div class="explicitMod"><a data-keyword="LightRadius" href="Light_Radius" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/10649d7ec3cef79297de27540b4c9d4c22d1f91ab578ec78fd44be745f14ee8d">시야 반경</a> <span class='mod-value'>(20<span class="ndash">—</span>30)</span>% 감소</div><div class="explicitMod">[Can gain 3 custom Desecrated Modifiers]</div></div></div></div><div class="col"><div class="d-flex border-top rounded"><div class="flex-shrink-0"><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/128b570c3e4106ba047329c9a6050b62dc3754bf81e5049c27862c04774de4ea" href="Grip_of_Kulemak"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/TokenOfPassage01.webp" alt="TokenOfPassage01" class="w1" /></a></div><div class="flex-grow-1 ms-2"><div><a class="UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/128b570c3e4106ba047329c9a6050b62dc3754bf81e5049c27862c04774de4ea" href="/kr/Grip_of_Kulemak"><span class="uniqueName">쿨레막의 손아귀</span> <span class="uniqueTypeLine">심연의 인장</span></a></div><div class="requirements">요구 사항:  <span class="colourDefault">레벨 1</span></div><div class="implicitMod"><a data-keyword="Hit" href="Hit_Damage" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/23236a085c25e9ecfb543145d6072df4a2195628dbe443ebadd8bcc47044c0d5">명중</a> 시 <a data-keyword="AbyssalWasting" href="Abyssal_Wasting" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/1cd350ed62deae312425130b7dbbdbb6ad2206c79a9aa655bd854d2da94af09f">심연의 소진</a> 유발</div><div class="separator"></div><div class="explicitMod"><a data-keyword="Presence" href="Presence" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/78faf3639aba03bfa086142ee296d476d866824a5ad67b95f0c08f714243307c">접근</a> 효과 범위 <span class='mod-value'>(20<span class="ndash">—</span>30)</span>% 감소</div><div class="explicitMod"><a data-keyword="LightRadius" href="Light_Radius" class="KeywordPopups" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/10649d7ec3cef79297de27540b4c9d4c22d1f91ab578ec78fd44be745f14ee8d">시야 반경</a> <span class='mod-value'>(20<span class="ndash">—</span>30)</span>% 감소</div><div class="explicitMod">[Can gain 4 custom Desecrated Modifiers]</div></div></div></div></div>  </div></div></div><div class="card mb-1">
+    <div class="card-body markdown-body">
+        <a class="btn btn-primary float-end" href='/kr/marked?id=Abyssal_Signet' data-i18n="ClientStrings|HideoutEditControlEdit|Name">Edit</a>
+        
+        <div><hr style='border-top: 1px solid white'>Wikis Content is available under <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/" target="_blank">CC BY-NC-SA 3.0</a> unless otherwise noted.</div>
+    </div>
+</div>
+<div class="row"><div class='vte col-12'><div class='card mb-2'><h5 class="card-header">심연<a href="Abyss" data-bs-toggle="tooltip" title="심연 v0.3" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/17a7a115bdbb83d37679761048b6e0dd51397e210afd87fe8c29205a219e7f69"><img loading="lazy" src="https://cdn.poe2db.tw/image/art/textures/interface/2d/2dart/uiimages/ingame/worldmap/mapbuttonabysshub.webp" class="league_minimap"/></a></h5><div class="card-body"><div class="py-1 itemList"><ul><li><span class="disabled">Mechanism</span></li> <li><a class="KeywordPopups" data-keyword="ContainsAbyss" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/17a7a115bdbb83d37679761048b6e0dd51397e210afd87fe8c29205a219e7f69" href="Abyss">심연</a></li> <li><a class="KeywordPopups" data-keyword="Abyssalify" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4e52311cca294f4c44c5cb3cba06cce63cc60b5b33c6e9eec9a9311e6f7a5450" href="Desecrated_Modifiers">훼손된 속성</a></li> <li><a class="Witch" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_Ascendancy_hover/95e90e28374cfca8ddc1357d429cac55b00b5dcd2fe3d07cc6b9417af93e21a8" href="/kr/Abyssal_Lich">심연의 리치</a></li></ul></div><div class="py-1 itemList"><ul><li><span class="disabled">아이템</span></li> <li><a class="whiteitem MapFragment" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/197e2fc5bdbd845cbda33b173ebe22c3cfdef04da6b82f5b63a15109d5fa7be9" href="Kulemaks_Invitation">쿨레막의 초대</a></li> <li><a class="whiteitem TowerAugmentation" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/505403e9c5ba2c10be82d9775e999b423c8445e4efdcbc1c55bebad6060f79f8" href="Abyss_Tablet">심연 서판</a></li> <li><a class="whiteitem Omen" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/300b13baad2858aa71c2131c5b9b352084bf3cb0d38eaf591db6c1a711487778" href="Omen_of_Abyssal_Echoes">심연의 메아리의 징조</a></li> <li><a class="whiteitem Omen" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/682130989bd87f2dc4924be78631418649c65bbc289e0a8e65c674a22da33def" href="Omen_of_the_Sovereign">군주의 징조</a></li> <li><a class="whiteitem Omen" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/c44a7fac6e38189c9d64b3ad4c3af73e4163f2a3ff8c18ab896b5e9af7f0489e" href="Omen_of_the_Liege">군왕의 징조</a></li> <li><a class="whiteitem Omen" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/bbfa574a37505fcf74c744245304a1987a2a9f94720e28819b8e2505c0c32083" href="Omen_of_the_Blackblooded">검은 피의 징조</a></li> <li><a class="whiteitem Omen" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/24789bfbb00930054cf184bdf572af1ed978e96924601a6f9d49993dbb979885" href="Omen_of_Putrefaction">부패의 징조</a></li> <li><a class="whiteitem Omen" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/c4958275a998b954462e29c8b63b4288c766fe16370db9fd823be7153b537149" href="Omen_of_Light">빛의 징조</a></li> <li><a class="whiteitem Omen" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/3eff0a6abec78bd40339fe28ee59a13445dc291b897fb0a344c46899c0860d40" href="Omen_of_Sinistral_Necromancy">좌측 강령술의 징조</a></li> <li><a class="whiteitem Omen" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ced0d1c9c4a0fdd9f3344da0c5e04644bf40dfd707af0203d3225f7c73f720bb" href="Omen_of_Dextral_Necromancy">우측 강령술의 징조</a></li> <li><a class="whiteitem SoulCore" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/cdbc0ecafa1e2a30b820e74a46fa2a6a07c8e764ac7f580f6600308dabe01de8" href="Amanamus_Gaze">아마나무의 응시</a></li> <li><a class="whiteitem SoulCore" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/815ea1945dab2b9ba6da2157add9cc377f8699e3c690738e0d390c8e0e432e6d" href="Tecrods_Gaze">테크로드의 응시</a></li> <li><a class="whiteitem SoulCore" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/48a3e76c39ded6eb6d62b987aaa41152c3291d9b0aaf55be9540a5a0bab09683" href="Kurgals_Gaze">쿠르갈의 응시</a></li> <li><a class="whiteitem SoulCore" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/34d550309711394a710305fcebd68eb16f8820dba1ae57e2967e33620a02227b" href="Ulamans_Gaze">울라만의 응시</a></li></ul></div><div class="py-1 itemList"><ul><li><span class="disabled">화폐</span></li> <li><a class="item_currency StackableCurrency" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/9b492cd5f0ed0ef22ffdb5ff27604b884c666ec4f5647f30e81a0bf21c5588c7" href="Gnawed_Jawbone"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/GnawedJawbone.webp" alt="GnawedJawbone" height="16" />갉힌 턱뼈</a></li> <li><a class="item_currency StackableCurrency" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/c9c4eefca69d69ffc41c65cac61d897e8877ffe28003aadcddf9a5596f641f9c" href="Preserved_Jawbone"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/PreservedJawbone.webp" alt="PreservedJawbone" height="16" />보존된 턱뼈</a></li> <li><a class="item_currency StackableCurrency" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/1234aab3a9a0f27a2ee9be4bf80360b818a32bc9d3ecbbec73532300247158ab" href="Ancient_Jawbone"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/AncientJawbone.webp" alt="AncientJawbone" height="16" />고대 턱뼈</a></li> <li><a class="item_currency StackableCurrency" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/926e8a82a9e180a4ee35503a57eaf84e7e80d84cc84ba1cf4920a3fe6e8150a1" href="Gnawed_Rib"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/GnawedRibs.webp" alt="GnawedRibs" height="16" />갉힌 갈비뼈</a></li> <li><a class="item_currency StackableCurrency" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/c3b8772ccf20e81fbc2ad36b43bb1cca53877f2744b6bf885021cb3f33170616" href="Preserved_Rib"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/PreservedRibs.webp" alt="PreservedRibs" height="16" />보존된 갈비뼈</a></li> <li><a class="item_currency StackableCurrency" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/57268400bac59155ebd90db5ad6dba5a172d12eccebbac0161a0cb3a110be378" href="Ancient_Rib"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/AncientRibs.webp" alt="AncientRibs" height="16" />고대 갈비뼈</a></li> <li><a class="item_currency StackableCurrency" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ad0356ca0a6c1a21c1f89f0ecd30efcf211c7d0de7c917740069ce3812202431" href="Gnawed_Collarbone"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/GnawedClavicle.webp" alt="GnawedClavicle" height="16" />갉힌 빗장뼈</a></li> <li><a class="item_currency StackableCurrency" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/f65d51ecb17d71ac75b45bb67fde8ee1879d3f1a9a9d6907c23a6ebfefed9cba" href="Preserved_Collarbone"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/PreservedCalvicle.webp" alt="PreservedCalvicle" height="16" />보존된 빗장뼈</a></li> <li><a class="item_currency StackableCurrency" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/a69101dbd434b572e68e7269b93be7672d3b0fdd7288ebeba1f37a9202a65874" href="Ancient_Collarbone"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/AncientClavicle.webp" alt="AncientClavicle" height="16" />고대 빗장뼈</a></li> <li><a class="item_currency StackableCurrency" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/f69881bcc470e9483bac22aeff78a1ee8c79411bbffced1d530bd74820c7217e" href="Preserved_Cranium"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/PreservedCranium.webp" alt="PreservedCranium" height="16" />보존된 두개골</a></li> <li><a class="item_currency StackableCurrency" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/3e2406179f9503dacac1f76241ffd8abc77bd1ac2d0ad21457333c465fee30e8" href="Preserved_Vertebrae"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/PreservedSpine.webp" alt="PreservedSpine" height="16" />보존된 등골</a></li> <li><a class="item_currency StackableCurrency" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_BaseItemTypes_hover/ba1cb28e43d067d6c4fa299031b98fd286e8b5c6fb327077d6f060ee8be99b5b" href="Altered_Collarbone"><img loading="lazy" src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachDesecration.webp" alt="BreachDesecration" height="16" />뒤바뀐 빗장뼈</a></li></ul></div><div class="py-1 itemList"><ul><li><span class="disabled">고유</span></li> <li><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/74f35f82953114d994d13a6f42bbe0417fdb6af465d13916cf6a7344aca1b63e" href="Darkness_Enthroned">어둠에 대한 경외</a></li> <li><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/a339923e66ee987f0ed2f990ee55984a661d89ee855d040c2279ee2e0e4447d9" href="Undying_Hate">죽지 않는 증오</a></li> <li><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/74f35f82953114d994d13a6f42bbe0417fdb6af465d13916cf6a7344aca1b63e" href="Darkness_Enthroned">어둠에 대한 경외</a></li> <li><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/74f35f82953114d994d13a6f42bbe0417fdb6af465d13916cf6a7344aca1b63e" href="Darkness_Enthroned">어둠에 대한 경외</a></li> <li><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/74f35f82953114d994d13a6f42bbe0417fdb6af465d13916cf6a7344aca1b63e" href="Darkness_Enthroned">어둠에 대한 경외</a></li> <li><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/74f35f82953114d994d13a6f42bbe0417fdb6af465d13916cf6a7344aca1b63e" href="Darkness_Enthroned">어둠에 대한 경외</a></li> <li><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/128b570c3e4106ba047329c9a6050b62dc3754bf81e5049c27862c04774de4ea" href="Grip_of_Kulemak">쿨레막의 손아귀</a></li> <li><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/d125a521b62c20ffa540731089a3708234d589528b77fdea4403ccd866694319" href="Heart_of_the_Well">우물의 심장</a></li> <li><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/0e4872ff93b802eb80746befd33aac8ea54c7fa1c74c041c0ce24df3f3ffcc1f" href="The_Unborn_Lich">태어나지 않은 리치</a></li> <li><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/34ea4d5bccdb9c96e2c5b8372a9d2c3bfb5aa8bc9896184c4b73da6b13443a8b" href="Unforeseen_Consequences">예기치 못한 결과</a></li> <li><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/128b570c3e4106ba047329c9a6050b62dc3754bf81e5049c27862c04774de4ea" href="Grip_of_Kulemak">쿨레막의 손아귀</a></li> <li><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/128b570c3e4106ba047329c9a6050b62dc3754bf81e5049c27862c04774de4ea" href="Grip_of_Kulemak">쿨레막의 손아귀</a></li> <li><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/128b570c3e4106ba047329c9a6050b62dc3754bf81e5049c27862c04774de4ea" href="Grip_of_Kulemak">쿨레막의 손아귀</a></li> <li><a class="UniqueItems UniqueItem" data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_UniqueItems_hover/128b570c3e4106ba047329c9a6050b62dc3754bf81e5049c27862c04774de4ea" href="Grip_of_Kulemak">쿨레막의 손아귀</a></li></ul></div><div class="py-1 itemList"><ul><li><span class="disabled">보스</span></li> <li><a  data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_MonsterVarieties_hover/bdaac897d2a306c23490ddb0531ca4340cc56eb005cd88b84d8c389e1b53f24d" href="/kr/Vessel_of_Kulemak">쿨레막의 그릇</a></li> <li><a  data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_MonsterVarieties_hover/9e0f9b3941a0fdfb091c43f195c2ad8b8ca0cba8f47eac2cd5bb9ce500cf48a0" href="/kr/Tasgul%2C_Swallower_of_Light">빛을 삼키는 자 타스굴</a></li> <li><a  data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_MonsterVarieties_hover/271eb0578570f8f2d483e9475bcf7da5dc2f1588bcba315a3019cf3ea4bb7d4d" href="/kr/Vandroth%2C_Blackblooded_Enslaver">검은 피의 조종자 반드로트</a></li> <li><a  data-hover="https://cdn.poe2db.tw/cache2/kr/Poe_Data_MonsterVarieties_hover/56339c68d497410c074e1c33b3b4b1d63909da06dc4f8f3338ad5f05b57f9f93" href="/kr/Igrulog%2C_the_Incubator_Queen">부화기 여왕 이그룰로그</a></li></ul></div></div></div></div></div>
+
+<footer class="ccontainer text-center text-lg-left">
+  <div class="card p-4">
+    <div class="row">
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">Sites</h5>
+        <ul class="list-unstyled mb-0">
+          <li> <a target="_blank" href="https://poedb.tw/">poedb.tw</a> </li>
+          <li> <a target="_blank" href="https://tlidb.com/">tlidb.com</a> </li>
+          <!--<li> <a target="_blank" href="https://diablo4.cc/">diablo4.cc</a> </li>-->
+          <li> <a target="_blank" href="https://poe2db.tw/">poe2db.tw</a> </li>
+              <li> <a target="_blank" href="https://paldb.cc/">paldb.cc</a> </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">News</h5>
+        <ul class="list-unstyled mb-0">
+          <li> <a href="news">GGG Tracker</a> </li>
+          <li> <a href="League#ConcurrentPlayers">Concurrent Players</a> </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">About Site</h5>
+        <ul class="list-unstyled mb-0">
+          <li> <a href="privacy">Privacy</a> </li>
+          <li> <a href="patreon">Patreon</a> </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">Community</h5>
+        <ul class="list-unstyled mb-0">
+
+
+
+          <li><a target="_blank" href="https://www.reddit.com/user/chuanhsing">/u/chuanhsing</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+    Copyright &copy; 2014-2026 PoE2DB.
+  </div>
+</footer>
+
+<div style=""></div>
+<div class="clearfix"></div><div id="bottom_banner"></div><script>topbanner970("bottom_banner");</script>
+    </div>
+    </div>
+
+    <a href="#top" id="toTop"><span class="fas fa-arrow-circle-up fa-3x"></span></a>
+<script>
+ $(document).ready(function()
+ {
+    if (window.location.hostname != "poedb.tw" && window.location.hostname != "poe2db.tw") {
+        window.location.href="https://poedb.tw/";
+    }
+ });
+</script>
+    <script src="https://cdn.poe2db.tw/js/poedb_footer.4e9aa29eb48d77c7.js"></script>
+
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495" integrity="sha512-iIg7k2xntmwu6/uSb5tpc/hySgZc4eoL31yB29W6tJFo2akwjPWcEqnCEdJvGexCL0KEQwVYv5BlowfhVz26hg==" data-cf-beacon='{"version":"2024.11.0","token":"369404df4026486bb42f428b903a2162","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

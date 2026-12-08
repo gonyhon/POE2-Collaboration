@@ -1,0 +1,307 @@
+{
+  "query": "Cast on Critical",
+  "supported_by_snapshot": {
+    "query": "Cast on Critical",
+    "direction": "forward",
+    "status": "AUDITED_PARTIAL",
+    "version": "version_unconfirmed",
+    "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+    "limitations_ko": [
+      "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다.",
+      "0.5 baseline과 별도 자료입니다. 추천 보조젬 목록은 포함하지 않습니다.",
+      "전체 수집·Corpus 연결·변형 연결이 불완전하면 그 상태가 우선입니다. 목록에서 관측되지 않음은 장착 불가가 아닙니다."
+    ],
+    "collection_coverage": {
+      "candidate_count": 407,
+      "recorded_pages": 407,
+      "collected_at_range": [
+        "2026-09-08T21:57:30.433091+00:00",
+        "2026-09-08T22:11:17.885531+00:00"
+      ],
+      "manifest_path": "collections/poe2db_supported_by/manifest.json",
+      "unresolved_pages": [],
+      "corpus_link_status": "unconfirmed",
+      "equip_verification": "unconfirmed",
+      "effect_verification": "unconfirmed"
+    },
+    "filters": {
+      "skill_id": null,
+      "support": null
+    },
+    "pages": [
+      {
+        "page_url": "https://poe2db.tw/us/Cast_on_Critical",
+        "page_status": "success",
+        "response": {
+          "requested_url": "https://poe2db.tw/us/Cast_on_Critical",
+          "collected_at": "2026-09-08T21:57:33.463726+00:00",
+          "version": "version_unconfirmed",
+          "response_status": 200,
+          "final_url": "https://poe2db.tw/us/Cast_on_Critical",
+          "error": null,
+          "headers": {
+            "Date": "Tue, 08 Sep 2026 21:57:33 GMT",
+            "Content-Type": "text/html; charset=utf-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "close",
+            "Server": "cloudflare",
+            "Expires": "Wed, 09 Sep 2026 21:57:33 GMT",
+            "Pragma": "cache",
+            "Cache-Control": "max-age=86400",
+            "Set-Cookie": "PHPSESSID=vmva5kouvjvattfrmbjotq6oma; path=/",
+            "Vary": "Accept-Encoding",
+            "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+            "X-Frame-Options": "SAMEORIGIN",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=P%2Flgvm4PZsJjQ3%2B5qnQxeTMEgK5tpQnAUafBEzDXfSUGSgn%2B58zEH1Upzv4nW2wISpZzM9%2FpW7f3VUWGgV3aDKCVXtoHdfiRMrjlmfEMUIiPxfRC6XOUYwPRXa4%3D\"}]}",
+            "cf-cache-status": "DYNAMIC",
+            "CF-RAY": "a38135a59db09a34-HKG",
+            "alt-svc": "h3=\":443\"; ma=86400"
+          },
+          "sha256": "49f14c104d8e55380af2668ad9ef752d764e4fd34c8fda75345780a03664a163",
+          "bytes": 105859,
+          "local_path": "collections/poe2db_supported_by/html/18b437b911f23fc0d22917350fd8c4c2df042f0bf162e262461a56feeeddf935.html"
+        },
+        "version": "version_unconfirmed",
+        "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+        "corpus_link_status": "page_candidate",
+        "corpus_link_explanation_ko": "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다.",
+        "variants": [
+          {
+            "page_url": "https://poe2db.tw/us/Cast_on_Critical",
+            "variant": {
+              "tab_id": "CastonCriticalSkillGemCastOnCritical",
+              "identity": {
+                "Id": "CastOnCriticalStrike",
+                "ItemType": "Metadata/Items/Gems/SkillGemCastOnCritical",
+                "ActiveSkillsCode": "cast_on_critical_strike"
+              },
+              "line": 211
+            },
+            "list_status": "container_present",
+            "equip_verification": "unconfirmed",
+            "effect_verification": "unconfirmed",
+            "explanation_ko": "원문 목록 컨테이너 확보; 내부 효과 동일성·인게임 적용 미확정"
+          }
+        ],
+        "follow_up_sources": [],
+        "sections": [
+          {
+            "container_id": "SupportedBy",
+            "line": 347,
+            "header": "Supported By /34",
+            "declared_count": 34,
+            "raw_row_count": 34,
+            "variant": {
+              "tab_id": "CastonCriticalSkillGemCastOnCritical",
+              "identity": {
+                "Id": "CastOnCriticalStrike",
+                "ItemType": "Metadata/Items/Gems/SkillGemCastOnCritical",
+                "ActiveSkillsCode": "cast_on_critical_strike"
+              },
+              "line": 211
+            },
+            "variant_linkage": "source_tab_order",
+            "variant_linkage_limit": "DOM tab adjacency; no inferred merging across containers",
+            "status": "success",
+            "errors": [],
+            "assigned_variant": {
+              "tab_id": "CastonCriticalSkillGemCastOnCritical",
+              "identity": {
+                "Id": "CastOnCriticalStrike",
+                "ItemType": "Metadata/Items/Gems/SkillGemCastOnCritical",
+                "ActiveSkillsCode": "cast_on_critical_strike"
+              },
+              "line": 211
+            },
+            "source_variant_candidate": {
+              "tab_id": "CastonCriticalSkillGemCastOnCritical",
+              "identity": {
+                "Id": "CastOnCriticalStrike",
+                "ItemType": "Metadata/Items/Gems/SkillGemCastOnCritical",
+                "ActiveSkillsCode": "cast_on_critical_strike"
+              },
+              "line": 211
+            },
+            "total_relations": 34,
+            "displayed_relations": 2,
+            "omitted_relations": 32,
+            "relations": [
+              {
+                "relation_id": "a82c493773923966e9b136a74026496939a0dabedca6879e5d84952ab29c832e",
+                "page_url": "https://poe2db.tw/us/Cast_on_Critical",
+                "final_url": "https://poe2db.tw/us/Cast_on_Critical",
+                "source_path": "collections/poe2db_supported_by/html/18b437b911f23fc0d22917350fd8c4c2df042f0bf162e262461a56feeeddf935.html",
+                "source_sha256": "49f14c104d8e55380af2668ad9ef752d764e4fd34c8fda75345780a03664a163",
+                "collected_at": "2026-09-08T21:57:33.463726+00:00",
+                "container_id": "SupportedBy",
+                "variant": {
+                  "tab_id": "CastonCriticalSkillGemCastOnCritical",
+                  "identity": {
+                    "Id": "CastOnCriticalStrike",
+                    "ItemType": "Metadata/Items/Gems/SkillGemCastOnCritical",
+                    "ActiveSkillsCode": "cast_on_critical_strike"
+                  },
+                  "line": 211
+                },
+                "variant_linkage": "source_tab_order",
+                "row": 0,
+                "line": 359,
+                "original_text": "Vitality I Supports Persistent Buff Skills, causing you to gain Life Regeneration while the Skill is active.",
+                "anchor_count": 2,
+                "support": {
+                  "url": "https://poe2db.tw/us/Vitality_I",
+                  "hover_url": "https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/4a20610f7a1b73c9524f3b402b9d8462af9065637a618bb6e3c4d84698c561a3",
+                  "name": "Vitality I"
+                },
+                "observation": "source_listed",
+                "version": "version_unconfirmed",
+                "equip_verification": "unconfirmed",
+                "effect_verification": "unconfirmed",
+                "corpus_link": {
+                  "status": "unconfirmed",
+                  "candidate_rows": [
+                    {
+                      "row_id": "support_gems:51",
+                      "location": "derived/gems_normalized.json#/rows/531",
+                      "dataset": "support_gems",
+                      "original_href": "/kr/Vitality_I"
+                    }
+                  ],
+                  "basis": "Exact source URL slug candidate only; no support internal ID in list",
+                  "needed": "Verify list hover identity against corpus variant identity"
+                },
+                "section_status": "success",
+                "source_rows": [
+                  0
+                ],
+                "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+                "status_ko": {
+                  "version": "버전 미확정",
+                  "corpus_link": "미확정 — 원본 후보 근거만 보존",
+                  "variant_linkage": "원문 탭 순서 근거만 확보",
+                  "equip_verification": "인게임 장착 미검증 (unconfirmed)",
+                  "effect_verification": "인게임 효과 미검증 (unconfirmed)"
+                },
+                "source_variant_candidate": {
+                  "tab_id": "CastonCriticalSkillGemCastOnCritical",
+                  "identity": {
+                    "Id": "CastOnCriticalStrike",
+                    "ItemType": "Metadata/Items/Gems/SkillGemCastOnCritical",
+                    "ActiveSkillsCode": "cast_on_critical_strike"
+                  },
+                  "line": 211
+                },
+                "assigned_variant": {
+                  "tab_id": "CastonCriticalSkillGemCastOnCritical",
+                  "identity": {
+                    "Id": "CastOnCriticalStrike",
+                    "ItemType": "Metadata/Items/Gems/SkillGemCastOnCritical",
+                    "ActiveSkillsCode": "cast_on_critical_strike"
+                  },
+                  "line": 211
+                },
+                "assignment_scope_ko": "수집 페이지 내부 목록 구분만 적용; Corpus 팝업에 확정 연결하지 않음",
+                "corpus_skill_link": {
+                  "status": "page_candidate",
+                  "explanation_ko": "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다."
+                }
+              },
+              {
+                "relation_id": "c04a9b62b79181705ad351024db15b8c9cb70d40c0c2b6ca35954637b2c77ad6",
+                "page_url": "https://poe2db.tw/us/Cast_on_Critical",
+                "final_url": "https://poe2db.tw/us/Cast_on_Critical",
+                "source_path": "collections/poe2db_supported_by/html/18b437b911f23fc0d22917350fd8c4c2df042f0bf162e262461a56feeeddf935.html",
+                "source_sha256": "49f14c104d8e55380af2668ad9ef752d764e4fd34c8fda75345780a03664a163",
+                "collected_at": "2026-09-08T21:57:33.463726+00:00",
+                "container_id": "SupportedBy",
+                "variant": {
+                  "tab_id": "CastonCriticalSkillGemCastOnCritical",
+                  "identity": {
+                    "Id": "CastOnCriticalStrike",
+                    "ItemType": "Metadata/Items/Gems/SkillGemCastOnCritical",
+                    "ActiveSkillsCode": "cast_on_critical_strike"
+                  },
+                  "line": 211
+                },
+                "variant_linkage": "source_tab_order",
+                "row": 1,
+                "line": 359,
+                "original_text": "Vitality II Supports Persistent Buff Skills, causing you to gain Life Regeneration while the Skill is active.",
+                "anchor_count": 2,
+                "support": {
+                  "url": "https://poe2db.tw/us/Vitality_II",
+                  "hover_url": "https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/f6d68f2107c5c72e35e8018d57c4abd8bbee70c89263378701e01257e54e34f9",
+                  "name": "Vitality II"
+                },
+                "observation": "source_listed",
+                "version": "version_unconfirmed",
+                "equip_verification": "unconfirmed",
+                "effect_verification": "unconfirmed",
+                "corpus_link": {
+                  "status": "unconfirmed",
+                  "candidate_rows": [
+                    {
+                      "row_id": "support_gems:159",
+                      "location": "derived/gems_normalized.json#/rows/639",
+                      "dataset": "support_gems",
+                      "original_href": "/kr/Vitality_II"
+                    }
+                  ],
+                  "basis": "Exact source URL slug candidate only; no support internal ID in list",
+                  "needed": "Verify list hover identity against corpus variant identity"
+                },
+                "section_status": "success",
+                "source_rows": [
+                  1
+                ],
+                "meaning_ko": "PoE2DB의 Supported By 목록에 기재된 지원 관계입니다. 인게임 장착 가능 및 실제 효과는 미검증입니다.",
+                "status_ko": {
+                  "version": "버전 미확정",
+                  "corpus_link": "미확정 — 원본 후보 근거만 보존",
+                  "variant_linkage": "원문 탭 순서 근거만 확보",
+                  "equip_verification": "인게임 장착 미검증 (unconfirmed)",
+                  "effect_verification": "인게임 효과 미검증 (unconfirmed)"
+                },
+                "source_variant_candidate": {
+                  "tab_id": "CastonCriticalSkillGemCastOnCritical",
+                  "identity": {
+                    "Id": "CastOnCriticalStrike",
+                    "ItemType": "Metadata/Items/Gems/SkillGemCastOnCritical",
+                    "ActiveSkillsCode": "cast_on_critical_strike"
+                  },
+                  "line": 211
+                },
+                "assigned_variant": {
+                  "tab_id": "CastonCriticalSkillGemCastOnCritical",
+                  "identity": {
+                    "Id": "CastOnCriticalStrike",
+                    "ItemType": "Metadata/Items/Gems/SkillGemCastOnCritical",
+                    "ActiveSkillsCode": "cast_on_critical_strike"
+                  },
+                  "line": 211
+                },
+                "assignment_scope_ko": "수집 페이지 내부 목록 구분만 적용; Corpus 팝업에 확정 연결하지 않음",
+                "corpus_skill_link": {
+                  "status": "page_candidate",
+                  "explanation_ko": "이름·slug 검색은 페이지 수준 후보입니다. source_tab_order는 원문 탭 순서 연결이며 Corpus 내부 효과 동일성이나 인게임 적용 확정이 아닙니다."
+                }
+              }
+            ],
+            "explanation_ko": "수집 페이지의 내부 식별자별 목록입니다. Corpus 팝업 확정 연결은 아닙니다."
+          }
+        ],
+        "page_total_relations": 34,
+        "page_displayed_relations": 2
+      }
+    ],
+    "total_relations": 34,
+    "displayed_relations": 2,
+    "support_filter_candidates": null,
+    "total_pages": 1,
+    "displayed_pages": 1,
+    "query_status": "source_listed_with_unconfirmed_linkage",
+    "omitted_relations": 32,
+    "display_notice_ko": "생략된 관계가 없는 관계를 뜻하지 않습니다. --relation-limit과 --limit을 늘려 확인하세요."
+  }
+}

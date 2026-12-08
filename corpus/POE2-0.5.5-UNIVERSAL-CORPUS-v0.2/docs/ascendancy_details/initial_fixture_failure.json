@@ -1,0 +1,21 @@
+{
+  "command": [
+    "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "scripts",
+    "-p",
+    "test_ascendancy_*.py",
+    "-v"
+  ],
+  "exit_code": 1,
+  "phase": "신규 테스트 fixture 준비",
+  "observed_diagnostic": "AssertionError: 1 not greater than 1",
+  "cause": "Called Shots는 popup 복수이나 implicitMod가 1개; Warcallers Bellow로 fixture를 교체",
+  "production_data_changed": false
+}

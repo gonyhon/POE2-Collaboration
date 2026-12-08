@@ -1,0 +1,148 @@
+{
+  "status": "self_verified_independent_review_pending",
+  "checks": [
+    {
+      "check": "대표 원문 발생 위치·순서·대상·이름·stats 대조",
+      "node": "47753",
+      "relations": 4,
+      "targets": 2,
+      "pass": true
+    },
+    {
+      "check": "대표 원문 발생 위치·순서·대상·이름·stats 대조",
+      "node": "35653",
+      "relations": 8,
+      "targets": 3,
+      "pass": true
+    },
+    {
+      "check": "대표 원문 발생 위치·순서·대상·이름·stats 대조",
+      "node": "root",
+      "relations": 12,
+      "targets": 6,
+      "pass": true
+    },
+    {
+      "check": "대표 원문 발생 위치·순서·대상·이름·stats 대조",
+      "node": "50459",
+      "relations": 17,
+      "targets": 9,
+      "pass": true
+    },
+    {
+      "check": "self-loop·중복 인덱스·root 비대칭·미해결 group 맥락·한국어 미대응·빈 stats·공간 구분·표시 제한",
+      "pass": true
+    },
+    {
+      "check": "실제 CLI Markdown/JSON 상태·대상·원문 관계 및 기존 이름/pointer/한국어 효과 검색",
+      "commands": 17,
+      "pass": true
+    }
+  ],
+  "commands": [
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py /nodes/47753 --character --character-neighbors --limit 30 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/character_neighbors/evidence/general.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py /nodes/47753 --character --character-neighbors --limit 30",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/character_neighbors/evidence/general.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py /nodes/35653 --character --character-neighbors --limit 30 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/character_neighbors/evidence/self_loop.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py /nodes/35653 --character --character-neighbors --limit 30",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/character_neighbors/evidence/self_loop.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py /nodes/root --character --character-neighbors --limit 30 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/character_neighbors/evidence/root.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py /nodes/root --character --character-neighbors --limit 30",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/character_neighbors/evidence/root.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py /nodes/50459 --character --character-neighbors --limit 30 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/character_neighbors/evidence/asymmetry.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py /nodes/50459 --character --character-neighbors --limit 30",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/character_neighbors/evidence/asymmetry.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py /nodes/root --character --character-neighbors --limit 1 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/character_neighbors/evidence/limited.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py /nodes/root --character --character-neighbors --limit 1",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/character_neighbors/evidence/limited.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py /skillOverrides/390 --character --character-neighbors --limit 30 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/character_neighbors/evidence/invalid_space.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py /skillOverrides/390 --character --character-neighbors --limit 30",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/character_neighbors/evidence/invalid_space.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py /nodes/not_in_source --character --character-neighbors --limit 30 --json",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/character_neighbors/evidence/not_found.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py /nodes/not_in_source --character --character-neighbors --limit 30",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/character_neighbors/evidence/not_found.md"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"Fire Penetration\" --character --json --limit 3",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/character_neighbors/evidence/existing_name.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py /nodes/47753 --character --json --limit 3",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/character_neighbors/evidence/existing_pointer.json"
+    },
+    {
+      "command": "C:\\Users\\gonyh\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -X utf8 -B scripts/search_corpus.py \"화염 저항 8%\" --korean-passives --json --limit 3",
+      "exit_code": 0,
+      "stderr": "",
+      "output": "docs/character_neighbors/evidence/existing_korean.json"
+    }
+  ],
+  "protected_inputs": 10,
+  "changed": []
+}
