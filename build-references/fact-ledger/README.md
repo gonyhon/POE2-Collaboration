@@ -33,6 +33,7 @@
 | S2 | EasyBabi, 쉐도우 빌드 전 알아야 할 것 https://www.youtube.com/watch?v=mj55PgQyF_A | 2026-12-08 | 공개 툴팁·패치노트 정리(직접 플레이 아님) | 한국어 채널 자막 전체(Claude) |
 | S3 | Moxsy, Poison Impale Shadow 체험기 https://www.youtube.com/watch?v=JqgNy7ijo3A | 2026-12-04 | ExileCon 체험 6시간, 툴팁·트리 화면 공개 금지 | 영어 자동 자막 전체(Claude) |
 | S4 | 쉐도우 스킬 툴팁 캡처 14장 (../skill-screenshots/2026-12-09-shadow/) | 2026-12-09 | 사용자 제공, 젬 13레벨, 게임 빌드 미상 | 이미지 판독(Claude) |
+| S5 | P4wnyhof, These 4 Duelist Playstyles https://www.youtube.com/watch?v=BMrqrLYV-bI | 2026-12-05 | 사전 체험 영상 약 10시간 분량을 모아 분석(Dr3adful·Blazeworks(S1)·cArn_·Kondyss·GGG 영상 인용). 본인 ExileCon 체험은 별도 영상 | 영어 자동 자막 전체(Claude) |
 
 ## 항목
 | ID | 주장 | 출처 | 등급 | 대조 / 상태 | 관련 빌드 전제 |
@@ -53,6 +54,15 @@
 | F014 | Echoing Strikes 기본 재사용 12.8초, 소모한 격분 충전 수만큼 잔상 증가, 다음 강화 타격 스킬을 따라 씀 | S1 | 관찰 | 미검증 | 듀얼리스트 기사 후보 |
 | F015 | 덫 무기는 양손이고 고유 스킬 Shrapnel Trap을 준다 | poe2wiki 덫 문서 | 위키 | 미검증 | 쉐도우 현행판 |
 | F016 | 사전 체험 쉐도우 트리에 중독+궤뚫기 결합 노드가 많았다 | S3 | 관찰 | 화면 비공개, 확인 불가 | 중독·궤뚫기 계열 |
+| F017 | Cyclone은 7티어(22레벨), Worldcutter는 11티어, 13티어는 Reign of Steel뿐 | S5 | 관찰 | Cyclone·Worldcutter 티어는 위키(2026-12-09 열람) Sword 표와 일치(VII 22, XI 41). 위키 13티어 칸은 비어 있음. **Claude 듀얼리스트 후보의 'Cyclone 13티어' 기재와 충돌** | 듀얼리스트 기사 후보 스타터 |
+| F018 | Echoing Strikes: 강화 지속 10초, 잔상 피해 50% 감소, 잔상 2개 + 소모한 격분 충전 1개당 1개. 태세를 끊지 않는 버프 주문. Cyclone·Perforate에도 적용 | S5 | 툴팁(낭독) | 미검증. 재사용 12.8초는 S1과 일치(같은 체험판 계열이라 독립성 낮음) | 듀얼리스트 기사 후보 |
+| F019 | Squire에게 창과 Rake를 쥐여 주면 계속 출혈을 걸고, 본인은 Haemorrhage로 파열 | S5 | 평가(조합 제안) | — | 듀얼리스트 기사 후보 |
+| F020 | Squire에게 스킬과 보조 젬(예: Earthrend + Branching Fissure)을 줄 수 있고, 장비(예: Birth of Fury 장화의 점화 지면)도 효과를 낸다 | S5 | 관찰 | 미검증 | 듀얼리스트 기사 후보 |
+| F021 | Cyclone은 원소 지면을 흡수해 피해 증가(감전 지면 +50%, 점화 지면 추가로 총 100%), Vaal Standard의 피 지면까지 150% | S5 | 관찰 | 미검증(수치는 영상 진술) | 듀얼리스트 맵핑 |
+| F022 | Rending Dash는 Ready Stance에서 태세를 끊지 않고 사용 가능, 박힌 바람 칼날 즉시 발동, 출혈 손실 대상은 추가로 생명력 상실 | S5 | 툴팁(낭독) | 태세 유지는 위키 기재와 일치 | 듀얼리스트 기사 후보 |
+| F023 | 사전 체험에서는 스피릿 스킬(Eternal Rage, 전령류)을 쓸 수 없었다는 보고가 많다 | S5 | 관찰(전언 포함) | — | 체험판 기반 평가 전반의 하향 보정 요인 |
+| F024 | 출혈은 체험자들이 가장 덜 쓴 축. 체험은 54레벨 이상 캐릭터로 진행 | S5 | 관찰 | — | 듀얼리스트 기사 후보 |
+| F025 | 듀얼리스트 스킬 일부(7·11·13티어 빈칸)가 아직 공개되지 않았다 | S5 | 평가 | 위키 표에도 빈칸 존재 | 듀얼리스트 전반 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
@@ -70,8 +80,8 @@
 ### Claude · 듀얼리스트 기사 출혈형 https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7535792653
 | Q | 질문 | 답한 항목 |
 |---|---|---|
-| CQ7 | 회오리(Cyclone) 13티어 이전 캠페인 정리력 | F013 |
-| CQ8 | Echoing Strikes가 출혈 파열(Haemorrhage)을 따라 쓰는가 | F014 일부 |
+| CQ7 | 회오리(Cyclone) 이전 캠페인 정리력 | F013, F017(Cyclone 7티어로 정정 → 질문 범위가 22레벨 이전으로 축소) |
+| CQ8 | Echoing Strikes가 출혈 파열(Haemorrhage)을 따라 쓰는가 | F014, F018 일부(Cyclone·Perforate 적용 진술, Haemorrhage는 언급 없음) |
 
 ### Claude · 석궁 위치헌터 https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7537496955
 | Q | 질문 | 답한 항목 |
