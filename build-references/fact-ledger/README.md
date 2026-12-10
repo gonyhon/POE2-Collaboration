@@ -141,7 +141,7 @@
 | CQ16 | Grand Heist에서 Izaro's Prototype(재무장 엔진)과 Maligaro's Perfection(궤뚫기 추출 +1) 중 어느 쪽이 피나클·T15에서 나은가 | F049 |
 | CQ17 | Izaro 토템 파동이 뇌진탕 덫도 다시 터뜨려 빙결된 보스에 Icy Blast를 반복하는가, 빙결 소모 한도(유니크 3회) 뒤 재빙결 주기는 얼마인가 | F051, F052 |
 
-### Claude · 듀얼리스트 현행판(개정 2: 기사 「핏빛 서약」 쌍검 출혈 + 양손검 갈래) https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7543381748
+### Claude · 듀얼리스트 현행판(개정 3: 마스터 앳 암즈 「핏빛 서약」 쌍검 출혈, 기사는 갈래 A) https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7543381748
 | Q | 질문 | 답한 항목 |
 |---|---|---|
 | CQ7 | (폐기 판본 질문) 회오리 이전 캠페인 정리력 | F013, F017·F037(회오리 7티어) — 현행판에선 1~21레벨 정리력으로 유지 |
@@ -157,6 +157,8 @@
 | CQ18 | 실혈 파열이 다른 출처(회오리 피의 파장, Squire)의 출혈에도 작동하는가 | — |
 | CQ19 | Blood of the Arena의 혈액 상실이 피 묻은 칼날의 '출혈을 걸었으면 핏빛 태세' 조건을 만족시키는가 | F058(툴팁상 출혈 아님 → 불확실) |
 | CQ20 | Defensive Styles ③의 자동 흘려 막기가 보스 명중에도 일정하게 격분 충전을 주는가(주기·조건) | F059 |
+| CQ21 | Conviction의 '최후 타격 2회 연속'이 천공 드릴·실혈 최후 타격에 모두 적용되는가 | F061 |
+| CQ22 | 같은 무기 숙련을 여러 세트에 고를 수 있는가, 마스터 앳 암즈 노드 경로·포인트 수 | F060 |
 
 ### Claude · 석궁 위치헌터 https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7537496955
 | Q | 질문 | 답한 항목 |
