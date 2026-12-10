@@ -143,6 +143,10 @@
 | F092 | 무기 세트 패시브: 트리 포인트 일부를 세트 1 / 세트 2 전용으로 지정할 수 있고, 각 스킬도 어느 세트에서 쓸지 지정한다(표식은 세트 2, 주력은 세트 1 식으로 배분) | S19 | 관찰(0.x 게임 내 기능 설명) | 0.x 기존 기능. 마스터 앳 암즈 세트 3·세트 포인트 6점(F077)과의 관계는 미확인 | 듀얼리스트 CQ15, CQ22 |
 | F093 | 젬 티어별 요구 레벨(0.5.5 데이터): I 1 · III 7 · IV 11 · V 15 · VII 23 · VIII 27 · IX 32 · XI 42 · XIV 59. 정신력 스킬 Herald of Blood·Attrition·Wind Dancer 11레벨(30), Time of Need 27레벨(30), Bloodhound's Mark 32레벨 | S18 | 툴팁(0.5.5) | **F017(위키: 회오리 VII 22, 세계절단자 XI 41)과 1 차이.** 1.0 레벨은 출시 후 확인 | 듀얼리스트 레벨링 기준점 |
 | F094 | 한손검 베이스(0.5.5 추출, 드롭 레벨/기본 DPS): Shortsword 1/11.6, Broadsword 6/16.8, Vampiric Blade 11/23.2, Scimitar 16/28.7, Charred Shortsword 21/42.4, Sickle Sword 28/42.0, Falchion 33/48.0, Treasured Blade 40/55.8, Messer 52/68.8, Dark Blade 65/83.7. 1.0 미리보기: Cutlass 45(61.5, 내재 "준비 태세 이동 감속 25% 감소"), Kopis 51(60.2, 치명 8%), Runic Shortsword 약 60(소켓 +1), Commander Sword(Rally) | S20 | 툴팁(0.5.5 추출) / 관찰(1.0 스크린샷) | 사이트가 "바뀔 가능성 높음"으로 표시. 미검증 | 듀얼리스트 무기 투자 기준점 |
+| F095 | (사용자 플레이 경험) 공성 폭포(Siege Cascade)처럼 탄을 쏘아 올려 바닥에 깔고 터뜨리는 방식은 답답하다. 공격 속도·투사체 속도가 빨라야 한다. 사격 중 이동 속도가 느려진다. 피해가 모자라면 몹에게 몰린다. 보스가 움직이는 동안은 피해를 넣기 어렵고, 보스가 멈췄을 때 폭딜이 들어가야 한다 | 대곤님(채팅, 2026-12-10) | 전언(직접 플레이) | 0.x 플레이 기준. Stormblast는 직접 써 본 것이 아니라 Siege Cascade와 비슷한 방식이라는 판단 | 석궁 재설계 요구 조건 |
+| F096 | Stormblast Bolts 1.0: 아크 공격(예: Galvanic Rounds 연쇄)에 맞아도 기폭, 폭발 267~632%(9~20레벨), Detonator 기폭 시 30% 증폭, 11티어. 0.5.5 툴팁: 목표 지점 **주변에 착지**, 한 클립 5발, 이동 중 사용 가능 | 패치노트 원문, S18 | 원문 / 툴팁(0.5.5) | 원문 일치. "chained to from Galvanic Rounds" 문구는 볼트가 연쇄 대상이 된다는 뜻일 **가능성** → CQ9 부분 답 | 석궁 보스 폭딜 |
+| F097 | 이동 중 스킬 사용 감속 감소: Pathfinder Running Assault 40% 감소(1.0, 이전 30%), 마스터 앳 암즈 Pinpoint 숙련 20% 감소(F078). 둘 다 직업 무관 무기에 적용되는지는 문구상 제한 없음 | 패치노트 원문, S15·S16 | 원문 / 툴팁 | 미검증 | 석궁 이동 감속 대책 |
+| F098 | 석궁 탄약 투사체 속도(0.5.5, m/s): Galvanic Shards 50, High Velocity Rounds 42, Fragmentation Rounds 40, Shockburst Rounds(1.0 Galvanic Rounds) 35(공격 속도 400%), Incendiary Shot 34.2, Armour Piercing Rounds 32.5(공격 속도 425%), Permafrost Bolts 28, Explosive Shot 23.4(공격 속도 70%). 석궁 계열 Detonator 태그: Explosive Shot, Explosive Grenade | S18 | 툴팁(0.5.5) | 1.0 이름 변경: Shockburst Rounds ↔ Galvanic 계열 이름 교환(원문). 수치 미검증 | 석궁 재설계 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
@@ -182,7 +186,7 @@
 ### Claude · 석궁 위치헌터 https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7537496955
 | Q | 질문 | 답한 항목 |
 |---|---|---|
-| CQ9 | 보스 단일 상황에서 Galvanic Rounds 연쇄 대상이 없을 때 Stormblast Bolts 기폭 수단 | — |
+| CQ9 | 보스 단일 상황에서 Galvanic Rounds 연쇄 대상이 없을 때 Stormblast Bolts 기폭 수단 | F096(볼트가 연쇄 대상일 가능성 — 부분) |
 
 다른 참여자(Codex, 워크 등)는 자기 빌드의 질문 목록을 같은 형식으로 추가한다.
 
