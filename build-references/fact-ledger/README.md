@@ -38,6 +38,8 @@
 | S7 | Fubgun, The Biggest Changes in the 1.0 Patch Notes https://www.youtube.com/watch?v=57wo0UlIRuM | 2026-12-08 | 패치노트 해설(체험 아님). 신규 직업은 다루지 않음 | 영어 자동 자막 전체(Claude) |
 | S8 | 게임의 시작은 4Easy, 부산 쇼케이스 듀얼리스트 검 스킬 16종 https://www.youtube.com/watch?v=zwD9tGPZ_Dc | 2026-11-26 | 11/19 부산 쇼케이스 직접 플레이 + 한글 툴팁 정리(젬 13레벨, 액트 표기는 0.5 캠페인 기준) | 한국어 자동 자막 전체 + 사용자 제공 화면 캡처 17장 판독(Claude) |
 | S9 | Path of Exile 공식, Duelist Deep Dive & 0.5.5 Event League https://www.youtube.com/watch?v=WMo3RYyr4vY | 2026-08-27 | **개발사 공식 시연**(조너선 로저스·마크 로버츠). 1.0 출시 3.5개월 전 판본, 전직 미적용 빌드 | 공식 한국어 자막 전체(Claude). 화면 미확인 |
+| S10 | P4wnyhof, Master at Arms Just Nuked My PoE 2 Duelist Plans https://www.youtube.com/watch?v=Pizopvaz4Xs | 2026-12-09 | 공식 공개(2026-12-10, X 게시) 노드 해설·평가. 체험 아님 | 영어 자동 자막 전체(Claude) |
+| S11 | vaal.tools 마스터 앳 암즈 페이지 https://vaal.tools/release-1-0/master-at-arms/ | 2026-12-10 열람 | 공식 공개 이미지(Part 1~5)를 옮긴 툴팁 | 페이지 본문 열람(Claude) |
 | S9 | Fubgun, Shadow is Broken, My League Start Plans for 1.0 https://www.youtube.com/watch?v=B0ZDPKvdfjo | 2026-12-09 | 리그 스타터 계획 해설(체험 아님). 트리·젬 데이터 공개 전 계획이라 본인도 변경 가능성 언급 | 영어 자동 자막 전체(Claude). 화면은 보지 않음 |
 | S10 | P4wnyhof, I Tested 8 PoE 2 1.0 Starters. The Patch Notes Killed One https://www.youtube.com/watch?v=JyKH1gUvn3E | 2026-12-09 | 0.5 캠페인으로 스타터 8종을 1~4막 플레이한 뒤 1.0 패치노트 영향 해설(1.0 체험 아님) | 영어 자동 자막 전체(Claude). 화면은 보지 않음 |
 
@@ -115,6 +117,14 @@
 | F054 | 개발진 엔드게임 예시 ①: 대지 분리 + 카옴의 광기 혈통 보조, 칼날 도관(+우주의 영사기 보조로 원거리), '전투 격분'으로 격분 충전 → 모래 휩쓸기로 모래 태세 → 칼날 내리꽂기 모래 폭풍. 신규 보조 '모래 폭풍'(모래 원반에 번개), 매장된 칼날 근처 명중 시 격노가 쌓이는 신규 주요 패시브, 검 소나기로 매장된 칼날을 까는 스킬(자막 '강철의 지배' — 강철 비로 추정) | S9 | 원문(공식 시연) / 평가(조합) | 미검증. 조합 자체는 '평가'로 취급 | 듀얼리스트 모래 축 |
 | F055 | 개발진 엔드게임 예시 ②: 고유 검 '오로의 희생'(화염 피해, 신규 스킬 지옥불 걸음, 희생의 불길 최대 시 격분 충전) → 피 묻은 칼날로 핏빛 태세 → 회오리바람. 출혈을 화염 피해 기반으로 바꾸는 고유 반지, 원소 지대용 고유 아이템. 메아리치는 타격으로 격분 소모 | S9 | 원문(공식 시연) / 평가(조합) | 미검증 | 듀얼리스트 핏빛 축 |
 | F056 | 시연 빌드들은 전직을 하나도 쓰지 않은 상태 | S9 | 원문 | — | 체험·시연 성능 평가 보정 |
+| F057 | 마스터 앳 암즈 노드: Formative Years(택1: Blades of the Blackguard / Blood of the Arena / Sand of the Dunes), Defensive Styles(택1), Manifold Master, Lessons in War(택1: 던지는 무기 3종 + 각 강화 4개), Traditions of Combat(택1: Vaal / Maraketh / Karui Artefacts) | S11 | 툴팁(공식 공개 이미지 전사) | 노드 경로·포인트 수 미확인 | 듀얼리스트 전직 선택 |
+| F058 | **Blood of the Arena: 물리 명중이 '혈액 상실(Blood Loss)'을 유발**(물리 피해의 20%), 처치 시 혈액 상실의 32% 흡수, 소모된 혈액 상실의 18% 흡수 | S11 | 툴팁 | **S10의 "모든 물리 명중이 출혈 → 피 묻은 칼날이 항상 핏빛 태세" 해석과 다름.** 툴팁은 출혈(Bleeding)이 아니라 혈액 상실. 피 묻은 칼날의 핏빛 진입 조건은 "출혈을 걸었을 때"이므로 이것만으로 패링 생략은 **불확실** | 듀얼리스트 핏빛 축, 찢는 질주(혈액 상실 70% 소모)와 연계 |
+| F059 | Defensive Styles ③: 최근 막지 않았으면 다음 명중을 자동으로 흘려 막음(Deflect), 막으면 격분 충전 1(최근 막지 않았을 때) | S11 | 툴팁 | 'recently' 기준(통상 4초)은 S10 진술. 미검증 | **듀얼리스트 핏빛 진입: 격분 충전 → 피 묻은 칼날 출혈 폭발 → 핏빛 태세(패링 없이)** |
+| F060 | Manifold Master: 무기 세트 1개 추가(총 3), 세트마다 무료 무기 숙련 1개, 무기 속성 요구 20% 감소, 패시브 6점이 무기 세트 포인트로 | S11 | 툴팁 | — | 듀얼리스트 다중 세트 |
+| F061 | 무기 숙련: Conviction(혈액 상실 20% 처치 흡수, 물리 피해 행운, **최후 타격 2회 연속**), Determination(존재 범위 처치 시 위협, 패리 디버프 +1초, 타격 6초마다 흡혈 강화), Pinpoint(점화 지속 20%, 재사용 회복 20%, 이동 중 스킬 감속 20% 감폭), Ruin(타격 범위 피해, 처치 시 영광 1, 함성이 공격 1회 추가 강화), Malice, Consideration, Bombardment | S11 | 툴팁 | — | 듀얼리스트(천공 드릴·실혈 최후 타격 2회) |
+| F062 | Lessons in War 던지는 무기: Conduit(타격·투사체로 번개), Forge(타격 시 화염 섬광, 강타 시 용암), Tempest(투사체 복사·강타 시 얼음). 던진 무기는 회수 전까지 공격 불가 | S11 | 툴팁 | — | 다중 세트 전제 |
+| F063 | Traditions: Vaal(공격 명중 시 출혈 악화 10%, 무기 속성 요구 30% 감소, 화염 피해로도 생명력 흡수), Maraketh(냉기가 인화성·점화에 기여, 모래 원반이 바람 칼날 1, 힘 15%), Karui(최대 생명력 +200, 생명력 비용의 15% 물리 피해, 마나 플라스크로 보호막) | S11 | 툴팁 | — | 듀얼리스트 |
+| F064 | P4wnyhof 평가: 마스터 앳 암즈가 기사보다 모든 면에서 낫다. 본인 계획은 피 묻은 칼날 → 실혈·천공 → 회오리·메아리치는 타격 → 세트 2 세계절단자 | S10 | 평가 | — | — |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
@@ -145,6 +155,8 @@
 | CQ16 | 출시판에서 쌍검이 패링을 주는가(개정 2 기본 축의 핵심 전제) | F049(공식 시연, 8월 판본) vs F046(0.5.5 툴팁) — 충돌 |
 | CQ17 | Righteous Bastion(막은 피해 → 보호막)이 패링 막기에도 적용되는가 | — |
 | CQ18 | 실혈 파열이 다른 출처(회오리 피의 파장, Squire)의 출혈에도 작동하는가 | — |
+| CQ19 | Blood of the Arena의 혈액 상실이 피 묻은 칼날의 '출혈을 걸었으면 핏빛 태세' 조건을 만족시키는가 | F058(툴팁상 출혈 아님 → 불확실) |
+| CQ20 | Defensive Styles ③의 자동 흘려 막기가 보스 명중에도 일정하게 격분 충전을 주는가(주기·조건) | F059 |
 
 ### Claude · 석궁 위치헌터 https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7537496955
 | Q | 질문 | 답한 항목 |
