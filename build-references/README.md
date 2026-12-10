@@ -9,6 +9,7 @@
 | [쉐도우 스킬 스크린샷 14장](skill-screenshots/2026-12-09-shadow/README.md) | 2026-12-09 사용자 제공 한국어 툴팁 원본·스킬 목록·SHA-256 | 캡처는 젬 13레벨. 게임 빌드·수치 보정·출시판 실제 작동 미검증 |
 | [듀얼리스트 검 스킬 16종 (부산 쇼케이스)](skill-screenshots/2026-11-19-busan-duelist-swords/README.md) | 2026-12-09 사용자 제공 영상 캡처 17장(4Easy, 11/19 부산 쇼케이스 판본) 전사, 영상 메커니즘 설명 정리, SHA-256 | 젬 13레벨·쇼케이스 판본. 출시판 미검증 |
 | [마스터 앳 암즈 공식 공개 이미지 5장](skill-screenshots/2026-12-10-master-at-arms-reveal/README.md) | 2026-12-10 사용자 제공 캡처, vaal.tools 전사와 대조, 트리 구조 판독 | 공식 공개 판본, 구조는 일부 추정 |
+| [1.0 신규 전직 원문 (듀얼리스트·쉐도우)](ascendancies-1.0/README.md) | Knight·Master at Arms·Assassin·Infiltrator 노드와 부여 스킬의 영문 원문 그대로. 번역·평가 없음 | 문구 출처(vaal.tools 전사)와 공식 이미지 대조 범위, Knight 일부 노드는 공식 이미지 아님 |
 | [1.0 사실 장부](fact-ledger/README.md) | 사전 체험 영상·툴팁·개발자 발언의 메커니즘 주장, 등급·대조 결과, 빌드별 미확인 전제 질문 목록 | 등급(원문·툴팁·위키·관찰·전언·평가)과 사전 체험판 꼬리표 |
 | [코퍼스 색인](../corpus/README.md) | 스킬·보조젬·아이템·패시브와 공지 변경층 | 과거 snapshot과 현행 데이터 구분 |
 | [자료 충족도 점검](../reviews/TASK-001/codex/REPORT.md) | 확인된 범위와 설계에 필요한 공백 | 새 자료가 공백을 실제로 해소했는지 |
