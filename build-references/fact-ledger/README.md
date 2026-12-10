@@ -131,7 +131,7 @@
 | CQ16 | Grand Heist에서 Izaro's Prototype(재무장 엔진)과 Maligaro's Perfection(궤뚫기 추출 +1) 중 어느 쪽이 피나클·T15에서 나은가 | F049 |
 | CQ17 | Izaro 토템 파동이 뇌진탕 덫도 다시 터뜨려 빙결된 보스에 Icy Blast를 반복하는가, 빙결 소모 한도(유니크 3회) 뒤 재빙결 주기는 얼마인가 | F051, F052 |
 
-### Claude · 듀얼리스트 현행판(기사 「모래와 영광」 양손검) https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7543381748
+### Claude · 듀얼리스트 현행판(개정 2: 기사 「핏빛 서약」 쌍검 출혈 + 양손검 갈래) https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7543381748
 | Q | 질문 | 답한 항목 |
 |---|---|---|
 | CQ7 | (폐기 판본 질문) 회오리 이전 캠페인 정리력 | F013, F017·F037(회오리 7티어) — 현행판에선 1~21레벨 정리력으로 유지 |
@@ -142,6 +142,9 @@
 | CQ13 | 기사 전직 포인트 배치·노드 연결 | F047 |
 | CQ14 | 무기 세트를 바꿔도 준비·핏빛·모래 태세가 유지되는가(갈래 B 성립 조건) | S8 관찰 진술, F051(공식 시연 간접 시사). **F049로 쌍검 단일 세트 핏빛 회오리가 가능해져 질문의 중요도 하락** |
 | CQ15 | 무기 세트 교체 지연과 세트별 패시브 포인트 배분 비용 | — |
+| CQ16 | 출시판에서 쌍검이 패링을 주는가(개정 2 기본 축의 핵심 전제) | F049(공식 시연, 8월 판본) vs F046(0.5.5 툴팁) — 충돌 |
+| CQ17 | Righteous Bastion(막은 피해 → 보호막)이 패링 막기에도 적용되는가 | — |
+| CQ18 | 실혈 파열이 다른 출처(회오리 피의 파장, Squire)의 출혈에도 작동하는가 | — |
 
 ### Claude · 석궁 위치헌터 https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7537496955
 | Q | 질문 | 답한 항목 |
