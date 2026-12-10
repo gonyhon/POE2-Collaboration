@@ -147,6 +147,8 @@
 | F096 | Stormblast Bolts 1.0: 아크 공격(예: Galvanic Rounds 연쇄)에 맞아도 기폭, 폭발 267~632%(9~20레벨), Detonator 기폭 시 30% 증폭, 11티어. 0.5.5 툴팁: 목표 지점 **주변에 착지**, 한 클립 5발, 이동 중 사용 가능 | 패치노트 원문, S18 | 원문 / 툴팁(0.5.5) | 원문 일치. "chained to from Galvanic Rounds" 문구는 볼트가 연쇄 대상이 된다는 뜻일 **가능성** → CQ9 부분 답 | 석궁 보스 폭딜 |
 | F097 | 이동 중 스킬 사용 감속 감소: Pathfinder Running Assault 40% 감소(1.0, 이전 30%), 마스터 앳 암즈 Pinpoint 숙련 20% 감소(F078). 둘 다 직업 무관 무기에 적용되는지는 문구상 제한 없음 | 패치노트 원문, S15·S16 | 원문 / 툴팁 | 미검증 | 석궁 이동 감속 대책 |
 | F098 | 석궁 탄약 투사체 속도(0.5.5, m/s): Galvanic Shards 50, High Velocity Rounds 42, Fragmentation Rounds 40, Shockburst Rounds(1.0 Galvanic Rounds) 35(공격 속도 400%), Incendiary Shot 34.2, Armour Piercing Rounds 32.5(공격 속도 425%), Permafrost Bolts 28, Explosive Shot 23.4(공격 속도 70%). 석궁 계열 Detonator 태그: Explosive Shot, Explosive Grenade | S18 | 툴팁(0.5.5) | 1.0 이름 변경: Shockburst Rounds ↔ Galvanic 계열 이름 교환(원문). 수치 미검증 | 석궁 재설계 |
+| F099 | 방어구 파괴 1.0: **효과는 상향** — 완전 파괴 시 받는 물리 피해 25% 증가(이전 20%), 방어구 파괴·완전 파괴 기본 지속 15초(이전 12초), Riven·Sundered Armour가 완전 파괴 지속을 갱신하고 그 지속을 물려받음(이전 6초 등으로 만료), High Velocity Rounds의 Riven Armour 15초·갱신. **공급원은 하향** — 패시브 트리의 방어구 파괴 공급원 삭제, Armour Break I~III 보조 젬 획득 불가, Mark for Death는 "받는 방어구 파괴 30~40% 증가"로 변경, Rolling Slam·Wind Blast·Skeletal Reaver 파괴량 감소 | 패치노트 원문, 대곤님("방어구 파괴 버프") | 원문 / 전언 | 원문 일치. 사용자 진술은 효과 쪽과 일치, 공급원 감소는 별도 | 석궁 물리 축(Armour Piercing Rounds → High Velocity Rounds) |
+| F100 | 석궁 재장전: 탄약 스킬은 다른 탄약을 쓰는 동안 뒤에서 재장전(F058) → **탄약을 바꾸는 즉시 발사 가능**. 별도로, 석궁의 재장전 속도 증가 옵션이 두 배로 적용되던 버그 수정(체감 하향). 베이스별 재장전 시간 변경(예: Dyad 1.1→0.8초, Bleak·Desolate 0.8→1.0초, Runemastered Dyad 0.75→0.5초) | 패치노트 원문, 대곤님 | 원문 / 전언 | 원문 일치 | 석궁 탄약 교대 운용 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
