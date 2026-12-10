@@ -46,6 +46,7 @@
 | S17 | Path of Exile 공식, The Infiltrator Ascendancy Showcase https://www.youtube.com/watch?v=XdfmZydfO0Y | 2026-12-02 | **개발사 공식 시연**(조너선 로저스, 4분) | 공식 한국어 자막 전체(Claude). 화면 미확인 |
 | S18 | vaal.tools 스킬 데이터베이스 전체 목록 https://vaal.tools/skills/ (목록 JSON + 개별 스킬 페이지 452개) | 2026-12-10 열람 | 2차 자료. 기존 스킬은 0.5.5 툴팁 + 1.0 패치노트 변경 문구를 함께 표시. 1.0 신규 스킬은 이 목록에 없음(별도 release-1-0 페이지) | Claude가 내장 브라우저에서 목록 JSON과 개별 페이지를 일괄 fetch, "Requires:" 무기 조건과 설명문 추출 |
 | S19 | Fubgun, Lightning Arrow Deadeye 1.0 League Starter Guide https://www.youtube.com/watch?v=isK6eCuvIgc | 2026-12-10 | 기존 빌드(활 데드아이) 1.0 갱신 해설. 체험 아님. **S7·S9와 같은 작성자 → 독립 출처 아님** | 영어 자동 자막 전체(Claude). 화면 미확인. 참고 목적: 빌드 작성 방법 관찰 |
+| S20 | vaal.tools 기본 아이템 목록 · 한손검 https://vaal.tools/items/?cls=one_hand_sword | 2026-12-10 열람 | 2차 자료. 0.5.5h 게임 파일 추출(바뀔 가능성 높음 표시) + 1.0 미리보기(스크린샷 근거) 4종 | Claude가 내장 브라우저로 페이지 텍스트 열람 |
 
 ## 항목
 | ID | 주장 | 출처 | 등급 | 대조 / 상태 | 관련 빌드 전제 |
@@ -140,6 +141,8 @@
 | F090 | 창 출혈 스킬: Rake는 1.0에서 "출혈 강도 100% 증폭"이 삭제됨. Rapid Assault는 6연타 마지막에 출혈 + 불구, 박힌 창촉은 기폭 스킬로 터짐 | S18 | 툴팁 + 원문(1.0 패치노트) | 미검증 | 듀얼리스트 타 무기 재탐색 |
 | F091 | Shroud: **단검 필요**한 짧은 돌진 + 은신, 은신 중 다음 공격은 매복. 보조 젬으로 사용마다 어둠 10, 어둠 1당 2% 증폭(첫 명중 20%). 처치 시 초기화. 활 빌드가 무기 세트 2에 단검을 두고 사용 | S19 | 전언 | S9와 같은 작성자의 같은 주장 반복(독립 아님). F054 충돌(S6 '스피릿 25 지속형' 기재)은 여전히 미해결. 1.0 패치노트에는 "New Skill: Shroud" 이름만 있음. 확인 불가 | 쉐도우 맵핑, 듀얼리스트 세트 3 후보 검토 |
 | F092 | 무기 세트 패시브: 트리 포인트 일부를 세트 1 / 세트 2 전용으로 지정할 수 있고, 각 스킬도 어느 세트에서 쓸지 지정한다(표식은 세트 2, 주력은 세트 1 식으로 배분) | S19 | 관찰(0.x 게임 내 기능 설명) | 0.x 기존 기능. 마스터 앳 암즈 세트 3·세트 포인트 6점(F077)과의 관계는 미확인 | 듀얼리스트 CQ15, CQ22 |
+| F093 | 젬 티어별 요구 레벨(0.5.5 데이터): I 1 · III 7 · IV 11 · V 15 · VII 23 · VIII 27 · IX 32 · XI 42 · XIV 59. 정신력 스킬 Herald of Blood·Attrition·Wind Dancer 11레벨(30), Time of Need 27레벨(30), Bloodhound's Mark 32레벨 | S18 | 툴팁(0.5.5) | **F017(위키: 회오리 VII 22, 세계절단자 XI 41)과 1 차이.** 1.0 레벨은 출시 후 확인 | 듀얼리스트 레벨링 기준점 |
+| F094 | 한손검 베이스(0.5.5 추출, 드롭 레벨/기본 DPS): Shortsword 1/11.6, Broadsword 6/16.8, Vampiric Blade 11/23.2, Scimitar 16/28.7, Charred Shortsword 21/42.4, Sickle Sword 28/42.0, Falchion 33/48.0, Treasured Blade 40/55.8, Messer 52/68.8, Dark Blade 65/83.7. 1.0 미리보기: Cutlass 45(61.5, 내재 "준비 태세 이동 감속 25% 감소"), Kopis 51(60.2, 치명 8%), Runic Shortsword 약 60(소켓 +1), Commander Sword(Rally) | S20 | 툴팁(0.5.5 추출) / 관찰(1.0 스크린샷) | 사이트가 "바뀔 가능성 높음"으로 표시. 미검증 | 듀얼리스트 무기 투자 기준점 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
