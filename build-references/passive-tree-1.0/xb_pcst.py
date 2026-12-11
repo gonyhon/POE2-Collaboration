@@ -8,6 +8,12 @@ def region(maxd=int(__import__('os').environ.get('XB_MAXD',21)),hops=int(__impor
         if k in dist and dist[k]<=maxd and (v.get('isNotable')) and (X.dmgval(k)>0 or X.defval(k)>0):
             u=k
             while u is not None: reg.add(u); u=prev[u]
+    import os
+    for nm in [x for x in os.environ.get('XB_EXTRA','').split('|') if x]:
+        for k in resolve(nm):
+            if k in dist:
+                u=k
+                while u is not None: reg.add(u); u=prev[u]
     fr=set(reg)
     for _ in range(hops):
         nf={w for u in fr for w in adj[u] if w not in reg and N[w].get('classStartIndex') is None}

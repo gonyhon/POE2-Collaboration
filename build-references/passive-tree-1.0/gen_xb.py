@@ -4,27 +4,10 @@ from plan import *
 import xb_val as X
 from order_c import order
 S=json.load(open('final-xb-lv90.json')); Sset=set(S)
-# 탐욕 순서: (피해 + 4×생존) / 경로 점수
-alloc=[START]; seq=[]
-nots=[k for k in S if N[k].get('isNotable') and not N[k].get('isGenericAttribute')]
-while True:
-    A=set(alloc); dist={a:0 for a in A}; prev={a:None for a in A}; q=collections.deque(A)
-    while q:
-        u=q.popleft()
-        for w in adj[u]:
-            if w in Sset and w not in dist: dist[w]=dist[u]+1; prev[w]=u; q.append(w)
-    cand=[k for k in nots if k not in A]
-    if not cand: break
-    def score(k):
-        p=[];u=k
-        while prev[u] is not None: p.append(u);u=prev[u]
-        v=sum(X.dmgval(x)+4*X.defval(x) for x in p)
-        return v/len(p)
-    k=max(cand,key=score); p=[];u=k
-    while prev[u] is not None: p.append(u);u=prev[u]
-    p.reverse(); alloc+=p; seq.append((name(k),p))
+# 순서: 지정 목록(초반 피해·생존 → 폐쇄 → 전탄발사 …). 완성 트리 안에서만 잇는다.
+T=["Guts and Glory","Hard to Kill","Specialised Shots","Lockdown","Short Shot","Emboldened Avatar","Full Salvo","Prolonged Assault","Swift Flight","Quick Sand","Passthrough Rounds","Careful Aim","Heavy Ammunition","Blur","Clean Shot","Vile Wounds","Catlike Agility","Shedding Skin","Saqawal's Hide","Saqawal's Talon","Succour","Mutewind Agility","Brinerot Ferocity","Redblade Discipline"]
+alloc,seq,_r=order(S,T)
 rest=[k for k in S if k not in set(alloc)]
-alloc2,seq2,rest2=order(S,[[k] for k in sorted(rest,key=lambda k:-(X.dmgval(k)+4*X.defval(k)))])
 # order()는 처음부터 다시 잇므로, 남은 것만 이어 붙인다
 while rest:
     A=set(alloc); dist={a:0 for a in A}; prev={a:None for a in A}; q=collections.deque(A)
@@ -74,4 +57,4 @@ for t,p in seq:
     rows.append((a,b,lv.get(a),lv.get(b),name(p[-1]),' → '.join(f'{x}×{c}' if c>1 else x for x,c in path),stats(p[-1])))
 json.dump(rows,open('rows-xb-lv90.json','w'))
 for r in rows: print(r[:6])
-print('attr',collections.Counter(pat))
+print('attr',dict(collections.Counter(pat)))
