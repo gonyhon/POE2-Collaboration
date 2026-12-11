@@ -1,0 +1,13 @@
+# 1.0.0 패시브 트리 데이터 (공식)
+
+- 원본: https://github.com/grindinggear/poe2-skilltree-export (GGG 공식), 커밋 73854d1d3484e99dac5a4f82f3b6e0ab9ee45c18 "1.0.0 preview", 2026-12-11 13:09 +1300
+- data-1.0.0-preview.json: 원본 data.json 그대로 복사 (노드 5,593개, 키스톤 38개, 보석 소켓 67개, 전직 노드 505개)
+- nodes-all.tsv: 모든 노드를 한 줄씩 풀어 쓴 표(노드 ID, 종류, 전직 ID, 이름, 효과). 효과의 [키워드|표시] 표기는 표시 문구로 바꿈
+- notables_by_angle.txt: 노터블·키스톤·보석 소켓 1,169개를 트리 위치(정북 0°, 시계 방향 각도와 중심 거리) 순으로 정렬. 쉐도우·몽크 시작점은 약 60°
+- graph.py / plan.py: 연결 그래프와 최단 경로 계산 도구(Python 3, 이 폴더에서 실행)
+- shadow-trap-plan.md: 쉐도우 인필트레이터 덫 트리 1차안 (vaal-link.txt, shadow_trap_tree.pobcode)
+
+## 확인 범위
+- Claude가 노터블·키스톤·보석 소켓 1,169개 문구를 전부 읽었다(2026-12-11). 작은 노드는 종류별로 집계해 읽었다.
+- 쉐도우 전직(Assassin/Infiltrator)·듀얼리스트 전직(Master at Arms/Knight) 문구는 ../ascendancies-1.0/tree-export-diff.md 에서 대조했다.
+- "preview" 표기이므로 출시판과 다를 수 있다.

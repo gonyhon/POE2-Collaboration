@@ -50,6 +50,9 @@
 | S21 | Fubgun, 1.0 League Start Tier List https://www.youtube.com/watch?v=fJQnG0HP9vQ | 2026-12-10~11 (영상 내 "목요일") | 소프트코어 트레이드 스타터 기준 평가. 트리·보조 젬 미공개 상태라고 본인이 밝힘. **S7·S9·S19와 같은 작성자** | 영어 자동 자막 전체(Claude). 화면 미확인(광고 표시 중 일시정지) |
 | S22 | jungroan, Chaos Null Trap Chayula - League Starter Build [1.0] https://www.youtube.com/watch?v=SPv5GkfT8Oc | 2026-12-11 | 리그 스타터 계획 해설(체험 아님). 트리 미공개 상태라고 본인이 밝힘. Monk(Acolyte of Chayula)로 쉐도우 덫 스킬 사용 | 영어 자동 자막 전체(Claude). 화면 미확인 |
 | S23 | 춘삼_CHOONSAM, [POE2] 1.0 전 직업 가능!! 무한 일식 빌드 가이드 https://www.youtube.com/watch?v=GVdyzpRIA9s | 2026-12-11 | 빌드 계획 해설(체험 아님). 인필트레이터 단검 꿰뚫기 + Eclipse 상시 유지 | 한국어 자막 전체(Claude). 화면 미확인 |
+| S24 | GGG 공식 패시브 트리 데이터 1.0.0 preview https://github.com/grindinggear/poe2-skilltree-export (커밋 73854d1) | 2026-12-11 | 공식 데이터(출시 직전 "preview") | 저장소 복제 후 전체 파싱. 노터블·키스톤·보석 소켓 1,169개 문구 전부 읽음(Claude). 사본: build-references/passive-tree-1.0/ |
+| S25 | poe2way 1.0.0 패치노트 정리(12월 8·10·11일 추가분 표시) https://www.poe2way.com/patch-notes/1.0.0/en | 2026-12-11 열람 | 2차 정리(공식 문구를 요약·재서술) | 추가분 3구역 전문 읽음. 공식 페이지 pathofexile2.com/community/post/683 은 내장 브라우저에서 응답 멈춤으로 원문 미확인 |
+| S26 | vaal.tools 1.0 스킬 페이지(동결의 덫, 뇌진탕 덫, Izaro's Prototype, 연막, 신규 아이템 스킬) | 2026-12-11 열람 | 2차 자료. 각 페이지 "not yet reviewed" 표시 | 페이지 문구 읽음 |
 
 ## 항목
 | ID | 주장 | 출처 | 등급 | 대조 / 상태 | 관련 빌드 전제 |
@@ -171,6 +174,13 @@
 | F117 | Eclipse(쉐도우 신규, 13레벨 표기): 어둠을 얻으면 영광 축적, 영광 100 필요. 지속 중 모든 공격이 은신 상태·최대 어둠 소모로 취급, 그림자 지속 정지. **처음 4초 뒤 초당 어둠 6 소모, 매초 40%씩 증가**, 어둠이 바닥나면 종료 / Grim Bargain(정신력 60): 치명타 시 어둠 3(13레벨 표기, 일부 문구 미공개) / Whirling Blades: 20발 + 매복 시 소모한 어둠 1당 1발, 쌍수 시 35% 증폭, 꿰뚫기 강도 250% 증폭 | vaal.tools 1.0 단검 페이지(ExileCon 2026·LumdouN 영상 출처 표기) | 툴팁(사전 체험 유래) | "무한 일식"은 소모가 지수적으로 늘어나므로 어둠 획득 속도가 계속 따라가야 함. 예: 획득 60/초면 소모가 63/초를 넘는 시점(시작 후 약 11~12초)부터 유지 불가(단순 계산, 추정) → 실제로는 재시전 순환일 가능성 | Eclipse 축 검토 |
 | F118 | Quecholli(양손 둔기 Crumbling Maul, 38레벨, **힘 68**): 이 무기의 치명타 확률 100%, 치명타 피해 보너스 없음, 치명타 처치 시 폭발 / Voltaic Barrier: 룬 수호 비용, 벽이 0.25초마다 명중, 벽을 지나간 투사체가 명중 시 연쇄 번개 광선 방출(3회 연쇄, 주변 3명 추가) | vaal.tools 고유·스킬 페이지(0.5.5, 1.0 변경 문구 없음) | 툴팁 | 세트 2에 둔 Quecholli의 100% 치명이 세트 1 단검 투사체가 일으킨 광선에도 적용됨 — **대곤님 제공(2026-12-11, 제공됨·내용 미검증)**. 1.0 출시판에서 재확인. 쉐도우(민첩·지능) 시작은 힘 68을 트리로 확보해야 함 | Eclipse 축 검토 |
 | F119 | (S23 주장) Eclipse 중 그림자 6개 이상 유지·각 50% 피해 → 피해 3배 / 광선이 투사체 명중 직후 꿰뚫기를 바로 추출 / Plaguefinger 중독으로 추출 폭발 추가 → 투사체당 약 2.9배 / Cadigan's Forge로 룬 수호 자동 확보 | S23 | 전언 | 그림자 피해 수치는 공개 툴팁에서 찾지 못함. 꿰뚫기 1.0 규칙(꿰뚫기를 거는 적중은 추출 불가)과는 모순 없음(광선은 별도 적중) | Eclipse 축 검토 |
+| F120 | 공식 1.0.0 트리: 노드 5,593개, 키스톤 38개, 보석 소켓 67개. **Dance with Death 키스톤 없음**(12-11 추가 패치노트의 삭제와 일치). 쉐도우와 몽크가 같은 시작 지점 | S24 | 원문 | preview 데이터. 출시판 재확인 필요 | 전 빌드 |
+| F121 | Expert Planning 공식 문구: "Non-Instant Skills **with Cooldowns** have +1 Cooldown Use". 12-08 공식 이미지 전사본에는 "with Cooldowns"가 없었음. Assassin Lethal Venom(20%·20초 → 50%·16초), Reaper's Touch(Unique → Rare and Unique)도 바뀜 | S24 | 원문 | 동결의 덫(6초 2회)·뇌진탕 덫(6초 3회)은 재사용 대기시간이 있어 적용 대상(S26 툴팁). 대조표: build-references/ascendancies-1.0/tree-export-diff.md | 쉐도우 현행판 |
+| F122 | Heavy Frost(쉐도우 시작점에서 19점): 빙결 축적 20% 증가 / 빙결된 적에 대한 명중은 0 이상인 원소 저항을 무시 | S24 | 원문 | 해석(평가): 빙결된 적을 치는 Icy Blast에는 관통·노출의 가치가 저항을 음수로 만드는 부분만 남음 | 쉐도우 현행판 보조 젬(Cold Exposure) |
+| F123 | 덫·위해 요소 노터블: Engineering Enigma(덫 던지기 스킬 재사용 횟수 +1), Specialty Sapper(위해 요소가 건 빙결·감전 소모 +1회, 재무장 10%), Catalytic Trigger, Clever Construction(덫 레벨 +1·덫 한도 +1), Escalating Mayhem, Efficient Contraptions, 은신 해제로 발동한 덫 강화 3종(Devastating Devices·Prospero's Pact·Careful Planning) | S24 | 원문 | 위치·점수: build-references/passive-tree-1.0/shadow-trap-plan.md | 쉐도우 현행판 |
+| F124 | Izaro's Prototype(1.0 툴팁): 토템 10초, 위해 요소를 정지 상태로 붙잡아 적이 발동시키지 못함, 반경 4m 파동 **2.5초마다**(재사용 회복 속도가 주기에 적용), **기폭된 위해 요소 피해 30% 감소** | S26 | 툴팁 | 현행판은 "2초"로 기재 — 출시 후 확인. 30% 감소는 보스 루프 피해 평가를 낮춤 | 쉐도우 CQ1·CQ17·CQ26 |
+| F125 | 동결의 덫: 공격, 태그 Cold·Projectile·AoE·Trap·Trigger·Hazard·Fragment, 6초 2회, 1차 폭발 냉기 전환·빙결 축적 300% 증폭. 뇌진탕 덫: 공격, 태그 AoE·Duration·Trap·Trigger·Payoff·Hazard·Wind(Cold 없음), 6초 3회, Icy Blast 공격 피해 250~1217% | S26 | 툴팁 | 현행판 표기(빙결 축적 250% 증폭, Icy Blast 1363%)와 수치가 다름 — 페이지가 "not yet reviewed"라 젬 레벨 기준 차이 가능. 검증 필요 | 쉐도우 CQ3 |
+| F126 | 패치노트 12-10·12-11 추가분(2차 정리): Dance with Death 키스톤 삭제, 무기 세트 교체로 면역이 생겨도 기존 상태 이상이 남던 버그 수정, Ambush → Find Weakness(풀 라이프 치명 100% 증폭 삭제 → 치명 약화 5중첩), 중독된 적에게서 꿰뚫기 추출 시 폭발 + Festering Wounds, Original Sin(존재감 안 적 카오스 저항 0), 신규 보조 Sin's Lament·Sand and Death, 석궁 스킬 15종 마나 비용 재설정, 지팡이·마법봉·집중구 접두어 피해 증폭화 | S25 | 전언 | 공식 원문 미확인(F120으로 Dance with Death 삭제만 교차 확인). 신규 보조 2종 효과 문구 미확인 | 쉐도우 꿰뚫기 갈래, 듀얼리스트 세트 교체, 석궁(보류) |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
@@ -189,6 +199,8 @@
 | CQ26 | Izaro 토템의 재무장이 덫 스킬의 사용 횟수·재사용 대기·마나 비용을 소모하는가(F104). 소모한다면 반복 횟수는 덫 재사용(6초, 2~3회 + Expert Planning)에 묶여 토템 엔진의 이점이 크게 줄어든다 | F104, F083 |
 | CQ27 | The Pandemonius의 저항 반전과 노출(Cold Exposure)·저주의 저항 감소를 함께 쓰면 이득인가(적용 순서 미기재) | F113, F108 |
 | CQ28 | Gloomform의 존재감 실명이 인필트레이터 Stolen Sight 조건("a Blinded enemy is in your Presence")을 채우는가 | F114 |
+| CQ29 | "은신 해제로 발동한 덫" 노터블 3종이 연막(은신) → 덫 운용에서 실제로 발동하는가. 은신 중 깐 덫이 은신 해제 때 터지는 방식인지 | F123 |
+| CQ30 | Specialty Sapper의 빙결 소모 +1회가 유니크 빙결 소모 한도(3회)에 더해지는가, Icy Blast 소모에도 적용되는가 | F123, F052 |
 
 ### Claude · 듀얼리스트 현행판(개정 3: 마스터 앳 암즈 「핏빛 서약」 쌍검 출혈, 기사는 갈래 A) https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7543381748
 | Q | 질문 | 답한 항목 |

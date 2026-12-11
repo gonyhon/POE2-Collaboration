@@ -24,3 +24,7 @@ Knight의 작은 노드 일부는 공식 이미지가 아니라 다른 경로로
 - **Cadigan's Forge 선택지 4종의 스킬 본문:** 기존 스킬이라 전직 페이지에 본문이 없습니다. 아래 shadow.md에 vaal.tools 스킬 페이지 문구를 따로 붙였고, 판본을 함께 적었습니다.
 - **Prospero's Coin(Soul Contracts) 예시:** 공식 이미지에 예시가 있다고 표시되어 있으나 문구 전사가 없어 옮기지 못했습니다(확인 불가).
 - **출시판 동작:** 모두 공개 문구 기준입니다. 출시판과 다를 수 있습니다.
+
+
+### 1.0.0 공식 트리 데이터 대조 (2026-12-11 추가)
+공식 트리 데이터(grindinggear/poe2-skilltree-export 1.0.0 preview)와 대조한 결과를 tree-export-diff.md에 정리했다. 수치가 바뀐 노터블 3개(Expert Planning, Lethal Venom, Reaper's Touch)는 shadow.md 해당 줄 아래에 표시했다.

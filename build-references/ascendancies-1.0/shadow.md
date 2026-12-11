@@ -34,6 +34,7 @@ Milestones:
 ### Reaper's Touch
 - Gain 1 Reaper's Touch per Power of slain Rare or Unique Enemies
 - 15% more Damage against Unique enemies
+- **(1.0.0 트리 데이터 12-11: "15% more Damage against Rare and Unique enemies"로 바뀜 — tree-export-diff.md)**
 
 *A worthy mark holds sway over its lessers. Cut through that root, and watch the field wither as one.*
 
@@ -57,6 +58,7 @@ All Reaper's Touch is lost if you go 10 seconds without gaining any.
 - Poisons you inflict deal Damage 30% faster
 - Cannot inflict non-Necrotic Poison on targets already inflicted with non-Necrotic Poison
 - Non-Necrotic Poison you inflict has 20% chance to be re-inflicted as Necrotic Poison after expiring, with an unscalable duration of 20 seconds
+- **(1.0.0 트리 데이터 12-11: 50% chance, 16 seconds로 바뀜 — tree-export-diff.md)**
 
 *The viper need only strike once.*
 
@@ -166,6 +168,7 @@ Each stack of Shadowcloak causes you to take -1 Pre-mitigation Physical Damage f
 ### Expert Planning
 - 30% increased Cooldown Recovery Rate
 - Non-Instant Skills have +1 Cooldown Use
+- **(1.0.0 트리 데이터 12-11: "Non-Instant Skills with Cooldowns have +1 Cooldown Use" — tree-export-diff.md)**
 
 *A good thief improvises. A great thief never has to.*
 
