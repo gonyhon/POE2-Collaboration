@@ -6,7 +6,7 @@
 ## 보는 방법
 - 링크(vaal.tools, 6개 트리, 열면 "완성 Lv90 A"): vaal-link-lv90.txt
 - PoB 코드: shadow_trap_lv90.pobcode (생성 XML: shadow_trap_lv90.xml)
-- vaal.tools 표시로 확인함: 30점 약 Lv25 / 69점 약 Lv54 / 96점 Lv73 / 107점 Lv84 / **113점 Lv90**, 전직 8/8. 점수→레벨은 vaal.tools 계산(추정)
+- vaal.tools 표시로 확인함: 30점 약 Lv25 / 69점 약 Lv54 / 96점 Lv73 / 107점 Lv84 / **113점 Lv90**, 전직 8/8. 점수→레벨은 vaal.tools 계산(추정). **주의: vaal.tools의 레벨 계산은 0.x 캠페인(막간 포함, Act 4까지) 기준이라 1.0과 다를 수 있다** — 레벨업 순서표: shadow-trap-levelup-order.md
 
 ## 어떻게 만들었나
 1. **점수:** vaal.tools 기준 Lv90 = 113점(일반 포인트). 전직 8점은 별도.
