@@ -2,7 +2,9 @@ import json,re,collections,heapq
 d=json.load(open('data-1.0.0-preview.json'))
 N=d['nodes']
 clean=lambda s: re.sub(r'\[([^\]|]+\|)?([^\]]+)\]',r'\2',s).replace('\n',' ')
-START='44683'
+import os
+CLASS=os.environ.get('POE_CLASS','Shadow')
+START={'Shadow':'44683','Monk':'44683','Duelist':'50986','Mercenary':'50986','Ranger':'50459','Huntress':'50459','Witch':'54447','Sorceress':'54447','Marauder':'47175','Warrior':'47175','Templar':'61525','Druid':'61525'}[CLASS]
 def ok(k):
     v=N[k]
     if v.get('ascendancyId'): return False
@@ -28,9 +30,9 @@ def bfs(src):
     return dist,prev
 def name(k): return N[k].get('name')
 def stats(k): return ' / '.join(clean(s) for s in N[k].get('stats',[]))
-# 2026-12-11 수정: 쉐도우는 몽크와 시작점을 같이 쓰고, 시작 지역 노드 35개가 쉐도우 전용 문구로 바뀐다
+# 2026-12-11 수정(환경변수 POE_CLASS로 직업 지정, 기본 Shadow): 쉐도우는 몽크와 시작점을 같이 쓰고, 시작 지역 노드 35개가 쉐도우 전용 문구로 바뀐다
 # (data.json classes[Shadow].overridePairs → skillOverrides). 이전 계산은 이 치환 없이 몽크 문구로 평가했다.
-_ov=[c for c in d['classes'] if c['name']=='Shadow'][0]['overridePairs']
+_ov=[c for c in d['classes'] if c['name']==CLASS][0].get('overridePairs') or {}
 OVERRIDDEN={}
 for _a,_b in _ov.items():
     _o=d['skillOverrides'][str(_b)]; _n=N[str(_a)]
