@@ -4,8 +4,10 @@
 - data-1.0.0-preview.json: 원본 data.json 그대로 복사 (노드 5,593개, 키스톤 38개, 보석 소켓 67개, 전직 노드 505개)
 - nodes-all.tsv: 모든 노드를 한 줄씩 풀어 쓴 표(노드 ID, 종류, 전직 ID, 이름, 효과). 효과의 [키워드|표시] 표기는 표시 문구로 바꿈
 - notables_by_angle.txt: 노터블·키스톤·보석 소켓 1,169개를 트리 위치(정북 0°, 시계 방향 각도와 중심 거리) 순으로 정렬. 쉐도우·몽크 시작점은 약 60°
-- graph.py / plan.py: 연결 그래프와 최단 경로 계산 도구(Python 3, 이 폴더에서 실행)
-- shadow-trap-plan-lv90.md: 쉐도우 인필트레이터 덫 트리 **2차안(현행, Lv90 완성 113점)** (vaal-link-lv90.txt, shadow_trap_lv90.pobcode)
+- graph.py / plan.py: 연결 그래프와 최단 경로 계산 도구(Python 3, 이 폴더에서 실행). 2026-12-11부터 graph.py가 쉐도우 전용 노드 치환(classes[Shadow].overridePairs → skillOverrides)을 적용한다
+- pcst_def.py / order_c.py / gen_c.py: 생존 하한 정수계획, 완성 트리 안 찍는 순서, PoB·순서표 생성. konames-20260918.json: 노드 ID → 한글 이름(코퍼스 2026-09-18 한국어 트리, 1.0 신규·치환 노드는 poe2db에서 보충)
+- shadow-trap-plan-lv90-c.md: 쉐도우 인필트레이터 덫 트리 **3차안 C(현행, Lv90 113점, 생존 하한 + 쉐도우 노드 치환 정정)** (vaal-link-lv90-c.txt, shadow_trap_lv90_c.pobcode, 순서: shadow-trap-levelup-order-c.md)
+- shadow-trap-plan-lv90.md: 2차안(참고). **쉐도우 전용 노드 치환 없이 몽크 문구로 평가한 오류가 있음**
 - shadow-trap-plan.md: 1차안(Lv100 123점, 참고) (vaal-link.txt, shadow_trap_tree.pobcode)
 - pcst.py(가치 최대화 정수계획) / steiner.py(최소 점수 계산): pulp 2.x + HiGHS 필요. stages-123.json, final-lv90.json은 계산 결과
 

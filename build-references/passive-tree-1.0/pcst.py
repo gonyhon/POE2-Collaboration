@@ -1,7 +1,8 @@
 import sys,json,re,collections,pulp; sys.path.insert(0,'.')
 from plan import *
-MUST=['Essence of the Mountain','Mindful Awareness','Engineering Enigma','Specialty Sapper','Heavy Frost','Thin Ice','Immaterial','Inner Faith','First Principle of the Hollow','Clever Construction']
+MUST=['Mindful Awareness','Engineering Enigma','Specialty Sapper','Heavy Frost','Thin Ice','Immaterial','Inner Faith','First Principle of the Hollow','Clever Construction']
 VAL={ # damage-equivalent % (judgment) ; defense in comparable "value" units (judgment)
+ 'Paralysed in Fear':6,'Careful Planning':5,'Weak Points':0,'Assassinate':0,'From the Shadows':1,'Reaping':0,'Nimble Hands':2,'Shadewalk':2,
  'Concussive Attack':5,'Shattering':4,'Echoing Frost':6,'Catalytic Trigger':5,'Harness the Elements':8,'Climate Change':22,
  'Escalating Mayhem':10,'Efficient Contraptions':8,"Nature's Bite":5,'Vile Wounds':7,'Coming Calamity':8,'Wild Storm':5,
  'Endless Blizzard':4,'Exploit the Elements':5,'Wasting':6,'Glaciation':3,'Fate Finding':3,'Exposed to the Cosmos':2,
@@ -12,7 +13,7 @@ VAL={ # damage-equivalent % (judgment) ; defense in comparable "value" units (ju
  'Shimmering Mirage':2,'Step Like Mist':2,'Flow Like Water':2,'Life Recoup':0,
 }
 SMALL=[(r'Trap Cooldown Recovery',1.5),(r'Hazard Damage',2.4),(r'Trap Damage',2.4),(r'increased Cold Damage',2.0),(r'increased Elemental Damage',1.8),
- (r'increased Attack Damage',1.8),(r'Freeze Buildup',0.8),(r'Rearm',1.5),(r'Evasion Rating / .*Energy Shield',1.0),(r'maximum Life',1.2),
+ (r'increased Attack Damage',1.8),(r'Freeze Buildup',0.8),(r'Immobilisation Buildup',0.8),(r'^\d+% increased Cooldown Recovery Rate$',1.5),(r'Rearm',1.5),(r'Evasion Rating / .*Energy Shield',1.0),(r'maximum Life',1.2),
  (r'to any Attribute',0.25),(r'Attack Cold Damage',2.0),(r'Elemental Damage with Attacks',2.0),(r'Herald',0.5)]
 def nodeval(k):
     v=N[k]; nm=v.get('name','')

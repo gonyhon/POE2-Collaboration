@@ -53,6 +53,8 @@
 | S24 | GGG 공식 패시브 트리 데이터 1.0.0 preview https://github.com/grindinggear/poe2-skilltree-export (커밋 73854d1) | 2026-12-11 | 공식 데이터(출시 직전 "preview") | 저장소 복제 후 전체 파싱. 노터블·키스톤·보석 소켓 1,169개 문구 전부 읽음(Claude). 사본: build-references/passive-tree-1.0/ |
 | S25 | poe2way 1.0.0 패치노트 정리(12월 8·10·11일 추가분 표시) https://www.poe2way.com/patch-notes/1.0.0/en | 2026-12-11 열람 | 2차 정리(공식 문구를 요약·재서술) | 추가분 3구역 전문 읽음. 공식 페이지 pathofexile2.com/community/post/683 은 내장 브라우저에서 응답 멈춤으로 원문 미확인 |
 | S26 | vaal.tools 1.0 스킬 페이지(동결의 덫, 뇌진탕 덫, Izaro's Prototype, 연막, 신규 아이템 스킬) | 2026-12-11 열람 | 2차 자료. 각 페이지 "not yet reviewed" 표시 | 페이지 문구 읽음 |
+| S27 | vaal.tools 1.0 데이터마인 목록: 신규 보조 91·변경 보조 421·신규/변경 고유 143쪽·룬·변경 메커니즘 https://vaal.tools/release-1-0/ | 2026-12-11 저녁 열람 | 2차 자료("Early 1.0 Datamine, 오류 가능") | 보조 젬 목록 효과 전문, 고유 143쪽 본문 전부 읽음(Claude). 정리: build-references/gap-review-2026-12-11.md |
+| S28 | GGG 공식 트리 데이터의 직업별 노드 치환표 classes[Shadow].overridePairs → skillOverrides (S24와 같은 파일) | 2026-12-11 | 공식 데이터 | 35개 전부 읽음(Claude) |
 
 ## 항목
 | ID | 주장 | 출처 | 등급 | 대조 / 상태 | 관련 빌드 전제 |
@@ -181,6 +183,11 @@
 | F124 | Izaro's Prototype(1.0 툴팁): 토템 10초, 위해 요소를 정지 상태로 붙잡아 적이 발동시키지 못함, 반경 4m 파동 **2.5초마다**(재사용 회복 속도가 주기에 적용), **기폭된 위해 요소 피해 30% 감소** | S26 | 툴팁 | 현행판은 "2초"로 기재 — 출시 후 확인. 30% 감소는 보스 루프 피해 평가를 낮춤 | 쉐도우 CQ1·CQ17·CQ26 |
 | F125 | 동결의 덫: 공격, 태그 Cold·Projectile·AoE·Trap·Trigger·Hazard·Fragment, 6초 2회, 1차 폭발 냉기 전환·빙결 축적 300% 증폭. 뇌진탕 덫: 공격, 태그 AoE·Duration·Trap·Trigger·Payoff·Hazard·Wind(Cold 없음), 6초 3회, Icy Blast 공격 피해 250~1217% | S26 | 툴팁 | 현행판 표기(빙결 축적 250% 증폭, Icy Blast 1363%)와 수치가 다름 — 페이지가 "not yet reviewed"라 젬 레벨 기준 차이 가능. 검증 필요 | 쉐도우 CQ3 |
 | F126 | 패치노트 12-10·12-11 추가분(2차 정리): Dance with Death 키스톤 삭제, 무기 세트 교체로 면역이 생겨도 기존 상태 이상이 남던 버그 수정, Ambush → Find Weakness(풀 라이프 치명 100% 증폭 삭제 → 치명 약화 5중첩), 중독된 적에게서 꿰뚫기 추출 시 폭발 + Festering Wounds, Original Sin(존재감 안 적 카오스 저항 0), 신규 보조 Sin's Lament·Sand and Death, 석궁 스킬 15종 마나 비용 재설정, 지팡이·마법봉·집중구 접두어 피해 증폭화 | S25 | 전언 | 공식 원문 미확인(F120으로 Dance with Death 삭제만 교차 확인). 신규 보조 2종 효과 문구 미확인 | 쉐도우 꿰뚫기 갈래, 듀얼리스트 세트 교체, 석궁(보류) |
+| F127 | 쉐도우 시작 지역 노드 35개는 몽크 문구가 아니라 쉐도우 문구로 치환된다. 예: Essence of the Mountain → Paralysed in Fear(실명 지속 20%, 고정시킨 적 4초 위협, 고정 축적 20%), Flow State → Careful Planning(스킬 속도 5%, 재사용 회복 15%), Life from Death → Reaping(처치 시 생명력 1%, 첫 타격 시 생명력 10), Freeze Buildup 소형 → Immobilisation Buildup | S28 | 원문 | 1·2차 트리(F123 위치 계산 포함)는 몽크 문구로 평가했음. 3차안에서 정정 | 쉐도우 트리 |
+| F128 | 1.0 보조 젬(데이터마인): Cold Attunement(냉기 25% 추가, 화염·번개 50% 감소, 티어 1), Cold Mastery(냉기 스킬 +1레벨, 티어 5), Escalating Totems(토템 지속 30%, 초당 스킬 속도 5% 최대 20%, 티어 3), Deatheater(은신 진입 시 시체 15구 소모, 시체당 생명력·마나 1%, 티어 4), Calculated Traps(덫 피해 15% 증폭, 적이 밟아 발동 불가, 기폭 스킬로만, 티어 4), Skitterbots(덫이 달려가 발동, 발동 범위 60% 감소, 티어 5), Uhtred's Constellation(계보, 쿨다운 사용 +2, 회복 50% 감소, 쿨다운 스킬 종류당 8%), Rearm I/II(재무장 Surpassing 25%/35%), Elemental Confluence(구 원소 병기 III, 한글 원소 융합) | S27 | 위키 | "not yet reviewed" 표기 | 쉐도우 보조 젬 |
+| F129 | 1.0 고유(데이터마인): Sine Aequo(고정이 축적 50%에서 걸림), The Infinite Pursuit(Lv16 신발, 생명력 80~100, 위해 요소 치명타), Icetomb(Lv16 갑옷, 힘·지능 각 20~30), Enfolding Dawn(정신력 +100, 지능 기본 보너스 없음), Nightwalker(Lv5 신발, 이동 속도) | S27 | 위키 | - | 쉐도우 장비 |
+| F130 | Weaver's Trap(티어 13, 요구 52): 장착한 덫을 한 번에 모두 던지고 쿨다운 소모(12-10 설계 때 효과 미공개였음, F48) | S27 | 위키 | - | 쉐도우 보스 시작 운용 후보 |
+| F131 | Izaro's Prototype 페이지 문구: 파동이 위해 요소를 "발동시키고 재무장한다(triggering and Rearming)" | S27 | 위키 | CQ26(덫 사용 횟수 소모 여부)는 여전히 미확인. 문구는 반복 발동 자체를 뒷받침 | 쉐도우 CQ26 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
@@ -201,6 +208,9 @@
 | CQ28 | Gloomform의 존재감 실명이 인필트레이터 Stolen Sight 조건("a Blinded enemy is in your Presence")을 채우는가 | F114 |
 | CQ29 | "은신 해제로 발동한 덫" 노터블 3종이 연막(은신) → 덫 운용에서 실제로 발동하는가. 은신 중 깐 덫이 은신 해제 때 터지는 방식인지 | F123 |
 | CQ30 | Specialty Sapper의 빙결 소모 +1회가 유니크 빙결 소모 한도(3회)에 더해지는가, Icy Blast 소모에도 적용되는가 | F123, F052 |
+| CQ31 | 고정(Immobilisation) 축적 증가가 빙결 축적에 적용되는가(쉐도우 시작 노드 치환으로 빙결 축적 소형이 고정 축적으로 바뀜) | F127 |
+| CQ32 | Calculated Traps의 "기폭 스킬로만 발동"에서 이자로 토템 파동이 기폭으로 인정되는가 | F128, F131 |
+| CQ33 | Escalating Totems의 스킬 속도 증가가 이자로 토템 파동 주기에 적용되는가(파동 주기는 재사용 회복 속도를 받는다고 기재) | F128, F124 |
 
 ### Claude · 듀얼리스트 현행판(개정 3: 마스터 앳 암즈 「핏빛 서약」 쌍검 출혈, 기사는 갈래 A) https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7543381748
 | Q | 질문 | 답한 항목 |

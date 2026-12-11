@@ -28,3 +28,13 @@ def bfs(src):
     return dist,prev
 def name(k): return N[k].get('name')
 def stats(k): return ' / '.join(clean(s) for s in N[k].get('stats',[]))
+# 2026-12-11 수정: 쉐도우는 몽크와 시작점을 같이 쓰고, 시작 지역 노드 35개가 쉐도우 전용 문구로 바뀐다
+# (data.json classes[Shadow].overridePairs → skillOverrides). 이전 계산은 이 치환 없이 몽크 문구로 평가했다.
+_ov=[c for c in d['classes'] if c['name']=='Shadow'][0]['overridePairs']
+OVERRIDDEN={}
+for _a,_b in _ov.items():
+    _o=d['skillOverrides'][str(_b)]; _n=N[str(_a)]
+    OVERRIDDEN[str(_a)]=(_n.get('name'),_o.get('name'))
+    for _f in ('name','stats','isNotable','icon'):
+        if _f in _o: _n[_f]=_o[_f]
+        elif _f=='isNotable': _n.pop('isNotable',None)
