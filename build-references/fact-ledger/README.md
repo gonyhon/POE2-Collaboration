@@ -153,6 +153,7 @@
 | F101 | (Knight) Oathsworn의 성소 버프는 한 번에 하나만 유지되어 여러 성소를 쌓을 수 없다 | S21 | 전언 | 공식 문구("random non-damaging Shrine buff for 20 seconds")에는 중첩 여부가 없음. 미검증 | 기사 후보 평가 |
 | F102 | (Knight) 기수(Banner) 노드로 즉시 핏빛 태세에 들어갈 수 있다(캠페인에서 유용) | S21 | 전언 | 공식 문구에 태세 관련 문장 없음. 어떤 노드·기수인지 불명확. 미검증 | 기사 후보 평가 |
 | F103 | (평가) S21 티어: S = Tactician, Infiltrator(덫, 작성자 본인 리그 스타터), Acolyte of Chayula, Martial Artist, Gemling / A = Titan, Deadeye, Pathfinder, Amazon, Spirit Walker, Warbringer, Oracle, Lich, Infernalist / B = Stormweaver, Shaman, Disciple of Varashta / C = **Knight**("Chariot은 영상에서 쓸모없어 보였다", 검 빌드는 Titan·Pathfinder가 낫다, Squire만 기대), Invoker, Smith of Kitava, Witchhunter(보호막 상한 32,000→5,000), Chronomancer. Assassin·Master at Arms는 정보 부족으로 제외("Master at Arms는 굉장해 보인다") | S21 | 평가 | 해석. 빌드 골자 변경 근거로 쓰지 않음(프로젝트 지침 §3.3) | 참고 기록 |
+| F104 | 1.0 토템·대리 사용 규칙: "The costs of skills used by Totems now must be spent by the player each time they are used." / "Objects which use your skills for you, such as totems, use the cooldowns from your skill when they use them, rather than having their own independent cooldowns for using your skill. These objects can also consume your charges or infusions for those skills." | 패치노트 원문(Skill Changes) | 원문 | 원문 일치. **Izaro's Prototype에 적용되는지는 미확인**: Izaro 토템은 덫 스킬을 대신 "사용"하지 않고 설치된 위험 지대를 파동으로 기폭·재무장하며, 파동 주기가 따로 있다(2초, 재사용 회복 배율 적용). 재무장이 덫 스킬의 사용 횟수·재사용 대기·비용을 소모하는지가 갈림 → CQ26. 대곤님 지적(2026-12-11)으로 쉐도우 엔진과 연결 | 쉐도우 보스 엔진 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
@@ -168,6 +169,7 @@
 | CQ6 | Embrace the Night 실제 방어 체감과 스피릿 없는 운용 손실 | — |
 | CQ16 | Grand Heist에서 Izaro's Prototype(재무장 엔진)과 Maligaro's Perfection(궤뚫기 추출 +1) 중 어느 쪽이 피나클·T15에서 나은가 | F049 |
 | CQ17 | Izaro 토템 파동이 뇌진탕 덫도 다시 터뜨려 빙결된 보스에 Icy Blast를 반복하는가, 빙결 소모 한도(유니크 3회) 뒤 재빙결 주기는 얼마인가 | F051, F052 |
+| CQ26 | Izaro 토템의 재무장이 덫 스킬의 사용 횟수·재사용 대기·마나 비용을 소모하는가(F104). 소모한다면 반복 횟수는 덫 재사용(6초, 2~3회 + Expert Planning)에 묶여 토템 엔진의 이점이 크게 줄어든다 | F104, F083 |
 
 ### Claude · 듀얼리스트 현행판(개정 3: 마스터 앳 암즈 「핏빛 서약」 쌍검 출혈, 기사는 갈래 A) https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7543381748
 | Q | 질문 | 답한 항목 |
