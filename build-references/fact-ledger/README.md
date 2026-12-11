@@ -55,6 +55,7 @@
 | S26 | vaal.tools 1.0 스킬 페이지(동결의 덫, 뇌진탕 덫, Izaro's Prototype, 연막, 신규 아이템 스킬) | 2026-12-11 열람 | 2차 자료. 각 페이지 "not yet reviewed" 표시 | 페이지 문구 읽음 |
 | S27 | vaal.tools 1.0 데이터마인 목록: 신규 보조 91·변경 보조 421·신규/변경 고유 143쪽·룬·변경 메커니즘 https://vaal.tools/release-1-0/ | 2026-12-11 저녁 열람 | 2차 자료("Early 1.0 Datamine, 오류 가능") | 보조 젬 목록 효과 전문, 고유 143쪽 본문 전부 읽음(Claude). 정리: build-references/gap-review-2026-12-11.md |
 | S28 | GGG 공식 트리 데이터의 직업별 노드 치환표 classes[Shadow].overridePairs → skillOverrides (S24와 같은 파일) | 2026-12-11 | 공식 데이터 | 35개 전부 읽음(Claude) |
+| S29 | vaal.tools 메커니즘(Stealth·Ambushing·Darkness·Rearming Hazards·Totems·Hazards·Detonation Time·Cooldown Recovery Rate)·스킬(Detonate·Shroud·Weaver's Trap·Scrap Collector·Izaro's Prototype·Freezing/Concussive Trap·Shadowstep·Into The Shadows·Curtain Call·Duplicity)·보조(Conceal·Beguiling Shades·Chain Reaction·Deatheater·Explosive Retreat·Dark Torture) 페이지 | 2026-12-12 열람 | 2차 자료(데이터마인, 스킬 페이지 "미검수" 표기) | 본문 읽음(Claude). 정리: build-references/trap-operation-redesign-2026-12-12.md |
 
 ## 항목
 | ID | 주장 | 출처 | 등급 | 대조 / 상태 | 관련 빌드 전제 |
@@ -188,6 +189,14 @@
 | F129 | 1.0 고유(데이터마인): Sine Aequo(고정이 축적 50%에서 걸림), The Infinite Pursuit(Lv16 신발, 생명력 80~100, 위해 요소 치명타), Icetomb(Lv16 갑옷, 힘·지능 각 20~30), Enfolding Dawn(정신력 +100, 지능 기본 보너스 없음), Nightwalker(Lv5 신발, 이동 속도) | S27 | 위키 | - | 쉐도우 장비 |
 | F130 | Weaver's Trap(티어 13, 요구 52): 장착한 덫을 한 번에 모두 던지고 쿨다운 소모(12-10 설계 때 효과 미공개였음, F48) | S27 | 위키 | - | 쉐도우 보스 시작 운용 후보 |
 | F131 | Izaro's Prototype 페이지 문구: 파동이 위해 요소를 "발동시키고 재무장한다(triggering and Rearming)" | S27 | 위키 | CQ26(덫 사용 횟수 소모 여부)는 여전히 미확인. 문구는 반복 발동 자체를 뒷받침 | 쉐도우 CQ26 |
+| F132 | Detonate: 깔아 둔 덫을 놓은 순서대로 모두 발동. 은신 중 사용 시 모든 기폭이 매복 취급, 어둠으로 피해 증가. 티어 9(요구 32), 덫 무기 필요, 보조 칸 없음, 범위 증폭 20레벨 30% | S29 | 위키 | F053과 일치(범위 26%→30%는 레벨 차이 추정) | 쉐도우 맵핑·보스 루프 핵심 |
+| F133 | 매복 = 은신 중 사용해 은신을 깨는 공격. 어둠: 매복이 모두 소모, 어둠 1당 2% 증폭, 기본 최대 30, 30초간 못 얻으면 감소 | S29 | 위키 | - | 쉐도우 Detonate 개시 |
+| F134 | 은신: 대부분의 고유 몬스터는 은신 시 주변을 마구 공격해 찾는다. 탐지 원뿔, 질주 시 즉시 탐지, 실명은 탐지 범위를 크게 줄임 | S29 | 위키 | trap-mechanics-1.0.md 4절 보강 | 쉐도우 보스 루프 |
+| F135 | Conceal(1.0 신규 보조): 은신 진입 시 어둠 10 / Beguiling Shades: 탐지 직전 가장 가까운 망령 희생, 1초 탐지 회피, 반복 가능 / Chain Reaction: 덫 피해 25% 감소, 은신을 떠날 때 앞선 덫 1개당 10% 증폭 | S29 | 위키 | - | 쉐도우 연막 보조 젬 |
+| F136 | 연막 재사용 대기 9.00초(전 레벨 동일) | S29 | 위키 | **F054와 다름**(캡처 13레벨 7.40초, 이전 vaal 20레벨 7.00초). CQ37 | 쉐도우 은신 몰아치기 빈도 |
+| F137 | Scrap Collector(정신력 30, 티어 4): 덫·수류탄 기폭 시 고철 잔해 Surpassing 47~85%, 4개 수집 시 Ordnance 1(덫 재사용 추가 사용), 최대 Ordnance 1 | S29 | 위키 | F106(전언)의 효과를 수치로 확인. "연막이 덫 재사용 초기화"는 여전히 미확인 | 쉐도우 맵핑 정신력 선택지 |
+| F138 | Weaver's Trap: 장착한 덫을 한 번에 던지고 각 사용 횟수 소모, 바로 발동하는 덫은 장착 순서(왼쪽부터)로 발동, 장착 수보다 많이 던지면 다음 순서의 덫, 공격 속도 기본 70% | S29 | 위키 | F130 보강 | 쉐도우 버튼 절감(Lv52~) |
+| F139 | 동결의 덫 재사용 6초 2회, 뇌진탕 덫 6초 3회·Icy Blast 250~1217% | S29 | 위키 | Icy Blast는 기존 기록 1363%(20레벨)와 다름 — 수치 미확정 | 쉐도우 피해 평가 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
@@ -211,6 +220,12 @@
 | CQ31 | 고정(Immobilisation) 축적 증가가 빙결 축적에 적용되는가(쉐도우 시작 노드 치환으로 빙결 축적 소형이 고정 축적으로 바뀜) | F127 |
 | CQ32 | Calculated Traps의 "기폭 스킬로만 발동"에서 이자로 토템 파동이 기폭으로 인정되는가 | F128, F131 |
 | CQ33 | Escalating Totems의 스킬 속도 증가가 이자로 토템 파동 주기에 적용되는가(파동 주기는 재사용 회복 속도를 받는다고 기재) | F128, F124 |
+| CQ34 | 은신 중 Detonate가 은신을 깨고, 그 덫이 "은신 해제로 발동"으로 인정되는가(Prospero's Pact·Devastating Devices·Careful Planning 47994 적용 여부, CQ29 구체화) | F132, F133, F123 |
+| CQ35 | Detonate가 준비 전(0.4초) 덫과 이자로 토템이 붙잡은 덫도 발동시키는가 | F132, F124 |
+| CQ36 | 납 덫·무거운 덫의 100% 재무장이 덫 지속시간 끝까지 발동마다 반복되는가, 재무장 시간 4초에 재사용 회복이 적용되는가 | trap-mechanics-1.0.md 1·5절 |
+| CQ37 | 연막 재사용 대기 출시판 값(9.00초 vs 7.40초) | F136, F054 |
+| CQ38 | Beguiling Shades의 1초 회피가 고유 몬스터 탐지에도 통하는가, 연막 망령 1개로 몇 번인가 | F135, F134 |
+| CQ39 | 은신 중 이자로 파동이 덫을 발동시키는가, 은신 중 재사용 회복이 멈추는가(위키 단독 기재) | F124, trap-mechanics-1.0.md 4절 |
 
 ### Claude · 듀얼리스트 현행판(개정 3: 마스터 앳 암즈 「핏빛 서약」 쌍검 출혈, 기사는 갈래 A) https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7543381748
 | Q | 질문 | 답한 항목 |

@@ -161,3 +161,19 @@
 | 111 | 88 | 5단계 | Cold Damage | 냉기 피해 | 12% increased Cold Damage |
 | 112 | 89 | 5단계 | Stun Threshold if not Stunned recently | 최근에 기절하지 않았을 경우 기절 한계치 | 25% increased Stun Threshold if you haven't been Stunned Recently |
 | 113 | 90 | 5단계 | Life on Kill |  | Gain 3 Life per enemy killed |
+
+## 스킬·보조 젬 순서 (2026-12-12 운용 재설계 반영)
+패시브 순서는 위와 같고, 아래는 스킬을 들이는 순서다. 근거: build-references/trap-operation-redesign-2026-12-12.md.
+
+| 캐릭터 레벨 | 추가 | 운용 변화 |
+|---|---|---|
+| 1 | 동결의 덫(덫 무기), 연막(세트 2 단검) + **Conceal** | 덫이 **터진 뒤에만** 연막. 안 터진 덫이 있으면 연막을 쓰지 않는다 |
+| 3~ | 연막에 **Beguiling Shades**(티어 3) | 탐지 직전 망령 희생으로 1초 회피 |
+| 7 | 뇌진탕 덫 | 동결 먼저, 뇌진탕 나중에 던진다(놓은 순서대로 터짐) |
+| 11 | 정신력: Herald of Ice·Ghost Dance(A안) / 맵핑 비교용 Scrap Collector | — |
+| 1차 전직 | Expert Planning | 사용 횟수 +1 |
+| 2차 전직 | Izaro's Prototype | 보스: 토템 → 4m 안에 동결 → 뇌진탕. **연막 → 토템 순서는 금지**(토템 설치가 은신을 깸) |
+| 32 | **Detonate** | 맵핑: 던지고 바로 기폭. 보스 개시: 연막 → 은신 중 덫 → Detonate(매복) |
+| 48 | (선택) 납 덫 베이스 시험 | 맵핑 대안. 보스는 이자로 유지 |
+| 52 | **Weaver's Trap**(동결 → 뇌진탕 순 장착) | 맵핑 버튼 3개(Weaver's, Detonate, 연막) |
+| CQ34 확인 후 | Devastating Devices·Careful Planning(47994) 각 3점 추가 또는 Prospero's Pact 제거 | 은신 해제 덫 노터블 정리 |
