@@ -83,10 +83,10 @@
 
 | 캐릭터 레벨 | 추가 | 운용 |
 |---|---|---|
-| 1 | 모래 휩쓸기(Sand Scour), 충전 베기(Charged Slash) | 모래 휩쓸기를 누르고 있으면 준비 자세 |
-| 7 | 균열 가르기(Earthrend) | 맵핑 주력 |
+| 1 | 모래 휩쓸기(Sand Scour), 충전 베기(Charged Slash) | 모래 휩쓸기를 누르고 있으면 준비 태세 |
+| 6 | 대지 분리(Earthrend) | 맵핑 주력 |
 | 9 | Agnar(고유 양손검) | 흡수 8% |
-| 15 전후 | 칼날 내리꽂기(Blade Plunge), 찢는 질주(Rending Dash) | 깔고 터뜨리기 완성 |
+| 14 | 칼날 내리꽂기(Blade Plunge), 찢는 질주(Rending Dash) | 깔고 터뜨리기 완성 |
 | 보조 젬 | Galvanising Blades II(칼날 내리꽂기), Cleaving Stance·Defensive Stance(모래 휩쓸기) | 설계 문서 4절 |
 | 52 | 강철 비(Rain of Steel) | 영광 40, 칼날 15개 |
 | 47 / 76 | Chieftain / Ancestral Sword | 칼날 선조 강화 |
