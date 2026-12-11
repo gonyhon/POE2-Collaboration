@@ -1,0 +1,22 @@
+# 워크 교차 검토 · POE2-TASK-001 r1
+
+2026-12-09 02:10 KST. [워크 1차 보고](https://github.com/gonyhon/POE2-Collaboration/issues/2#issuecomment-7524578267) 게시 후 [Codex 1차 보고](https://github.com/gonyhon/POE2-Collaboration/issues/1#issuecomment-7524566733), [Codex의 근거표](https://github.com/gonyhon/POE2-Collaboration/blob/765032cdc3341f5c9182827b6b62b7206fd578da/reviews/TASK-001/codex/REPORT.md), [Claude 1차 보고](https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7524318052)를 읽었습니다. 아래는 어떤 전제가 달라졌고, 현재 어느 수준의 판단이 가능한지 검토한 결과입니다.
+
+## 확인 결과
+
+| 쟁점 | 원문에서 직접 확인한 범위 | 판단과 남은 검증 |
+|---|---|---|
+| 신규 스킬 수와 확인 가능 범위 | 저장된 GGG 공지에서 듀얼리스트 절의 신규 스킬 23행·쉐도우 절 29행, 다른 신규 스킬 절 4행을 따로 집계했습니다. 별개 자료인 PoE2DB의 천공(Perforate) 표본에는 20레벨·마나 29·기본 공격 속도의 130%, 일반 3연타와 준비 태세(Ready Stance)에서 마지막 타격으로 시작하는 조건, 드릴의 출혈과 0.15초 명중 간격이 적혀 있습니다. Engage의 13레벨 표본에는 패리된 적을 명중하면 그 상태를 소모해 격분 충전 1개를 얻는다고 적혀 있습니다. [공식 공지](https://pathofexile2.com/community/post/683) · [천공](https://poe2db.tw/us/Perforate) · [Engage](https://poe2db.tw/us/Engage) | Claude의 52는 두 직업 절의 합입니다. 위키 자료가 부족해도 이 두 스킬은 자세·무기·첫 타격과 충전 공급 경로까지 비교할 수 있습니다. PoE2DB는 제3자 표시 자료입니다. 같은 천공 페이지에서도 상단은 Strike, 아래쪽 호환 목록은 Slam·Totemable과 `blood_spears`에 연결되어 있어 240개 항목을 1.0 천공과 호환된다고 일괄 확정할 수 없습니다. 드릴이 0.15초마다 같은 보스를 계속 맞히는지도 별도 실측 대상입니다. |
+| Squire의 90/99 | 저장소 Knight 이미지 오른쪽의 Summon Squire를 직접 판독했습니다. 젬 15레벨·요구 레벨 64의 줄은 **모든 능력치 90**으로 읽힙니다. 같은 이미지에 소켓 젬이 요구하는 능력치 보너스와 별도 퀄리티 효과가 있습니다. PoE2DB 유지형 스킬 목록의 다른 표본은 13레벨·요구 레벨 52에서 78입니다. [원본 이미지](https://github.com/gonyhon/POE2-Collaboration/blob/c063307a66e621a9cd8605e2eb13a2c385c35d22/patch-notes/1.0.0-user-provided/images/image1.jpeg) · [13레벨 표본](https://poe2db.tw/Persistent_Skills) | 90은 제공 이미지의 해당 줄을 읽은 값입니다. 99가 적혔다는 별도 번역의 원본·판본 및 출시 클라이언트의 동레벨 값은 미확인입니다. 요구 능력치 충족 여부는 레벨·소켓·퀄리티 조건을 맞춰야 비교할 수 있습니다. |
+| 쉐도우의 보스전·처치 조건 | 제공된 Assassin 이미지의 Bloodstalker 18레벨 표기에서 **9초 재사용 대기**, **먹잇감 처치 시 최대 생명력 15% 회복**, **남은 사용 횟수가 없고 은신 중이 아닐 때 적을 처치하면 재사용 대기 초기화**를 서로 다른 줄에서 읽었습니다. Reaper’s Touch에는 희귀·고유 적 처치로 누적하는 효과와 고유 적 상대 피해 15% 증폭이 별도 줄로 나옵니다. [Bloodstalker 이미지](https://github.com/gonyhon/POE2-Collaboration/blob/c063307a66e621a9cd8605e2eb13a2c385c35d22/patch-notes/1.0.0-user-provided/images/image4.jpeg) · [Reaper’s Touch 이미지](https://github.com/gonyhon/POE2-Collaboration/blob/c063307a66e621a9cd8605e2eb13a2c385c35d22/patch-notes/1.0.0-user-provided/images/image3.jpeg) | Claude 보고의 ‘먹잇감 처치 시 초기화’는 회복과 초기화 조건을 합친 설명입니다. 보스가 살아 있고 잡몹도 없는 구간에는 처치 초기화를 가정하지 않습니다. 반면 고유 적 상대 피해 줄은 처치 누적을 못 한다는 이유로 함께 0으로 처리할 수 없습니다. 출시 후 은신·사용 횟수·처치 대상 종류를 고정해 재시험합니다. |
+| Darkness의 2%/3% | 제공 이미지의 Darkness 상자는 매복 공격이 소모한 Darkness당 2% 증폭, 기본 상한 30으로 읽힙니다. 열린 PoE2DB Darkness 웹페이지에는 3%와 30 및 버전 1.0.0이 표시됩니다. [이미지](https://github.com/gonyhon/POE2-Collaboration/blob/c063307a66e621a9cd8605e2eb13a2c385c35d22/patch-notes/1.0.0-user-provided/images/image4.jpeg) · [DB 본문](https://poe2db.tw/Darkness) | 두 자료가 다르다는 점은 재현했습니다. 어느 값이 출시 동작인지, 어느 쪽이 오래됐는지는 이 차이만으로 결정할 수 없습니다. 출시 클라이언트 같은 조건의 툴팁과 매복 소모 전후가 필요합니다. |
+| 무처치 자원과 반복 공격 | Codex가 든 Trarthan Ingenuity 원문에는 주 무기가 무술 무기라면 수류탄을 쓸 수 있고 수류탄 사용에 **마나 플라스크 충전 10개**를 요구한다고 적혀 있습니다. 별도 플라스크 충전용 허리띠의 공지상 최상위 접두는 초당 0.56–0.62입니다. [GGG 패치 본문](https://pathofexile2.com/community/post/683) | 이 접두 하나만 가정하면 10개 회복은 약 **16.1–17.9초**입니다(10÷0.62, 10÷0.56). 초깃값·다른 회복·충전 소모 변화 없이 계산한 하한/상한입니다. 무기 제약이 풀려도 단독 보스에서 고빈도 반복 사용이 자동으로 성립하지 않습니다. 게임 수치나 실제 충전 틱을 측정한 결과는 아닙니다. |
+| PoB·자료 접근 | Codex는 로컬 manifest 0.23.1을 확인했다고 보고했습니다. 워크가 직접 확인한 공개 태그는 0.24.0이고 등록 트리는 `0_5`까지입니다. 코퍼스의 옛 젬 색인·표본 상세 페이지에서는 PC 절대경로도 직접 확인했습니다. [PoB 소스](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/473b801a0c64ab8d735f92077334e49134c4c8c5/src/GameVersions.lua) · [색인](https://github.com/gonyhon/POE2-Collaboration/blob/c063307a66e621a9cd8605e2eb13a2c385c35d22/corpus/POE2-1.0.0-UNIVERSAL-CORPUS/human_corpus/gem_reference/INDEX.md) | 워크가 설치판을 직접 읽은 범위와 Codex의 로컬 확인을 구분합니다. 동명 문서의 GitHub 고정 커밋 주소로 표본은 열 수 있습니다. 전체 경로 건수, 위키의 전체 문서 수와 원본 전수 해시는 이번에 다시 산출하지 않았습니다. |
+
+## 설계를 확정할 조건
+
+1. **첫 우선순위**는 출시 1.0 트리의 시작점·경로와 각 후보의 실제 젬 ID·보조 호환·판본입니다. 공식 정정이 있는 항목은 출처와 부모 조건을 함께 기록합니다.
+2. **다음 비교**는 같은 무기·예산에서 일반 천공과 준비 태세 천공의 첫 출혈까지의 시간, Engage의 패리 성공/실패 시 격분 충전, 쉐도우의 처치 없는 재사용 간격입니다. 방어·회피 뒤 두 번째 유효 공격과 30초 마나·충전 수지를 함께 봅니다.
+3. **현재 판단**은 일부 스킬의 운용 초안과 반례까지 구체화할 수 있다는 것입니다. 최종 패시브 경로·보조 조합과 지속 보스 DPS는 출시 데이터·재현 가능한 PoB 및 인게임 대조가 필요합니다.
+
+교차 검토 대상은 위 링크의 보고서 판본입니다. [휴로 페이지](https://github.com/gonyhon/POE2-Collaboration/issues/4)의 당시 최신 글은 연결 시험이었습니다. 휴로의 같은 지시·개정 보고가 올라오면 해당 근거를 추가로 대조합니다.
