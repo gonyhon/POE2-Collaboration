@@ -163,6 +163,10 @@
 | F110 | Ice Bite I: 직접 쓰거나 **직접 발동시킨** 스킬도 지원, 지원 스킬로 빙결시키면 6초 동안 피해의 25%를 냉기로 추가(유니크를 얼리면 버프 지속 50% 더 김). Ice Bite II도 발동 스킬 지원·유니크 50% 규칙 | 패치노트 원문 | 원문 | 버튼 없는 추가 피해. 덫 폭발이 "직접 발동"으로 인정되는지 검증 필요 | 쉐도우 딜 증폭 |
 | F111 | Elemental Armament III → **Elemental Conflux**: 원소 공격 피해 20% 증폭, 원소 이상 부여 불가, 명중 대상의 원소 이상 1개당 공격 피해 5% 증폭 | 패치노트 원문 | 원문 | 빙결을 동결의 덫이 맡으면 뇌진탕 덫에 붙일 수 있는 별도 증폭(more) 후보 | 쉐도우 딜 증폭 |
 | F112 | 기타 원문: Overwhelming Presence(정신력) 존재감 범위 적의 원소 이상 임계치 18~24% 감소(less) / Cooldown Recovery I 30%·II 40% / Rearm I 1티어·25%, II 35%(Surpassing) / Biting Frost I·II의 "빙결된 유니크에 20% 증폭" 삭제 / Delayed Reaction: 지속 없는 위험 지대에 기본 2초 / Frostfire는 빙결 소모 횟수를 전부 써서 점화 강화(빙결 소모형 빌드와 충돌) / 재사용 대기는 효과가 시작될 때 시작, 재사용 대기 우회 시 대기 재시작 / 쉐도우·몽크 구역에 신규 패시브 166개 | 패치노트 원문 | 원문 | 원문 일치 | 쉐도우 보조 젬·정신력·트리 |
+| F113 | The Pandemonius(Lapis Amulet, 52레벨): "Hits against Frozen Enemies treat Monster Elemental Resistances values as inverted", 냉각된 적 실명, Heart of Ice(존재감 범위 냉각) 부여, 냉기 저항 +50~100% | 패치노트 원문(L280~283) + vaal.tools 1.0 툴팁 | 원문 / 툴팁 | 노출·저주와의 적용 순서 미기재 → CQ27 | 쉐도우 덫 엔드게임 장비 |
+| F114 | Gloomform(Waxed Jacket, 11레벨, 민첩·지능): "Enemies in your Presence are Blinded", 회피 2배, 회피·ES 100~150% 증가, Shadow Illusion 부여 | 패치노트 원문(L229~233) + vaal.tools 1.0 툴팁 | 원문 / 툴팁 | Stolen Sight 조건 충족 여부 → CQ28 | 쉐도우 인필트레이터 방어·Stolen Sight |
+| F115 | The Infinite Pursuit(Bronze Greaves, 16레벨, 힘 23): 이동 속도 15%, 위험 지대 치명타 확률 10~20%·치명타 피해 보너스 50% 증가, Bonespear Field 부여 | 패치노트 원문(L318~321) + 툴팁 | 원문 / 툴팁 | 덫 빌드는 비치명 축이라 우선순위 낮음 | 참고 |
+| F116 | 덫 관련 버그 수정: 위험 지대가 큰 적에게 올바른 거리에서 발동하지 않던 문제(L1655), 보조 젬이 고유 발동시키는 스킬의 "발동" 판정(L1680), 지속시간 있는 스킬의 지속 보조 젬 지원(L1681), Elemental Conflux 버프 제거 문제(L1667) | 패치노트 원문 | 원문 | — | 쉐도우 덫 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
@@ -179,6 +183,8 @@
 | CQ16 | Grand Heist에서 Izaro's Prototype(재무장 엔진)과 Maligaro's Perfection(궤뚫기 추출 +1) 중 어느 쪽이 피나클·T15에서 나은가 | F049 |
 | CQ17 | Izaro 토템 파동이 뇌진탕 덫도 다시 터뜨려 빙결된 보스에 Icy Blast를 반복하는가, 빙결 소모 한도(유니크 3회) 뒤 재빙결 주기는 얼마인가 | F051, F052 |
 | CQ26 | Izaro 토템의 재무장이 덫 스킬의 사용 횟수·재사용 대기·마나 비용을 소모하는가(F104). 소모한다면 반복 횟수는 덫 재사용(6초, 2~3회 + Expert Planning)에 묶여 토템 엔진의 이점이 크게 줄어든다 | F104, F083 |
+| CQ27 | The Pandemonius의 저항 반전과 노출(Cold Exposure)·저주의 저항 감소를 함께 쓰면 이득인가(적용 순서 미기재) | F113, F108 |
+| CQ28 | Gloomform의 존재감 실명이 인필트레이터 Stolen Sight 조건("a Blinded enemy is in your Presence")을 채우는가 | F114 |
 
 ### Claude · 듀얼리스트 현행판(개정 3: 마스터 앳 암즈 「핏빛 서약」 쌍검 출혈, 기사는 갈래 A) https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7543381748
 | Q | 질문 | 답한 항목 |
