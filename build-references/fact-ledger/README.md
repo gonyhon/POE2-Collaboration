@@ -200,10 +200,10 @@
 | F139 | 동결의 덫 재사용 6초 2회, 뇌진탕 덫 6초 3회·Icy Blast 250~1217% | S29 | 위키 | Icy Blast는 기존 기록 1363%(20레벨)와 다름 — 수치 미확정 | 쉐도우 피해 평가 |
 | F140 | 양손검에는 기본 패링이 없다(패링은 버클러·타지·쌍수 검). 예외: Flourished Longsword(33)·Balanced Longsword(79)가 양손검용 패링 부여, 키스톤 Giant's Blood | S30 | 위키 | 기존 듀얼리스트 미확인 1번(쌍검 패링)과 관련 | 듀얼리스트 양손검 |
 | F141 | 양손검으로 준비 자세에 들어가는 스킬은 Bloodied Blade·Sand Scour(누르고 있기). 핏빛·모래 자세는 준비 자세로 취급, 함성·표식은 자세 유지 | S30 | 위키 | 읽은 23종 기준 | 듀얼리스트 양손검 |
-| F142 | Blade Plunge(양손검 전용, 티어 5): 균열 3개 + 끝 칼날, 채널 최대 4초 점화, 종료 시 모든 매장 칼날 폭발 120%(점화 150% 더), 핏빛이면 피 웅덩이·모래면 원반 | S30 | 위키 | "모든 칼날"의 범위 미확인(CQ40) | 칼날 무덤 핵심 |
-| F143 | 매장 칼날: 분출 78%, 1m, 8초, 기본 한도 10. 만드는 것 Earthrend(+10)·Blade Plunge(+10)·Rain of Steel(+5, 15발)·Blade Eruption(+10). Galvanising Blades II 칼날 1개당 근접 4%(최대 5) | S30 | 위키 | Rain of Steel 이전 저장본 18발·+10은 사전 체험값 | 칼날 무덤 |
+| F142 | Blade Plunge(양손검 전용, 티어 5): 균열 3개 + 끝 칼날, 채널 최대 4초 점화, 종료 시 모든 매장 칼날 폭발 120%(점화 150% 더), 핏빛이면 피 웅덩이·모래면 원반 | S30 | 위키 | "모든 칼날"의 범위 미확인(다른 스킬이 만든 칼날 포함 여부) | 듀얼리스트 양손검 |
+| F143 | 매장 칼날: 분출 78%, 1m, 8초, 기본 한도 10. 만드는 것 Earthrend(+10)·Blade Plunge(+10)·Rain of Steel(+5, 15발)·Blade Eruption(+10). Galvanising Blades II 칼날 1개당 근접 4%(최대 5) | S30 | 위키 | Rain of Steel 이전 저장본 18발·+10은 사전 체험값 | 듀얼리스트 양손검 |
 | F144 | 양손검 베이스 내재: Chieftain(47)·Ancestral(76) 매장 칼날 선조 강화, Vampiric(9)·Hungering(67)·Covetous(65) 흡수, Saw Blade(37) 준비 자세 범위, Khanda(77) 방어구 파괴 100~150, Greatsword(73) 사거리 25% | S30 | 위키(poe2db) | - | 듀얼리스트 양손검 |
-| F145 | Seething Metal(정신력 30): 2초마다 존재감 안 매장 칼날 1개를 떠다니는 검으로 바꿈 → Blade Plunge가 터뜨릴 칼날을 줄임 | S30 | 위키 | 판단: 칼날 무덤에서 제외 | 칼날 무덤 |
+| F145 | Seething Metal(정신력 30): 2초마다 존재감 안 매장 칼날 1개를 떠다니는 검으로 바꿈 → Blade Plunge가 터뜨릴 칼날을 줄임 | S30 | 위키 | 매장 칼날을 터뜨리는 운용과 충돌 | 듀얼리스트 양손검 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
@@ -233,15 +233,6 @@
 | CQ37 | 연막 재사용 대기 출시판 값(9.00초 vs 7.40초) | F136, F054 |
 | CQ38 | Beguiling Shades의 1초 회피가 고유 몬스터 탐지에도 통하는가, 연막 망령 1개로 몇 번인가 | F135, F134 |
 | CQ39 | 은신 중 이자로 파동이 덫을 발동시키는가, 은신 중 재사용 회복이 멈추는가(위키 단독 기재) | F124, trap-mechanics-1.0.md 4절 |
-
-### Claude · 듀얼리스트 양손검 「칼날 무덤」(기사) build-references/twohand-sword-1.0/knight-blade-grave.md
-| Q | 질문 | 답한 항목 |
-|---|---|---|
-| CQ40 | Blade Plunge 종료 폭발이 다른 스킬(Earthrend·Rain of Steel)이 만든 매장 칼날까지 터뜨리는가 | F142 |
-| CQ41 | 매장 칼날 한도는 출처별인가 합산인가, 최대 동시 개수 | F143 |
-| CQ42 | 매장 칼날 분출·폭발이 근접 피해로 취급되는가(Galvanising·근접 노드) | F143 |
-| CQ43 | 준비 자세판 Earthrend가 만드는 칼날 수 | F141 |
-| CQ44 | 기사 영광 생성 노드가 Rain of Steel 영광에 붙는가, 실제 주기 | S30 |
 
 ### Claude · 듀얼리스트 현행판(개정 3: 마스터 앳 암즈 「핏빛 서약」 쌍검 출혈, 기사는 갈래 A) https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7543381748
 | Q | 질문 | 답한 항목 |
