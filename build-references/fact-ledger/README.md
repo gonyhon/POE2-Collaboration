@@ -48,6 +48,7 @@
 | S19 | Fubgun, Lightning Arrow Deadeye 1.0 League Starter Guide https://www.youtube.com/watch?v=isK6eCuvIgc | 2026-12-10 | 기존 빌드(활 데드아이) 1.0 갱신 해설. 체험 아님. **S7·S9와 같은 작성자 → 독립 출처 아님** | 영어 자동 자막 전체(Claude). 화면 미확인. 참고 목적: 빌드 작성 방법 관찰 |
 | S20 | vaal.tools 기본 아이템 목록 · 한손검 https://vaal.tools/items/?cls=one_hand_sword | 2026-12-10 열람 | 2차 자료. 0.5.5h 게임 파일 추출(바뀔 가능성 높음 표시) + 1.0 미리보기(스크린샷 근거) 4종 | Claude가 내장 브라우저로 페이지 텍스트 열람 |
 | S21 | Fubgun, 1.0 League Start Tier List https://www.youtube.com/watch?v=fJQnG0HP9vQ | 2026-12-10~11 (영상 내 "목요일") | 소프트코어 트레이드 스타터 기준 평가. 트리·보조 젬 미공개 상태라고 본인이 밝힘. **S7·S9·S19와 같은 작성자** | 영어 자동 자막 전체(Claude). 화면 미확인(광고 표시 중 일시정지) |
+| S22 | jungroan, Chaos Null Trap Chayula - League Starter Build [1.0] https://www.youtube.com/watch?v=SPv5GkfT8Oc | 2026-12-11 | 리그 스타터 계획 해설(체험 아님). 트리 미공개 상태라고 본인이 밝힘. Monk(Acolyte of Chayula)로 쉐도우 덫 스킬 사용 | 영어 자동 자막 전체(Claude). 화면 미확인 |
 
 ## 항목
 | ID | 주장 | 출처 | 등급 | 대조 / 상태 | 관련 빌드 전제 |
@@ -154,6 +155,9 @@
 | F102 | (Knight) 기수(Banner) 노드로 즉시 핏빛 태세에 들어갈 수 있다(캠페인에서 유용) | S21 | 전언 | 공식 문구에 태세 관련 문장 없음. 어떤 노드·기수인지 불명확. 미검증 | 기사 후보 평가 |
 | F103 | (평가) S21 티어: S = Tactician, Infiltrator(덫, 작성자 본인 리그 스타터), Acolyte of Chayula, Martial Artist, Gemling / A = Titan, Deadeye, Pathfinder, Amazon, Spirit Walker, Warbringer, Oracle, Lich, Infernalist / B = Stormweaver, Shaman, Disciple of Varashta / C = **Knight**("Chariot은 영상에서 쓸모없어 보였다", 검 빌드는 Titan·Pathfinder가 낫다, Squire만 기대), Invoker, Smith of Kitava, Witchhunter(보호막 상한 32,000→5,000), Chronomancer. Assassin·Master at Arms는 정보 부족으로 제외("Master at Arms는 굉장해 보인다") | S21 | 평가 | 해석. 빌드 골자 변경 근거로 쓰지 않음(프로젝트 지침 §3.3) | 참고 기록 |
 | F104 | 1.0 토템·대리 사용 규칙: "The costs of skills used by Totems now must be spent by the player each time they are used." / "Objects which use your skills for you, such as totems, use the cooldowns from your skill when they use them, rather than having their own independent cooldowns for using your skill. These objects can also consume your charges or infusions for those skills." | 패치노트 원문(Skill Changes) | 원문 | 원문 일치. **Izaro's Prototype에 적용되는지는 미확인**: Izaro 토템은 덫 스킬을 대신 "사용"하지 않고 설치된 위험 지대를 파동으로 기폭·재무장하며, 파동 주기가 따로 있다(2초, 재사용 회복 배율 적용). 재무장이 덫 스킬의 사용 횟수·재사용 대기·비용을 소모하는지가 갈림 → CQ26. 대곤님 지적(2026-12-11)으로 쉐도우 엔진과 연결 | 쉐도우 보스 엔진 |
+| F105 | Acolyte of Chayula 1.0의 새 전직 노드("Unravelling"로 들림)로 **혼돈 피해가 빙결을 걸 수 있다** → 혼돈 Null Trap이 빙결을 대신하고 뇌진탕 덫 Icy Blast로 이어짐(맵핑 1버튼, 보스 2버튼) | S22 | 전언 | Chayula 1.0 원문 미대조. 노드 이름은 자동 자막 판독 | 덫 축의 전직 대안(직업 무관) |
+| F106 | Scrap Collector(정신력 스킬): 덫이 고철 잔해를 떨어뜨리고, 4개를 주우면 다음 덫이 재사용 대기 없이 나감. 연막 사용 시 덫 재사용 대기 초기화 | S22 | 전언 | Scrap Collector는 사전 체험 수치만 있음(독립 설계 F40). 연막의 덫 초기화는 S9와 같은 주장이나 사용자 캡처 S4-01 툴팁에는 없음(F054) — 같은 진술이 두 작성자에게서 나왔을 뿐 독립 확인 아님 | 쉐도우 덫 재사용 |
+| F107 | 트리(사전 공개판 기준) 주장: 1점 노드 "Heavy Frost" = 빙결된 대상의 냉기 저항 무시 / 빙결 소모 +1 노드 / 혼돈 적중에 Wither를 다시 걸게 하는 키스톤(Withering Disintegration으로 들림). 1.0에서 Wither는 지속 피해에만 적용으로 변경 | S22 | 전언 | 1.0 트리 미공개. Wither 변경은 패치노트 대조 필요 | 쉐도우 덫 보스 피해 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
