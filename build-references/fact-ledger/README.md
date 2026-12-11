@@ -47,6 +47,7 @@
 | S18 | vaal.tools 스킬 데이터베이스 전체 목록 https://vaal.tools/skills/ (목록 JSON + 개별 스킬 페이지 452개) | 2026-12-10 열람 | 2차 자료. 기존 스킬은 0.5.5 툴팁 + 1.0 패치노트 변경 문구를 함께 표시. 1.0 신규 스킬은 이 목록에 없음(별도 release-1-0 페이지) | Claude가 내장 브라우저에서 목록 JSON과 개별 페이지를 일괄 fetch, "Requires:" 무기 조건과 설명문 추출 |
 | S19 | Fubgun, Lightning Arrow Deadeye 1.0 League Starter Guide https://www.youtube.com/watch?v=isK6eCuvIgc | 2026-12-10 | 기존 빌드(활 데드아이) 1.0 갱신 해설. 체험 아님. **S7·S9와 같은 작성자 → 독립 출처 아님** | 영어 자동 자막 전체(Claude). 화면 미확인. 참고 목적: 빌드 작성 방법 관찰 |
 | S20 | vaal.tools 기본 아이템 목록 · 한손검 https://vaal.tools/items/?cls=one_hand_sword | 2026-12-10 열람 | 2차 자료. 0.5.5h 게임 파일 추출(바뀔 가능성 높음 표시) + 1.0 미리보기(스크린샷 근거) 4종 | Claude가 내장 브라우저로 페이지 텍스트 열람 |
+| S21 | Fubgun, 1.0 League Start Tier List https://www.youtube.com/watch?v=fJQnG0HP9vQ | 2026-12-10~11 (영상 내 "목요일") | 소프트코어 트레이드 스타터 기준 평가. 트리·보조 젬 미공개 상태라고 본인이 밝힘. **S7·S9·S19와 같은 작성자** | 영어 자동 자막 전체(Claude). 화면 미확인(광고 표시 중 일시정지) |
 
 ## 항목
 | ID | 주장 | 출처 | 등급 | 대조 / 상태 | 관련 빌드 전제 |
@@ -149,6 +150,9 @@
 | F098 | 석궁 탄약 투사체 속도(0.5.5, m/s): Galvanic Shards 50, High Velocity Rounds 42, Fragmentation Rounds 40, Shockburst Rounds(1.0 Galvanic Rounds) 35(공격 속도 400%), Incendiary Shot 34.2, Armour Piercing Rounds 32.5(공격 속도 425%), Permafrost Bolts 28, Explosive Shot 23.4(공격 속도 70%). 석궁 계열 Detonator 태그: Explosive Shot, Explosive Grenade | S18 | 툴팁(0.5.5) | 1.0 이름 변경: Shockburst Rounds ↔ Galvanic 계열 이름 교환(원문). 수치 미검증 | 석궁 재설계 |
 | F099 | 방어구 파괴 1.0: **효과는 상향** — 완전 파괴 시 받는 물리 피해 25% 증가(이전 20%), 방어구 파괴·완전 파괴 기본 지속 15초(이전 12초), Riven·Sundered Armour가 완전 파괴 지속을 갱신하고 그 지속을 물려받음(이전 6초 등으로 만료), High Velocity Rounds의 Riven Armour 15초·갱신. **공급원은 하향** — 패시브 트리의 방어구 파괴 공급원 삭제, Armour Break I~III 보조 젬 획득 불가, Mark for Death는 "받는 방어구 파괴 30~40% 증가"로 변경, Rolling Slam·Wind Blast·Skeletal Reaver 파괴량 감소 | 패치노트 원문, 대곤님("방어구 파괴 버프") | 원문 / 전언 | 원문 일치. 사용자 진술은 효과 쪽과 일치, 공급원 감소는 별도 | 석궁 물리 축(Armour Piercing Rounds → High Velocity Rounds) |
 | F100 | 석궁 재장전: 탄약 스킬은 다른 탄약을 쓰는 동안 뒤에서 재장전(F058) → **탄약을 바꾸는 즉시 발사 가능**. 별도로, 석궁의 재장전 속도 증가 옵션이 두 배로 적용되던 버그 수정(체감 하향). 베이스별 재장전 시간 변경(예: Dyad 1.1→0.8초, Bleak·Desolate 0.8→1.0초, Runemastered Dyad 0.75→0.5초) | 패치노트 원문, 대곤님 | 원문 / 전언 | 원문 일치 | 석궁 탄약 교대 운용 |
+| F101 | (Knight) Oathsworn의 성소 버프는 한 번에 하나만 유지되어 여러 성소를 쌓을 수 없다 | S21 | 전언 | 공식 문구("random non-damaging Shrine buff for 20 seconds")에는 중첩 여부가 없음. 미검증 | 기사 후보 평가 |
+| F102 | (Knight) 기수(Banner) 노드로 즉시 핏빛 태세에 들어갈 수 있다(캠페인에서 유용) | S21 | 전언 | 공식 문구에 태세 관련 문장 없음. 어떤 노드·기수인지 불명확. 미검증 | 기사 후보 평가 |
+| F103 | (평가) S21 티어: S = Tactician, Infiltrator(덫, 작성자 본인 리그 스타터), Acolyte of Chayula, Martial Artist, Gemling / A = Titan, Deadeye, Pathfinder, Amazon, Spirit Walker, Warbringer, Oracle, Lich, Infernalist / B = Stormweaver, Shaman, Disciple of Varashta / C = **Knight**("Chariot은 영상에서 쓸모없어 보였다", 검 빌드는 Titan·Pathfinder가 낫다, Squire만 기대), Invoker, Smith of Kitava, Witchhunter(보호막 상한 32,000→5,000), Chronomancer. Assassin·Master at Arms는 정보 부족으로 제외("Master at Arms는 굉장해 보인다") | S21 | 평가 | 해석. 빌드 골자 변경 근거로 쓰지 않음(프로젝트 지침 §3.3) | 참고 기록 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
