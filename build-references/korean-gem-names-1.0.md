@@ -30,3 +30,8 @@
 | Abundant Remnants I | 풍부한 잔류물 I | 보조 |
 | Harmonic Remnants I | 조화로운 잔류물 I | 보조 |
 | Mark for Death I | 죽음의 징표 I | 보조 |
+| Heft | 중량 | 보조 |
+| Pure Brutality | 순수한 잔인성 | 보조 |
+| Multitrap | 다중 덫 | 보조 |
+| Excision | 적출 | 보조 |
+| Brutality I | 포악함 I | 보조 |
