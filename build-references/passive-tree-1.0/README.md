@@ -1,4 +1,5 @@
 # 1.0.0 패시브 트리 데이터 (공식)
+- **현행(2026-12-12): 4차안 D** — shadow-trap-levelup-order-d.md, vaal-link-lv90-d.txt, shadow_trap_lv90_d.pobcode, final-lv90-d.json (3차안 C + Shattering·Deep Freeze, 대곤님 플레이 소감 반영). 3차안 C 파일은 참고용으로 둔다.
 
 - 원본: https://github.com/grindinggear/poe2-skilltree-export (GGG 공식), 커밋 73854d1d3484e99dac5a4f82f3b6e0ab9ee45c18 "1.0.0 preview", 2026-12-11 13:09 +1300
 - data-1.0.0-preview.json: 원본 data.json 그대로 복사 (노드 5,593개, 키스톤 38개, 보석 소켓 67개, 전직 노드 505개)

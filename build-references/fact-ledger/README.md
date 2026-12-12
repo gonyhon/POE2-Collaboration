@@ -57,6 +57,8 @@
 | S28 | GGG 공식 트리 데이터의 직업별 노드 치환표 classes[Shadow].overridePairs → skillOverrides (S24와 같은 파일) | 2026-12-11 | 공식 데이터 | 35개 전부 읽음(Claude) |
 | S29 | vaal.tools 메커니즘(Stealth·Ambushing·Darkness·Rearming Hazards·Totems·Hazards·Detonation Time·Cooldown Recovery Rate)·스킬(Detonate·Shroud·Weaver's Trap·Scrap Collector·Izaro's Prototype·Freezing/Concussive Trap·Shadowstep·Into The Shadows·Curtain Call·Duplicity)·보조(Conceal·Beguiling Shades·Chain Reaction·Deatheater·Explosive Retreat·Dark Torture) 페이지 | 2026-12-12 열람 | 2차 자료(데이터마인, 스킬 페이지 "미검수" 표기) | 본문 읽음(Claude). 정리: build-references/trap-operation-redesign-2026-12-12.md |
 | S30 | 양손검·검 스킬 1.0 자료: vaal.tools 검 스킬 23종·보조 젬 20여 종·메커니즘(Parry·Ready Stance·Glory·Blood Loss·Buried Blade·Wind Blades·Final Strike)·고유(Agnar·Hiltless·Oro's Sacrifice), poe2db 양손검 베이스 36종, PoB-PoE2 0.25.0 1.0 트리(기사 노드 ID) | 2026-12-12 열람 | 2차 자료(데이터마인, WebFetch 요약 경유) | 정리: build-references/two-hand-sword-mechanics-1.0.md |
+| S31 | 대곤님 1.0 실플레이 소감(쉐도우 덫, 6레벨까지 동결의 덫·뇌진탕 덫) | 2026-12-12 | 관찰(사용자 플레이) | 대화 중 제공 |
+| S32 | vaal.tools 빙결 메커니즘(Freeze·Primed for Freeze·Immobilised)·Freezing Mark·보조(Freeze·Ice Bite I·Cold Exposure 등) | 2026-12-12 열람 | 2차 자료(데이터마인) | 내장 브라우저로 본문 읽음 |
 
 ## 항목
 | ID | 주장 | 출처 | 등급 | 대조 / 상태 | 관련 빌드 전제 |
@@ -204,6 +206,12 @@
 | F143 | 매장 칼날: 분출 78%, 1m, 8초, 기본 한도 10. 만드는 것 Earthrend(+10)·Blade Plunge(+10)·Rain of Steel(+5, 15발)·Blade Eruption(+10). Galvanising Blades II 칼날 1개당 근접 4%(최대 5) | S30 | 위키 | Rain of Steel 이전 저장본 18발·+10은 사전 체험값 | 듀얼리스트 양손검 |
 | F144 | 양손검 베이스 내재: Chieftain(47)·Ancestral(76) 매장 칼날 선조 강화, Vampiric(9)·Hungering(67)·Covetous(65) 흡수, Saw Blade(37) 준비 자세 범위, Khanda(77) 방어구 파괴 100~150, Greatsword(73) 사거리 25% | S30 | 위키(poe2db) | - | 듀얼리스트 양손검 |
 | F145 | Seething Metal(정신력 30): 2초마다 존재감 안 매장 칼날 1개를 떠다니는 검으로 바꿈 → Blade Plunge가 터뜨릴 칼날을 줄임 | S30 | 위키 | 매장 칼날을 터뜨리는 운용과 충돌 | 듀얼리스트 양손검 |
+| F146 | 6레벨 실플레이: 일반 몹은 얼리고 터뜨리기 쉽다(폭발 범위는 더 넓었으면). 보스는 얼리는 데 시간이 걸린다. 맵핑은 될 것 같고 단일 보스 피해가 더 필요하다 | S31 | 관찰 | - | 쉐도우 보스 루프·보조 젬 수정 근거 |
+| F147 | 빙결 준비(Primed): 축적이 일반 40%·마법 50%·레어 60%·유니크 70%에 이르면 준비 상태. 빙결은 냉기 적중 피해로 축적, 유니크는 빙결을 2회 더(총 3회) 소모 가능 | S32 | 위키 | trap-mechanics-1.0.md 6절과 일치 | 쉐도우 보스 빙결 |
+| F148 | Freezing Mark(티어 7, 요구 22레벨, 민첩·지능): 표식 대상이 빙결 준비 상태에서 맞으면 즉시 빙결, 표식 대상 빙결 축적 28~35% 증폭, 빙결 시 표식 발동 → 10초간 피해의 30%를 냉기로 추가, 재사용 0.5초, 지속 8초 | S32 | 위키(검수됨 2026-09-04) | 표식은 은신을 깨지 않는다(F134 계열) | 쉐도우 보스 빙결 핵심 |
+| F149 | 보조: Freeze(티어 2) 빙결 축적 50% 증폭 / Ice Bite I(티어 1) 빙결 시 6초간 피해 25% 냉기 추가, 유니크 빙결 시 50% 더 김 / Cold Exposure(티어 4) 빙결 시 노출 8초 / Deep Freeze 보조 빙결 지속 50% | S32 | 위키 | - | 쉐도우 동결의 덫 보조 |
+| F150 | 고정(Immobilised)의 정의에 빙결이 포함된다(빙결·고정(Pin)·강력 기절·감전) | S32 | 위키 | CQ31(고정 축적 → 빙결)을 "적용될 것"으로 기울게 하는 근거. 축적 문구 자체는 미확인 | 쉐도우 트리 시작 노드 |
+| F151 | 빙결 축적 출처: Glacial Rune(룬) 30% 증가, 아이템 옵션 31~40%, 트리 Shattering 30%·Deep Freeze 20%(언 적 냉기 저항 -8%) | S32, S24 | 위키·공식 트리 | 룬이 덫 무기에 들어가는지 미확인 | 쉐도우 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
@@ -224,7 +232,7 @@
 | CQ28 | Gloomform의 존재감 실명이 인필트레이터 Stolen Sight 조건("a Blinded enemy is in your Presence")을 채우는가 | F114 |
 | CQ29 | "은신 해제로 발동한 덫" 노터블 3종이 연막(은신) → 덫 운용에서 실제로 발동하는가. 은신 중 깐 덫이 은신 해제 때 터지는 방식인지 | F123 |
 | CQ30 | Specialty Sapper의 빙결 소모 +1회가 유니크 빙결 소모 한도(3회)에 더해지는가, Icy Blast 소모에도 적용되는가 | F123, F052 |
-| CQ31 | 고정(Immobilisation) 축적 증가가 빙결 축적에 적용되는가(쉐도우 시작 노드 치환으로 빙결 축적 소형이 고정 축적으로 바뀜) | F127 |
+| CQ31 | 고정(Immobilisation) 축적 증가가 빙결 축적에 적용되는가(쉐도우 시작 노드 치환으로 빙결 축적 소형이 고정 축적으로 바뀜) | F127, F150(정의상 빙결 포함 — 적용 쪽으로 기움) |
 | CQ32 | Calculated Traps의 "기폭 스킬로만 발동"에서 이자로 토템 파동이 기폭으로 인정되는가 | F128, F131 |
 | CQ33 | Escalating Totems의 스킬 속도 증가가 이자로 토템 파동 주기에 적용되는가(파동 주기는 재사용 회복 속도를 받는다고 기재) | F128, F124 |
 | CQ34 | 은신 중 Detonate가 은신을 깨고, 그 덫이 "은신 해제로 발동"으로 인정되는가(Prospero's Pact·Devastating Devices·Careful Planning 47994 적용 여부, CQ29 구체화) | F132, F133, F123 |
@@ -233,6 +241,8 @@
 | CQ37 | 연막 재사용 대기 출시판 값(9.00초 vs 7.40초) | F136, F054 |
 | CQ38 | Beguiling Shades의 1초 회피가 고유 몬스터 탐지에도 통하는가, 연막 망령 1개로 몇 번인가 | F135, F134 |
 | CQ39 | 은신 중 이자로 파동이 덫을 발동시키는가, 은신 중 재사용 회복이 멈추는가(위키 단독 기재) | F124, trap-mechanics-1.0.md 4절 |
+| CQ45 | 보스(유니크)가 빙결되기까지 걸리는 시간: 동결의 덫 2개 / + Freeze 보조 / + 빙결 표식 | F146, F148 |
+| CQ46 | 유니크 보스 빙결 1회에 뇌진탕 덫 Icy Blast가 실제로 몇 번 나가는가(기본 3회, Specialty Sapper +1) | F147 |
 
 ### Claude · 듀얼리스트 현행판(개정 3: 마스터 앳 암즈 「핏빛 서약」 쌍검 출혈, 기사는 갈래 A) https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7543381748
 | Q | 질문 | 답한 항목 |
