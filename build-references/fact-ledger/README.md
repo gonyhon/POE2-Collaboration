@@ -63,6 +63,7 @@
 | S34 | 예약 검색(2026-12-12 17:00 KST): poe2db 1.0 고유 페이지(Winter's Bite·Fidelio), poe2wiki(Freeze·Winter's Bite·Taryn's Shiver, 내장 브라우저), poe2db Freezing Trap, GGG 1.0 라이브 업데이트(pathofexile2.com/news/1758), gamefragger 1일차 래더 기사(2026-12-12 06:35 UTC), gamefragger 빌드 기사(ZiggyD 영상 관찰 인용), metaroad 덫 레벨링 가이드(출시일 작성), techmagazines Izaro 수치 | 2026-12-12 열람 | 2차 자료·전언 혼합 | 본문 읽음(Claude). 영상은 직접 보지 않음 — 기사 인용만. 정리: build-references/search-2026-12-12-1700.md |
 | S35 | 1.0.0 Hotfix 2~4(pathofexile.gg·poe2dictionary·@pathofexile X 게시물·raiddex 요약), 유튜브 영상 고정 댓글(Galvanic Aura Stacker, 12-11 수정) | 2026-12-12 열람 | 원문(X 게시물 문구)·전언 | 검색 결과 본문 읽음(Claude) |
 | S36 | vaal.tools 1.0: Freezing Trap 전체 페이지, 메커니즘(Darkness·Ambushing·Fragment), 보조 젬(Ice Bite I·Excision·Chain Reaction 등), 동결의 덫·뇌진탕 덫·연막 호환 보조 목록 전체(261·247·307개). PoB dev 게임 데이터(덫 무기 베이스, 보조 호환 조건) | 2026-12-13 열람 | 2차 자료(게임 데이터 추출) | 본문 읽음(Claude). 정리: build-references/shadow-trap-engine-2026-12-13.md |
+| S37 | PoB dev 1.0 게임 데이터 전수 검색(ModItem·ModJewel·ModRunes·ModCorrupted·Uniques·Skills·트리), vaal.tools Elemental Weakness | 2026-12-13 열람 | 2차 자료(게임 데이터 추출) | 정리: build-references/freeze-amplifiers-2026-12-13.md |
 
 ## 항목
 | ID | 주장 | 출처 | 등급 | 대조 / 상태 | 관련 빌드 전제 |
@@ -245,6 +246,12 @@
 | F178 | 연쇄 반응(보조, T3): 덫 피해 25% 감소, 은신을 떠날 때 앞서 터진 덫 1개당 10% 증폭. 적출(T3, 분류 Impale): 명중 시 꿰뚫기 1개 추가 추출. Long Fuse I: 기폭 피해 30% 증폭, 기폭 시간 50% 증가. Uhtred's Constellation(리니지): 최근 8초 사용한 재사용 대기 스킬 종류당 8% 증폭 | S36 | 툴팁 | Long Fuse의 Ice Fragments 적용은 미확인(CQ57) | 쉐도우 보조 젬 |
 | F179 | 얼음 쐐기 I: '직접 사용하거나 직접 발동한 피해 스킬' 지원, 빙결 시 6초(유니크 9초) 버프 — 피해의 25%를 냉기로 추가 | S36 | 툴팁 | 덫(적이 밟음·기폭)에도 발동하는지 CQ55 | 쉐도우 엔진 고리 ⑤ |
 | F180 | **정정**: 레벨업 순서표 D의 '11레벨 전후 동결의 덫에 Cold Exposure'는 Cold Exposure가 티어 4라 지역 레벨 45 이전 미가공 보조 젬으로 만들 수 없다(티어 기준은 poe2wiki 0.3 자료) | S36·poe2wiki | 위키 | 1.0 미가공 젬 구간 재확인 필요 | 쉐도우 레벨업 순서 |
+| F181 | 원소 약화(저주, 티어 7, 22레벨~): 원소 저항 -46~-59%, 1.5초 지연, 8.2~9초, 반경 2~3.1m, 지능 41~157 | S37 | 툴팁 | 보스 적용률 CQ58 | 쉐도우 빙결 가속·딜 |
+| F182 | 무기 소켓: 소울 코어 Tzamoto(빙결 축적 60%), Topotante(이 무기 공격 원소 저항 25% 관통), 빙하 룬(무기 냉기 추가, bonded 빙결 축적 30%), Greater Rune of Nobility(무기 공격 10% 노출) | S37 | 게임 데이터 | bonded 조건 CQ59 | 쉐도우 덫 무기 |
+| F183 | 고유: Grip of Winter(장갑, 빙결 축적 40~50%, 공격 냉기 추가), Call of the Brotherhood(반지 32레벨, 빙결 축적 20~30%), Vestige of Darkness(투구, 물리 피해도 빙결 축적, 'League: Runes of Aldur' 표시) | S37 | 게임 데이터 | Vestige 획득 CQ61 | 쉐도우 장비 |
+| F184 | 트리 D 기준 추가 점수: Exposed to the Cosmos +3(냉기 관통 18%), Careful Planning(47994) +3, Overexposure +6, Biting Frost +7, Inescapable Cold +8(빙결 축적 40%), Hoarfrost +8(Fragment 스킬 빙결 축적 25%), Glaciation +8 | S37 | 계산(graph.py, 프리뷰 트리) | 1.0 출시 트리와 문구 대조 필요 | 쉐도우 트리 |
+| F185 | **정정**: Heavy Frost는 언 적에게만 저항 무시 → 빙결 축적(얼기 전 명중)에는 노출·관통·저주가 계속 유효. 'Heavy Frost 이후 냉기 노출·서리 폭탄 무의미'는 빙결 딜 기준으로만 맞고 빙결 가속 기준으로는 틀림 | S37 | 해석(메커니즘) | - | 쉐도우 보조 젬·서리 폭탄 |
+| F186 | 아이템 옵션: 덫 무기 덫 스킬 레벨 +2~+5·덫 재사용 회복 32~38%·덫 한도 +1~2, 목걸이 덫 스킬 레벨 +1~+3, 장갑 타락 냉기 관통 10~15%, 지능 주얼 빙결 축적 12~18%·냉기 관통 6~9%, 민첩 주얼 꿰뚫기 최대치 +1~2·추가 추출 6~10%. 빙결 축적 옵션은 완드·지팡이 전용 | S37 | 게임 데이터 | - | 쉐도우 장비 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
@@ -287,6 +294,10 @@
 | CQ55 | 얼음 쐐기 버프가 적이 밟거나 기폭으로 터진 덫의 빙결에도 발동하는가 | F179 |
 | CQ56 | 이자로 토템에 정지된 덫을 기폭이 터뜨릴 수 있는가 | F029, F083 |
 | CQ57 | Long Fuse가 Ice Fragments에 적용되는가 | F178 |
+| CQ58 | 원소 약화의 유니크 보스 적용률 | F181 |
+| CQ59 | 룬 bonded 효과 적용 조건 | F182 |
+| CQ60 | 1.0 무기 세트 전용 패시브 점수 | F092 |
+| CQ61 | Vestige of Darkness 1.0 획득 가능 여부 | F183 |
 
 ### Claude · 듀얼리스트 현행판(개정 3: 마스터 앳 암즈 「핏빛 서약」 쌍검 출혈, 기사는 갈래 A) https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7543381748
 | Q | 질문 | 답한 항목 |
