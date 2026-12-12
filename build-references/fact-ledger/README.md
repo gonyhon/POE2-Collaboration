@@ -60,6 +60,7 @@
 | S31 | 대곤님 1.0 실플레이 소감(쉐도우 덫, 6레벨까지 동결의 덫·뇌진탕 덫) | 2026-12-12 | 관찰(사용자 플레이) | 대화 중 제공 |
 | S32 | vaal.tools 빙결 메커니즘(Freeze·Primed for Freeze·Immobilised)·Freezing Mark·보조(Freeze·Ice Bite I·Cold Exposure 등) | 2026-12-12 열람 | 2차 자료(데이터마인) | 내장 브라우저로 본문 읽음 |
 | S33 | vaal.tools 1.0 고유 무기 목록·고유 단검(Winter's Bite·Seske's Spoon·Belmund's Bane·Viper's Pledge)·Taryn's Shiver·Mist Whisper·Frostbreath·Fidelio, 스킬(Ethereal Knives·Curtain Call·Bloodstalker·Freezing Shards·석궁·활·장봉 냉기 스킬), 메커니즘(Opening Blows·Weapon Sets·Dual Wielding·Freeze·Stealth) | 2026-12-12 열람 | 2차 자료(게임 파일 추출, 일부 스킬 '미검수' 표기) | 내장 브라우저 fetch로 본문 읽음(Claude). 정리: build-references/set2-weapon-review-2026-12-12.md |
+| S34 | 예약 검색(2026-12-12 17:00 KST): poe2db 1.0 고유 페이지(Winter's Bite·Fidelio), poe2wiki(Freeze·Winter's Bite·Taryn's Shiver, 내장 브라우저), poe2db Freezing Trap, GGG 1.0 라이브 업데이트(pathofexile2.com/news/1758), gamefragger 1일차 래더 기사(2026-12-12 06:35 UTC), gamefragger 빌드 기사(ZiggyD 영상 관찰 인용), metaroad 덫 레벨링 가이드(출시일 작성), techmagazines Izaro 수치 | 2026-12-12 열람 | 2차 자료·전언 혼합 | 본문 읽음(Claude). 영상은 직접 보지 않음 — 기사 인용만. 정리: build-references/search-2026-12-12-1700.md |
 
 ## 항목
 | ID | 주장 | 출처 | 등급 | 대조 / 상태 | 관련 빌드 전제 |
@@ -226,6 +227,15 @@
 | F162 | Taryn's Shiver(고유 지팡이, 속성 0): Freezing Shards 부여(빙결 축적 100% 증폭), 빙결 축적 30% 증가, 언 적 받는 피해 100% 증가 | S33 | 툴팁 | 세트 교체 후 유지 여부 CQ49 | 세트 2 D안 |
 | F163 | 석궁 빙결 스킬(Permafrost Bolts·Hailstorm Rounds·Ice Shards·Glacial Bolt)은 20레벨 힘 86·민첩 86 요구. Mist Whisper(속성 0, 빙결 축적 30~50% 증가) | S33 | 툴팁 | - | 세트 2 E안(보류) |
 | F164 | 활: Freezing Salvo(Ice Fragment 기폭, 빙결 축적 34~68% 증폭), Snipe(빙결 소모), 민첩만 요구 | S33 | 툴팁 | - | 세트 2 F안(보류) |
+| F165 | **Winter's Bite 1.0 드롭 불가 표시**: poe2db 1.0 페이지(Opening Blows 문구 반영)의 Limit 칸이 "Drop disabled". poe2wiki: 드롭 제한, 찬스 불가, 과거 버그로만 획득(0.1.0e 도입) | S34 | 위키 | vaal.tools 표(S33)는 획득 불가 표로 분류하지 않음 → 자료 충돌. 1.0 거래소 매물 확인 필요(CQ52). **세트 2 B안 전제 약화** | 쉐도우 세트 2 B안 |
+| F166 | 보스 몬스터는 빙결될 때마다(직접 빙결이든 축적이든) 빙결 상태 이상 기준치가 올라가고, 시간이 지나면 기본값으로 돌아간다. 축적 빙결은 고정 지속, 기준치를 넘긴 명중의 빙결은 피해 비례 지속 | S34 | 위키 | 상승폭·감소 속도 미기재 | 쉐도우 보스 루프(2차 빙결 이후 느려짐), B안 개시 빙결의 대가 |
+| F167 | Ventrua(스트리머): 출시일 인필트레이터에서 차율라 몽크로 바꿔 동결의 덫 → 뇌진탕 → (41레벨~) Null Trap. 1막 후 '할 만하지만 과하지 않다', '대부분 보스는 죽기 전에 빙결 두 번 필요' | S34(gamefragger 인용) | 전언(관찰) | 원 발언 영상 미확인 | 쉐도우 보스 루프 평가 기준 |
+| F168 | Fidelio(1.0 신규 고유): poe2db에 드롭 제한 표시 없음. Curtain Call 13레벨 부여, '은신이 깨질 때 존재감 안 적 Surprise' | S34 | 위키 | 드롭 위치 미기재 | 세트 2 C안 |
+| F169 | Taryn's Shiver: 어디서나 드롭, 찬스 가능(poe2wiki) | S34 | 위키 | - | 세트 2 D안 |
+| F170 | 1.0.0 핫픽스(12-11 13:10 PT): 클라이언트 충돌 2건·인스턴스 충돌 4건 수정만. 덫·빙결·은신·세트 관련 변경 없음(검색 시점까지) | S34(GGG 라이브 업데이트) | 원문 | - | 전 빌드 |
+| F171 | ZiggyD 영상 관찰(기사 인용): 은신 중엔 덫이 터지지 않아 조합을 깔아 두고 한 번에 터뜨릴 수 있음, Detonate를 은신에서 쓰면 덫이 매복, Cluster+Fire 조합으로 레어에 꿰뚫기 20개. 같은 기사는 Izaro 파동을 '매초'로 적음 | S34 | 전언(관찰 인용) | 기존 F132·F133과 일치. Izaro 파동 주기는 2초(F104·techmagazines)와 충돌 | 쉐도우 맵핑·보스 루프 |
+| F172 | metaroad 가이드 주장: 연막을 쓸 때마다 덫 충전 1회 반환. 출처 노드·젬 미기재, 출시일 작성(실플레이 전) | S34 | 전언 | 전직·트리·보조 문구에서 근거 못 찾음 → CQ53 | 쉐도우 연막 가치 |
+| F173 | 동결의 덫 20레벨(poe2db): 1차 폭발 217%·빙결 축적 250% 증폭·꿰뚫기 1회 추가 추출·반경 2m, 작은 폭발 8개 44%(1m), Ice Fragments 140%(기폭 2.5초, 1.8m), 재사용 6초 2회 | S34 | 위키(게임 데이터) | F056과 일치·보강 | 쉐도우 동결의 덫 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
@@ -255,13 +265,15 @@
 | CQ37 | 연막 재사용 대기 출시판 값(9.00초 vs 7.40초) | F136, F054 |
 | CQ38 | Beguiling Shades의 1초 회피가 고유 몬스터 탐지에도 통하는가, 연막 망령 1개로 몇 번인가 | F135, F134 |
 | CQ39 | 은신 중 이자로 파동이 덫을 발동시키는가, 은신 중 재사용 회복이 멈추는가(위키 단독 기재) | F124, trap-mechanics-1.0.md 4절 |
-| CQ45 | 보스(유니크)가 빙결되기까지 걸리는 시간: 동결의 덫 2개 / + Freeze 보조 / + 빙결 표식 | F146, F148 |
+| CQ45 | 보스(유니크)가 빙결되기까지 걸리는 시간: 동결의 덫 2개 / + Freeze 보조 / + 빙결 표식 | F146, F148 · F167(1막 보스 대부분 빙결 2회 — 전언) |
 | CQ46 | 유니크 보스 빙결 1회에 뇌진탕 덫 Icy Blast가 실제로 몇 번 나가는가(기본 3회, Specialty Sapper +1) | F147 |
-| CQ47 | Winter's Bite의 Opening Blow 빙결이 유니크 보스도 즉시 얼리는가, 연막·Ethereal Knives 명중에도 적용되는가 | F156, F157 |
+| CQ47 | Winter's Bite의 Opening Blow 빙결이 유니크 보스도 즉시 얼리는가, 연막·Ethereal Knives 명중에도 적용되는가 | F156, F157 · F166(보스 빙결 기준치 상승) · F165(드롭 불가 표시) |
 | CQ48 | 덫 세트로 던진 덫이 세트 2 활성 중 터질 때 피해와 단검 옵션이 어떻게 적용되는가(투척 시점 고정 대 발동 시점 세트) | F153 |
 | CQ49 | Taryn's Shiver '언 적 받는 피해 증가'가 세트 교체 뒤에도 남는 디버프인가 | F162, F152 |
 | CQ50 | Fidelio Curtain Call이 Freezing Mark 발동마다 은신을 주고 Detonate 매복이 성립하는가, Conceal이 붙는가 | F160 |
 | CQ51 | 연막을 단검 1자루(보조 손 비움)로 쓸 수 있는가 | F155 |
+| CQ52 | Winter's Bite가 1.0에서 실제로 구해지는가(거래소 매물·드롭 보고) | F165 |
+| CQ53 | 연막이 덫 충전을 돌려주는가, 준다면 출처는 무엇인가 | F172 |
 
 ### Claude · 듀얼리스트 현행판(개정 3: 마스터 앳 암즈 「핏빛 서약」 쌍검 출혈, 기사는 갈래 A) https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7543381748
 | Q | 질문 | 답한 항목 |
