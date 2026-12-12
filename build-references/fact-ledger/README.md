@@ -59,6 +59,7 @@
 | S30 | 양손검·검 스킬 1.0 자료: vaal.tools 검 스킬 23종·보조 젬 20여 종·메커니즘(Parry·Ready Stance·Glory·Blood Loss·Buried Blade·Wind Blades·Final Strike)·고유(Agnar·Hiltless·Oro's Sacrifice), poe2db 양손검 베이스 36종, PoB-PoE2 0.25.0 1.0 트리(기사 노드 ID) | 2026-12-12 열람 | 2차 자료(데이터마인, WebFetch 요약 경유) | 정리: build-references/two-hand-sword-mechanics-1.0.md |
 | S31 | 대곤님 1.0 실플레이 소감(쉐도우 덫, 6레벨까지 동결의 덫·뇌진탕 덫) | 2026-12-12 | 관찰(사용자 플레이) | 대화 중 제공 |
 | S32 | vaal.tools 빙결 메커니즘(Freeze·Primed for Freeze·Immobilised)·Freezing Mark·보조(Freeze·Ice Bite I·Cold Exposure 등) | 2026-12-12 열람 | 2차 자료(데이터마인) | 내장 브라우저로 본문 읽음 |
+| S33 | vaal.tools 1.0 고유 무기 목록·고유 단검(Winter's Bite·Seske's Spoon·Belmund's Bane·Viper's Pledge)·Taryn's Shiver·Mist Whisper·Frostbreath·Fidelio, 스킬(Ethereal Knives·Curtain Call·Bloodstalker·Freezing Shards·석궁·활·장봉 냉기 스킬), 메커니즘(Opening Blows·Weapon Sets·Dual Wielding·Freeze·Stealth) | 2026-12-12 열람 | 2차 자료(게임 파일 추출, 일부 스킬 '미검수' 표기) | 내장 브라우저 fetch로 본문 읽음(Claude). 정리: build-references/set2-weapon-review-2026-12-12.md |
 
 ## 항목
 | ID | 주장 | 출처 | 등급 | 대조 / 상태 | 관련 빌드 전제 |
@@ -213,6 +214,18 @@
 | F150 | 고정(Immobilised)의 정의에 빙결이 포함된다(빙결·고정(Pin)·강력 기절·감전) | S32 | 위키 | CQ31(고정 축적 → 빙결)을 "적용될 것"으로 기울게 하는 근거. 축적 문구 자체는 미확인 | 쉐도우 트리 시작 노드 |
 | F151 | 빙결 축적 출처: Glacial Rune(룬) 30% 증가, 아이템 옵션 31~40%, 트리 Shattering 30%·Deep Freeze 20%(언 적 냉기 저항 -8%) | S32, S24 | 위키·공식 트리 | 룬이 덫 무기에 들어가는지 미확인 | 쉐도우 |
 | F152 | 무기 세트를 바꿔도 이미 적에게 건 효과(빙결·축적·노출·실명·표식·방어구 파괴 등)는 정해진 시간이나 조건이 끝날 때까지 유지된다. 예: 석궁 영구 결빙 볼트로 얼린 뒤 덫 무기로 바꿔도 빙결은 풀리지 않는다. 바뀌는 것은 장착 무기가 주는 수치·스킬뿐 | 대곤님 제공(2026-12-12, 플레이 경험) | 제공됨(내용 미검증, 경험 기반) | 세트 교체를 이용한 빙결 보조 설계의 전제. 무기 옵션(예: 단검 최대 어둠)은 해당 세트가 활성일 때만 적용된다는 판단은 별개 | 쉐도우 세트 2, 전 빌드 공통 |
+| F153 | 무기 세트: 스킬은 필요하면 다른 세트로 자동 교체해 사용(스킬별 세트 지정 가능). 세트마다 전용 패시브 포인트 | S33 | 위키 | F092와 일치 | 쉐도우 세트 2 |
+| F154 | 쌍수 중 쌍수 동작을 따로 밝히지 않은 공격은 무기를 번갈아 쓴다 | S33 | 위키 | - | 세트 2 보조 손 구성 |
+| F155 | 무기 불필요: Frost Bomb, Freezing Mark(분류만 장봉), Curtain Call / 단검 필요: Shroud·Ethereal Knives·Batwing Brume·Cobra Lash / Duplicity: 단검+흘려보내기 방패 또는 쌍단검 / Bloodstalker·Eclipse: 아무 근접 무기 | S33 | 툴팁 | - | 세트 2 재검토 |
+| F156 | Winter's Bite(고유 단검 Glass Shank, 1레벨, 속성 0): 물리 피해 없음, 냉기 추가, 이 무기 명중이 언 적에게 꿰뚫기 5회, 냉기를 꿰뚫기 강도에 물리처럼 반영, Opening Blow로 빙결, 적 빙결 지속 40~50% 감소 | S33 | 툴팁 | 보스 즉시 빙결 여부 CQ47 | 쉐도우 세트 2 B안 |
+| F157 | Opening Blow: 맞기 직전 적 생명이 일반 65%·마법 80%·레어 90%·유니크 95% 이상인 명중 | S33(패치노트 원문 인용) | 위키 | - | B안 |
+| F158 | 빙결 기본 지속: 몬스터 4초, 플레이어 2초 | S33 | 위키 | - | B안 빙결 창 |
+| F159 | 고유 단검: Seske's Spoon(매복 스킬 치명 확률 100% 증가), Belmund's Bane(61레벨, 꿰뚫기 5회, Batwing Brume), Viper's Pledge(데이터 미공개). 고유 덫 무기 없음 | S33 | 툴팁 | - | 세트 2 |
+| F160 | Fidelio(고유 투구, 54레벨, 민·지 42): Curtain Call 부여·표식 발동 시 발동. Curtain Call: 은신·망령·3m 실명, 은신 후 2초 탐지 불가, 재사용 0.5초 | S33 | 툴팁 | CQ50 | 쉐도우 C안 |
+| F161 | Ethereal Knives(단검, 티어 1): 10~12발 부채꼴, 다중 명중, 명중 시 꿰뚫기. 은신 중에는 명중하지 않는 유령 단검 | S33 | 툴팁(미검수) | - | B안 원거리 개시 |
+| F162 | Taryn's Shiver(고유 지팡이, 속성 0): Freezing Shards 부여(빙결 축적 100% 증폭), 빙결 축적 30% 증가, 언 적 받는 피해 100% 증가 | S33 | 툴팁 | 세트 교체 후 유지 여부 CQ49 | 세트 2 D안 |
+| F163 | 석궁 빙결 스킬(Permafrost Bolts·Hailstorm Rounds·Ice Shards·Glacial Bolt)은 20레벨 힘 86·민첩 86 요구. Mist Whisper(속성 0, 빙결 축적 30~50% 증가) | S33 | 툴팁 | - | 세트 2 E안(보류) |
+| F164 | 활: Freezing Salvo(Ice Fragment 기폭, 빙결 축적 34~68% 증폭), Snipe(빙결 소모), 민첩만 요구 | S33 | 툴팁 | - | 세트 2 F안(보류) |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
@@ -244,6 +257,11 @@
 | CQ39 | 은신 중 이자로 파동이 덫을 발동시키는가, 은신 중 재사용 회복이 멈추는가(위키 단독 기재) | F124, trap-mechanics-1.0.md 4절 |
 | CQ45 | 보스(유니크)가 빙결되기까지 걸리는 시간: 동결의 덫 2개 / + Freeze 보조 / + 빙결 표식 | F146, F148 |
 | CQ46 | 유니크 보스 빙결 1회에 뇌진탕 덫 Icy Blast가 실제로 몇 번 나가는가(기본 3회, Specialty Sapper +1) | F147 |
+| CQ47 | Winter's Bite의 Opening Blow 빙결이 유니크 보스도 즉시 얼리는가, 연막·Ethereal Knives 명중에도 적용되는가 | F156, F157 |
+| CQ48 | 덫 세트로 던진 덫이 세트 2 활성 중 터질 때 피해와 단검 옵션이 어떻게 적용되는가(투척 시점 고정 대 발동 시점 세트) | F153 |
+| CQ49 | Taryn's Shiver '언 적 받는 피해 증가'가 세트 교체 뒤에도 남는 디버프인가 | F162, F152 |
+| CQ50 | Fidelio Curtain Call이 Freezing Mark 발동마다 은신을 주고 Detonate 매복이 성립하는가, Conceal이 붙는가 | F160 |
+| CQ51 | 연막을 단검 1자루(보조 손 비움)로 쓸 수 있는가 | F155 |
 
 ### Claude · 듀얼리스트 현행판(개정 3: 마스터 앳 암즈 「핏빛 서약」 쌍검 출혈, 기사는 갈래 A) https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7543381748
 | Q | 질문 | 답한 항목 |
