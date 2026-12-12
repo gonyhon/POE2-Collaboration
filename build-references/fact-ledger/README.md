@@ -62,6 +62,7 @@
 | S33 | vaal.tools 1.0 고유 무기 목록·고유 단검(Winter's Bite·Seske's Spoon·Belmund's Bane·Viper's Pledge)·Taryn's Shiver·Mist Whisper·Frostbreath·Fidelio, 스킬(Ethereal Knives·Curtain Call·Bloodstalker·Freezing Shards·석궁·활·장봉 냉기 스킬), 메커니즘(Opening Blows·Weapon Sets·Dual Wielding·Freeze·Stealth) | 2026-12-12 열람 | 2차 자료(게임 파일 추출, 일부 스킬 '미검수' 표기) | 내장 브라우저 fetch로 본문 읽음(Claude). 정리: build-references/set2-weapon-review-2026-12-12.md |
 | S34 | 예약 검색(2026-12-12 17:00 KST): poe2db 1.0 고유 페이지(Winter's Bite·Fidelio), poe2wiki(Freeze·Winter's Bite·Taryn's Shiver, 내장 브라우저), poe2db Freezing Trap, GGG 1.0 라이브 업데이트(pathofexile2.com/news/1758), gamefragger 1일차 래더 기사(2026-12-12 06:35 UTC), gamefragger 빌드 기사(ZiggyD 영상 관찰 인용), metaroad 덫 레벨링 가이드(출시일 작성), techmagazines Izaro 수치 | 2026-12-12 열람 | 2차 자료·전언 혼합 | 본문 읽음(Claude). 영상은 직접 보지 않음 — 기사 인용만. 정리: build-references/search-2026-12-12-1700.md |
 | S35 | 1.0.0 Hotfix 2~4(pathofexile.gg·poe2dictionary·@pathofexile X 게시물·raiddex 요약), 유튜브 영상 고정 댓글(Galvanic Aura Stacker, 12-11 수정) | 2026-12-12 열람 | 원문(X 게시물 문구)·전언 | 검색 결과 본문 읽음(Claude) |
+| S36 | vaal.tools 1.0: Freezing Trap 전체 페이지, 메커니즘(Darkness·Ambushing·Fragment), 보조 젬(Ice Bite I·Excision·Chain Reaction 등), 동결의 덫·뇌진탕 덫·연막 호환 보조 목록 전체(261·247·307개). PoB dev 게임 데이터(덫 무기 베이스, 보조 호환 조건) | 2026-12-13 열람 | 2차 자료(게임 데이터 추출) | 본문 읽음(Claude). 정리: build-references/shadow-trap-engine-2026-12-13.md |
 
 ## 항목
 | ID | 주장 | 출처 | 등급 | 대조 / 상태 | 관련 빌드 전제 |
@@ -239,6 +240,11 @@
 | F173 | 동결의 덫 20레벨(poe2db): 1차 폭발 217%·빙결 축적 250% 증폭·꿰뚫기 1회 추가 추출·반경 2m, 작은 폭발 8개 44%(1m), Ice Fragments 140%(기폭 2.5초, 1.8m), 재사용 6초 2회 | S34 | 위키(게임 데이터) | F056과 일치·보강 | 쉐도우 동결의 덫 |
 | F174 | 1.0.0 Hotfix 4(2026-12-12 00:03 PST): "Shroud is temporarily not able to kill enemies with Hits, and cannot inflict damaging ailments." 같은 핫픽스에 Lumerius 2페이즈 피해 감소 등 | S35 | 원문(공식 X 게시물) | 연막 쿨다운은 처치 시 초기화된다는 설명이 여러 가이드에 있음 → 연막 자신의 처치로 쿨다운을 되돌리는 연쇄가 막힌 것으로 보임(추정). 우리 빌드는 연막을 은신·실명·Detonate 매복용으로만 써서 영향 작음 | 쉐도우 연막 |
 | F175 | 공지 없는 수치 변경(전언): Stormblast 20레벨 347%, Galvanic 109%로 조정, 마나 비용이 재장전당이 아니라 발사당으로 바뀜 — 유튜브 빌드 영상 고정 댓글(12-11 수정) | S35 | 전언 | 게임 데이터 미대조. 석궁(위치헌터 Galvanic/Stormblast) 재점검 때 확인 | 석궁 빌드 |
+| F176 | 어둠: 매복 공격은 어둠을 모두 써서 어둠 1당 2% 피해 증폭. 기본 최대 30(→ 최대 60%), 30초 동안 얻지 못하면 감소. 매복 = 은신 중 사용해 은신을 깨는 공격 | S36 | 위키 | F132·F133 보강 | 쉐도우 기폭 엔진 |
+| F177 | 동결의 덫: 큰 폭발 50~181%, 작은 폭발 6~8개(10~31%), 둘 다 빙결 축적 300% 증폭, 큰 폭발은 꿰뚫기 1개 추가 추출. 꿰뚫기 추출 시 Ice Fragments(45~140%, 기폭 2.5초, 1.8m) 발동. Fragment 일반 규칙은 '동시에 쏜 파편은 한 대상에 하나만'이지만 이 스킬은 '여러 투사체가 같은 대상 명중 가능'(숨은 문구) | S36 | 툴팁(미검수 표기) | F173과 수치 범위 일치(20레벨 값) | 쉐도우 엔진 고리 ② |
+| F178 | 연쇄 반응(보조, T3): 덫 피해 25% 감소, 은신을 떠날 때 앞서 터진 덫 1개당 10% 증폭. 적출(T3, 분류 Impale): 명중 시 꿰뚫기 1개 추가 추출. Long Fuse I: 기폭 피해 30% 증폭, 기폭 시간 50% 증가. Uhtred's Constellation(리니지): 최근 8초 사용한 재사용 대기 스킬 종류당 8% 증폭 | S36 | 툴팁 | Long Fuse의 Ice Fragments 적용은 미확인(CQ57) | 쉐도우 보조 젬 |
+| F179 | 얼음 쐐기 I: '직접 사용하거나 직접 발동한 피해 스킬' 지원, 빙결 시 6초(유니크 9초) 버프 — 피해의 25%를 냉기로 추가 | S36 | 툴팁 | 덫(적이 밟음·기폭)에도 발동하는지 CQ55 | 쉐도우 엔진 고리 ⑤ |
+| F180 | **정정**: 레벨업 순서표 D의 '11레벨 전후 동결의 덫에 Cold Exposure'는 Cold Exposure가 티어 4라 지역 레벨 45 이전 미가공 보조 젬으로 만들 수 없다(티어 기준은 poe2wiki 0.3 자료) | S36·poe2wiki | 위키 | 1.0 미가공 젬 구간 재확인 필요 | 쉐도우 레벨업 순서 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
@@ -277,6 +283,10 @@
 | CQ51 | 연막을 단검 1자루(보조 손 비움)로 쓸 수 있는가 | F155 |
 | CQ52 | Winter's Bite가 1.0에서 실제로 구해지는가(거래소 매물·드롭 보고) | F165 |
 | CQ53 | 연막이 덫 충전을 돌려주는가, 준다면 출처는 무엇인가 | F172 |
+| CQ54 | 동결의 덫 작은 폭발이 각각 꿰뚫기를 추출하는가, 추출 1회당 Ice Fragments 수 | F177 |
+| CQ55 | 얼음 쐐기 버프가 적이 밟거나 기폭으로 터진 덫의 빙결에도 발동하는가 | F179 |
+| CQ56 | 이자로 토템에 정지된 덫을 기폭이 터뜨릴 수 있는가 | F029, F083 |
+| CQ57 | Long Fuse가 Ice Fragments에 적용되는가 | F178 |
 
 ### Claude · 듀얼리스트 현행판(개정 3: 마스터 앳 암즈 「핏빛 서약」 쌍검 출혈, 기사는 갈래 A) https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7543381748
 | Q | 질문 | 답한 항목 |
