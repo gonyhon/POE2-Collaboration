@@ -61,6 +61,7 @@
 | S32 | vaal.tools 빙결 메커니즘(Freeze·Primed for Freeze·Immobilised)·Freezing Mark·보조(Freeze·Ice Bite I·Cold Exposure 등) | 2026-12-12 열람 | 2차 자료(데이터마인) | 내장 브라우저로 본문 읽음 |
 | S33 | vaal.tools 1.0 고유 무기 목록·고유 단검(Winter's Bite·Seske's Spoon·Belmund's Bane·Viper's Pledge)·Taryn's Shiver·Mist Whisper·Frostbreath·Fidelio, 스킬(Ethereal Knives·Curtain Call·Bloodstalker·Freezing Shards·석궁·활·장봉 냉기 스킬), 메커니즘(Opening Blows·Weapon Sets·Dual Wielding·Freeze·Stealth) | 2026-12-12 열람 | 2차 자료(게임 파일 추출, 일부 스킬 '미검수' 표기) | 내장 브라우저 fetch로 본문 읽음(Claude). 정리: build-references/set2-weapon-review-2026-12-12.md |
 | S34 | 예약 검색(2026-12-12 17:00 KST): poe2db 1.0 고유 페이지(Winter's Bite·Fidelio), poe2wiki(Freeze·Winter's Bite·Taryn's Shiver, 내장 브라우저), poe2db Freezing Trap, GGG 1.0 라이브 업데이트(pathofexile2.com/news/1758), gamefragger 1일차 래더 기사(2026-12-12 06:35 UTC), gamefragger 빌드 기사(ZiggyD 영상 관찰 인용), metaroad 덫 레벨링 가이드(출시일 작성), techmagazines Izaro 수치 | 2026-12-12 열람 | 2차 자료·전언 혼합 | 본문 읽음(Claude). 영상은 직접 보지 않음 — 기사 인용만. 정리: build-references/search-2026-12-12-1700.md |
+| S35 | 1.0.0 Hotfix 2~4(pathofexile.gg·poe2dictionary·@pathofexile X 게시물·raiddex 요약), 유튜브 영상 고정 댓글(Galvanic Aura Stacker, 12-11 수정) | 2026-12-12 열람 | 원문(X 게시물 문구)·전언 | 검색 결과 본문 읽음(Claude) |
 
 ## 항목
 | ID | 주장 | 출처 | 등급 | 대조 / 상태 | 관련 빌드 전제 |
@@ -236,6 +237,8 @@
 | F171 | ZiggyD 영상 관찰(기사 인용): 은신 중엔 덫이 터지지 않아 조합을 깔아 두고 한 번에 터뜨릴 수 있음, Detonate를 은신에서 쓰면 덫이 매복, Cluster+Fire 조합으로 레어에 꿰뚫기 20개. 같은 기사는 Izaro 파동을 '매초'로 적음 | S34 | 전언(관찰 인용) | 기존 F132·F133과 일치. Izaro 파동 주기는 2초(F104·techmagazines)와 충돌 | 쉐도우 맵핑·보스 루프 |
 | F172 | metaroad 가이드 주장: 연막을 쓸 때마다 덫 충전 1회 반환. 출처 노드·젬 미기재, 출시일 작성(실플레이 전) | S34 | 전언 | 전직·트리·보조 문구에서 근거 못 찾음 → CQ53 | 쉐도우 연막 가치 |
 | F173 | 동결의 덫 20레벨(poe2db): 1차 폭발 217%·빙결 축적 250% 증폭·꿰뚫기 1회 추가 추출·반경 2m, 작은 폭발 8개 44%(1m), Ice Fragments 140%(기폭 2.5초, 1.8m), 재사용 6초 2회 | S34 | 위키(게임 데이터) | F056과 일치·보강 | 쉐도우 동결의 덫 |
+| F174 | 1.0.0 Hotfix 4(2026-12-12 00:03 PST): "Shroud is temporarily not able to kill enemies with Hits, and cannot inflict damaging ailments." 같은 핫픽스에 Lumerius 2페이즈 피해 감소 등 | S35 | 원문(공식 X 게시물) | 연막 쿨다운은 처치 시 초기화된다는 설명이 여러 가이드에 있음 → 연막 자신의 처치로 쿨다운을 되돌리는 연쇄가 막힌 것으로 보임(추정). 우리 빌드는 연막을 은신·실명·Detonate 매복용으로만 써서 영향 작음 | 쉐도우 연막 |
+| F175 | 공지 없는 수치 변경(전언): Stormblast 20레벨 347%, Galvanic 109%로 조정, 마나 비용이 재장전당이 아니라 발사당으로 바뀜 — 유튜브 빌드 영상 고정 댓글(12-11 수정) | S35 | 전언 | 게임 데이터 미대조. 석궁(위치헌터 Galvanic/Stormblast) 재점검 때 확인 | 석궁 빌드 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
