@@ -64,6 +64,7 @@
 | S35 | 1.0.0 Hotfix 2~4(pathofexile.gg·poe2dictionary·@pathofexile X 게시물·raiddex 요약), 유튜브 영상 고정 댓글(Galvanic Aura Stacker, 12-11 수정) | 2026-12-12 열람 | 원문(X 게시물 문구)·전언 | 검색 결과 본문 읽음(Claude) |
 | S36 | vaal.tools 1.0: Freezing Trap 전체 페이지, 메커니즘(Darkness·Ambushing·Fragment), 보조 젬(Ice Bite I·Excision·Chain Reaction 등), 동결의 덫·뇌진탕 덫·연막 호환 보조 목록 전체(261·247·307개). PoB dev 게임 데이터(덫 무기 베이스, 보조 호환 조건) | 2026-12-13 열람 | 2차 자료(게임 데이터 추출) | 본문 읽음(Claude). 정리: build-references/shadow-trap-engine-2026-12-13.md |
 | S37 | PoB dev 1.0 게임 데이터 전수 검색(ModItem·ModJewel·ModRunes·ModCorrupted·Uniques·Skills·트리), vaal.tools Elemental Weakness | 2026-12-13 열람 | 2차 자료(게임 데이터 추출) | 정리: build-references/freeze-amplifiers-2026-12-13.md |
+| S38 | PoB dev 소스 CalcOffence.lua(관통 계산)·ConfigOptions.lua(보스 기본 저항), PoB 출시판 1_0 트리, poe2db 저주 페이지(검색 결과) | 2026-12-13 열람 | 2차 자료(PoB 계산식·게임 데이터) | 정리: passive-tree-1.0/shadow-trap-levelup-order-f.md |
 
 ## 항목
 | ID | 주장 | 출처 | 등급 | 대조 / 상태 | 관련 빌드 전제 |
@@ -252,6 +253,9 @@
 | F184 | 트리 D 기준 추가 점수: Exposed to the Cosmos +3(냉기 관통 18%), Careful Planning(47994) +3, Overexposure +6, Biting Frost +7, Inescapable Cold +8(빙결 축적 40%), Hoarfrost +8(Fragment 스킬 빙결 축적 25%), Glaciation +8 | S37 | 계산(graph.py, 프리뷰 트리) | 1.0 출시 트리와 문구 대조 필요 | 쉐도우 트리 |
 | F185 | **정정**: Heavy Frost는 언 적에게만 저항 무시 → 빙결 축적(얼기 전 명중)에는 노출·관통·저주가 계속 유효. 'Heavy Frost 이후 냉기 노출·서리 폭탄 무의미'는 빙결 딜 기준으로만 맞고 빙결 가속 기준으로는 틀림 | S37 | 해석(메커니즘) | - | 쉐도우 보조 젬·서리 폭탄 |
 | F186 | 아이템 옵션: 덫 무기 덫 스킬 레벨 +2~+5·덫 재사용 회복 32~38%·덫 한도 +1~2, 목걸이 덫 스킬 레벨 +1~+3, 장갑 타락 냉기 관통 10~15%, 지능 주얼 빙결 축적 12~18%·냉기 관통 6~9%, 민첩 주얼 꿰뚫기 최대치 +1~2·추가 추출 6~10%. 빙결 축적 옵션은 완드·지팡이 전용 | S37 | 게임 데이터 | - | 쉐도우 장비 |
+| F187 | 관통은 저항을 0 아래로 내리지 못한다(PoB: 저항 > 최소관통(기본 0)이면 max(저항−관통, 0)). Heavy Frost 같은 '음수가 아닌 저항 무시'는 저항 ≥ 0이면 0으로 처리 | S38 | 계산식(PoB) | 게임 실측 미확인 | 쉐도우 트리·저주 |
+| F188 | 저주 효과: 마법 15%, 레어 30%, 유니크 50% 적게 받음(poe2db Curses). PoB 기본 보스 원소 저항: 일반 보스 30%, 피나클·우버 50% | S38 | 위키·계산 기본값 | 실제 보스 저항 미확인 | 쉐도우 원소 약화·관통 |
+| F189 | PoB 출시판 1_0 트리와 1.0 프리뷰 트리: 일반 노드 연결 5,922개 동일, 문구 차이는 Prospero's Pact·Careful Planning(47994) 2개 | S38 | 데이터 대조 | - | 트리 계산 기준 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
