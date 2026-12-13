@@ -290,6 +290,7 @@
 | F214 | 화염층 보조 비교(판단 모델): 범위 집중 ×1.30, 원소 관통 ×1.27(맵)~×1.32(피나클), Topotante 보유 시 ×1.04~×1.21, 원소 병기 II ×1.25, 밀려오는 폭풍 ×1.24, 재무장 II ×1.14 | 자체 계산 | 평가 | — | 엮는 자의 덫 5번 칸 = 원소 관통 |
 | F215 | 덫 스킬(파편 덫·화염 덫 등)과 덫이 발동하는 스킬은 skillTypes에 Attack이 있다. "공격 피해 증가" 노드가 덫에 적용된다 | S42 | 원문(PoB 데이터) | Skills/other.lua | 트리 재점검 |
 | F216 | 트리 전수 재점검(판단 모델): 도달 가능 노터블·키스톤 1,036개 전부 분류, 6칸 영역 ILP 7회 민감도 실행. 모든 가정에서 추가되는 노드는 Echoing Flames·Killer Instinct·Nature's Bite·Weak Points, 6/7은 Fate Finding. 빙결 3종 대 Honed Blade는 가정에 따라 갈림 | 계산 | 평가 | shadow-trap-tree-fullscope-recheck-2026-12-13.md | 쉐도우 혼합안 트리 |
+| F217 | 대곤님 결정(2026-12-13): 보수안 채택 → 트리 6차안 G(final-lv90-ilp-h-R6-lockcdr2.json). vaal.tools 가져오기 113/125, 전직 8/8 확인 | 사용자 | 결정 | passive-tree-1.0/shadow-trap-levelup-order-g.md | 쉐도우 혼합안 트리 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
