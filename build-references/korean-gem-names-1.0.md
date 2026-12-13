@@ -35,3 +35,4 @@
 | Multitrap | 다중 덫 | 보조 |
 | Excision | 적출 | 보조 |
 | Brutality I | 포악함 I | 보조 |
+| Dart Traps | 화살침 덫 | 전직 스킬(「표적: 군주의 미궁」, poe2db kr 2026-12-13) |
