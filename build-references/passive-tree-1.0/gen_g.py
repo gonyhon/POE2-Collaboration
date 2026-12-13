@@ -5,7 +5,7 @@ import pcst_def as P, hybval
 from order_c import order
 S=json.load(open('final-lv90-ilp-h-R6-lockcdr2.json'))
 S=[k for k in S if k!=START]
-T=["Shattering","Careful Planning","Killer Instinct","Echoing Frost","Engineering Enigma","Specialty Sapper","Immaterial","Nature's Bite","Thin Ice","Deep Freeze","Exposed to the Cosmos","Heavy Frost","Inner Faith","Pliable Flesh","First Principle of the Hollow","Clever Construction","Climate Change","Echoing Flames","Escalating Mayhem","Chakra of Life","Mindful Awareness"]  # 12-13 대곤님: 저레벨에 자연의 이빨이 멀다 → 가까운 피해 노드 먼저
+T=["Shattering","Careful Planning","Killer Instinct","Echoing Frost","Engineering Enigma","Specialty Sapper","Immaterial","Thin Ice","Exposed to the Cosmos","Deep Freeze","Nature's Bite","Heavy Frost","Inner Faith","Pliable Flesh","First Principle of the Hollow","Clever Construction","Climate Change","Echoing Flames","Escalating Mayhem","Chakra of Life","Mindful Awareness"]  # 12-13 대곤님: 저레벨에 자연의 이빨이 멀다 → 가까운 피해 노드 먼저. 같은 날 보스 딜 부족 → 얇은 얼음·우주 노출·결빙을 자연의 이빨보다 먼저
 val=lambda k: hybval.node_values(k)[0]+0.2*P.defval(k)
 alloc,seq,rest=order(S,T)
 while rest:

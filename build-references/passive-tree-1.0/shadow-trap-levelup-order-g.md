@@ -11,7 +11,8 @@
 
 ## 순서 변경 (2026-12-13, 대곤님 지적)
 - 처음 순서는 Shattering 다음에 자연의 이빨(속성 12개를 지나 15점)을 찍었다. 저레벨에 너무 멀다는 지적으로 바꿨다.
-- 지금 순서: Shattering → 철저한 계획(2점) → 살상 본능(6점) → 메아리 서리(6점) → 공학의 수수께끼 → 공병 특기 → 무형 → 자연의 이빨.
+- 지금 순서: Shattering → 철저한 계획(2점) → 살상 본능(6점) → 메아리 서리(6점) → 공학의 수수께끼 → 공병 특기 → 무형 → 얇은 얼음 → 우주 노출 → 결빙 → 자연의 이빨.
+- 2차 변경(같은 날, 보스 딜 부족): 무형 다음 속성 노드 길이 냉기 노드와 겹쳐서, 얇은 얼음(언 적에게 명중 피해 50%, 50점)·우주 노출(냉기 관통 18%, 55점)·결빙(63점)을 자연의 이빨(66점)보다 먼저 찍는다. 67점 이후는 같다.
 - 메아리 서리(최근 냉각 시 원소 피해 30% 증가)는 원래 G에 있던 노드다. 동결의 덫이 냉각을 걸어서 초반부터 켜진다. 94점에서 29점으로 앞당겼다.
 - 완성 트리(113점)는 같다. 순서만 바뀌었다. 속성 노드의 힘·민·지 배분은 같은 누적 패턴(힘 우선)으로 다시 붙였다.
 
@@ -45,10 +46,10 @@
 | 1단계 | 30–35 | 25–28 | **Engineering Enigma** | 공학의 수수께끼 | 속성(민) → 속성(지) → Hazard Area of Effect → Trap Cooldown Recovery Rate×2 → Engineering Enigma |
 | 2단계 | 36–37 | 29–30 | **Specialty Sapper** | 공병 특기 | Hazard Area of Effect and Trap Cooldown Recovery Rate → Specialty Sapper |
 | 2단계 | 38–41 | 31–34 | **Immaterial** | 무형 | Evasion and Energy Shield×3 → Immaterial |
-| 2단계 | 42–52 | 34–43 | **Nature's Bite** | 자연의 이빨 | 속성(힘) → 속성(민) → 속성(힘) → 속성(지) → 속성(힘)×2 → 속성(민) → 속성(지) → Ailment Chance and Elemental Damage×2 → Nature's Bite |
-| 2단계 | 53–58 | 44–47 | **Thin Ice** | 얇은 얼음 | 속성(힘)×2 → 속성(민) → Cold Damage×2 → Thin Ice |
-| 2단계 | 59–63 | 47–50 | **Deep Freeze** | 결빙 | 속성(지) → 속성(힘) → Freeze Buildup×2 → Deep Freeze |
-| 2단계 | 64–66 | 51–51 | **Exposed to the Cosmos** | 우주 노출 | Cold Penetration×2 → Exposed to the Cosmos |
+| 2단계 | 42–50 | 34–41 | **Thin Ice** | 얇은 얼음 | 속성(힘) → 속성(민) → 속성(힘) → 속성(지) → 속성(힘)×2 → Cold Damage×2 → Thin Ice |
+| 2단계 | 51–55 | 42–44 | **Exposed to the Cosmos** | 우주 노출 | 속성(민) → 속성(지) → Cold Penetration×2 → Exposed to the Cosmos |
+| 2단계 | 56–63 | 45–50 | **Deep Freeze** | 결빙 | 속성(힘)×2 → 속성(민) → 속성(지) → 속성(힘) → Freeze Buildup×2 → Deep Freeze |
+| 2단계 | 64–66 | 51–51 | **Nature's Bite** | 자연의 이빨 | Ailment Chance and Elemental Damage×2 → Nature's Bite |
 | 2단계 | 67–67 | 52–52 | **Heavy Frost** | 무거운 서리 | Heavy Frost |
 | 2단계 | 68–72 | 53–55 | **Inner Faith** | 내면의 믿음 | 속성(민) → 속성(지) → Evasion and Energy Shield×2 → Inner Faith |
 | 3단계 | 73–75 | 55–55 | **Pliable Flesh** | 순응적인 육체 | Life Recoup×2 → Pliable Flesh |
@@ -60,8 +61,8 @@
 | 4단계 | 103–105 | 80–82 | **Chakra of Life** | 생명의 차크라 | Life Recoup×2 → Chakra of Life |
 | 4단계 | 106–107 | 83–84 | **Mindful Awareness** |  | Evasion and Energy Shield → Mindful Awareness |
 | 5단계 | 108–108 | 85–85 | Trap Cooldown Recovery Rate |  | Trap Cooldown Recovery Rate |
-| 5단계 | 109–110 | 86–87 | Trap Cooldown Recovery Rate |  | Hazard Area of Effect and Trap Cooldown Recovery Rate → Trap Cooldown Recovery Rate |
-| 5단계 | 111–111 | 88–88 | Trap Cooldown Recovery Rate |  | Trap Cooldown Recovery Rate |
+| 5단계 | 109–109 | 86–86 | Trap Cooldown Recovery Rate |  | Trap Cooldown Recovery Rate |
+| 5단계 | 110–111 | 87–88 | Trap Cooldown Recovery Rate |  | Hazard Area of Effect and Trap Cooldown Recovery Rate → Trap Cooldown Recovery Rate |
 | 5단계 | 112–112 | 89–89 | Hazard Damage |  | Hazard Damage |
 | 5단계 | 113–113 | 90–90 | Physical Damage and Life Recoup |  | Physical Damage and Life Recoup |
 
