@@ -15,7 +15,7 @@ Everything else (weapon damage, increases, cooldown recovery, rearm) is an assum
 import random, math, sys
 
 def run(variant, rho, boss='map', seconds=120, seed=1, fb_inc=2.8, cdr=0.6, rearm_extra=0.5,
-        consumes=4, cold_bonus=1.3, res_map=0.30, res_pin=0.50, verbose=False, aps=1.95, weaver=False, busy_frac=0.0):
+        consumes=4, cold_bonus=1.3, res_map=0.30, res_pin=0.50, verbose=False, aps=1.95, weaver=False, busy_frac=0.0, fire_bonus=1.0, fire_pen=0.0):
     rnd = random.Random(seed)
     A = 1.0                                  # ailment threshold (unit)
     P = A * (63 if boss == 'map' else 189)   # poise threshold relative to ailment threshold
@@ -24,6 +24,8 @@ def run(variant, rho, boss='map', seconds=120, seed=1, fb_inc=2.8, cdr=0.6, rear
     dt = 0.05
     # trap definitions: cooldown, uses
     traps = {'shrap': (3, 4), 'freeze': (6, 2), 'conc': (6, 3)}
+    if variant.get('nofreeze'):
+        del traps['freeze']
     if variant.get('fire'):
         traps.update({'poison': (3, 3), 'firet': (6, 2)})
     uses = {k: v[1] for k, v in traps.items()}
@@ -43,7 +45,8 @@ def run(variant, rho, boss='map', seconds=120, seed=1, fb_inc=2.8, cdr=0.6, rear
         return d
     def fire_hit(coef):
         fr = res if t > frozen_until else 0.0   # Heavy Frost: ignore res of frozen enemies (hits only)
-        return coef * W * (1 - fr)
+        fr = max(fr - fire_pen, 0.0)            # penetration cannot go below 0
+        return coef * W * (1 - fr) * fire_bonus
     def add_freeze(colddmg, more):
         nonlocal pen, frozen_until, cons_left, freezes
         if t <= frozen_until:
@@ -66,6 +69,9 @@ def run(variant, rho, boss='map', seconds=120, seed=1, fb_inc=2.8, cdr=0.6, rear
                 ignite_dps = dps_eff; ignite_end = t + 5 / 1.3
     def trigger(k):
         nonlocal cons_left, frozen_until, clouds
+        if k == 'shrap' and variant.get('nofreeze'):
+            dmg['phys'] += 1.27 * W * 1.6
+            return
         if k == 'shrap':
             dmg['phys'] += 1.27 * W * (1 - 0.0) * 1.6      # include impale/fragment follow-up roughly
             # fragments (Ice Fragments on extraction) add cold + freeze buildup
@@ -86,12 +92,14 @@ def run(variant, rho, boss='map', seconds=120, seed=1, fb_inc=2.8, cdr=0.6, rear
                     frozen_until = t
             else:
                 dmg['phys'] += 2.54 * W * 0.5   # shockwave (physical, never freezes)
+                if variant.get('nofreeze') and t <= ignite_end:
+                    dmg['fire'] += fire_hit(2.90)   # Embers vs ignited
         elif k == 'poison':
             clouds += 1
         elif k == 'firet':
             fd = fire_hit(3.98)
             dmg['fire'] += fd
-            apply_fire(3.98 * W, ignite_more=2.5, chance_more=4.0)
+            apply_fire(3.98 * W * fire_bonus, ignite_more=2.5 * variant.get('ign_more', 1.0), chance_more=4.0)
             if clouds:
                 for _ in range(clouds):
                     ed = fire_hit(6.34)
@@ -125,7 +133,9 @@ def run(variant, rho, boss='map', seconds=120, seed=1, fb_inc=2.8, cdr=0.6, rear
         for k in order:
             if k not in traps or uses[k] <= 0:
                 continue
-            if k == 'conc' and not (t <= frozen_until and cons_left > 0):
+            if k == 'conc' and not variant.get('nofreeze') and not (t <= frozen_until and cons_left > 0):
+                continue
+            if k == 'conc' and variant.get('nofreeze') and not (t <= ignite_end):
                 continue
             if not continue_throw:
                 break
