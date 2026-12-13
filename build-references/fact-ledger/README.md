@@ -299,6 +299,8 @@
 | F222 | Contingency Plan(스킬): 재사용 5초·1회, 버프 동안 덫 동시 설치 한도 증가, 은신 유지 / Scrap Collector(유지형, 정신력 30): 덫 기폭 시 고철 잔재 → 주우면 Ordnance로 덫 사용 횟수 추가 | S42 | 원문(PoB 데이터) | act_int.lua | 덫 한도·쿨다운 |
 | F223 | 화살침 덫(전직 스킬)에 보조 젬 장착 가능(인필춘삼이 적출·Living Lightning II·시듦의 손길·카오스 동조 장착) | S46 | 관찰 | external-builds/ninja-infiltrator-inpilchunsam-2026-12-14.md | 화살침 덫 |
 | F224 | 인필춘삼 구성: 말리가로·군주의 미궁·전문적인 계획(이자로 없음), 물리·카오스 덫, Heavy Trap 재무장 무기, 장신구에 '공격에 번개 피해 추가' 다수. 성능 수치 없음 | S46 | 관찰 | 같은 문서 | 외부 대조 |
+| F225 | 격노(Rage): 기본 최대 30, 격노 1당 공격 피해 1% 증폭(more, 덫 포함), 마지막 획득 4초 뒤부터 초당 5씩 감소. 격노 I~III 보조는 근접 공격 명중 시 격노 획득(III은 5), Inner Rage는 어둠 소모량의 100%를 격노로, Dark Torture는 어둠 30을 써서 은신 공격으로 취급. 연막(Shroud)은 근접 공격 판정(재사용 9초) | S42 | 원문(PoB 데이터) | Misc.lua·CalcPerform.lua·act_int.lua·sup_*.lua | 쉐도우 피해 증폭 후보 |
+| F226 | 인필춘삼은 연막에 Inner Rage·Dark Torture·격노 III·은폐를 달아 격노를 쌓는다 | S46 | 관찰 | external-builds/ninja-infiltrator-inpilchunsam-2026-12-14.md | 쉐도우 피해 증폭 후보 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
