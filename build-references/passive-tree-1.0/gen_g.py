@@ -5,7 +5,7 @@ import pcst_def as P, hybval
 from order_c import order
 S=json.load(open('final-lv90-ilp-h-R6-lockcdr2.json'))
 S=[k for k in S if k!=START]
-T=["Shattering","Nature's Bite","Engineering Enigma","Specialty Sapper","Careful Planning","Killer Instinct","Immaterial","Thin Ice","Deep Freeze","Exposed to the Cosmos","Heavy Frost","Inner Faith","Pliable Flesh","First Principle of the Hollow","Clever Construction","Climate Change","Echoing Flames","Weak Points","Escalating Mayhem","Echoing Frost","Chakra of Life","Mindful Awareness"]
+T=["Shattering","Careful Planning","Killer Instinct","Echoing Frost","Engineering Enigma","Specialty Sapper","Immaterial","Nature's Bite","Thin Ice","Deep Freeze","Exposed to the Cosmos","Heavy Frost","Inner Faith","Pliable Flesh","First Principle of the Hollow","Clever Construction","Climate Change","Echoing Flames","Escalating Mayhem","Chakra of Life","Mindful Awareness"]  # 12-13 대곤님: 저레벨에 자연의 이빨이 멀다 → 가까운 피해 노드 먼저
 val=lambda k: hybval.node_values(k)[0]+0.2*P.defval(k)
 alloc,seq,rest=order(S,T)
 while rest:
@@ -20,6 +20,8 @@ import graph
 for k in graph.OVERRIDDEN: KO.pop(k,None)   # 몽크 기준 한글명은 쓰지 않는다
 KO.update({resolve(a)[0]:b for a,b in [('Paralysed in Fear','공포로 마비됨'),('Nimble Hands','재빠른 손'),('Shadewalk','그늘걸음'),('Reaping','낫질')]})
 KO.update({'34233':'철저한 계획'})
+for a,b in [('Echoing Frost','메아리 서리')]:
+    for k in resolve(a): KO[k]=b
 for a,b in [('Engineering Enigma','공학의 수수께끼'),('Specialty Sapper','공병 특기'),('Catalytic Trigger','기폭 발동'),("Nature's Bite",'자연의 이빨'),('Killer Instinct','살상 본능'),('Echoing Flames','메아리 화염')]:
     for k in resolve(a): KO[k]=b
 # 단계 이름: 각 점이 어느 목표를 향한 경로인지
