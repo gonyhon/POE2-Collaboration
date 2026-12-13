@@ -71,6 +71,7 @@
 | S42 | PoB-PoE2 dev 클론(1.0 스킬·보조·베이스·고유 데이터, Misc.lua 상수, CalcOffence·CalcTriggers·ConfigOptions 코드) 전수 추출 | 2026-12-13 열람 | 원문(게임 데이터 추출) + 코드(PoB 모델) | /tmp/pobchk/d/src. 추출 스크립트 build-references/sim/parse_pob_skills.py |
 | S43 | poe2db Weaver's Trap 페이지 | 2026-12-13 열람 | 툴팁 | https://poe2db.tw/us/Weavers_Trap |
 | S44 | poe.ninja Infiltrator + Weaver's Trap 필터(669명) | 2026-12-13 열람 | 관찰(집계) | 독립 계산 뒤 대조용 |
+| S45 | poe2wiki Gem 문서(보조 젬 규칙 절) | 2026-12-13 열람 | 위키 | https://www.poe2wiki.net/wiki/Gem#Support_gems. 1.0 이전 내용 혼재 가능 |
 
 ## 항목
 | ID | 주장 | 출처 | 등급 | 대조 / 상태 | 관련 빌드 전제 |
@@ -280,6 +281,10 @@
 | F205 | Weaver's Trap: 넣은 덫을 순서대로 한 번에 투척, 공격 속도 70%, 비용 70%, 넣은 스킬 재사용 대기 회복 3~10%, 13티어. 정신력 비용 표기 없음 | S43, S42 | 툴팁 | poe.ninja는 정신력 젬으로 분류. 넣은 덫의 개별 보조 유지 여부 미확인(CQ66) | 화염층 버튼 문제 |
 | F206 | Weaver's Trap 사용 인필트레이터 669명, Weaver 연결 젬: 화염 덫 76%, 독 덫 45%, 동결 덫 43%, 집속 덫 40%, 원소 병기 II 31%, Brutality II 23%, 재무장 II 21%. 정신력 Frostflame 20% | S44 | 관찰 | 독립 결론(화염층) 확인용. 겹침 공개 | 화염층 |
 | F207 | 비교 모델(상대값): 화염층 + Weaver로 보스 피해 약 1.8~2.0배, Tul's(뇌진탕) +11~18%, 충전(Charge Inhibitor) +4~9%. 동결 축적 증가 100%→2,000%에서 동결 9→19회 | 자체 계산(build-references/sim/trap_engine_sim.py) | 평가(모델) | 가정 의존. PoB 덫 계산 지원 후 재검증 | 쉐도우 덫 돌파 검토 |
+| F208 | 같은 스킬에 같은 계열 보조 2개 금지. 다른 스킬에는 같은 보조를 따로 쓸 수 있다. 정신력 예약을 늘리는 보조는 등급별 전체 1개, 계보 젬은 각 1개. 메타 젬의 보조는 메타와 그 안의 모든 스킬에 연결. 스킬 젬 기본 9개 장착 | S45 | 위키 | 모바일 요약의 "같은 보조 젬은 캐릭터 전체에서 하나만"은 오류로 정정 | 쉐도우 덫 보조 배치 |
+| F209 | 보조 계열: 원소 병기 I·II·원소 융합 = Elemental Armament, 재무장 I·II = Rearm, 툴의 고요 = Breachlord, 우트레드의 별자리 = Second Wind, 밀려오는 폭풍·범위 집중 각자 | S42(Gems.lua) | 원문(데이터) | — | 뇌진탕 5칸 충돌 없음 |
+| F210 | 티어·요구치: 화염 덫 5티어(14레벨), 독 덫 7티어(22레벨), 엮는 자의 덫 13티어(52레벨, 20레벨 민첩·지능 86). 툴의 고요·우트레드의 별자리 65레벨. 한글: 엮는 자의 덫, 툴의 고요, 밀려오는 폭풍, 이글거리는 화염 II, 점화 III | poe2db us/kr | 툴팁 | — | 혼합안 성장 루트 |
+| F211 | 덫 무기 베이스 이름·옵션: Lead Trap 48(40–61, 재무장), Heavy Trap 77(59–88, 재무장), Masterwork Trap 78(43–71, 덫 한도 +1), Mechanised Trap 79(41–75, 사용 +1), Brazier 21·Arsonist's 75(점화 전파), Conduit 38·Voltaic 78(Conduit 스킬) | S42(Bases/traptool.lua) | 원문(데이터) | 모바일 요약 무기 표는 옛 판 | 무기 진행 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
@@ -334,6 +339,9 @@
 | CQ67 | 보스 점화 확률이 고유 배율 없는 상태이상 한계치로 계산되는가 | F200(PoB 모델) |
 | CQ68 | Tul's Stillness로 얻은 카오스가 냉기·원소 증가를 받는가 | — |
 | CQ69 | Uhtred's Constellation이 Weaver 투척 덫을 서로 다른 재사용 대기 스킬로 세는가 | — |
+| CQ70 | 이자로 파동이 독 덫·화염 덫도 반복 발동하는가, 덫 사용 횟수를 쓰는가 | — |
+| CQ71 | 보조 젬 중복 규칙(F208)이 1.0에서도 같은가 | F208(위키) |
+| CQ72 | 엮는 자의 덫 안의 스킬이 9개 장착 한도에 들어가는가 | — |
 
 ### Claude · 듀얼리스트 현행판(개정 3: 마스터 앳 암즈 「핏빛 서약」 쌍검 출혈, 기사는 갈래 A) https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7543381748
 | Q | 질문 | 답한 항목 |
