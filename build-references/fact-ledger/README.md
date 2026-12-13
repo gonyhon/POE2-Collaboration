@@ -291,6 +291,8 @@
 | F215 | 덫 스킬(파편 덫·화염 덫 등)과 덫이 발동하는 스킬은 skillTypes에 Attack이 있다. "공격 피해 증가" 노드가 덫에 적용된다 | S42 | 원문(PoB 데이터) | Skills/other.lua | 트리 재점검 |
 | F216 | 트리 전수 재점검(판단 모델): 도달 가능 노터블·키스톤 1,036개 전부 분류, 6칸 영역 ILP 7회 민감도 실행. 모든 가정에서 추가되는 노드는 Echoing Flames·Killer Instinct·Nature's Bite·Weak Points, 6/7은 Fate Finding. 빙결 3종 대 Honed Blade는 가정에 따라 갈림 | 계산 | 평가 | shadow-trap-tree-fullscope-recheck-2026-12-13.md | 쉐도우 혼합안 트리 |
 | F217 | 대곤님 결정(2026-12-13): 보수안 채택 → 트리 6차안 G(final-lv90-ilp-h-R6-lockcdr2.json). vaal.tools 가져오기 113/125, 전직 8/8 확인 | 사용자 | 결정 | passive-tree-1.0/shadow-trap-levelup-order-g.md | 쉐도우 혼합안 트리 |
+| F218 | 반경(10=1m): 동결의 덫 첫 폭발 20·작은 폭발 10, 뇌진탕 충격파 32(물리)·Icy Blast 20(냉기 전환), 얼음의 전령 폭발 16. 범위 확대 I 35%·II 45%. 얼음의 전령은 '전령이 아닌 공격 명중'으로 깨뜨린 적만 폭발(전령 폭발끼리 연쇄 없음) | S42 | 원문(PoB 데이터) | act_int.lua·sup_int.lua | 쉐도우 맵핑 연쇄 |
+| F219 | 대곤님 결정(2026-12-13): 맵핑에서 동결의 덫은 범위 확대가 필요 → 5번 칸 깨지기 쉬운 방어구를 범위 확대 I→II로 교체 | 사용자 | 결정 | shadow-trap-build-hybrid-2026-12-13.md 3절 | 쉐도우 보조 젬 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
@@ -351,6 +353,7 @@
 | CQ73 | 번제가 뇌진탕 Icy Blast에 화염 추가를 주는가, 엠버 점화 확산을 막는가 | F213 |
 | CQ74 | 살상 본능: 혼합안에서 생명력 가득 상태가 얼마나 유지되는가(ES가 먼저 깎이는가) | — |
 | CQ75 | 빙결 3종을 빼도 맵 빙결 제어가 충분한가(Honed Blade 공격안의 전제) | F192 |
+| CQ76 | 동결의 덫 작은 폭발이 어떤 배치로 퍼지는가, Icy Blast로 옆 적이 실제로 어는가(맵핑 빙결 연쇄) | F218 |
 
 ### Claude · 듀얼리스트 현행판(개정 3: 마스터 앳 암즈 「핏빛 서약」 쌍검 출혈, 기사는 갈래 A) https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7543381748
 | Q | 질문 | 답한 항목 |
