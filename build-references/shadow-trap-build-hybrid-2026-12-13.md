@@ -119,6 +119,9 @@
   - 혼합안 제안: Echoing Flames(2칸) → Stormbreaker(6칸) → Harness the Elements(8칸) → Biting Frost(7칸).
   - 근거: 동결 축적 노드는 제곱근 수익(F199)이다. 상태이상 종류당 노드는 냉각·빙결 + 점화 2종 이상이 거의 항상 걸려 모든 피해가 오른다.
   - 실제 경로 공유(Stormbreaker와 Harness가 같은 경로인지)는 경로 계산을 다시 돌려야 확정된다.
+- 경로 계산 결과(2026-12-13, exch_h.py, 혼합안 가치표, 판단값):
+  - 113점 안에서 이득이 나는 교체는 하나: Catalytic Trigger(기폭 발동) → Echoing Flames(+2점, 가치 +1.3). 화염층이 생기는 52레벨 이후에 바꾼다. 단 Catalytic Trigger는 맵에서 상태이상 걸린 적 처치 시 덫 사용 횟수를 돌려주므로 맵핑 손실이 있다(가치표가 과소평가했을 수 있음).
+  - Stormbreaker는 6점(경로에 원소 상태이상 확률·지속 소형), Harness the Elements는 따로 8점이고 경로를 공유하지 않는다. 113점 안에 넣으면 Echoing Frost·Coming Calamity 등 24점어치를 빼야 해서 손해다 → 113점 이후 1순위 후보(최종 결정은 레벨업 뒤, 보류 유지).
 
 ## 7. 장비
 
