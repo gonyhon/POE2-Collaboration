@@ -88,3 +88,10 @@
   - 힘줄 절단 적 공격 피해 15% 소형 2개: 9점(출혈 소형 경로 포함) — 가치 약 6, 점당 약 0.7
   - Sitting Duck: 13점(속성 10개 경로), 힘줄 절단 적 공격 피해 40% — 가치 약 8, 점당 약 0.6
 - 트리 G 113점의 점당 가치(약 1.5~1.7)보다 낮아 113점 안에는 넣지 않는다. 113점 이후 후보(보류 목록)에 Maiming Strike를 추가.
+
+## 10. 12-15 보충: 엮는 자의 덫 제외(F238) 후 재점검
+- 가치표 변경(ilp_h.py NOFIRE, 판단): 피해 구성 냉기 약 85%·물리/카오스 약 15%로 재가정. 냉기 피해 0.11→0.17, 냉기 관통 0.5→0.77, 화염 피해 0.07→0.02, 화염 관통 0.12→0.03, 점화 관련 0, "최근 점화 시" 0.19→0.03. Intense Flames·Primed to Explode·Flamewalker 0, Cremation 6→4, Volcanic Skin 5.6→4.5, Molten Being 3.5→3. Weak Points는 화살침 덫 중독(피해 상태 이상)으로 유지.
+- 실행: R6 영역 ILP, CDR2 + 빙결 3종 고정(G와 같은 조건). (a) 자유: 202.1, (b) G 앞 66점 고정: 203.4. 같은 가치표에서 G = 200.6.
+- 결과(b): 1~94점은 G와 같다. 95점부터 Echoing Flames + Elemental Damage 소형 + Hazard Damage 소형(3점) → Coming Calamity(얼음의 전령 영향 중 냉기 피해 40% 증가) + Herald Damage 소형 2개(전령 영향 중 피해 12%)(3점). 가치 +2.8(+1.4%).
+- 새 순서(시험 출력): … 86–94 Climate Change → 95–98 Coming Calamity → 99–103 Escalating Mayhem → 104–106 Chakra of Life → 107–108 Mindful Awareness → 109–113 마무리.
+- 전제: 얼음의 전령 상시 유지. 채택 여부는 대곤님 결정 대기.

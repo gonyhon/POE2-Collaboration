@@ -10,6 +10,21 @@ if os.environ.get('CDR2'):
 if os.environ.get('FRZ2'):
     hybval.RULES[:]=[(r,k,(c*2 if 'Freeze' in r else c)) for (r,k,c) in hybval.RULES]
     hybval.MANUAL.update({'Climate Change':(9,0)})
+if os.environ.get('NOFIRE'):
+    # 12-14 엮는 자의 덫 제외(F238): 화염층 없음. 피해 구성 냉기 약 85%, 물리·카오스 약 15%로 재가정(판단)
+    def _nf(r,k,c):
+        if 'Ignited' in r and 'Chilled' in r: return c          # 아래에서 분리
+        if r=='increased Cold Damage': return 0.17
+        if r==r'Penetrates \d+% Cold Resistance': return 0.77
+        if r=='increased Fire Damage': return 0.02
+        if r==r'Penetrates \d+% Fire Resistance': return 0.03
+        if 'Ignite' in r: return 0.0
+        return c
+    hybval.RULES[:]=[(r,k,_nf(r,k,c)) for (r,k,c) in hybval.RULES]
+    i=[j for j,(r,k,c) in enumerate(hybval.RULES) if 'Ignited|Chilled|Frozen' in r][0]
+    hybval.RULES[i:i+1]=[(r'Elemental Damage if you.ve (Chilled|Frozen)', 'd', 0.19),(r'Elemental Damage if you.ve Ignited', 'd', 0.03)]
+    hybval.MANUAL.update({'Intense Flames':(0,0),'Primed to Explode':(0,0),'Flamewalker':(0,0),
+                          'Cremation':(4,0),'Volcanic Skin':(4.5,1),'Molten Being':(3,0)})
 hybval.COMPILED[:]=[(_re.compile(p,_re.I),k,c) for p,k,c in hybval.RULES]
 from plan import N, adj, START, name, resolve
 
@@ -47,6 +62,9 @@ for nm in list(pcst.MUST):
     if ks: P += pulp.lpSum(x[k] for k in ks) >= 1
 if KEEP:
     for k in json.load(open('order-lv90-f.json'))['order'][:30]:
+        if str(k) in x: P += x[str(k)] == 1
+if os.environ.get('KEEPG'):
+    for k in json.load(open('order-lv90-g.json'))['order'][:int(os.environ['KEEPG'])]:
         if str(k) in x: P += x[str(k)] == 1
 for nm in os.environ.get('LOCK','').split(','):
     if nm:
