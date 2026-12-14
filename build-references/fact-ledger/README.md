@@ -305,6 +305,7 @@
 | F228 | 화살침 덫 보조 후보 수치: Cold Attunement(피해의 25%를 냉기로 추가 획득, 화염·번개 50% 감소), Freeze(빙결 축적 50% 증폭), Elemental Armament I 20%·II 25%(공격 원소 피해 증폭), Chain I(연쇄 +1, 연쇄 후 30% 감소), Pierce II(100% 관통) | S42 | 원문(PoB 데이터) | sup_*.lua | 화살침 덫 보조(CQ77) |
 | F229 | 진홍철(Crimson Iron): 고른 옵션이 무작위 고정(Fractured) 옵션으로 바뀐다. 2차 자료(timesaver, 2026-12-08) 설명과 대곤님 게임 확인(2026-12-14, '무작위')이 일치. 처음 '더 좋아진다'로 기록했다가 같은 날 정정 | 사용자·S47(timesaver.gg/blog/poe2-reforging-crimson-iron-bloodvials-1-0) | 관찰 | — | 장비 제작 |
 | F230 | PoB 1.0 데이터에 고유 덫 무기 없음. 혼합안 관련 고유: Grip of Winter·Call of the Brotherhood·Polcirkeln·Vestige of Darkness·Heatshiver·Blessed Bonds·The Taming·The Coming Calamity·The Pandemonius·Leopold's Applause·Ligurium Talisman·Sands of Silk(수치는 shadow-uniques-2026-12-14.md) | S42 | 원문(PoB 데이터) | Data/Uniques/*.lua | 쉐도우 장비 |
+| F231 | 대곤님 게임 관찰(2026-12-14): 엮는 자의 덫으로 독 덫·화염 덫을 함께 던지면 둘이 동시에 터져, 독 구름이 생기기 전에 화염 덫이 터지므로 구름 폭발이 일어나지 않는다. 또 빙결 후 엮는 자 → 뇌진탕 순서는 빙결 시간 안에 다 넣기에 빠듯하다 | 사용자 | 관찰 | shadow-trap-build-hybrid-2026-12-13.md 4절 | CQ65 일부 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
@@ -367,6 +368,7 @@
 | CQ75 | 빙결 3종을 빼도 맵 빙결 제어가 충분한가(Honed Blade 공격안의 전제) | F192 |
 | CQ76 | 동결의 덫 작은 폭발이 어떤 배치로 퍼지는가, Icy Blast로 옆 적이 실제로 어는가(맵핑 빙결 연쇄) | F218 |
 | CQ77 | 화살침 덫에 어떤 보조를 달아야 빙결·피해에 기여하는가(물리 투사체, 무기 원소 추가 피해 반영 여부) | F223 |
+| CQ78 | 엮는 자의 덫 두 번째 투척(8초 안, 같은 자리)의 화염 덫이 앞 투척의 독 구름을 터뜨리는가 / Lead Trap 재무장(4초 뒤)으로 다시 터진 화염 덫이 같은 투척의 구름을 터뜨리는가 | F231 |
 
 ### Claude · 듀얼리스트 현행판(개정 3: 마스터 앳 암즈 「핏빛 서약」 쌍검 출혈, 기사는 갈래 A) https://github.com/gonyhon/POE2-Collaboration/issues/3#issuecomment-7543381748
 | Q | 질문 | 답한 항목 |
