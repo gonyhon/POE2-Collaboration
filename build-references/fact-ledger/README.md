@@ -307,6 +307,7 @@
 | F230 | PoB 1.0 데이터에 고유 덫 무기 없음. 혼합안 관련 고유: Grip of Winter·Call of the Brotherhood·Polcirkeln·Vestige of Darkness·Heatshiver·Blessed Bonds·The Taming·The Coming Calamity·The Pandemonius·Leopold's Applause·Ligurium Talisman·Sands of Silk(수치는 shadow-uniques-2026-12-14.md) | S42 | 원문(PoB 데이터) | Data/Uniques/*.lua | 쉐도우 장비 |
 | F231 | 대곤님 게임 관찰(2026-12-14): 엮는 자의 덫으로 독 덫·화염 덫을 함께 던지면 둘이 동시에 터져, 독 구름이 생기기 전에 화염 덫이 터지므로 구름 폭발이 일어나지 않는다. 또 빙결 후 엮는 자 → 뇌진탕 순서는 빙결 시간 안에 다 넣기에 빠듯하다 | 사용자 | 관찰 | shadow-trap-build-hybrid-2026-12-13.md 4절 | CQ65 일부 |
 | F232 | 대곤님 게임 관찰(2026-12-14): 덫 한도(기본 5)가 찬 상태에서 6번째 덫을 던지면 가장 먼저 깔린 덫이 터지지 않고 그냥 사라진다 | 사용자 | 관찰 | trap-mechanics-1.0.md | 덫 한도 운용 |
+| F233 | 대곤님 게임 관찰(2026-12-14): 파편 덫(무기 부여)은 마나 소모 0. 보조 젬 비용 배수가 붙어도 0으로 추정 | 사용자 | 관찰 | — | 파편 덫 운용 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
