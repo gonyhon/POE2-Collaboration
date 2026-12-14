@@ -1,5 +1,6 @@
 # 1.0.0 패시브 트리 데이터 (공식)
-- **현행(2026-12-13): 6차안 G(혼합안 보수)** — shadow-trap-levelup-order-g.md, vaal-link-lv90-g.txt, shadow_trap_lv90_g.pobcode, final-lv90-ilp-h-R6-lockcdr2.json (전수 재점검 실행 7 채택, ../shadow-trap-tree-fullscope-recheck-2026-12-13.md). 이전 5차안 F(order-lv90-f.json 등)와 4차안 D는 참고용.
+- **현행(2026-12-15): G2(냉기 엔진)** — shadow-trap-levelup-order-g2.md, vaal-link-lv90-g2.txt, shadow_trap_lv90_g2.pobcode, final-lv90-ilp-h-R6-nofire-keepg66.json. G와 1~94점 동일, 95점부터 메아리 화염 → 다가오는 대재난(엮는 자의 덫 제외, F238).
+- 이전(2026-12-13): 6차안 G(혼합안 보수) — shadow-trap-levelup-order-g.md, vaal-link-lv90-g.txt, shadow_trap_lv90_g.pobcode, final-lv90-ilp-h-R6-lockcdr2.json (전수 재점검 실행 7 채택, ../shadow-trap-tree-fullscope-recheck-2026-12-13.md). 이전 5차안 F(order-lv90-f.json 등)와 4차안 D는 참고용.
 
 - 원본: https://github.com/grindinggear/poe2-skilltree-export (GGG 공식), 커밋 73854d1d3484e99dac5a4f82f3b6e0ab9ee45c18 "1.0.0 preview", 2026-12-11 13:09 +1300
 - data-1.0.0-preview.json: 원본 data.json 그대로 복사 (노드 5,593개, 키스톤 38개, 보석 소켓 67개, 전직 노드 505개)
