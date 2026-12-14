@@ -304,6 +304,7 @@
 | F227 | 대곤님 결정(2026-12-14): 은신 없는 빌드를 계속 판다. 연막 격노 구성(Inner Rage·Dark Torture·격노 III)은 채택하지 않음. 연막은 이동·실명용으로 유지 | 사용자 | 결정 | shadow-trap-build-hybrid-2026-12-13.md | 쉐도우 방향 |
 | F228 | 화살침 덫 보조 후보 수치: Cold Attunement(피해의 25%를 냉기로 추가 획득, 화염·번개 50% 감소), Freeze(빙결 축적 50% 증폭), Elemental Armament I 20%·II 25%(공격 원소 피해 증폭), Chain I(연쇄 +1, 연쇄 후 30% 감소), Pierce II(100% 관통) | S42 | 원문(PoB 데이터) | sup_*.lua | 화살침 덫 보조(CQ77) |
 | F229 | 진홍철(Crimson Iron): 고른 옵션이 무작위 고정(Fractured) 옵션으로 바뀐다. 2차 자료(timesaver, 2026-12-08) 설명과 대곤님 게임 확인(2026-12-14, '무작위')이 일치. 처음 '더 좋아진다'로 기록했다가 같은 날 정정 | 사용자·S47(timesaver.gg/blog/poe2-reforging-crimson-iron-bloodvials-1-0) | 관찰 | — | 장비 제작 |
+| F230 | PoB 1.0 데이터에 고유 덫 무기 없음. 혼합안 관련 고유: Grip of Winter·Call of the Brotherhood·Polcirkeln·Vestige of Darkness·Heatshiver·Blessed Bonds·The Taming·The Coming Calamity·The Pandemonius·Leopold's Applause·Ligurium Talisman·Sands of Silk(수치는 shadow-uniques-2026-12-14.md) | S42 | 원문(PoB 데이터) | Data/Uniques/*.lua | 쉐도우 장비 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
