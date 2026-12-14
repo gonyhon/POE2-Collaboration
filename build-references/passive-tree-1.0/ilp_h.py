@@ -25,6 +25,8 @@ if os.environ.get('NOFIRE'):
     hybval.RULES[i:i+1]=[(r'Elemental Damage if you.ve (Chilled|Frozen)', 'd', 0.19),(r'Elemental Damage if you.ve Ignited', 'd', 0.03)]
     hybval.MANUAL.update({'Intense Flames':(0,0),'Primed to Explode':(0,0),'Flamewalker':(0,0),
                           'Cremation':(4,0),'Volcanic Skin':(4.5,1),'Molten Being':(3,0)})
+if os.environ.get('CCVAL'):
+    hybval.MANUAL['Climate Change']=(float(os.environ['CCVAL']),0)
 hybval.COMPILED[:]=[(_re.compile(p,_re.I),k,c) for p,k,c in hybval.RULES]
 from plan import N, adj, START, name, resolve
 
