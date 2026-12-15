@@ -84,3 +84,9 @@
 - Time-Lost Sapphire 반경 옵션(PoB ModJewel, int_radius) 합산(61834 기준): 소형 냉기 피해 1~2%×7 = 7~14%, 소형 덫 피해 7~14%, 소형 ES 2~3%×7 = 14~21%, 노터블 빙결 축적 6~9%×2 = 12~18%, 노터블 덫 재사용 3~4%×2 = 6~8%. 일반 사파이어(빙결 12~18, 덫 재사용 6~10, 냉기 8~12)와 비슷 → 이 소켓에서 반경 주얼의 이점 작음. Time-Lost Diamond는 위해 요소 피해(소형 2~3%×7 = 14~21%)·전령 피해까지 가능. 반경 주얼의 옵션 수는 미확인. 속성 노드가 '소형'으로 계산되는지 미확인.
 - 고유: **Prism of Belief**(Diamond, 1개 제한, 타락) — '특정 스킬 1개 레벨 +1~3'(poe2db Family UniqueJewelSpecificSkillLevelBonus, 1.0.0B에서 1.0 신규 스킬도 굴림 대상). 뇌진탕 덫 +3이면 Icy Blast ×1.31(덫 레벨 +3과 같은 크기), +2 ≈ ×1.20, +1 ≈ ×1.10. 동결의 덫 +N이면 빙결 축적이 피해만큼 증가. 가격·매물 확인 필요.
 - 그 외: Controlled Metamorphosis(연결 없이 할당, 원소 저항 −5~−20%), Flesh Crucible(무작위 키스톤), Heart of the Well(사용자 지정 신성모독 옵션) — 이 빌드엔 해당 적음.
+
+## 9. 뇌진탕 Icy Blast 극대화 정리 (2026-12-15, PoB dev)
+- 구조: 충격파(3.2m, 빙결 안 검, 기절 500%) → 언 적마다 Icy Blast(2m, 물리 100% 냉기 전환). 뇌진탕은 빙결 소모 스킬 → 소모 1회당 Icy Blast 1회. 소모 한도: 일반·마법 1, 레어 2, 고유 3(F031) + Specialty Sapper(위해 요소 +1) = 보스 4회.
+- 레버 1 소모 횟수: Rhythm of Ice(G2에서 18점, 냉기 피해 20% + 몬스터 위력당 5% 초과 확률로 +1). PoB는 보스·피나클·우버 위력을 모두 20으로 둠 → 100% → 보스 빙결당 Icy Blast 4 → 5(+25%, 그 시간 안에 던질 수 있을 때). 위력 실제값은 검증 필요.
+- 레버 2 빙결 창 안 투척 수: Inescapable Cold(8점, 빙결 축적 40% + 빙결 지속 20%), Perpetual Freeze(19점, 20% + 15%), 재사용 회복(주얼·소울 코어·무기 접미). Biting Frost(7점)는 빙결 지속 −20%라 제외. Biting Frost I/II 보조는 이미 빙결을 소모하는 스킬(뇌진탕)에 못 닮.
+- 레버 3 한 방 피해: 젬 레벨(레벨당 ×1.10, 덫 레벨 장비·Prism of Belief 뇌진탕), 동결의 징표 버프(피해의 30% 냉기 추가, 영원한 징표로 2번째 빙결도), Thin Ice·Coming Calamity·Climate Change(G2 포함), 상태 이상 종류(The Taming·Yoke), 피나클 저항 반전(Pandemonius).
