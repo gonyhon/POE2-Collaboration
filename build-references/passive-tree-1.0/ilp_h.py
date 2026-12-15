@@ -25,6 +25,8 @@ if os.environ.get('NOFIRE'):
     hybval.RULES[i:i+1]=[(r'Elemental Damage if you.ve (Chilled|Frozen)', 'd', 0.19),(r'Elemental Damage if you.ve Ignited', 'd', 0.03)]
     hybval.MANUAL.update({'Intense Flames':(0,0),'Primed to Explode':(0,0),'Flamewalker':(0,0),
                           'Cremation':(4,0),'Volcanic Skin':(4.5,1),'Molten Being':(3,0)})
+if os.environ.get('RHYVAL'):
+    hybval.MANUAL['Rhythm of Ice']=(float(os.environ['RHYVAL']),0)
 if os.environ.get('CCVAL'):
     hybval.MANUAL['Climate Change']=(float(os.environ['CCVAL']),0)
 hybval.COMPILED[:]=[(_re.compile(p,_re.I),k,c) for p,k,c in hybval.RULES]
@@ -43,6 +45,8 @@ for _ in range(R):
                 nf.add(w)
     reg |= nf; fr = nf
 reg.add(START)
+for _e in os.environ.get('EXTRA','').split(','):
+    if _e: reg.add(_e)
 val = {v: (hybval.node_values(v)[0] + 0.2 * pcst_def.defval(v)) for v in reg}
 arcs = [(u, w) for u in reg for w in adj[u] if w in reg and w != START]
 P = pulp.LpProblem('h', pulp.LpMaximize)
