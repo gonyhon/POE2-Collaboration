@@ -45,3 +45,7 @@
 
 - 해당 없음: Prospero's Coin(어쌔신 전용 코인 칸, AssassinCoins), Keelhaul(플라스크 → 냉기 주문 Geyser, 주문 축이라 덫과 무관).
 - 목걸이 경쟁: 덫 스킬 레벨 희귀 목걸이 vs Hinekora's Will vs Yoke of Suffering vs The Pandemonius vs Ligurium Talisman. 갑옷 경쟁: Temporalis vs The Coming Calamity vs Sands of Silk.
+
+## 12-15 메모: The Pandemonius와 관통 하한(F240)
+- 관통은 0 아래로 못 내린다. 언 대상 저항 반전은 PoB 계산상 저항 값을 뒤집은 뒤 관통을 적용(음수면 관통 무시).
+- 피나클(PoB 기본 원소 저항 50%, 결빙 −8% → 42%): 지금은 관통으로 0 → ×1.0, Pandemonius면 −42% → 뇌진탕 ×1.42. 덫 레벨 +3(×1.31)과 생명력 +103을 잃어도 피나클에서는 이득일 수 있음(추정, 보스 실제 저항 확인 필요). 맵 보스(30% → 22%)면 ×1.22 < ×1.31로 손해.
