@@ -408,6 +408,7 @@
 | F327 | PoB 방어구 감소 = 방어구/(방어구+10×명중 피해). 0 아래 파괴(워브링어) 시 하한 = 적 기본 방어구, 음수면 그만큼 피해 증가로 계산 | PoB CalcDefence·CalcOffence | 원문(데이터·계산식) | 확인됨(PoB). 1.0 게임 공식 검증 필요 | build-references/crossbow-1.0/physical-vs-pinnacle-2026-12-16.md |
 | F328 | 출혈 확률 고유(PoB): Edyrn's Tusks 몸통 50%(1.0에 Spirit of the Boar 빙의 추가 — 추가 물리 20%·출혈 크기 50%·받는 피해 8% 감소·멧돼지가 출혈 악화, E370~E372·E543), Venopuncture는 1.0에 출혈 확률 삭제(E497). 나머지(Empty Roar·Saitha's Spear·Whispering Ice·Spiteful Floret·Sanguine Diviner)는 무기라 석궁과 병용 불가. '빙결시키면 항상 출혈' 옵션은 고유 전용 옵션에 있으나 해당 고유 미확인 | PoB Data/Uniques·ModItemExclusive, 1.0 패치노트 | 원문(데이터) | 확인됨(기재). Edyrn's Tusks 1.0 전체 문구는 게임 확인 필요 | build-references/crossbow-1.0/physical-vs-pinnacle-2026-12-16.md |
 | F329 | 출혈은 가장 센 하나만 적용된다 | 대곤님(2026-12-16 채팅) | 관찰(사용자 플레이 경험) | 제공됨. CQ122 앞부분 답 | build-references/crossbow-1.0/physical-vs-pinnacle-2026-12-16.md |
+| F330 | 위치헌터 큰 한 방 HVR+출혈+APR 모델: 큰 한 방 82W, 명중(APR+Riven) 51, 출혈 50, 층 곱한 합계 283 W/초(Riven 1%면 214, 악화 2배면 423). 용병 시작 13개 노터블 69점. Ryslatha's Coil 1.0: 최대 물리 30~40% 증폭·최소 30% 감소(E461)·생명력 80~100 | reviews/crossbow-witchhunter-bleed-2026-12-16/model_wh.py, steiner.py, PoB | 계산(추정)·원문(데이터) | 실제 DPS 아님 | build-references/crossbow-1.0/witchhunter-hvr-bleed-2026-12-16.md |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
@@ -552,6 +553,12 @@
 | CQ123 | 석궁에 출혈 확률을 줄 1.0 장비(고유 이름·문구) | F326, F328(Edyrn's Tusks — 부분 해결) |
 | CQ124 | 피나클 보스의 실제 방어구·추가 물리 감소 | F327 |
 | CQ118 | 빙결·고정·감전사의 한계치 상승이 서로 독립인가 | F316, **F319(독립 아님 — 이동불가 단위, 제공됨)** |
+
+### Claude · 석궁 위치헌터 「큰 한 방 HVR + 출혈 + APR」(2026-12-16 현행 후보) build-references/crossbow-1.0/witchhunter-hvr-bleed-2026-12-16.md
+이 빌드에 걸리는 질문: CQ95(Riven 1.0 수치), CQ96(대량 학살 보스 수치), CQ122(출혈 악화 배율), CQ123(Edyrn's Tusks 1.0 문구), CQ125(아래).
+| Q | 질문 | 답한 항목 |
+|---|---|---|
+| CQ125 | Witchbane 집중력이 출혈(지속 피해)로도 깎이는가 | — |
 
 다른 참여자(Codex, 워크 등)는 자기 빌드의 질문 목록을 같은 형식으로 추가한다.
 
