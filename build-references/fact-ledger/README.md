@@ -393,6 +393,8 @@
 | F312 | 보조 제약: Pure Brutality와 Brutality I/II는 같은 계열(gemFamily Brutality). Heavy Projectiles는 ProjectileSpeed 유형 필요(HVR에 없음). Multishot II는 투사체 +2·피해 25% 감소·스킬 속도 20% 감소 | S50 | 원문(데이터) | 확인됨(데이터) | build-references/crossbow-1.0/hvr-deadeye-boss-2026-12-16.md |
 | F313 | 트리 석궁 핵심 노터블 11개(Heavy Ammunition, Specialised Shots, Rapid Reload, Reusable Ammunition, Full Salvo, Efficient Loading, Power Shots, Passthrough Rounds, Run and Gun, Material Solidification, Multi Shot)를 레인저 시작 71점·용병 시작 70점으로 연결(작은 노드 포함, 탐욕 경로) | S50, reviews/crossbow-hvr-redesign-2026-12-16/steiner.py | 계산 | 확인됨(계산). 속성 요구 미반영 | build-references/crossbow-1.0/hvr-deadeye-boss-2026-12-16.md |
 | F314 | HVR 보스 루프 상대 모델(치명 없음): 데드아이 74~93 W/초, 아마존(약점 유지) 76~82, 위치헌터 56~61, 데드아이(추가 볼트 불명중) 50~54, 전직 없음 43~47 | reviews/crossbow-hvr-redesign-2026-12-16/model.py | 계산(추정) | 가정은 문서 4절. 실제 DPS 아님 | build-references/crossbow-1.0/hvr-deadeye-boss-2026-12-16.md |
+| F315 | 방어구 파괴와 갈라진 방어구(Riven)만으로는 딜에 한계가 있다. 투사체 +1은 큰 한 방으로 Riven을 만드는 HVR에는 도움이 안 된다 | 대곤님(2026-12-16 채팅) | 관찰(사용자 플레이 경험) | 제공됨(내용 미검증). 데드아이 HVR안(F314) 보류 | build-references/crossbow-1.0/redesign-after-hvr-2026-12-16.md |
+| F316 | 고정 = 빙결·속박·강한 기절·감전사(PoB 설명). 속박 3초·13초간 한계치 +500%, 감전사 5초·15초간 +500%(PoB Misc). Pin 보조 = 물리 피해가 속박을 쌓음, Pinned = 속박 지속 50% 증폭, Breaking Pin = 속박 대상 방어구 파괴. 택티션 Right Where We Want Them = 투사체 피해가 속박을 쌓고 속박된 적 행동 불가. 공성 폭포 = 고정 대상 100% 증폭·투사체 수 증가 미적용 | S50, 패치노트 E529·E994·E1031 | 원문(데이터) | 확인됨(데이터). 보스 실측 CQ117·CQ118 | build-references/crossbow-1.0/redesign-after-hvr-2026-12-16.md |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
@@ -496,7 +498,7 @@
 | CQ87 | 폭풍이 복제한 투사체가 원본과 같은 피해인가, 플라스마 1발이 내구도 1만 쓰는가, 무기 세트 교체 후에도 폭풍이 남는가 | F252 |
 | CQ88 | 태풍 파열 볼트가 큰 보스 주변에 떨어질 때 몇 개가 폭발 범위에 드는가 | F253 |
 | CQ89 | Riven Armour와 워브링어 Imploding Impacts의 실제 배율 | F256 |
-| CQ90 | 연사형 석궁 스킬의 추가 투사체가 같은 대상에 연달아 맞는가, 볼트를 더 소모하는가 | F265, F272(명중 안정성 — 부분 해결) |
+| CQ90 | 연사형 석궁 스킬의 추가 투사체가 같은 대상에 연달아 맞는가, 볼트를 더 소모하는가 | F265, F272(명중 안정성 — 부분 해결), F315(HVR에는 도움 안 됨 — HVR 한정 반박, 제공됨) |
 | CQ91 | 새 탄창·신속 장전의 실제 시간창과 상한 | F264 |
 | CQ92 | 아마존 약점 노출(Open Weakness)을 석궁으로 보스에 유지할 수 있는가 | — |
 | CQ93 | 치명·관통 고유의 1.0 문구 | F270 |
@@ -518,7 +520,8 @@
 | CQ109 | 가스 유탄이 폭발 유탄으로 기폭되는가 | F297 |
 | CQ110 | 파편 청소부가 유탄 재사용을 스킬마다 1회씩 회복하는가, 발동 간격(약 6초 추정)과 보스에서 소모 가능한 상태(빙결·감전·점화·방어구 파괴) | F305 |
 
-### Claude · 석궁 데드아이 「연사 고속 탄환」(2026-12-16) build-references/crossbow-1.0/hvr-deadeye-boss-2026-12-16.md
+### Claude · 석궁 데드아이 「연사 고속 탄환」(2026-12-16, 보류 — F315) / 재비교 build-references/crossbow-1.0/redesign-after-hvr-2026-12-16.md
+원래 문서: build-references/crossbow-1.0/hvr-deadeye-boss-2026-12-16.md
 기존 질문 중 이 빌드에 걸리는 것: CQ90(핵심), CQ95, CQ92, CQ89.
 | Q | 질문 | 답한 항목 |
 |---|---|---|
@@ -528,6 +531,8 @@
 | CQ114 | APR로 피나클 보스 방어구를 완전히 부수는 데 드는 시간 | — |
 | CQ115 | Mirage Deadeye가 HVR·APR을 쓰는지, 신기루 피해 배율 | — |
 | CQ116 | Attrition 누적이 보스 페이즈 전환·순간 이동 뒤에도 유지되는가 | F311 |
+| CQ117 | 보스에게 속박이 얼마나 자주·오래 걸리는가(PoB 상수 3초, 13초간 한계치 +500%) | F316 |
+| CQ118 | 빙결·속박·감전사의 한계치 상승이 서로 독립인가 | F316 |
 
 다른 참여자(Codex, 워크 등)는 자기 빌드의 질문 목록을 같은 형식으로 추가한다.
 
