@@ -1,5 +1,6 @@
 # 석궁 위치헌터 「큰 한 방 HVR + 출혈 + APR」 (2026-12-16, Claude)
 
+- **상태: 대체됨(2026-12-16) → witchhunter-hvr-bleed-lv90-2026-12-16.md** (빙결 창 제거, 비상 재장전 45초, 트리 113점)
 - 과제: 석궁 보스 딜 빌드 새 설계(대곤님 2026-12-16). 이 문서는 대화 중 개정 끝에 나온 **현행 후보**다.
 - 앞 판본: hvr-deadeye-boss-2026-12-16.md(보류) → redesign-after-hvr(개정 1) → sustained-ranged-compare(개정 2·3) → physical-vs-pinnacle(물리 층 조사).
 - 모델: reviews/crossbow-witchhunter-bleed-2026-12-16/model_wh.py(결과 model_wh-output.txt). 수치는 같은 모델 안에서만 비교하는 상대값(W/초)이고 실제 DPS가 아니다. 다른 문서의 W/초와는 곱한 층이 달라 직접 비교하지 않는다.
