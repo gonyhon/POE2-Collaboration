@@ -406,6 +406,7 @@
 | F325 | 대곤님은 공성 폭포로 맵핑을 해 봤고 괜찮았다. APR-HVR도 해 봤지만 그때는 HVR·APR 피해를 많이 높이지 못했다. 물리만으로 피나클을 상대할 수 있는지가 의문 | 대곤님(2026-12-16 채팅) | 관찰(사용자 플레이 경험) | 제공됨 | build-references/crossbow-1.0/physical-vs-pinnacle-2026-12-16.md |
 | F326 | 1.0 출혈: 기본 크기 = 완화 전 물리 명중 피해의 30%/초(이전 15%), 몬스터 지속 8초(이전 5초). 트리 출혈·중독 확률 삭제(E761), Bleed I~IV 획득 불가(E1082), Open Wound I/II 신규(출혈 중 받는 물리 15% 증가) | 1.0 패치노트(델타 E513·E514·E761·E1082·E1027·E1028), PoB | 원문 | 원문 일치 | build-references/crossbow-1.0/physical-vs-pinnacle-2026-12-16.md |
 | F327 | PoB 방어구 감소 = 방어구/(방어구+10×명중 피해). 0 아래 파괴(워브링어) 시 하한 = 적 기본 방어구, 음수면 그만큼 피해 증가로 계산 | PoB CalcDefence·CalcOffence | 원문(데이터·계산식) | 확인됨(PoB). 1.0 게임 공식 검증 필요 | build-references/crossbow-1.0/physical-vs-pinnacle-2026-12-16.md |
+| F328 | 출혈 확률 고유(PoB): Edyrn's Tusks 몸통 50%(1.0에 Spirit of the Boar 빙의 추가 — 추가 물리 20%·출혈 크기 50%·받는 피해 8% 감소·멧돼지가 출혈 악화, E370~E372·E543), Venopuncture는 1.0에 출혈 확률 삭제(E497). 나머지(Empty Roar·Saitha's Spear·Whispering Ice·Spiteful Floret·Sanguine Diviner)는 무기라 석궁과 병용 불가. '빙결시키면 항상 출혈' 옵션은 고유 전용 옵션에 있으나 해당 고유 미확인 | PoB Data/Uniques·ModItemExclusive, 1.0 패치노트 | 원문(데이터) | 확인됨(기재). Edyrn's Tusks 1.0 전체 문구는 게임 확인 필요 | build-references/crossbow-1.0/physical-vs-pinnacle-2026-12-16.md |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
@@ -547,7 +548,7 @@
 | CQ120 | 실전 HVR 루프 딜이 모델보다 낮다면 원인(보스 방어구 잔여, 완전 파괴 유지, 이동 손실)은 무엇인가 | F315, F320 |
 | CQ121 | Riven을 다시 걸 때 수치를 최신 HVR 명중으로 덮어쓰는가, 큰 값을 유지하는가(치명 편차 문제) | F321, F322, **F324(큰 값 유지 — 제공됨)** |
 | CQ122 | 1.0 출혈은 가장 센 하나만 적용되는가, 이동·악화 시 2배인가 | F326 |
-| CQ123 | 석궁에 출혈 확률을 줄 1.0 장비(고유 이름·문구) | F326 |
+| CQ123 | 석궁에 출혈 확률을 줄 1.0 장비(고유 이름·문구) | F326, F328(Edyrn's Tusks — 부분 해결) |
 | CQ124 | 피나클 보스의 실제 방어구·추가 물리 감소 | F327 |
 | CQ118 | 빙결·고정·감전사의 한계치 상승이 서로 독립인가 | F316, **F319(독립 아님 — 이동불가 단위, 제공됨)** |
 
