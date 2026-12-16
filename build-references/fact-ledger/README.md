@@ -399,6 +399,7 @@
 | F318 | HVR의 역할은 Riven을 만드는 가장 큰 한 발이다. 투사체 +1은 그 한 발의 피해를 키우지 않는다 | 대곤님(2026-12-16 채팅) | 평가(사용자 판단) | 제공됨. F315의 근거 설명. 추가 볼트 자체의 피해(명중 시)는 별개 — Claude 모델에서는 HVR 자체 명중이 루프 피해의 대부분이었다(model.py) | build-references/crossbow-1.0/redesign-after-hvr-2026-12-16.md |
 | F319 | 고정(Pin)은 이동불가(Immobilise)에 속하고, 저항은 이동불가 단위로 생긴다. 빙결도 이동불가라서 고정과 같은 취급을 받는다 | 대곤님(2026-12-16 채팅) | 관찰(사용자 플레이 경험) | 제공됨. CQ118 답(독립 아님) | build-references/crossbow-1.0/redesign-after-hvr-2026-12-16.md |
 | F320 | 원거리 지속 딜 모델(이동불가 창 없음, Attrition 포함): 피나클 저항 50%에서 플라스마 1발 23~27(샤먼 노출 40~47), 신속한 사격 13, 태풍 파열+Galvanic 12, Galvanic 10 W/초. HVR 루프 전직 없음 43~47과 비교 | reviews/crossbow-sustained-2026-12-16/model_sustained.py | 계산(추정) | 실제 DPS 아님. F315(사용자 관찰)와 방향이 다름 → CQ120 | build-references/crossbow-1.0/sustained-ranged-compare-2026-12-16.md |
+| F321 | 머신건 위치헌터 구조(S51 유래)의 1.0 데이터 모델: 치명 없음 40, 치명 40%·보너스 250% 81, 공속 2.6 103, 마무리 10% 109, 대량 학살 15~30% 가정 130~163 W/초 | reviews/crossbow-sustained-2026-12-16/model_machinegun.py | 계산(추정) | Riven 5%·치명 적용(CQ95), 대량 학살 보스 수치(CQ96) 미확인 | build-references/crossbow-1.0/sustained-ranged-compare-2026-12-16.md |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
