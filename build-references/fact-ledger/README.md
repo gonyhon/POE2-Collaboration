@@ -384,6 +384,15 @@
 | F256 | 고속 탄환(티어 3) 4.64배 / 완전 파괴 대상 5.8배 + Riven Armour(완전 파괴 유지 동안). 방어구 관통 탄환(티어 1) 0.91배·공격 속도 325% 증가형 연사 | S50 | 원문(데이터) | 확인됨(데이터). Riven 배율 수치 없음(CQ89) | 석궁 물리 |
 | F257 | 신속한 사격(티어 5) 0.94배·공격 속도 450% 증가형·탄창 100발·열기. 소이 사격·유탄이 열기 소모 시 점화 효과 100% 증폭·피해 50% 화염 추가 | S50 | 원문(데이터) | 확인됨(데이터) | 석궁 화염 |
 | F258 | 가스 유탄 1.63배 + 구름, 기폭 시 7.35배 화염 폭발, 6회/3초. 박격포 대포: 유탄 토템, 쿨다운 회복 200%, 피해 50% 감소 | S50 | 원문(데이터) | 확인됨(데이터) | 석궁 유탄 |
+| F306 | High Velocity Rounds 스킬 유형에 ConsumesFullyBrokenArmour가 있고, Exploit Weakness는 이 유형 스킬에 붙지 않는다(제외 조건). HVR 문구는 "Riven Armour lasts until Fully Broken Armour is removed" | S50 | 원문(데이터) | 확인됨(데이터). HVR이 완전 파괴를 실제로 없애는지 검증 필요(CQ111) | build-references/crossbow-1.0/hvr-deadeye-boss-2026-12-16.md |
+| F307 | HVR은 탄약 스킬(Load High Velocity Rounds 1발, 재장전 배율 1.0). 추가 볼트당 공격 시간 +10%(crossbow_barrage_attack_time_ratio_% 10). PoB는 석궁 barrage를 추가 명중으로 계산하지 않는다(Barrageable 유형만 처리) | S50 | 원문(데이터) | 확인됨(데이터). 게임 동작은 CQ90 | build-references/crossbow-1.0/hvr-deadeye-boss-2026-12-16.md |
+| F308 | 데드아이 전직 트리: Endless Munitions는 시작에서 4단계(Projectile Speed → Projectile Proximity Specialisation 선택 → Projectile Speed → Endless Munitions). 선택지 Far Shot(3.5m 이후 거리 비례, 7m에서 20% 증폭) / Point Blank(반대) | S50 TreeData 1_0 | 원문(데이터) | 확인됨(데이터) | build-references/crossbow-1.0/hvr-deadeye-boss-2026-12-16.md |
+| F309 | Tailwind는 맞으면 모두 사라지는 것이 기본 동작(Gathering Winds·Black Insignia 문구에서 빠진 것은 설명 변경일 뿐) | 1.0 패치노트(델타 E657·E501) | 원문 | 원문 일치 | build-references/crossbow-1.0/hvr-deadeye-boss-2026-12-16.md |
+| F310 | Construct·Bleak·Desolate 석궁 고유 옵션은 1.0에서 "볼트 1발 추가 장전", Bleak·Desolate 재장전 1.0초 | 1.0 패치노트(델타 E1354·E1360·E1365) | 원문 | **원문 충돌**: PoB ea2dafd는 Construct·Desolate를 쿨다운 회복 15~25%로 표기(CQ113) | build-references/crossbow-1.0/hvr-deadeye-boss-2026-12-16.md |
+| F311 | Attrition(정신력 30): 희귀·고유 적과 함께 있은 1초당 명중 피해 1% 증폭, L1 최대 40%·L20 최대 59%, L20 31중첩부터 마무리 타격 | S50 | 원문(데이터) | 확인됨(데이터). 페이즈 전환 유지 검증 필요(CQ116) | build-references/crossbow-1.0/hvr-deadeye-boss-2026-12-16.md |
+| F312 | 보조 제약: Pure Brutality와 Brutality I/II는 같은 계열(gemFamily Brutality). Heavy Projectiles는 ProjectileSpeed 유형 필요(HVR에 없음). Multishot II는 투사체 +2·피해 25% 감소·스킬 속도 20% 감소 | S50 | 원문(데이터) | 확인됨(데이터) | build-references/crossbow-1.0/hvr-deadeye-boss-2026-12-16.md |
+| F313 | 트리 석궁 핵심 노터블 11개(Heavy Ammunition, Specialised Shots, Rapid Reload, Reusable Ammunition, Full Salvo, Efficient Loading, Power Shots, Passthrough Rounds, Run and Gun, Material Solidification, Multi Shot)를 레인저 시작 71점·용병 시작 70점으로 연결(작은 노드 포함, 탐욕 경로) | S50, reviews/crossbow-hvr-redesign-2026-12-16/steiner.py | 계산 | 확인됨(계산). 속성 요구 미반영 | build-references/crossbow-1.0/hvr-deadeye-boss-2026-12-16.md |
+| F314 | HVR 보스 루프 상대 모델(치명 없음): 데드아이 74~93 W/초, 아마존(약점 유지) 76~82, 위치헌터 56~61, 데드아이(추가 볼트 불명중) 50~54, 전직 없음 43~47 | reviews/crossbow-hvr-redesign-2026-12-16/model.py | 계산(추정) | 가정은 문서 4절. 실제 DPS 아님 | build-references/crossbow-1.0/hvr-deadeye-boss-2026-12-16.md |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
@@ -508,6 +517,17 @@
 | CQ108 | 택티션 토템 발동 조건을 유탄 투척이 채우는가 | F302 |
 | CQ109 | 가스 유탄이 폭발 유탄으로 기폭되는가 | F297 |
 | CQ110 | 파편 청소부가 유탄 재사용을 스킬마다 1회씩 회복하는가, 발동 간격(약 6초 추정)과 보스에서 소모 가능한 상태(빙결·감전·점화·방어구 파괴) | F305 |
+
+### Claude · 석궁 데드아이 「연사 고속 탄환」(2026-12-16) build-references/crossbow-1.0/hvr-deadeye-boss-2026-12-16.md
+기존 질문 중 이 빌드에 걸리는 것: CQ90(핵심), CQ95, CQ92, CQ89.
+| Q | 질문 | 답한 항목 |
+|---|---|---|
+| CQ111 | HVR이 완전 파괴 방어구를 소모해 없애는가, 아니면 Riven으로 바꿔 유지하는가. Shard Scavenger가 HVR에 반응하는가 | F306 |
+| CQ112 | 보스전에서 Tailwind 중첩 유지율 | F309 |
+| CQ113 | Construct·Desolate 석궁 고유 옵션의 출시판 문구(볼트 +1 / 쿨다운) | F310 |
+| CQ114 | APR로 피나클 보스 방어구를 완전히 부수는 데 드는 시간 | — |
+| CQ115 | Mirage Deadeye가 HVR·APR을 쓰는지, 신기루 피해 배율 | — |
+| CQ116 | Attrition 누적이 보스 페이즈 전환·순간 이동 뒤에도 유지되는가 | F311 |
 
 다른 참여자(Codex, 워크 등)는 자기 빌드의 질문 목록을 같은 형식으로 추가한다.
 
