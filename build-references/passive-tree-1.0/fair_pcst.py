@@ -3,7 +3,7 @@ import sys,json,os,collections,pulp; sys.path.insert(0,'.')
 from plan import *
 import plant_val as V
 from compare_crit import comp,index
-CRIT=os.environ.get('CRIT')=='1'; PTS=114 if CRIT else 115
+CRIT=os.environ.get('CRIT')=='1'; PTS=int(os.environ.get('PTS',114 if CRIT else 115))
 GI=int(os.environ.get('GINC',100)); CCG=int(os.environ.get('CCG',0)); FO=os.environ.get('FO','1')=='1'
 def region(maxd=22):
     dist,prev=msbfs([START]); reg={START}
