@@ -1,11 +1,11 @@
-import sys,collections; sys.path.insert(0,'.')
+import sys,os,collections; sys.path.insert(0,'.')
 import graph
 from graph import N,adj,START,stats,name
 def ok2(k):
     v=N[k]
     if v.get('ascendancyId') or v.get('isMastery'): return False
     uc=v.get('unlockConstraint')
-    if uc and uc.get('ascendancy') and uc['ascendancy']!='Shadow2': return False
+    if uc and uc.get('ascendancy') and uc['ascendancy']!=os.environ.get('POE_ASC','Shadow2'): return False
     return True
 adj.clear()
 for k,v in N.items():

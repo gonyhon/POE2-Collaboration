@@ -1,4 +1,4 @@
-import json,re,collections,heapq
+import json,re,collections,heapq,os
 d=json.load(open('data-1.0.0-preview.json'))
 N=d['nodes']
 clean=lambda s: re.sub(r'\[([^\]|]+\|)?([^\]]+)\]',r'\2',s).replace('\n',' ')
@@ -10,7 +10,7 @@ def ok(k):
     if v.get('ascendancyId'): return False
     if v.get('isMastery'): return False
     uc=v.get('unlockConstraint')
-    if uc and uc.get('ascendancy') not in ('Shadow2',): return False
+    if uc and uc.get('ascendancy') not in (os.environ.get('POE_ASC','Shadow2'),): return False
     return True
 adj=collections.defaultdict(set)
 for k,v in N.items():
@@ -35,6 +35,7 @@ def stats(k): return ' / '.join(clean(s) for s in N[k].get('stats',[]))
 _ov=[c for c in d['classes'] if c['name']==CLASS][0].get('overridePairs') or {}
 OVERRIDDEN={}
 for _a,_b in _ov.items():
+    if str(_a) not in N or str(_b) not in d['skillOverrides']: continue
     _o=d['skillOverrides'][str(_b)]; _n=N[str(_a)]
     OVERRIDDEN[str(_a)]=(_n.get('name'),_o.get('name'))
     for _f in ('name','stats','isNotable','icon'):
