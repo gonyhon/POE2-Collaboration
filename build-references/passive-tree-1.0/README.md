@@ -1,5 +1,5 @@
 # 1.0.0 패시브 트리 데이터 (공식)
-- **드루이드 오라클 식물(2026-12-17):** druid-plant-levelup-order.md, vaal-link-druid-plant-lv90.txt, druid_plant_lv90.pobcode, final-druid-plant-lv90.json. 도구 plant_val.py·plant_pcst.py·gen_plant.py (`POE_CLASS=Druid POE_ASC=Druid1`로 실행). graph.py·plan.py는 이 날부터 `POE_ASC` 환경변수로 전직 전용 노드를 고른다(기본 Shadow2, 기존 결과 불변).
+- **드루이드 오라클 식물(2026-12-17, 개정 1: 시전 속도 반영 재최적화):** druid-plant-levelup-order.md, vaal-link-druid-plant-lv90.txt, druid_plant_lv90.pobcode, final-druid-plant-lv90.json. 도구 plant_val.py·plant_pcst.py·gen_plant.py (`POE_CLASS=Druid POE_ASC=Druid1`로 실행). 지수 일관 최적화 fair_pcst.py·sweep_nc.py, 치명타판 비교 compare_crit.py·plant_val_crit.py·plant_pcst_crit.py, 1차안 노드 sel-druid-plant-r1.json. graph.py·plan.py는 이 날부터 `POE_ASC` 환경변수로 전직 전용 노드를 고른다(기본 Shadow2, 기존 결과 불변).
 - **현행(2026-12-15): G2(냉기 엔진)** — shadow-trap-levelup-order-g2.md, vaal-link-lv90-g2.txt, shadow_trap_lv90_g2.pobcode, final-lv90-ilp-h-R6-nofire-keepg66.json. G와 1~94점 동일, 95점부터 메아리 화염 → 다가오는 대재난(엮는 자의 덫 제외, F238).
 - 이전(2026-12-13): 6차안 G(혼합안 보수) — shadow-trap-levelup-order-g.md, vaal-link-lv90-g.txt, shadow_trap_lv90_g.pobcode, final-lv90-ilp-h-R6-lockcdr2.json (전수 재점검 실행 7 채택, ../shadow-trap-tree-fullscope-recheck-2026-12-13.md). 이전 5차안 F(order-lv90-f.json 등)와 4차안 D는 참고용.
 

@@ -5,8 +5,8 @@ import plant_val as V
 from order_c import order
 SELF=sys.argv[1]; TAG=sys.argv[2]
 S=json.load(open(SELF))
-T=["Guardian of the Wilds","Harbinger of Disaster","Resilient Soul","Lasting Incantations","Wildsurge Incantation","Boundless Growth","Flow of Life",
-   "Power of the Storm","Night's Bite","Comradery","Potent Incantation","Constricting","Heart Tissue","Return to Nature","Dangerous Blossom",
+T=["Guardian of the Wilds","Harbinger of Disaster","Resilient Soul","Lasting Incantations","Wildsurge Incantation","Boundless Growth","Power of the Storm","Night's Bite","Comradery","Practiced Signs","Spiral into Mania","Raw Power","Flow of Life","Hastening Barrier",
+   "Overzealous","Flow Like Water","Flow State","Essence of the Storm","Relinquish Your Life","Potent Incantation","Constricting","Heart Tissue","Return to Nature","Dangerous Blossom",
    "Repulsion","Cower Before the First Ones","Ossification","Infused Flesh","Bringer of Order","Deadly Thorns"]
 T=[t for t in T if any(k in S for k in resolve(t))]
 alloc,seq,rest=order(S,T)
