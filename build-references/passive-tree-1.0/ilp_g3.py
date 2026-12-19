@@ -41,6 +41,7 @@ if os.environ.get('BOSS'):
         if 'Cooldown Recovery' in r or 'Cooldown Use' in r: return c*2
         if r=='Area of Effect': return 0.01
         if r=='Herald': return 0.0
+        if 'Reservation Efficiency' in r and os.environ.get('NORES'): return 0.05
         return c
     hybval.RULES[:]=[(r,k,_b(r,k,c)) for (r,k,c) in hybval.RULES]
     hybval.RULES[0:0]=[(r'on Kill|when you Kill|Enemies you kill','x',0)]
