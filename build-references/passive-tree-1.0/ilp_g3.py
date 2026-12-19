@@ -35,6 +35,17 @@ if os.environ.get('FRZ2'):
     hybval.RULES[:]=[(r,k,(c*2 if 'Freeze' in r and c>0 else c)) for (r,k,c) in hybval.RULES]
     hybval.COMPILED[:]=[(re.compile(p,re.I),k,c) for p,k,c in hybval.RULES]
     hybval.MANUAL.update({'Climate Change':(9,0)})   # 성유 후보라 규칙대로(6% 추가 냉기 + 지능)
+if os.environ.get('BOSS'):
+    # 보스 딜 우선(2026-12-19 대곤님): 맵 전용(처치 시·범위·전령 연쇄)은 낮추고 재사용 회복 2배
+    def _b(r,k,c):
+        if 'Cooldown Recovery' in r or 'Cooldown Use' in r: return c*2
+        if r=='Area of Effect': return 0.01
+        if r=='Herald': return 0.0
+        return c
+    hybval.RULES[:]=[(r,k,_b(r,k,c)) for (r,k,c) in hybval.RULES]
+    hybval.RULES[0:0]=[(r'on Kill|when you Kill|Enemies you kill','x',0)]
+    hybval.COMPILED[:]=[(re.compile(p,re.I),k,c) for p,k,c in hybval.RULES]
+    hybval.MANUAL.update({'Catalytic Trigger':(0,0),'Honed Blade':(10,0)})
 from plan import N, adj, START, name, resolve
 R=int(sys.argv[1]); TL=int(sys.argv[2]); B=int(sys.argv[3]); DMIN=float(sys.argv[4]); DW=float(sys.argv[5])
 G2=[str(k) for k in json.load(open('order-lv90-g2.json'))['order']]
@@ -64,6 +75,8 @@ pcst.MUST=[m for m in pcst.MUST if m!='Heavy Frost']
 for nm in list(pcst.MUST):
     ks=[k for k in resolve(nm) if k in reg]
     if ks: P+=pulp.lpSum(x[k] for k in ks)>=1
+for _k in os.environ.get('LOCKIDS','').split(','):
+    if _k in x: P+=x[_k]==1
 attr=[v for v in reg if N[v].get('isGenericAttribute')]
 P+=pulp.lpSum(x[v] for v in attr)>=24
 P+=pulp.lpSum(pcst_def.defval(v)*x[v] for v in reg if v!=START)>=DMIN
