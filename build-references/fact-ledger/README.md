@@ -445,6 +445,7 @@
 | F356 | Wave of Frost(육척봉): 빙결 직전(Primed) 적 즉시 빙결. Primed 기준 일반 40%·마법 50%·희귀 60%·고유 70% 빙결 축적 | poe2db Wave_of_Frost, Keywords | 위키 | 확인됨(기재) | 쉐도우 보스 빙결 보조 후보 |
 | F357 | 1.0 동결 소모 횟수: 희귀 2회, 고유 3회(가이드 기재). 얼음의 리듬을 목걸이 성유로 쓰는 구성이 추천됨 | S59 | 전언 | 제공됨(내용 미검증). 패치노트 원문 대조 필요 | 쉐도우 성유 |
 | F358 | PoB 1.0 동결의 징표에는 "빙결 직전 적 빙결" 효과가 없음(0.4 가이드의 서술은 구버전). 빙결 직전 즉시 빙결은 Wave of Frost에 있음 | PoB dev 2e216b1 act_int.lua | 툴팁(데이터) | 확인됨(데이터) | 쉐도우 보스 빙결 |
+| F359 | 빙결 축적 상향 수단(PoB 1.0 dev 2e216b1 전수): 트리 Hoarfrost(파편 스킬 빙결 축적 25%·투사체 +3, 8점), Inescapable Cold(40%·지속 20%, 8점), The Howling Primate(오라 강도 10%·지능 10, 3점), Bolstering Presence(오라 12%, 10점), Perpetual Freeze(20%, 10점). 고유: Vestige of Darkness(투구, 물리 명중 피해도 빙결 축적에 기여), Grip of Winter(40~50%), Call of the Brotherhood(반지 20~30%). 희귀 장비 빙결 축적 접미어는 완드·지팡이 전용, 주얼 12~18%. 보조: Freeze, Tul's Stillness | PoB 데이터 | 툴팁(데이터) | 확인됨(데이터). 실효는 검증 필요 | 쉐도우 빙결 |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
