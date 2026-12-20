@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathOfBuilding2><Build level="90" targetVersion="0_1" className="Shadow" ascendClassName="Infiltrator" mainSocketGroup="1"/><Tree activeSpec="1"><Spec title="U_grip" treeVersion="1_0" classId="4" ascendClassId="2" secondaryAscendClassId="0" nodes="722,1151,1869,2582,3025,4113,4627,4959,5257,5390,6079,7576,8569,8644,8908,10242,10364,11604,12249,12329,12761,12925,13711,13748,14262,14267,14446,14725,15343,15671,15775,16142,16387,17088,17367,17523,17672,18624,19156,19722,20380,20787,21080,21336,22713,24165,24958,25557,27095,27417,27705,27834,27910,29474,30562,30643,30808,31471,31765,31950,33866,33964,34233,34449,34912,35031,35896,36479,36778,36782,36931,37691,38111,38212,38338,38676,38732,41017,41029,42032,42750,42857,45012,46034,47976,48116,48658,48773,49220,49356,49652,50121,50574,51741,51844,53150,53287,53938,55114,55668,56045,56453,57683,57821,58329,59538,60239,61196,62496,62984,63659,64295,64462,1894,27091,36668,38263,42151,43555,45406,56451,58418" masteryEffects=""><Overrides><AttributeOverride strNodes="3025,8569,11604,14267,14446,17088,27705,30808,31765,31950,35896,47976,51741,55668,56045,58329,61196" dexNodes="722,2582,15671,16387,17672,25557,46034,57821" intNodes="14262,15775,24165,24958,38732,41017,41029,48116,48773,59538"/></Overrides></Spec></Tree><Items activeItemSet="1"><Item id="1">Rarity: RARE
+Soul Relic
+Lead Trap
+Quality: 20
+Implicits: 2
+Trap Rearm time is 4 seconds
+Traps have 100% Surpassing Chance to Rearm
+90% increased Physical Damage
+Adds 15 to 20 Physical Damage
+Adds 18 to 31 Cold Damage
++3 to Level of all Trap Skills
+Gain 5 Mana per Enemy Killed
++16 to Dexterity</Item><Item id="2">Rarity: RARE
+Skull Dome
+Sorcerous Tiara
+Quality: 20
++251 to maximum Life
+31% increased Energy Shield
++29 to maximum Life
++145 to maximum Mana
++35% to Cold Resistance
++12 to Intelligence
++23% to Lightning Resistance</Item><Item id="3">Rarity: RARE
+Rift Mantle
+Sacramental Robe
+Quality: 20
+Implicits: 1
+25% increased Energy Shield Recharge Rate
++36% to Lightning Resistance
++22 to maximum Energy Shield
+36% increased Energy Shield
++226 to maximum Life
++34 to Spirit
+34.4 Life Regeneration per second
++20% to Chaos Resistance
++29 to Intelligence</Item><Item id="4">Rarity: RARE
+Pandemonius 1.0
+Lapis Amulet
+Implicits: 1
++15 to Intelligence
++91% to Cold Resistance
+Hits have 100% chance to treat enemy monster elemental resistance values as inverted
+Blind Chilled enemies on Hit</Item><Item id="5">Rarity: RARE
+Chimera Spiral
+Ruby Ring
+Implicits: 1
++27% to Fire Resistance
+Adds 3 to 6 Cold damage to Attacks
+23% increased Cold Damage
++30 to maximum Life
++11% to Fire Resistance
+3.2 Life Regeneration per second
+Gain 40 Life per Enemy Killed</Item><Item id="6">Rarity: RARE
+Thorn Keep
+Emerald Ring
+Implicits: 1
++156 to Accuracy Rating
++79 to maximum Life
+34% increased Cold Damage
++47 to Accuracy Rating
++37% to Fire Resistance
++10 to Strength
++28 to Intelligence</Item><Item id="7">Rarity: UNIQUE
+Grip of Winter
+Firm Bracers
+Quality: 20
+50% increased Evasion Rating
+Adds 5 to 8 Cold damage to Attacks
++30% to Cold Resistance
+50% increased Freeze Buildup
+30% increased Magnitude of Chill you inflict</Item><Item id="8">Rarity: RARE
+Chaos Bond
+Ornate Belt
+Implicits: 2
+Has 2 Charm Slots
+15% reduced Charm Charges used
+36% increased Flask Life Recovery rate
+34 to 36 Physical Thorns damage
++176 to maximum Life
++25% to Cold Resistance
++34% to Fire Resistance
++19 to Strength</Item><Item id="9">Rarity: RARE
+Miracle Goad
+Elaborate Sandals
+Quality: 20
++18% to Lightning Resistance
+30% increased Movement Speed
++112 to maximum Life
++82 to maximum Mana
++25% to Fire Resistance
++26 to Intelligence
++25% to Lightning Resistance</Item><ItemSet id="1"><Slot name="Weapon 1" itemId="1"/><Slot name="Helmet" itemId="2"/><Slot name="Body Armour" itemId="3"/><Slot name="Amulet" itemId="4"/><Slot name="Ring 1" itemId="5"/><Slot name="Ring 2" itemId="6"/><Slot name="Gloves" itemId="7"/><Slot name="Belt" itemId="8"/><Slot name="Boots" itemId="9"/></ItemSet></Items><Skills activeSkillSet="1"><SkillSet id="1"><Skill enabled="true" label="" mainActiveSkill="1" mainActiveSkillCalcs="1" includeInFullDPS="false"><Gem nameSpec="Concussive Trap" level="20" quality="20" enabled="true"><StatSetIndex grantedEffect="ConcussiveTrapPlayer" index="2"/><StatSetCalcsIndex grantedEffect="ConcussiveTrapPlayer" index="2"/></Gem><Gem nameSpec="Elemental Confluence" level="20" quality="0" enabled="true"/><Gem nameSpec="Concentrated Area" level="20" quality="0" enabled="true"/><Gem nameSpec="Cooldown Recovery II" level="20" quality="0" enabled="true"/><Gem nameSpec="Dialla's Desire" level="20" quality="0" enabled="true"/></Skill><Skill enabled="true" label="" mainActiveSkill="1" mainActiveSkillCalcs="1" includeInFullDPS="false"><Gem nameSpec="Freezing Trap" level="20" quality="20" enabled="true"></Gem><Gem nameSpec="Ice Bite II" level="20" quality="0" enabled="true"/><Gem nameSpec="Deep Freeze" level="20" quality="0" enabled="true"/><Gem nameSpec="Freeze" level="20" quality="0" enabled="true"/><Gem nameSpec="Magnified Area II" level="20" quality="0" enabled="true"/></Skill><Skill enabled="true" label="" mainActiveSkill="1" mainActiveSkillCalcs="1" includeInFullDPS="false"><Gem nameSpec="Herald of Ice" level="20" quality="20" enabled="true"></Gem><Gem nameSpec="Magnified Area II" level="20" quality="0" enabled="true"/><Gem nameSpec="Frozen Spite" level="20" quality="0" enabled="true"/><Gem nameSpec="Elemental Armament II" level="20" quality="0" enabled="true"/><Gem nameSpec="Cold Mastery" level="20" quality="0" enabled="true"/></Skill><Skill enabled="true" label="" mainActiveSkill="1" mainActiveSkillCalcs="1" includeInFullDPS="false"><Gem nameSpec="Freezing Mark" level="20" quality="20" enabled="true"></Gem><Gem nameSpec="Eternal Mark" level="20" quality="0" enabled="true"/><Gem nameSpec="Prolonged Duration II" level="20" quality="0" enabled="true"/><Gem nameSpec="Charged Mark" level="20" quality="0" enabled="true"/><Gem nameSpec="Cold Mastery" level="20" quality="0" enabled="true"/></Skill></SkillSet></Skills><Config><Input name="enemyIsBoss" string="Pinnacle"/><Input name="conditionEnemyFrozen" boolean="true"/><Input name="conditionEnemyChilled" boolean="true"/><Input name="conditionEnemyRareOrUnique" boolean="true"/><Input name="conditionEnemyChilledEffect" number="20"/></Config></PathOfBuilding2>
