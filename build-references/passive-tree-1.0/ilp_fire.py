@@ -3,12 +3,12 @@ import sys,json,collections,pulp,os; sys.path.insert(0,'.')
 from plan import *
 import firval, pcst_def, re as _re
 _dv=pcst_def.defval
-pcst_def.defval=lambda k: 0 if _re.search(r'Shade|Minion|Pinned',stats(k)) else _dv(k)
+pcst_def.defval=__import__('fdef').fdef if os.environ.get('FDEF') else lambda k: 0 if _re.search(r'Shade|Minion|Pinned',stats(k)) else _dv(k)
 B=int(sys.argv[1]); MAXD=int(sys.argv[2]); TL=int(sys.argv[3])
 val={k:firval.node_values(k)[0]+0.25*pcst_def.defval(k)+0.3*firval.node_values(k)[1] for k in N}
 dist,prev=msbfs([START]); reg={START}
 for k,v in N.items():
-    if k in dist and dist[k]<=MAXD and (v.get('isNotable') or v.get('isJewelSocket') or v.get('isKeystone')) and (val[k]>float(os.environ.get("VMIN",4)) or (v.get("isJewelSocket") and dist[k]<=MAXD-6)):
+    if k in dist and dist[k]<=MAXD and (v.get('isNotable') or v.get('isJewelSocket') or v.get('isKeystone')) and (val[k]>float(os.environ.get("VMIN",4)) or pcst_def.defval(k)>=2 or (v.get("isJewelSocket") and dist[k]<=MAXD-6)):
         u=k
         while u is not None: reg.add(u); u=prev[u]
 fr=set(reg)
