@@ -47,6 +47,11 @@ MAN={'Clever Construction':22,'Engineering Enigma':6,'Catalytic Trigger':8,"Pros
 PEN=re.compile(r'Penetrates (\d+)% (?:Fire Resistance|Elemental Resistances|of Enemy Elemental Resistances)')
 FLM=re.compile(r'(\d+)% increased (?:Flammability Magnitude|chance to inflict Ailments(?! against Rare)|chance to inflict Ailments against Rare or Unique)')
 REC=re.compile(r'(\d+)% of Damage [Tt]aken Recouped as Life')
+CRIT=bool(os.environ.get('CRIT')); CW=float(os.environ.get('CW',0.144))
+CRD=re.compile(r'^(\d+)% increased Critical Damage Bonus$')
+CRU=re.compile(r'(\d+)% increased Critical Damage Bonus against Unique')
+CRC=re.compile(r'^(\d+)% reduced Critical Hit Chance$')
+if CRIT: MAN.update({"Prospero's Pact":7,'Pefected Priming':8})
 TRAPCDR={'27834','33964','34449','64295'}
 def q(k):
     v=N[k]; nm=v.get('name',''); d=pen=flm=rec=0.0
@@ -58,6 +63,13 @@ def q(k):
             s=cl(s)
             m=PEN.search(s)
             if m: pen+=float(m.group(1)); continue
+            if CRIT:
+                m=CRD.search(s)
+                if m: d+=float(m.group(1))*CW; continue
+                m=CRU.search(s)
+                if m: d+=float(m.group(1))*CW*0.5; continue
+                m=CRC.search(s)
+                if m: d+=-float(m.group(1))*CW*1.3; continue
             m=FLM.search(s)
             if m: flm+=float(m.group(1)); continue
             m=REC.search(s)
