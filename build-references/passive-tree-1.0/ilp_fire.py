@@ -1,7 +1,9 @@
 # 점화 뇌진탕 덫 Lv90 트리 ILP (2026-12-24). 사용: python3 ilp_fire.py BUDGET MAXD TL
 import sys,json,collections,pulp,os; sys.path.insert(0,'.')
 from plan import *
-import firval, pcst_def
+import firval, pcst_def, re as _re
+_dv=pcst_def.defval
+pcst_def.defval=lambda k: 0 if _re.search(r'Shade|Minion|Pinned',stats(k)) else _dv(k)
 B=int(sys.argv[1]); MAXD=int(sys.argv[2]); TL=int(sys.argv[3])
 val={k:firval.node_values(k)[0]+0.25*pcst_def.defval(k)+0.3*firval.node_values(k)[1] for k in N}
 dist,prev=msbfs([START]); reg={START}

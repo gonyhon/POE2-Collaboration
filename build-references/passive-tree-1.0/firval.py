@@ -74,7 +74,7 @@ MANUAL={
  'Resolute Technique': (0.5, 0), 'The Spring Hare': (3, 1),
  'Frantic Fighter': (6, 0), 'Killer Instinct': (4.8, 0),
  'Searing Heat': (7, 0), 'Fulmination': (11, 0), 'Firestarter': (15, 0), 'Incendiary': (9, 0),  # 1.0.1 화염 피해·점화 강도 추가분 +1.5 반영
- 'Clever Construction': (14, 0),
+ 'Clever Construction': (14, 0), 'Devastating Devices': (1, 0),
  'Thin Ice': (0, 0), 'Finality': (4, 0), 'Spray and Pray': (3, 0), "Solaris' Wrath": (0, 0), 'Flamewalker': (3, 0),
  'Coming Calamity': (3, 0), 'Presence Present': (0, 0), 'Excruciation': (0, 0), 'Fate Finding': (0.5, 0), 'Efficient Inscriptions': (0.5, 0),
  'Stand and Deliver': (1, 0), 'Death from Afar': (3, 0), 'Catalytic Trigger': (10, 0), 'Engineering Enigma': (12, 0),

@@ -14,7 +14,10 @@ def enc(ids):
     return base64.urlsafe_b64encode(bytes(bb)).decode().rstrip('=')
 # 탐욕 순서: 선택 집합 안에서 (가치/경로 길이)가 가장 큰 목표부터. 초반은 피해 우선, 방어는 0.6배.
 alloc=[START]; order=[]
+import os
 def v(k): return firval.node_values(k)[0]+0.6*pcst_def.defval(k)+(4 if N[k].get('isJewelSocket') else 0)
+PRE=json.load(open('order-fire-ignite-lv90.json'))['order'] if os.environ.get('KEEPORDER') else None
+if PRE: order=PRE
 while len(order)<len(sel):
     dist,prev=msbfs(alloc); best=None
     for k in sel-set(order):
