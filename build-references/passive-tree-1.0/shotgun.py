@@ -118,6 +118,8 @@ if __name__=='__main__':
     for v in reg:
         if v!=START: P+=pulp.lpSum(inn[v])-pulp.lpSum(out[v])==x[v]
     if os.environ.get('DMIN'): P+=df>=float(os.environ['DMIN'])
+    for nm in [m for m in os.environ.get('MUST','').split(',') if m]:
+        ks=[k for k in resolve(nm) if k in reg]; P+=pulp.lpSum(x[k] for k in ks)>=1
     P.solve(pulp.HiGHS(msg=False,timeLimit=TL))
     sel=[v for v in reg if x[v].value() and x[v].value()>0.5]
     print('region',len(reg),pulp.LpStatus[P.status],'n',len(sel)-1,'dmg',round(pulp.value(dm),1),'def',round(pulp.value(df),1),'pen',sum(Q[v][1] for v in sel),'flam',sum(Q[v][2] for v in sel),'recoup',sum(Q[v][3] for v in sel),'attr',sum(1 for v in sel if N[v].get('isGenericAttribute')),'jewel',sum(1 for v in sel if N[v].get('isJewelSocket')))
