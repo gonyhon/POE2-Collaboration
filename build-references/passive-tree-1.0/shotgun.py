@@ -42,8 +42,8 @@ D=[ # (패턴, 가중치/숫자1)
  (r'(\d+)% increased Duration of Damaging Ailments|Ignite Duration',0.01),
 ]
 MAN={'Clever Construction':22,'Engineering Enigma':6,'Catalytic Trigger':8,"Prospero's Pact":1,'Devastating Devices':1,'Careful Planning':2,
- 'Escalating Mayhem':12,'Dynamism':6,'Killer Instinct':6,'Spray and Pray':4,'Finality':3,'Flamewalker':3,'Presence Present':0,'Thin Ice':0,'Avatar of Fire':-20,'Primed to Explode':-30,
- 'Withering Disintegration':-10,'Self Immolation':-5,'Coming Calamity':0,'Jack of all Trades':5,'First Approach':2}
+ 'Escalating Mayhem':12,'Dynamism':6,'Killer Instinct':6,'Spray and Pray':4,'Finality':3,'Flamewalker':3,'Presence Present':0,'Thin Ice':0,'Avatar of Fire':float(__import__('os').environ.get('AOF',-20)),'Primed to Explode':-30,
+ 'Withering Disintegration':-10,'Self Immolation':-5,'Coming Calamity':float(__import__('os').environ.get('CCAL',0)),'Eternal Youth':0,'Heartstopper':0,'Jack of all Trades':5,'First Approach':2,'Chakra of Impact':5}
 PEN=re.compile(r'Penetrates (\d+)% (?:Fire Resistance|Elemental Resistances|of Enemy Elemental Resistances)')
 FLM=re.compile(r'(\d+)% increased (?:Flammability Magnitude|chance to inflict Ailments(?! against Rare)|chance to inflict Ailments against Rare or Unique)')
 REC=re.compile(r'(\d+)% of Damage [Tt]aken Recouped as Life')
@@ -52,6 +52,7 @@ CRD=re.compile(r'^(\d+)% increased Critical Damage Bonus$')
 CRU=re.compile(r'(\d+)% increased Critical Damage Bonus against Unique')
 CRC=re.compile(r'^(\d+)% reduced Critical Hit Chance$')
 if CRIT: MAN.update({"Prospero's Pact":7,'Pefected Priming':8})
+KDEF={'Eternal Youth':float(os.environ.get('EY',0)),'Heartstopper':float(os.environ.get('HS',0))}
 TRAPCDR={'27834','33964','34449','64295'}
 def q(k):
     v=N[k]; nm=v.get('name',''); d=pen=flm=rec=0.0
@@ -82,6 +83,7 @@ def q(k):
     return d,pen,flm,rec
 def dv(k):
     v=N[k]
+    if v.get('name') in KDEF: return KDEF[v.get('name')]
     if v.get('isGenericAttribute'): return 0.4
     s=' / '.join(cl(x) for x in v.get('stats',[]))
     if REC.search(s): # 회수는 상한 변수로 따로
@@ -105,7 +107,7 @@ if __name__=='__main__':
     f={a:pulp.LpVariable('f%s_%s'%a,lowBound=0) for a in arcs}
     pc=pulp.LpVariable('pc',0,float(os.environ.get('PENCAP',20))); fc=pulp.LpVariable('fc',0,250); rc=pulp.LpVariable('rc',0,60)
     P+=pc<=pulp.lpSum(Q[v][1]*x[v] for v in reg); P+=fc<=pulp.lpSum(Q[v][2]*x[v] for v in reg); P+=rc<=pulp.lpSum(Q[v][3]*x[v] for v in reg)
-    JW=4.0
+    JW=float(os.environ.get('JW',4.0))
     dm=pulp.lpSum((JW if N[v].get('isJewelSocket') else Q[v][0])*x[v] for v in reg if v!=START)+0.6*pc+0.05*fc
     df=pulp.lpSum(DV[v]*x[v] for v in reg if v!=START)+0.45*rc
     P+=dm+LAM*df-0.001*pulp.lpSum(x.values())
