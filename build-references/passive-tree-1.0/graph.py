@@ -1,5 +1,5 @@
 import json,re,collections,heapq,os
-d=json.load(open('data-1.0.0-preview.json'))
+d=json.load(open(os.environ.get('TREEDATA','data-1.0.0-preview.json')))  # 12/24: TREEDATA=data-1.0.1-pob.json 이면 1.0.1 실서버 트리
 N=d['nodes']
 clean=lambda s: re.sub(r'\[([^\]|]+\|)?([^\]]+)\]',r'\2',s).replace('\n',' ')
 import os

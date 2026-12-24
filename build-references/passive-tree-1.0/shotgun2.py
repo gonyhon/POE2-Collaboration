@@ -41,7 +41,7 @@ D=[ # (패턴, 가중치/숫자1)
  (r'(\d+)% increased Area of Effect if you.ve Killed Recently',0.08),
  (r'Detonator skills have (\d+)% increased Area of Effect',0.15),
  (r'(?:Traps|Hazards) have (\d+)% Surpassing Chance to Rearm',0.25),
- (r'(\d+)% increased Cooldown Recovery Rate',0.3),
+ (r'(\d+)% increased Cooldown Recovery Rate',float(os.environ.get('CDRW',0.3))),
  (r'(\d+)% (?:reduced|increased) Trap Detonation Time',0.05),
  (r'(\d+)% increased Exposure Effect',0.05),
  (r'(\d+)% increased Attack Speed$',0.05),
@@ -50,7 +50,7 @@ D=[ # (패턴, 가중치/숫자1)
  (r'(\d+)% increased Skill Effect Duration',0.01),
  (r'(\d+)% increased Duration of Damaging Ailments|Ignite Duration',0.01),
 ]
-MAN={'Clever Construction':22,'Engineering Enigma':6,'Catalytic Trigger':8,"Prospero's Pact":1,'Devastating Devices':1,'Careful Planning':2,
+MAN={'Clever Construction':22,'Engineering Enigma':6,'Catalytic Trigger':8,"Prospero's Pact":0,'Devastating Devices':1,'Careful Planning':float(os.environ.get('CPV',4.9)),"Explosives Expert":1,
  'Escalating Mayhem':12,'Dynamism':6,'Killer Instinct':6,'Spray and Pray':4,'Finality':3,'Flamewalker':3,'Presence Present':0,'Thin Ice':0,'Avatar of Fire':float(__import__('os').environ.get('AOF',-20)),'Primed to Explode':-30,
  'Withering Disintegration':-10,'Self Immolation':-5,'Coming Calamity':float(__import__('os').environ.get('CCAL',0)),'Eternal Youth':0,'Heartstopper':0,'Jack of all Trades':5,'First Approach':2,'Chakra of Impact':5}
 PEN=re.compile(r'Penetrates (\d+)% (?:Fire Resistance|Elemental Resistances|of Enemy Elemental Resistances)')
@@ -62,10 +62,12 @@ CRU=re.compile(r'(\d+)% increased Critical Damage Bonus against Unique')
 CRC=re.compile(r'^(\d+)% reduced Critical Hit Chance$')
 if CRIT: MAN.update({"Prospero's Pact":7,'Pefected Priming':8})
 KDEF={'Eternal Youth':float(os.environ.get('EY',0)),'Heartstopper':float(os.environ.get('HS',0))}
-TRAPCDR={'27834','33964','34449','64295'}
+NEW=os.environ.get('TREEDATA','').endswith('1.0.1-pob.json')
+TRAPCDR=set() if NEW else {'33964','64295'}  # 12/24 사용자 확인: 교묘한 구조물 왼쪽 2개만 기폭 시간 10%, 오른쪽 27834·34449는 덫 회복 10% 유지
 def q(k):
     v=N[k]; nm=v.get('name',''); d=pen=flm=rec=0.0
     if k in TRAPCDR: return 0.5,0,0,0
+    if k=='47994': return 0,0,0,0  # 쉐도우판 Careful Planning(은신 매복 전용)
     if nm in MAN and (v.get('isNotable') or v.get('isKeystone')): d=MAN[nm]
     elif v.get('isKeystone'): return -50,0,0,0
     else:
@@ -89,7 +91,7 @@ def q(k):
                 m=re.search(p,s)
                 if m:
                     g=[x for x in m.groups() if x]; d+=(float(g[0]) if g else 1)*w; break
-    if nm=='Firestarter' and v.get('isNotable'): d+=12  # 1.0.1 원문 -15%(트리 데이터는 -5%)
+    if nm=='Firestarter' and v.get('isNotable') and not NEW: d+=12  # 1.0.1 원문 -15%(트리 데이터는 -5%)
     return d,pen,flm,rec
 def dv(k):
     v=N[k]
