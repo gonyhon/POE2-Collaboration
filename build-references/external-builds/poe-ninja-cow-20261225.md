@@ -26,3 +26,8 @@
 ## 1차 선별(skill-screen-2026-12-25)과의 대조
 - Blazing Vortex 221위, Gas Arrow 86위, Frost Bomb 120위, Eviscerate 29위. 단일 스킬 기본 계산은 실제 사용과 맞지 않음.
 - 빠진 요소: 젬 레벨 28~33(장비로 +레벨), 스킬 간 조합(가스+화염 폭발, 노출·저주), 전직(Cadigan's Masterwork 등).
+
+## 장비 확인 (캐릭터 API, 2026-12-25)
+- RoyalDuck(인필트레이터): 고유 Mageblood(허리띠), Kalandra's Touch(반지), The Flame of Hope, Pragmatism, Runeseeker's Call. 젬 레벨 출처: 활 +4 투사체, 목걸이 +3 투사체, 장갑 +2 투사체, 완드 +1(물리 주문) → 가스 화살 표시 32~33.
+- VbuhWithASword(마스터 앳 암즈): 고유 Headhunter(허리띠), Defiance of Destiny, Palm of the Dreamer, Keeper of the Arc, Reverie, Greentusk ×2. 내장 적출 젬 자체 21(타락) + 양손검 2자루 각 +3 공격(+1 타격 / +1 결속) → 표시 28. 무기: Kraken Sever(물리 68%, 44–77 추가), Carrion Scalpel(물리 209%).
+- 결론: 상위 캐릭터의 젬 레벨 상승은 대부분 장비(+레벨 무기·목걸이·장갑)에서 오고, 최고가 고유(Mageblood, Headhunter)를 낀다. 예산 기준으로 쓰면 안 됨(사용자 지시 2026-12-25).
