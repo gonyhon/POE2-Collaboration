@@ -496,6 +496,7 @@
 | F401 | 뇌진탕 덫 데이터: 충격파(물리, 범위 안 가스 구름 1초에 걸쳐 총 50% 확장) / 얼음 폭발(물리 100% 냉기 전환, 동결 소모) / 투사체(물리 100% 화염 전환, 점화 소모). 발동 스킬 유형에 Fire·Detonator 없음 | PoB dev cce19dd act_int.lua(ConcussiveTrapPlayer) | 데이터 | 충격파에 보이는 화염 피해는 무기의 추가 화염 피해에서 옴(사용자 툴팁 12/24) | 데이터 확인 |
 | F402 | (정정) 가스를 없앤 것은 뇌진탕이 아니라 **두 번째 독 덫**: 두 번째 독 덫이 앞 가스를 화염 폭발시킴 | 사용자 12/25 | 관찰 | 원인 추정: 독 덫 발동 스킬 유형 = Area·Fire·Chaos·CreatesGasCloud(비지속) → 흔적 없는 움직임("비지속 범위 화염 스킬은 기폭 장치")으로 독 덫 자체가 기폭 장치가 됨. 기폭된 가스 폭발은 같은 전직의 20% 증폭도 받을 것으로 추정 | 확인됨(현상), 원인 추정 |
 | F403 | 1.0.0 패치노트: "Fixed a bug where overlapping Gas Clouds exploding at the same time would sometimes hit the same target multiple times." / "Gas Clouds now always inflict a single Necrotic Poison ... A target cannot be affected by multiple poisons from Gas Clouds at once." | 저장소 코퍼스 patch_1_0_0_delta.json | 원문 | 겹친 가스 구름이 동시에 터지면 같은 대상에게 한 번만 맞음 → 독 덫을 겹쳐 깔아 한 번에 터뜨리는 누적은 불가(사용자 관찰 12/25와 일치). 시간차로 따로 터지는 경우는 각각 맞을 것으로 추정 | 확인됨(원문) |
+| F404 | 기름 수류탄 + 독 덫 조합: 기름 깔고 → 가스 깔고 → 두 번째 독 덫이 가스를 터뜨리면 주변 전체가 불바다(기름이 불붙음). 그 위에 기름 수류탄을 다시 던지면 계속 불이 붙음 | 사용자 12/25 | 관찰 | PoB 키워드: 점화된 적·점화 지대·기폭 장치가 기름 바닥에 닿으면 불이 붙어 적을 점화(노출 유지). 불바다 점화의 크기가 어느 스킬 기준인지는 미확인 | 확인됨(현상) |
 
 ## 빌드별 미확인 전제 (질문 목록)
 새 자료를 볼 때 아래 질문에 답하는 내용이 있는지 먼저 찾는다. 답을 찾으면 항목 ID를 적는다.
