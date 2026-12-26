@@ -30,7 +30,7 @@ ul{margin:4px 0;padding-left:20px}li{margin:3px 0}.k{color:var(--mute)}.n{font-w
 <div class="card"><details><summary>계산 근거와 한계</summary><ul class="note">
 <li>T1=지역 레벨 65 … T15=79, T16=80. 방사능 서판은 맵에 '방사능'(몬스터 레벨 +1) 상태를 거는 것이라 여러 장 써도 +1로 계산(추정). 부패 결합 +1과는 겹침(poe2wiki Irradiated). 서판 칸: 모드 0~2개 1칸, 3~5개 2칸, 6개 이상 3칸. 도전자 접두(몬스터 효율 10~15%)는 생명력·피해 +15%로 근사. 아틀라스 패시브(서판당 웨이스톤 모드 효과 +3% 등)는 미반영. 몬스터 생명력은 PoB-PoE2(dev cce19dd) 게임 데이터 표 값이며 레벨 70·75·80에서 크게 뜁니다(79→80 +25%). 인게임 검증 필요.</li>
 <li>희귀 몹 생명력 ×8, 맵 보스 ×29: poe2wiki 모디파이어(MonsterRare2 700% more, MonsterUnique2 2800% more). 검증 필요.</li>
-<li>냉기 모드: PoB 냉기 캐릭터(12/25 파일)에서 몬스터 냉기 저항에 피해가 그대로 비례(저항 +40 → −40%), 동결 표식(+24%)은 저주 효과 감소 모드에 영향 없음, 레벨 79→80 DPS 변화 없음 확인. 동결·상태이상 한계치는 미반영.</li><li>일반 몹 화염 저항 0%, 맵 보스 30%·저주 효과 50% 감소(PoB 기본값). 원소 약화는 1레벨 −40%, 레벨당 −1%p, 17레벨 이하는 대상 레벨 상한.</li>
+<li>냉기 모드: PoB 냉기 캐릭터(12/25 파일)에서 몬스터 냉기 저항에 피해가 그대로 비례(저항 +40 → −40%), 동결 표식(+24%)은 저주 효과 감소 모드에 영향 없음, 레벨 79→80 DPS 변화 없음 확인. 동결: 동결 누적은 적중 피해 ÷ 몬스터 상태이상 한계치라서, '동결 여유' = 레벨 79 한계치 ÷ (해당 레벨 한계치 × (1+한계치 모드)). 레벨 80이면 0.67. 사용자 관찰(12/26): T15 4모드 무난, 방사능 서판 추가 시 잘 안 얼어 위험 → 최소치 0.75로 보정. 냉기 저항 모드로 적중이 약해지는 효과는 동결 여유에 넣지 않음(T15 4모드 무난 관찰과 맞추기 위해).</li><li>일반 몹 화염 저항 0%, 맵 보스 30%·저주 효과 50% 감소(PoB 기본값). 원소 약화는 1레벨 −40%, 레벨당 −1%p, 17레벨 이하는 대상 레벨 상한.</li>
 <li>모드 N개 = 피해야 할 모드를 빼고 남은 모드 중 이 캐릭터에게 가장 불리한 N개를 최대 수치로 붙인 경우(보수적). 남은 모드가 모자라면 피할 모드 중 덜 불리한 것부터 채움.</li>
 <li>모드 최대 수치(웨이스톤 옵션 자료, 1.0 판본 미표기): 원소 저항 +40%, 생명력 30%, 저주 효과 −50%, 최대 저항 −10%, 관통 16%, 피해 증가 14%, 추가 화염 24%, 회복 −40%.</li>
 <li>계산 미반영: 상태이상 한계치(점화 확률), 재사용 대기시간 감소, 덫 공격 회피, 뇌진탕 투사체 타격, 물리·카오스 피해, 보스 큰 한 방. 이 모드들은 판정에 영향이 없게 나오므로 체감으로 확인하세요.</li>
@@ -38,10 +38,10 @@ ul{margin:4px 0;padding-left:20px}li{margin:3px 0}.k{color:var(--mute)}.n{font-w
 </ul></details></div>
 </main>
 <script>
-const MT={"monsterLifeTable": {"64": 6203.0, "65": 6555.0, "66": 7079.0, "67": 7646.0, "68": 8257.0, "69": 8918.0, "70": 11148.0, "71": 11984.0, "72": 12882.0, "73": 13849.0, "74": 14887.0, "75": 18609.0, "76": 20005.0, "77": 21505.0, "78": 23118.0, "79": 24852.0, "80": 31065.0, "81": 31997.0, "82": 32956.0, "83": 33945.0}, "monsterAilmentThresholdTable": {"64": 9193.0, "65": 9649.0, "66": 10228.0, "67": 10841.0, "68": 11492.0, "69": 12181.0, "70": 18272.0, "71": 19369.0, "72": 20531.0, "73": 21763.0, "74": 23068.0, "75": 34602.0, "76": 36679.0, "77": 38879.0, "78": 41212.0, "79": 43685.0, "80": 65527.0, "81": 68415.0, "82": 71303.0, "83": 74191.0}, "monsterDamageTable": {"64": 205.8, "65": 212.4, "66": 219.1, "67": 226.0, "68": 233.1, "69": 240.4, "70": 247.9, "71": 255.5, "72": 263.4, "73": 271.4, "74": 279.7, "75": 288.1, "76": 296.8, "77": 305.7, "78": 314.8, "79": 324.2, "80": 333.8, "81": 343.6, "82": 353.7, "83": 364.0}};const LIFE=MT.monsterLifeTable,MDMG=MT.monsterDamageTable;
+const MT={"monsterLifeTable": {"64": 6203.0, "65": 6555.0, "66": 7079.0, "67": 7646.0, "68": 8257.0, "69": 8918.0, "70": 11148.0, "71": 11984.0, "72": 12882.0, "73": 13849.0, "74": 14887.0, "75": 18609.0, "76": 20005.0, "77": 21505.0, "78": 23118.0, "79": 24852.0, "80": 31065.0, "81": 31997.0, "82": 32956.0, "83": 33945.0}, "monsterAilmentThresholdTable": {"64": 9193.0, "65": 9649.0, "66": 10228.0, "67": 10841.0, "68": 11492.0, "69": 12181.0, "70": 18272.0, "71": 19369.0, "72": 20531.0, "73": 21763.0, "74": 23068.0, "75": 34602.0, "76": 36679.0, "77": 38879.0, "78": 41212.0, "79": 43685.0, "80": 65527.0, "81": 68415.0, "82": 71303.0, "83": 74191.0}, "monsterDamageTable": {"64": 205.8, "65": 212.4, "66": 219.1, "67": 226.0, "68": 233.1, "69": 240.4, "70": 247.9, "71": 255.5, "72": 263.4, "73": 271.4, "74": 279.7, "75": 288.1, "76": 296.8, "77": 305.7, "78": 314.8, "79": 324.2, "80": 333.8, "81": 343.6, "82": 353.7, "83": 364.0}};const LIFE=MT.monsterLifeTable,MDMG=MT.monsterDamageTable,THR=MT.monsterAilmentThresholdTable;
 const CHAR=[["mode","빌드 종류","1 = 화염 점화, 2 = 냉기 타격",1],["ign","맵핑 DPS","화염: 화염 덫 점화 DPS / 냉기: 맵핑 스킬 DPS. PoB에서 적 '일반', 저항 0으로 본 값",112000],["bossDps","보스 DPS (냉기만)","PoB, 적 '일반', 냉기 저항 0. 0이면 맵핑 DPS 사용",0],["life","생명력","",2400],["es","에너지 보호막","",2400],["res","가장 낮은 원소 저항","초과분 포함. 예: 75% + 초과 20 = 95",95],["chaos","카오스 저항","",0],["ewLv","원소 약화 젬 레벨","0이면 미사용",18],["ewMap","맵핑에도 원소 약화","1=예, 0=보스만",0]];
 const TAB=[["irr","방사능 서판 수 (0~3)","맵에 '방사능' 상태를 거는 것이라 여러 장이어도 +1로 계산(추정)",0],["cc","부패 결합(Coalesced Corruption) 노드 맵","1=예. 방사능과 별도로 +1",0],["ch","도전자(Challenger's) 접두 서판 수 (0~3)","몬스터 효율 10~15% 증가, 15%로 계산",0],["xm","'추가 랜덤 모드' 붙은 서판 수 (0~3)","접미 of Undertaking: 맵 랜덤 모드 +1 (1.0에서 1~2 → 1). 서판당 1개까지",0],["ct","'고유 몬스터 희귀 모드 +1' 붙은 서판 수","접미 of Contest. 맵 보스 강화, 계산 미반영(표시만)",0]];
-const CRIT=[["tN","일반 몹 처치(초)","",1],["tR","희귀 몹 처치(초)","",5],["tB","맵 보스 처치(초)","",30],["ehp","T15 무모드 기준 생명력+에쉴","",4500]];
+const CRIT=[["tN","일반 몹 처치(초)","",1],["tR","희귀 몹 처치(초)","",5],["tB","맵 보스 처치(초)","",30],["ehp","T15 무모드 기준 생명력+에쉴","",4500],["fz","냉기: 동결 여유 최소치","T15(레벨 79) = 1.0. 사용자 관찰로 0.75 설정",0.75]];
 const MODS=[["mres","몬스터 원소 저항",40],["mlife","몬스터 생명력 증가",30],["curse","몬스터 저주 효과 감소",50],["maxres","최대 플레이어 저항 감소",10],["pen","몬스터 원소 관통",16],["mdmg","몬스터 피해 증가",14],["xfire","몬스터 추가 화염 피해",24],["thr","몬스터 상태이상 한계치 증가",79],["cd","재사용 대기시간 회복 감소",30],["rec","생명력·에쉴 회복 감소",40]];
 const ALWAYS_AVOID=["rec"],UNMODELED=["thr","cd"];
 const RARE=8,UNIQ=29;
@@ -63,8 +63,8 @@ function evalMap(c,t,mods,tb){tb=tb||tabFor(mods.length);const L=Math.min(83,64+
  const K=S.k;
  const ignReq=Math.max(life/(K.tN*mapMul),life*RARE/(K.tR*mapMul),life*UNIQ/(K.tB*bossMul)*(c.ign/bd));
  const ehpReq=K.ehp*hitMul,ehp=c.life+c.es;
- const f=[];if(c.ign<ignReq)f.push("dmg");if(ehp<ehpReq)f.push("ehp");if(c.res<cap)f.push("res");if(c.chaos<0)f.push("chaos");if(m.rec)f.push("rec");
- return {ok:!f.length,f,L,ignReq,ehpReq,cap,tN:life/(c.ign*mapMul),tR:life*RARE/(c.ign*mapMul),tB:life*UNIQ/(bd*bossMul),red:cold?0:red,cold}}
+ const f=[];if(c.ign<ignReq)f.push("dmg");if(ehp<ehpReq)f.push("ehp");if(c.res<cap)f.push("res");const frz=THR[79]/(THR[L]*(1+m.thr/100));if(cold&&frz<K.fz)f.push("frz");if(c.chaos<0)f.push("chaos");if(m.rec)f.push("rec");
+ return {ok:!f.length,f,L,ignReq,ehpReq,cap,tN:life/(c.ign*mapMul),tR:life*RARE/(c.ign*mapMul),tB:life*UNIQ/(bd*bossMul),red:cold?0:red,cold,frz}}
 function score(c,t,k){const tb=tabFor(4),e=evalMap(c,t,[k],tb),b=evalMap(c,t,[],tb);return Math.max(e.ignReq/b.ignReq,e.ehpReq/b.ehpReq)}
 function run(){const c=S.c;
  // 피해야 할 모드: T15에 단독으로 붙여도 탈락 + 항상 피함
@@ -94,13 +94,13 @@ function run(){const c=S.c;
  const need=(cur,req,unit,fmt)=>'<li>'+unit+': 지금 '+fmt(cur)+' / 필요 '+fmt(req)+(cur>=req?' ✓':' <span class="n" style="color:var(--bad)">('+fmt(req-cur)+' 부족)</span>')+'</li>';
  const F=x=>Math.round(x).toLocaleString();
  h+=need(c.ign,e.ignReq,(c.mode==2?"맵핑 DPS":"점화 DPS"),F)+need(c.life+c.es,e.ehpReq,"생명력+에쉴",F)+need(c.res,e.cap,"가장 낮은 원소 저항(%)",F)+need(c.chaos,0,"카오스 저항(%)",F)+'</ul>';
- const tb4=tabFor(4);if(X)h+='<div class="note" style="color:var(--'+(worst&&worst.ok?'ok':'bad')+')">서판 랜덤 모드 '+X+'개가 피해야 할 모드로 붙는 최악의 경우: '+(worst&&worst.ok?'그래도 통과':'탈락 — '+worst.f.map(x=>({dmg:"딜 부족",ehp:"생명력+에쉴 부족",res:"저항 상한 미달",rec:"회복 감소"}[x]||x)).join(", "))+'</div>';
+ const tb4=tabFor(4);if(X)h+='<div class="note" style="color:var(--'+(worst&&worst.ok?'ok':'bad')+')">서판 랜덤 모드 '+X+'개가 피해야 할 모드로 붙는 최악의 경우: '+(worst&&worst.ok?'그래도 통과':'탈락 — '+worst.f.map(x=>({dmg:"딜 부족",ehp:"생명력+에쉴 부족",res:"저항 상한 미달",rec:"회복 감소",frz:"잘 안 얼음"}[x]||x)).join(", "))+'</div>';
  if((S.t.ct|0)>0)h+='<div class="note" style="color:var(--warn)">고유 몬스터 희귀 모드 +1 서판 '+Math.min(S.t.ct,2)+'개: 맵 보스가 더 세짐(계산 미반영). 보스 처치 시간에 여유를 두세요.</div>';
- h+='<div class="note">서판 2개 중 방사능 '+tb4.irr+'개(몬스터 레벨 '+e.L+'), 도전자 접두 '+tb4.ch+'개, 서판 랜덤 모드 '+X+'개. 계산한 모드: '+modsN(4+X).map(k=>NM[k]+(avoid.includes(k)?'(피할 모드)':'')).join(", ")+'. 처치 시간 일반 '+e.tN.toFixed(2)+'초 · 희귀 '+e.tR.toFixed(1)+'초 · 보스 '+e.tB.toFixed(0)+'초'+(!e.cold&&c.ewLv&&!e.red?' · 원소 약화가 레벨 상한에 걸림':'')+(e.cold?' · 냉기: 동결 표식 포함 DPS, 저주 효과 감소 모드 영향 없음(PoB)':'')+'</div>';
+ h+='<div class="note">서판 2개 중 방사능 '+tb4.irr+'개(몬스터 레벨 '+e.L+'), 도전자 접두 '+tb4.ch+'개, 서판 랜덤 모드 '+X+'개. 계산한 모드: '+modsN(4+X).map(k=>NM[k]+(avoid.includes(k)?'(피할 모드)':'')).join(", ")+'. 처치 시간 일반 '+e.tN.toFixed(2)+'초 · 희귀 '+e.tR.toFixed(1)+'초 · 보스 '+e.tB.toFixed(0)+'초'+(!e.cold&&c.ewLv&&!e.red?' · 원소 약화가 레벨 상한에 걸림':'')+(e.cold?' · 동결 여유 '+e.frz.toFixed(2)+' (최소 '+S.k.fz+')':'')+'</div>';
  if(c.mode!=2&&!c.ewMap&&c.ewLv){const c2=Object.assign({},c,{ewMap:1});const e2=evalMap(c2,15,modsN(4+X),tabFor(4));if(e2.ignReq<e.ignReq*0.95)h+='<div class="note">맵핑에도 원소 약화를 걸면 필요 점화 DPS '+F(e2.ignReq)+'</div>'}
  document.getElementById("main").innerHTML=h;
- document.getElementById("avoid").innerHTML='<ul>'+avoid.map(k=>'<li>'+NM[k]+' — '+(ALWAYS_AVOID.includes(k)?'회복 속도는 포기 불가':(()=>{const r=evalMap(c,refT,[k],TB2).f;return r.map(x=>({dmg:"딜 부족",ehp:"생명력+에쉴 부족",res:"저항 상한 미달"}[x]||x)).join(", ")})())+'</li>').join("")+'</ul>'+
-  '<div class="note">'+(refT<15?tName(refT)+' 기준으로 판단(T15 무모드 미통과). ':'')+'계산 미반영 모드('+UNMODELED.map(k=>NM[k]).join(", ")+')는 체감으로 판단하세요.</div>';
+ document.getElementById("avoid").innerHTML='<ul>'+avoid.map(k=>'<li>'+NM[k]+' — '+(ALWAYS_AVOID.includes(k)?'회복 속도는 포기 불가':(()=>{const r=evalMap(c,refT,[k],TB2).f;return r.map(x=>({dmg:"딜 부족",ehp:"생명력+에쉴 부족",res:"저항 상한 미달",frz:"잘 안 얼음(동결 여유 부족)"}[x]||x)).join(", ")})())+'</li>').join("")+'</ul>'+
+  '<div class="note">'+(refT<15?tName(refT)+' 기준으로 판단(T15 무모드 미통과). ':'')+'계산 미반영 모드('+UNMODELED.filter(k=>!(c.mode==2&&k==="thr")).map(k=>NM[k]).join(", ")+')는 체감으로 판단하세요.</div>';
 }
 const PRESET={fire:{mode:1,ign:112000,bossDps:0,life:2400,es:2400,res:95,chaos:0,ewLv:18,ewMap:0},cold:{mode:2,ign:289753,bossDps:289753,life:2494,es:2034,res:90,chaos:48,ewLv:0,ewMap:0}};
 document.querySelectorAll("#presets button").forEach(b=>b.onclick=()=>{Object.assign(S.c,PRESET[b.dataset.p]);save();form("char",CHAR,S.c);run()});
