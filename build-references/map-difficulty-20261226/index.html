@@ -27,7 +27,9 @@ ul{margin:4px 0;padding-left:20px}li{margin:3px 0}
 
 <div class="card"><h2>내 캐릭터</h2><div id="char"></div></div>
 
-<div class="card"><h2>맵 설정</h2>
+<div class="card"><h2>목표 기준</h2><div class="note">기본값은 제안값입니다. 대곤님이 정하세요.</div><div id="crit"></div></div>
+<div class="card"><h2>내 능력에 맞는 맵 (역산)</h2><div id="rev"></div></div>
+<div class="card"><h2>맵 설정 (기준 맵 비교)</h2>
 <div class="tabs"><button data-m="ref" class="on">기준 맵 (편하게 도는 맵)</button><button data-m="tgt">목표 맵</button></div>
 <div id="map"></div></div>
 
@@ -48,11 +50,15 @@ ul{margin:4px 0;padding-left:20px}li{margin:3px 0}
 <script>
 const MT={"monsterLifeTable": {"64": 6203.0, "65": 6555.0, "66": 7079.0, "67": 7646.0, "68": 8257.0, "69": 8918.0, "70": 11148.0, "71": 11984.0, "72": 12882.0, "73": 13849.0, "74": 14887.0, "75": 18609.0, "76": 20005.0, "77": 21505.0, "78": 23118.0, "79": 24852.0, "80": 31065.0, "81": 31997.0, "82": 32956.0, "83": 33945.0}, "monsterAilmentThresholdTable": {"64": 9193.0, "65": 9649.0, "66": 10228.0, "67": 10841.0, "68": 11492.0, "69": 12181.0, "70": 18272.0, "71": 19369.0, "72": 20531.0, "73": 21763.0, "74": 23068.0, "75": 34602.0, "76": 36679.0, "77": 38879.0, "78": 41212.0, "79": 43685.0, "80": 65527.0, "81": 68415.0, "82": 71303.0, "83": 74191.0}, "monsterDamageTable": {"64": 205.8, "65": 212.4, "66": 219.1, "67": 226.0, "68": 233.1, "69": 240.4, "70": 247.9, "71": 255.5, "72": 263.4, "73": 271.4, "74": 279.7, "75": 288.1, "76": 296.8, "77": 305.7, "78": 314.8, "79": 324.2, "80": 333.8, "81": 343.6, "82": 353.7, "83": 364.0}};
 const LIFE=MT.monsterLifeTable,THR=MT.monsterAilmentThresholdTable,MDMG=MT.monsterDamageTable;
-const CHAR=[["ign","화염 덫 점화 DPS","PoB 값. 비율 계산에만 씀",112000],["life","생명력","",2400],["es","에너지 보호막","",2400],["res","원소 저항(가장 낮은 것, 초과분 포함)","예: 75%에 초과 20%면 95",95],["ewLv","원소 약화 젬 레벨","0이면 미사용",18],["ewMap","맵핑에도 원소 약화 사용","1=예 0=아니오",0],["regen","초당 생명력 회복","",100]];
+const CHAR=[["ign","화염 덫 점화 DPS","PoB 값. 비율 계산에만 씀",112000],["life","생명력","",2400],["es","에너지 보호막","",2400],["res","원소 저항(가장 낮은 것, 초과분 포함)","예: 75%에 초과 20%면 95",95],["ewLv","원소 약화 젬 레벨","0이면 미사용",18],["ewMap","맵핑에도 원소 약화 사용","1=예 0=아니오",0],["regen","초당 생명력 회복","",100],["chaos","카오스 저항","",0]];
+const CRIT=[["tN","일반 몹 처치 시간 목표(초)","점화 1회 기준",1],["tR","희귀 몹 처치 시간 목표(초)","",5],["tB","맵 보스 처치 시간 목표(초)","",30],["ehp","T15 기본 맵 생명력+에쉴 기준","프로젝트 기준 4,500",4500]];
+const MAXROLL={mres:40,mlife:30,curse:50,thr:79,cd:30,rec:40,maxres:10,pen:16,mdmg:14,xfire:24};
+const RARE=8,UNIQ=29;
 const MAP=[["tier","웨이스톤 티어","1~16",15],["irr","방사능 서판 수","지역 레벨 +1",0],["mres","몬스터 원소 저항 +%","",0],["mlife","몬스터 생명력 more %","",0],["curse","몬스터 저주 효과 less %","",0],["thr","몬스터 상태이상 한계치 증가 %","",0],["cd","재사용 대기시간 회복 less %","",0],["rec","생명력·에쉴 회복 less %","",0],["maxres","최대 플레이어 저항 −%","",0],["pen","몬스터 원소 관통 %","",0],["mdmg","몬스터 피해 증가 %","",0],["xfire","몬스터 추가 화염 피해 %","피해의 %를 화염으로 추가",0]];
 let S={char:{},ref:{},tgt:{}},cur="ref";
-CHAR.forEach(f=>S.char[f[0]]=f[3]);MAP.forEach(f=>{S.ref[f[0]]=f[3];S.tgt[f[0]]=f[3]});S.ref.tier=14;S.tgt.tier=15;
-try{const s=JSON.parse(localStorage.getItem("mapcalc-v1"));if(s)S=Object.assign(S,s)}catch(e){}
+CHAR.forEach(f=>S.char[f[0]]=f[3]);S.crit={};CRIT.forEach(f=>S.crit[f[0]]=f[3]);MAP.forEach(f=>{S.ref[f[0]]=f[3];S.tgt[f[0]]=f[3]});S.ref.tier=14;S.tgt.tier=15;
+try{const s=JSON.parse(localStorage.getItem("mapcalc-v1"));if(s){for(const k in s)S[k]=Object.assign(S[k]||{},s[k])}}catch(e){}
+CHAR.forEach(f=>{if(S.char[f[0]]===undefined)S.char[f[0]]=f[3]});
 function save(){try{localStorage.setItem("mapcalc-v1",JSON.stringify(S))}catch(e){}}
 function form(el,fields,obj){el.innerHTML=fields.map(f=>'<label><span>'+f[1]+(f[2]?'<small>'+f[2]+'</small>':'')+'</span><input type="number" data-k="'+f[0]+'" value="'+obj[f[0]]+'"></label>').join("");
  el.querySelectorAll("input").forEach(i=>i.oninput=()=>{obj[i.dataset.k]=parseFloat(i.value)||0;save();calc()})}
@@ -71,7 +77,7 @@ function ev(c,m){const L=lvl(m),life=LIFE[L]*(1+m.mlife/100),thr=THR[L]*(1+m.thr
   dmgIdx:Math.max(mapNeed/cdMul,bossNeed/cdMul),defIdx:hitIn/ehp/recMul}}
 function pct(x){return (x>=1?"+":"")+((x-1)*100).toFixed(0)+"%"}
 function cls(x){return x<=1.10?"ok":x<=1.5?"warn":"bad"}
-function calc(){const c=S.char,r=ev(c,S.ref),t=ev(c,S.tgt);
+function calc(){rev();const c=S.char,r=ev(c,S.ref),t=ev(c,S.tgt);
  const dN=t.dmgIdx/r.dmgIdx,mN=t.mapNeed/t.cdMul/(r.mapNeed/r.cdMul),bN=t.bossNeed/t.cdMul/(r.bossNeed/r.cdMul),fN=t.defIdx/r.defIdx;
  const worst=Math.max(dN,fN);const v=cls(worst);
  const txt={ok:"돌 수 있음 (기준 맵과 비슷하거나 쉬움)",warn:"빠듯함 — 보강하거나 옵션 하나를 빼세요",bad:"위험 — 티어나 옵션을 낮추세요"}[v];
@@ -93,7 +99,42 @@ function calc(){const c=S.char,r=ev(c,S.ref),t=ev(c,S.tgt);
  const items=MAP.filter(f=>!["tier"].includes(f[0])&&S.tgt[f[0]]).map(f=>{const m=Object.assign({},S.tgt);m[f[0]]=0;const e=ev(c,m);
   const a=t.dmgIdx/e.dmgIdx,b=t.defIdx/e.defIdx;return {n:f[1],a,b,s:Math.max(a,b)}}).sort((x,y)=>y.s-x.s);
  document.getElementById("mods").innerHTML=items.length?'<ul>'+items.map(i=>'<li>'+i.n+': 딜 '+pct(i.a)+' · 방어 '+pct(i.b)+(S.tgt.rec&&i.n.startsWith("생명력·에쉴")?' · 회복 −'+S.tgt.rec+'%':'')+'</li>').join("")+'</ul>':'<div class="note">목표 맵에 옵션을 넣으면 표시됩니다.</div>'}
-form(document.getElementById("char"),CHAR,S.char);
+
+function judge(c,m){const e=ev(c,m),K=S.crit;
+ const tN=e.life/(c.ign*e.mapMul), tR=tN*RARE, tB=e.life*UNIQ/(c.ign*e.bossMul);
+ const hitMul=(MDMG[e.L]/MDMG[79])*(1+m.mdmg/100)*(1+m.xfire/100)*(1-e.effRes/100)/0.25;
+ const needEhp=K.ehp*hitMul, ehp=c.life+c.es;
+ const fails=[];
+ if(c.ign*e.mapMul<=0||tN>K.tN)fails.push("일반 몹 "+tN.toFixed(2)+"초");
+ if(tR>K.tR)fails.push("희귀 몹 "+tR.toFixed(1)+"초");
+ if(e.bossMul<=0||tB>K.tB)fails.push("맵 보스 "+tB.toFixed(0)+"초");
+ if(ehp<needEhp)fails.push("생명력+에쉴 "+Math.round(ehp)+" < 필요 "+Math.round(needEhp));
+ if(e.effRes+m.pen<e.cap)fails.push("저항 상한 미달");
+ if(c.chaos<0)fails.push("카오스 저항 음수");
+ if(m.rec>0)fails.push("회복 감소 옵션(기준상 불가)");
+ return {ok:!fails.length,fails,tN,tR,tB,needEhp,e}}
+function blank(t,irr){const m={};MAP.forEach(f=>m[f[0]]=0);m.tier=t;m.irr=irr;return m}
+function rev(){const c=S.char;let best=null,h="";
+ for(let T=1;T<=16;T++)for(const irr of [0,1]){if(T<16&&irr&&T!==15)continue;const j=judge(c,blank(T,irr));if(j.ok)best={T,irr,j}}
+ if(!best){document.getElementById("rev").innerHTML='<div class="verdict bad">옵션 없는 T1도 기준 미달</div><ul>'+judge(c,blank(1,0)).fails.map(x=>'<li>'+x+'</li>').join("")+'</ul>';return}
+ const base=blank(best.T,best.irr);const order=["mlife","thr","mdmg","xfire","pen","curse","mres","cd","maxres"];
+ const alone=order.map(k=>{const m=Object.assign({},base);m[k]=MAXROLL[k];const j=judge(c,m);return {k,ok:j.ok,f:j.fails}});
+ const nm=Object.fromEntries(MAP.map(f=>[f[0],f[1]]));
+ // greedy max combination
+ let combo=Object.assign({},base),picked=[];
+ for(const a of alone){if(!a.ok)continue;const m=Object.assign({},combo);m[a.k]=MAXROLL[a.k];if(judge(c,m).ok){combo=m;picked.push(a.k)}}
+ const jb=best.j;
+ h+='<div class="verdict ok">권장: T'+best.T+(best.irr?' + 방사능 서판':'')+' (몬스터 레벨 '+jb.e.L+')</div>';
+ h+='<ul><li><span class="k">옵션 없을 때</span> 일반 '+jb.tN.toFixed(2)+'초 · 희귀 '+jb.tR.toFixed(1)+'초 · 보스 '+jb.tB.toFixed(0)+'초 · 필요 생명력+에쉴 '+Math.round(jb.needEhp)+'</li>';
+ h+='<li><span class="k">한 번에 붙여도 되는 옵션(최대 수치)</span> '+(picked.length?picked.map(k=>nm[k]).join(", "):"없음")+' → <span class="n">'+picked.length+'모드</span>까지 기준 통과</li>';
+ const no=alone.filter(a=>!a.ok);
+ if(no.length)h+='<li><span class="k">피해야 할 옵션</span><ul>'+no.map(a=>'<li>'+nm[a.k]+' — '+a.f.join(", ")+'</li>').join("")+'</ul></li>';
+ h+='<li><span class="k">회복 감소 옵션</span> 항상 피함</li></ul>';
+ const up=best.T<16?blank(best.T+1,0):blank(16,1);const ju=judge(c,up);
+ if(!ju.ok)h+='<div class="note">다음 단계(T'+up.tier+(up.irr?'+서판':'')+')에서 걸리는 것: '+ju.fails.join(", ")+'</div>';
+ h+='<div class="note">희귀 몹 생명력 ×8(MonsterRare2 700% more), 맵 보스 ×29(MonsterUnique2 2800% more)는 poe2wiki 모디파이어 데이터, 검증 필요. 몬스터 피해 증가 최대치 14%는 확인된 값까지만 넣었습니다.</div>';
+ document.getElementById("rev").innerHTML=h}
+form(document.getElementById("char"),CHAR,S.char);form(document.getElementById("crit"),CRIT,S.crit);
 function showMap(){form(document.getElementById("map"),MAP,S[cur])}
 document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{cur=b.dataset.m;document.querySelectorAll(".tabs button").forEach(x=>x.classList.toggle("on",x===b));showMap()});
 showMap();calc();
