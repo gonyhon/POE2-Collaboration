@@ -22,7 +22,7 @@ ul{margin:4px 0;padding-left:20px}li{margin:3px 0}.k{color:var(--mute)}.n{font-w
 <h1>맵 난이도 계산기</h1>
 <div class="sub">쉐도우 화염 덫 점화 · 캐릭터 스탯을 넣으면 T15 4모드를 기준으로 돌 수 있는 티어와 모드 수, 모자란 스탯, 피해야 할 모드를 계산합니다.</div>
 <div class="card"><h2>캐릭터 스탯</h2><div id="char"></div></div>
-<div class="card"><h2>서판 구성</h2><div class="note">모드 0~2개면 서판 1칸, 3~5개 2칸, 6개 이상 3칸. 아래 수만큼(칸 수 한도) 넣는다고 보고 계산합니다. 브리치·딜리리움·의식·탐험·심연·감독관 서판의 난이도 상승은 계산 밖입니다.</div><div id="tab"></div></div>
+<div class="card"><h2>서판 구성</h2><div class="note">모드 0~2개면 서판 1칸, 3~5개 2칸, 6개 이상 3칸. 아래 수만큼(칸 수 한도) 넣는다고 보고 계산합니다. 희귀 서판(접두 2 + 접미 2, 최대 4모드; 아틀라스 Divine Power·Environment of the Exceptional 필요)의 '추가 랜덤 모드'는 웨이스톤 모드처럼 계산합니다(칸 수는 웨이스톤 모드 수로만 정해짐). 랜덤이라 피할 모드가 붙을 수 있어 최악의 경우도 따로 보여 줍니다. 브리치·딜리리움 등 콘텐츠 자체 난이도, 희귀 몹 추가 모드는 계산 밖입니다.</div><div id="tab"></div></div>
 <div class="card"><h2>T15 4모드 + 서판 2개 판정</h2><div id="main"></div></div>
 <div class="card"><h2>티어 × 모드 수</h2><div class="note">초록 = 통과. 모드 수에 따라 서판 칸 수도 늘어납니다. 테두리는 T15 4모드 + 서판 2개.</div><div id="grid"></div></div>
 <div class="card"><h2>이 캐릭터가 피해야 할 모드</h2><div id="avoid"></div></div>
@@ -40,7 +40,7 @@ ul{margin:4px 0;padding-left:20px}li{margin:3px 0}.k{color:var(--mute)}.n{font-w
 <script>
 const MT={"monsterLifeTable": {"64": 6203.0, "65": 6555.0, "66": 7079.0, "67": 7646.0, "68": 8257.0, "69": 8918.0, "70": 11148.0, "71": 11984.0, "72": 12882.0, "73": 13849.0, "74": 14887.0, "75": 18609.0, "76": 20005.0, "77": 21505.0, "78": 23118.0, "79": 24852.0, "80": 31065.0, "81": 31997.0, "82": 32956.0, "83": 33945.0}, "monsterAilmentThresholdTable": {"64": 9193.0, "65": 9649.0, "66": 10228.0, "67": 10841.0, "68": 11492.0, "69": 12181.0, "70": 18272.0, "71": 19369.0, "72": 20531.0, "73": 21763.0, "74": 23068.0, "75": 34602.0, "76": 36679.0, "77": 38879.0, "78": 41212.0, "79": 43685.0, "80": 65527.0, "81": 68415.0, "82": 71303.0, "83": 74191.0}, "monsterDamageTable": {"64": 205.8, "65": 212.4, "66": 219.1, "67": 226.0, "68": 233.1, "69": 240.4, "70": 247.9, "71": 255.5, "72": 263.4, "73": 271.4, "74": 279.7, "75": 288.1, "76": 296.8, "77": 305.7, "78": 314.8, "79": 324.2, "80": 333.8, "81": 343.6, "82": 353.7, "83": 364.0}};const LIFE=MT.monsterLifeTable,MDMG=MT.monsterDamageTable;
 const CHAR=[["ign","화염 덫 점화 DPS","PoB에서 확인",112000],["life","생명력","",2400],["es","에너지 보호막","",2400],["res","가장 낮은 원소 저항","초과분 포함. 예: 75% + 초과 20 = 95",95],["chaos","카오스 저항","",0],["ewLv","원소 약화 젬 레벨","0이면 미사용",18],["ewMap","맵핑에도 원소 약화","1=예, 0=보스만",0]];
-const TAB=[["irr","방사능 서판 수 (0~3)","지역 레벨 +1씩(겹침은 검증 필요)",0],["ch","도전자(Challenger's) 접두 서판 수 (0~3)","몬스터 효율 10~15% 증가, 15%로 계산",0]];
+const TAB=[["irr","방사능 서판 수 (0~3)","지역 레벨 +1씩(겹침은 검증 필요)",0],["ch","도전자(Challenger's) 접두 서판 수 (0~3)","몬스터 효율 10~15% 증가, 15%로 계산",0],["xm","'추가 랜덤 모드' 붙은 서판 수 (0~3)","접미 of Undertaking: 맵 랜덤 모드 +1 (1.0에서 1~2 → 1). 서판당 1개까지",0],["ct","'고유 몬스터 희귀 모드 +1' 붙은 서판 수","접미 of Contest. 맵 보스 강화, 계산 미반영(표시만)",0]];
 const CRIT=[["tN","일반 몹 처치(초)","",1],["tR","희귀 몹 처치(초)","",5],["tB","맵 보스 처치(초)","",30],["ehp","T15 무모드 기준 생명력+에쉴","",4500]];
 const MODS=[["mres","몬스터 원소 저항",40],["mlife","몬스터 생명력 증가",30],["curse","몬스터 저주 효과 감소",50],["maxres","최대 플레이어 저항 감소",10],["pen","몬스터 원소 관통",16],["mdmg","몬스터 피해 증가",14],["xfire","몬스터 추가 화염 피해",24],["thr","몬스터 상태이상 한계치 증가",79],["cd","재사용 대기시간 회복 감소",30],["rec","생명력·에쉴 회복 감소",40]];
 const ALWAYS_AVOID=["rec"],UNMODELED=["thr","cd"];
@@ -74,26 +74,30 @@ function run(){const c=S.c;
  const ranked=pool.slice().sort((a,b)=>score(c,15,b)-score(c,15,a));
  const extra=avoid.filter(k=>!ALWAYS_AVOID.includes(k)).sort((a,b)=>score(c,refT,a)-score(c,refT,b)).concat(avoid.filter(k=>ALWAYS_AVOID.includes(k)));
  const modsN=n=>n<=ranked.length?ranked.slice(0,n):ranked.concat(extra.slice(0,n-ranked.length));
- const ok=(t,n)=>evalMap(c,t,modsN(n)).ok;
+ const Xn=n=>Math.min(Math.max(0,S.t.xm|0),slots(n));const X=Xn(4);
+ const ok=(t,n)=>evalMap(c,t,modsN(n+Xn(n)),tabFor(n)).ok;
  // 그리드
- let g='<div class="grid"><div class="h"></div>'+[0,1,2,3,4,5,6].map(n=>'<div class="h">'+n+'모드<br>서판'+slots(n)+'</div>').join("");
+ let g='<div class="grid"><div class="h"></div>'+[0,1,2,3,4,5,6].map(n=>'<div class="h">'+n+(Xn(n)?'+'+Xn(n):'')+'모드<br>서판'+slots(n)+'</div>').join("");
  let low=10;for(let t=10;t>=1;t--){if(!evalMap(c,t,[],tabFor(0)).ok)low=Math.max(1,t-1);else{low=Math.min(low,t);break}}
  for(let t=16;t>=low;t--){g+='<div class="h">'+tName(t)+'</div>';for(let n=0;n<=6;n++){const can=true;g+='<div class="cell '+(can?(ok(t,n)?"ok":"bad"):"")+(t===15&&n===4?" me":"")+'">'+(can?(ok(t,n)?"✓":"✕"):"–")+'</div>'}}
  document.getElementById("grid").innerHTML=g+'</div>';
  // 판정
- const e=evalMap(c,15,modsN(4));let h="";
- if(e.ok){h+='<div class="verdict ok">T15 4모드 + 서판 2개 가능</div>';
+ const e=evalMap(c,15,modsN(4+X),tabFor(4));
+ const worst=X?evalMap(c,15,modsN(4).concat(avoid.slice(0,X)),tabFor(4)):null;let h="";
+ if(e.ok){h+='<div class="verdict ok">T15 4모드 + 서판 2개'+(X?' (서판 랜덤 모드 +'+X+')':'')+' 가능</div>';
   let n=4;while(n<6&&ok(15,n+1))n++;let t=15;while(t<16&&ok(t+1,4))t++;
   h+='<ul><li>T15에서 <span class="n">'+n+'모드 + 서판 '+slots(n)+'개</span>까지</li><li>4모드·서판 2개로 <span class="n">'+tName(t)+'</span>까지</li></ul>';
- }else{h+='<div class="verdict bad">T15 4모드 + 서판 2개 위험</div><ul>';
+ }else{h+='<div class="verdict bad">T15 4모드 + 서판 2개'+(X?' (서판 랜덤 모드 +'+X+')':'')+' 위험</div><ul>';
   let t=15;while(t>=1&&!ok(t,4))t--;h+='<li>4모드·서판 2개 유지 → <span class="n">'+(t>=1?tName(t)+'까지 낮추기':'4모드는 어느 티어도 불가')+'</span></li>';
   let n=4;while(n>=0&&!ok(15,n))n--;h+='<li>T15 유지 → <span class="n">'+(n>=0?n+'모드 + 서판 '+slots(n)+'개로 줄이기':'무모드도 불가')+'</span></li></ul>';}
  h+='<h3>T15 4모드 + 서판 2개 요구치</h3><ul>';
  const need=(cur,req,unit,fmt)=>'<li>'+unit+': 지금 '+fmt(cur)+' / 필요 '+fmt(req)+(cur>=req?' ✓':' <span class="n" style="color:var(--bad)">('+fmt(req-cur)+' 부족)</span>')+'</li>';
  const F=x=>Math.round(x).toLocaleString();
  h+=need(c.ign,e.ignReq,"점화 DPS",F)+need(c.life+c.es,e.ehpReq,"생명력+에쉴",F)+need(c.res,e.cap,"가장 낮은 원소 저항(%)",F)+need(c.chaos,0,"카오스 저항(%)",F)+'</ul>';
- const tb4=tabFor(4);h+='<div class="note">서판 2개 중 방사능 '+tb4.irr+'개(몬스터 레벨 '+e.L+'), 도전자 접두 '+tb4.ch+'개. 기준 4모드: '+modsN(4).map(k=>NM[k]+(avoid.includes(k)?'(피할 모드)':'')).join(", ")+'. 처치 시간 일반 '+e.tN.toFixed(2)+'초 · 희귀 '+e.tR.toFixed(1)+'초 · 보스 '+e.tB.toFixed(0)+'초'+(c.ewLv&&!e.red?' · 원소 약화가 레벨 상한에 걸림':'')+'</div>';
- if(!c.ewMap&&c.ewLv){const c2=Object.assign({},c,{ewMap:1});const e2=evalMap(c2,15,modsN(4));if(e2.ignReq<e.ignReq*0.95)h+='<div class="note">맵핑에도 원소 약화를 걸면 필요 점화 DPS '+F(e2.ignReq)+'</div>'}
+ const tb4=tabFor(4);if(X)h+='<div class="note" style="color:var(--'+(worst&&worst.ok?'ok':'bad')+')">서판 랜덤 모드 '+X+'개가 피해야 할 모드로 붙는 최악의 경우: '+(worst&&worst.ok?'그래도 통과':'탈락 — '+worst.f.map(x=>({dmg:"딜 부족",ehp:"생명력+에쉴 부족",res:"저항 상한 미달",rec:"회복 감소"}[x]||x)).join(", "))+'</div>';
+ if((S.t.ct|0)>0)h+='<div class="note" style="color:var(--warn)">고유 몬스터 희귀 모드 +1 서판 '+Math.min(S.t.ct,2)+'개: 맵 보스가 더 세짐(계산 미반영). 보스 처치 시간에 여유를 두세요.</div>';
+ h+='<div class="note">서판 2개 중 방사능 '+tb4.irr+'개(몬스터 레벨 '+e.L+'), 도전자 접두 '+tb4.ch+'개, 서판 랜덤 모드 '+X+'개. 계산한 모드: '+modsN(4+X).map(k=>NM[k]+(avoid.includes(k)?'(피할 모드)':'')).join(", ")+'. 처치 시간 일반 '+e.tN.toFixed(2)+'초 · 희귀 '+e.tR.toFixed(1)+'초 · 보스 '+e.tB.toFixed(0)+'초'+(c.ewLv&&!e.red?' · 원소 약화가 레벨 상한에 걸림':'')+'</div>';
+ if(!c.ewMap&&c.ewLv){const c2=Object.assign({},c,{ewMap:1});const e2=evalMap(c2,15,modsN(4+X),tabFor(4));if(e2.ignReq<e.ignReq*0.95)h+='<div class="note">맵핑에도 원소 약화를 걸면 필요 점화 DPS '+F(e2.ignReq)+'</div>'}
  document.getElementById("main").innerHTML=h;
  document.getElementById("avoid").innerHTML='<ul>'+avoid.map(k=>'<li>'+NM[k]+' — '+(ALWAYS_AVOID.includes(k)?'회복 속도는 포기 불가':(()=>{const r=evalMap(c,refT,[k],TB2).f;return r.map(x=>({dmg:"딜 부족",ehp:"생명력+에쉴 부족",res:"저항 상한 미달"}[x]||x)).join(", ")})())+'</li>').join("")+'</ul>'+
   '<div class="note">'+(refT<15?tName(refT)+' 기준으로 판단(T15 무모드 미통과). ':'')+'계산 미반영 모드('+UNMODELED.map(k=>NM[k]).join(", ")+')는 체감으로 판단하세요.</div>';
