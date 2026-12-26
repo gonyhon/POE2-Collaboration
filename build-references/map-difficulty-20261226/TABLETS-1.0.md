@@ -13,7 +13,7 @@
 - 타락은 바알 오브가 아니라 Ancient Infuser. 결과는 '예측 불가'로만 기재.
 
 ## 종류 (1.0, 8종) — rankedboost 1.0
-- Irradiated(방사능): 지역 레벨 +1. 여러 장 겹침은 명시 없음(playerauctions 1.0 가이드가 3장 겹침 예시 언급 = 전언).
+- Irradiated(방사능): 맵에 '방사능' 상태(몬스터 레벨 +1)를 거는 서판(poe2db: Adds Irradiated to a Map). 상태라서 여러 장 써도 +1일 가능성이 높음(추정). poe2wiki: 부패 결합(Coalesced Corruption) +1과는 겹침. 포럼 전언: 이미 +1인 맵·보스 아이콘 맵에는 방사능 서판이 레벨을 더 올리지 않았다는 보고. dving 1.0: 방사능·감독관 서판은 빈 칸으로 취급되어 다른 리그 콘텐츠 무작위 등장을 막지 않음. playerauctions의 '3장 겹침' 언급은 전언.
 - Breach, Delirium, Ritual, Expedition, Abyss, Temple: 각 리그 콘텐츠 추가.
 - Overseer: 맵 보스 강화(Powerful Map Boss, 상위 티어 웨이스톤은 이 보스만 드롭 — conquestcapped).
 
