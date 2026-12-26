@@ -13,3 +13,9 @@
 
 - ls11 WD=0 결과는 진실의 순간을 다시 넣음(조건 의존, 불채택 기준) → 후보에서 제외
 - 파일: candidate-v7-def1.json, candidate-v7-def2.json, candidate-v7-def3.json
+
+## 정정과 결정 (2026-12-26)
+- def2의 생명력 노드 2개(Mysterious Vial, Medved's Boon)는 연결선이 없는 보너스 노드(bonusicons, 퀘스트 보상)로 트리 포인트를 쓰지 않음. Medved's Boon은 대원정(The Grand Expedition)에서 메드베드 처치 보상(allthings.how). 이를 포인트로 계산해 덫 피해 2개를 뺀 것은 오류
+- 사용자 선택 "방어 2"를 바로잡은 형태 = def1(3점 교체) + 퀘스트 보너스 2개 → v9
+  - dv2.lua: v7+보너스 대비 점화 -6.2%, 뇌진탕 -7.7%, EHP 9,162 → 10,102(+10%), 회피 확률 14% → 18%, 생명력 2,655, 물리 최대 피격 3,908 → 4,096
+- 파일: final-fire-trap-oil-v9-lv90.json(113점, 보너스 제외), order-fire-trap-oil-v9-lv90.json(회피·보호막 3개는 주얼 ③ 뒤 87~89점), vaal-link-fire-trap-oil-v9-lv90.txt
