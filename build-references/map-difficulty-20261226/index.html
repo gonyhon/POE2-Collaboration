@@ -22,12 +22,13 @@ ul{margin:4px 0;padding-left:20px}li{margin:3px 0}.k{color:var(--mute)}.n{font-w
 <h1>맵 난이도 계산기</h1>
 <div class="sub">쉐도우 화염 덫 점화 · 캐릭터 스탯을 넣으면 T15 4모드를 기준으로 돌 수 있는 티어와 모드 수, 모자란 스탯, 피해야 할 모드를 계산합니다.</div>
 <div class="card"><h2>캐릭터 스탯</h2><div id="char"></div></div>
-<div class="card"><h2>T15 4모드 판정</h2><div id="main"></div></div>
-<div class="card"><h2>티어 × 모드 수</h2><div class="note">초록 = 통과. 모드가 늘면 돌 수 있는 티어가 내려갑니다. 테두리는 T15 4모드.</div><div id="grid"></div></div>
+<div class="card"><h2>서판 구성</h2><div class="note">모드 0~2개면 서판 1칸, 3~5개 2칸, 6개 이상 3칸. 아래 수만큼(칸 수 한도) 넣는다고 보고 계산합니다. 브리치·딜리리움·의식·탐험·심연·감독관 서판의 난이도 상승은 계산 밖입니다.</div><div id="tab"></div></div>
+<div class="card"><h2>T15 4모드 + 서판 2개 판정</h2><div id="main"></div></div>
+<div class="card"><h2>티어 × 모드 수</h2><div class="note">초록 = 통과. 모드 수에 따라 서판 칸 수도 늘어납니다. 테두리는 T15 4모드 + 서판 2개.</div><div id="grid"></div></div>
 <div class="card"><h2>이 캐릭터가 피해야 할 모드</h2><div id="avoid"></div></div>
 <div class="card"><details><summary>통과 기준 바꾸기</summary><div class="note">기본값은 제안값입니다.</div><div id="crit"></div></details></div>
 <div class="card"><details><summary>계산 근거와 한계</summary><ul class="note">
-<li>T1=지역 레벨 65 … T15=79, T16=80. 방사능 서판은 +1. 몬스터 생명력은 PoB-PoE2(dev cce19dd) 게임 데이터 표 값이며 레벨 70·75·80에서 크게 뜁니다(79→80 +25%). 인게임 검증 필요.</li>
+<li>T1=지역 레벨 65 … T15=79, T16=80. 방사능 서판은 +1씩(여러 장 겹치는지는 검증 필요). 서판 칸: 모드 0~2개 1칸, 3~5개 2칸, 6개 이상 3칸. 도전자 접두(몬스터 효율 10~15%)는 생명력·피해 +15%로 근사. 아틀라스 패시브(서판당 웨이스톤 모드 효과 +3% 등)는 미반영. 몬스터 생명력은 PoB-PoE2(dev cce19dd) 게임 데이터 표 값이며 레벨 70·75·80에서 크게 뜁니다(79→80 +25%). 인게임 검증 필요.</li>
 <li>희귀 몹 생명력 ×8, 맵 보스 ×29: poe2wiki 모디파이어(MonsterRare2 700% more, MonsterUnique2 2800% more). 검증 필요.</li>
 <li>일반 몹 화염 저항 0%, 맵 보스 30%·저주 효과 50% 감소(PoB 기본값). 원소 약화는 1레벨 −40%, 레벨당 −1%p, 17레벨 이하는 대상 레벨 상한.</li>
 <li>모드 N개 = 피해야 할 모드를 빼고 남은 모드 중 이 캐릭터에게 가장 불리한 N개를 최대 수치로 붙인 경우(보수적). 남은 모드가 모자라면 피할 모드 중 덜 불리한 것부터 채움.</li>
@@ -39,61 +40,63 @@ ul{margin:4px 0;padding-left:20px}li{margin:3px 0}.k{color:var(--mute)}.n{font-w
 <script>
 const MT={"monsterLifeTable": {"64": 6203.0, "65": 6555.0, "66": 7079.0, "67": 7646.0, "68": 8257.0, "69": 8918.0, "70": 11148.0, "71": 11984.0, "72": 12882.0, "73": 13849.0, "74": 14887.0, "75": 18609.0, "76": 20005.0, "77": 21505.0, "78": 23118.0, "79": 24852.0, "80": 31065.0, "81": 31997.0, "82": 32956.0, "83": 33945.0}, "monsterAilmentThresholdTable": {"64": 9193.0, "65": 9649.0, "66": 10228.0, "67": 10841.0, "68": 11492.0, "69": 12181.0, "70": 18272.0, "71": 19369.0, "72": 20531.0, "73": 21763.0, "74": 23068.0, "75": 34602.0, "76": 36679.0, "77": 38879.0, "78": 41212.0, "79": 43685.0, "80": 65527.0, "81": 68415.0, "82": 71303.0, "83": 74191.0}, "monsterDamageTable": {"64": 205.8, "65": 212.4, "66": 219.1, "67": 226.0, "68": 233.1, "69": 240.4, "70": 247.9, "71": 255.5, "72": 263.4, "73": 271.4, "74": 279.7, "75": 288.1, "76": 296.8, "77": 305.7, "78": 314.8, "79": 324.2, "80": 333.8, "81": 343.6, "82": 353.7, "83": 364.0}};const LIFE=MT.monsterLifeTable,MDMG=MT.monsterDamageTable;
 const CHAR=[["ign","화염 덫 점화 DPS","PoB에서 확인",112000],["life","생명력","",2400],["es","에너지 보호막","",2400],["res","가장 낮은 원소 저항","초과분 포함. 예: 75% + 초과 20 = 95",95],["chaos","카오스 저항","",0],["ewLv","원소 약화 젬 레벨","0이면 미사용",18],["ewMap","맵핑에도 원소 약화","1=예, 0=보스만",0]];
+const TAB=[["irr","방사능 서판 수 (0~3)","지역 레벨 +1씩(겹침은 검증 필요)",0],["ch","도전자(Challenger's) 접두 서판 수 (0~3)","몬스터 효율 10~15% 증가, 15%로 계산",0]];
 const CRIT=[["tN","일반 몹 처치(초)","",1],["tR","희귀 몹 처치(초)","",5],["tB","맵 보스 처치(초)","",30],["ehp","T15 무모드 기준 생명력+에쉴","",4500]];
 const MODS=[["mres","몬스터 원소 저항",40],["mlife","몬스터 생명력 증가",30],["curse","몬스터 저주 효과 감소",50],["maxres","최대 플레이어 저항 감소",10],["pen","몬스터 원소 관통",16],["mdmg","몬스터 피해 증가",14],["xfire","몬스터 추가 화염 피해",24],["thr","몬스터 상태이상 한계치 증가",79],["cd","재사용 대기시간 회복 감소",30],["rec","생명력·에쉴 회복 감소",40]];
 const ALWAYS_AVOID=["rec"],UNMODELED=["thr","cd"];
 const RARE=8,UNIQ=29;
-let S={c:{},k:{}};CHAR.forEach(f=>S.c[f[0]]=f[3]);CRIT.forEach(f=>S.k[f[0]]=f[3]);
-try{const s=JSON.parse(localStorage.getItem("mapcalc-v3"));if(s){Object.assign(S.c,s.c||{});Object.assign(S.k,s.k||{})}}catch(e){}
+let S={c:{},k:{},t:{}};CHAR.forEach(f=>S.c[f[0]]=f[3]);TAB.forEach(f=>S.t[f[0]]=f[3]);CRIT.forEach(f=>S.k[f[0]]=f[3]);
+try{const s=JSON.parse(localStorage.getItem("mapcalc-v3"));if(s){Object.assign(S.c,s.c||{});Object.assign(S.k,s.k||{});Object.assign(S.t,s.t||{})}}catch(e){}
 function save(){try{localStorage.setItem("mapcalc-v3",JSON.stringify(S))}catch(e){}}
 function form(id,fields,obj){const el=document.getElementById(id);el.innerHTML=fields.map(f=>'<label><span>'+f[1]+(f[2]?'<small>'+f[2]+'</small>':'')+'</span><input type="number" data-k="'+f[0]+'" value="'+obj[f[0]]+'"></label>').join("");
  el.querySelectorAll("input").forEach(i=>i.oninput=()=>{obj[i.dataset.k]=parseFloat(i.value)||0;save();run()})}
 const NM=Object.fromEntries(MODS.map(m=>[m[0],m[1]]));
-function lvlOf(t){return t>=17?81:64+t} // 17 = T16+서판
-function tName(t){return t>=17?"T16+서판":"T"+t}
+function slots(n){return n<=2?1:n<=5?2:3}
+function tabFor(n){const k=slots(n);const irr=Math.min(S.t.irr,k);const ch=Math.min(S.t.ch,k);return {k,irr,ch}}
+function tName(t){return "T"+t}
 function ewRed(c,L){const v=c.ewLv;if(!v)return 0;const cap={15:74,16:76,17:78};if(v<=14&&L>72)return 0;if(cap[v]&&L>cap[v])return 0;return 40+(v-1)}
-function evalMap(c,t,mods){const L=lvlOf(t),m={};MODS.forEach(x=>m[x[0]]=0);mods.forEach(k=>m[k]=MODS.find(x=>x[0]===k)[2]);
- const life=LIFE[L]*(1+m.mlife/100),red=ewRed(c,L);
+function evalMap(c,t,mods,tb){tb=tb||tabFor(mods.length);const L=Math.min(83,64+t+tb.irr),eff=1+0.15*tb.ch,m={};MODS.forEach(x=>m[x[0]]=0);mods.forEach(k=>m[k]=MODS.find(x=>x[0]===k)[2]);
+ const life=LIFE[L]*(1+m.mlife/100)*eff,red=ewRed(c,L);
  const mapMul=1-(m.mres-(c.ewMap?red:0))/100, bossMul=1-(30+m.mres-red*0.5*(1-m.curse/100))/100;
  const cap=75-m.maxres,effRes=Math.min(c.res,cap)-m.pen;
- const hitMul=(MDMG[L]/MDMG[79])*(1+m.mdmg/100)*(1+m.xfire/100)*(1-effRes/100)/0.25;
+ const hitMul=(MDMG[L]/MDMG[79])*eff*(1+m.mdmg/100)*(1+m.xfire/100)*(1-effRes/100)/0.25;
  const K=S.k;
  const ignReq=Math.max(life/(K.tN*mapMul),life*RARE/(K.tR*mapMul),life*UNIQ/(K.tB*bossMul));
  const ehpReq=K.ehp*hitMul,ehp=c.life+c.es;
  const f=[];if(c.ign<ignReq)f.push("dmg");if(ehp<ehpReq)f.push("ehp");if(c.res<cap)f.push("res");if(c.chaos<0)f.push("chaos");if(m.rec)f.push("rec");
  return {ok:!f.length,f,L,ignReq,ehpReq,cap,tN:life/(c.ign*mapMul),tR:life*RARE/(c.ign*mapMul),tB:life*UNIQ/(c.ign*bossMul),red}}
-function score(c,t,k){const e=evalMap(c,t,[k]),b=evalMap(c,t,[]);return Math.max(e.ignReq/b.ignReq,e.ehpReq/b.ehpReq)}
+function score(c,t,k){const tb=tabFor(4),e=evalMap(c,t,[k],tb),b=evalMap(c,t,[],tb);return Math.max(e.ignReq/b.ignReq,e.ehpReq/b.ehpReq)}
 function run(){const c=S.c;
  // 피해야 할 모드: T15에 단독으로 붙여도 탈락 + 항상 피함
- const refT=evalMap(c,15,[]).ok?15:(()=>{for(let t=15;t>=1;t--)if(evalMap(c,t,[]).ok)return t;return 1})();
- const avoid=MODS.filter(m=>ALWAYS_AVOID.includes(m[0])||!evalMap(c,refT,[m[0]]).ok).map(m=>m[0]);
+ const TB2=tabFor(4);const refT=evalMap(c,15,[],TB2).ok?15:(()=>{for(let t=15;t>=1;t--)if(evalMap(c,t,[],TB2).ok)return t;return 1})();
+ const avoid=MODS.filter(m=>ALWAYS_AVOID.includes(m[0])||!evalMap(c,refT,[m[0]],TB2).ok).map(m=>m[0]);
  const pool=MODS.map(m=>m[0]).filter(k=>!avoid.includes(k));
  const ranked=pool.slice().sort((a,b)=>score(c,15,b)-score(c,15,a));
  const extra=avoid.filter(k=>!ALWAYS_AVOID.includes(k)).sort((a,b)=>score(c,refT,a)-score(c,refT,b)).concat(avoid.filter(k=>ALWAYS_AVOID.includes(k)));
  const modsN=n=>n<=ranked.length?ranked.slice(0,n):ranked.concat(extra.slice(0,n-ranked.length));
  const ok=(t,n)=>evalMap(c,t,modsN(n)).ok;
  // 그리드
- let g='<div class="grid"><div class="h"></div>'+[0,1,2,3,4,5,6].map(n=>'<div class="h">'+n+'모드</div>').join("");
- let low=10;for(let t=10;t>=1;t--){if(!evalMap(c,t,[]).ok)low=Math.max(1,t-1);else{low=Math.min(low,t);break}}
- for(let t=17;t>=low;t--){g+='<div class="h">'+tName(t).replace("+서판","+")+'</div>';for(let n=0;n<=6;n++){const can=true;g+='<div class="cell '+(can?(ok(t,n)?"ok":"bad"):"")+(t===15&&n===4?" me":"")+'">'+(can?(ok(t,n)?"✓":"✕"):"–")+'</div>'}}
+ let g='<div class="grid"><div class="h"></div>'+[0,1,2,3,4,5,6].map(n=>'<div class="h">'+n+'모드<br>서판'+slots(n)+'</div>').join("");
+ let low=10;for(let t=10;t>=1;t--){if(!evalMap(c,t,[],tabFor(0)).ok)low=Math.max(1,t-1);else{low=Math.min(low,t);break}}
+ for(let t=16;t>=low;t--){g+='<div class="h">'+tName(t)+'</div>';for(let n=0;n<=6;n++){const can=true;g+='<div class="cell '+(can?(ok(t,n)?"ok":"bad"):"")+(t===15&&n===4?" me":"")+'">'+(can?(ok(t,n)?"✓":"✕"):"–")+'</div>'}}
  document.getElementById("grid").innerHTML=g+'</div>';
  // 판정
  const e=evalMap(c,15,modsN(4));let h="";
- if(e.ok){h+='<div class="verdict ok">T15 4모드 가능</div>';
-  let n=4;while(n<6&&ok(15,n+1))n++;let t=15;while(t<17&&ok(t+1,4))t++;
-  h+='<ul><li>T15에서 <span class="n">'+n+'모드</span>까지</li><li>4모드로 <span class="n">'+tName(t)+'</span>까지</li></ul>';
- }else{h+='<div class="verdict bad">T15 4모드 위험</div><ul>';
-  let t=15;while(t>=1&&!ok(t,4))t--;h+='<li>4모드 유지 → <span class="n">'+(t>=1?tName(t)+'까지 낮추기':'4모드는 어느 티어도 불가')+'</span></li>';
-  let n=4;while(n>=0&&!ok(15,n))n--;h+='<li>T15 유지 → <span class="n">'+(n>=0?n+'모드로 줄이기':'무모드도 불가')+'</span></li></ul>';}
- h+='<h3>T15 4모드 요구치</h3><ul>';
+ if(e.ok){h+='<div class="verdict ok">T15 4모드 + 서판 2개 가능</div>';
+  let n=4;while(n<6&&ok(15,n+1))n++;let t=15;while(t<16&&ok(t+1,4))t++;
+  h+='<ul><li>T15에서 <span class="n">'+n+'모드 + 서판 '+slots(n)+'개</span>까지</li><li>4모드·서판 2개로 <span class="n">'+tName(t)+'</span>까지</li></ul>';
+ }else{h+='<div class="verdict bad">T15 4모드 + 서판 2개 위험</div><ul>';
+  let t=15;while(t>=1&&!ok(t,4))t--;h+='<li>4모드·서판 2개 유지 → <span class="n">'+(t>=1?tName(t)+'까지 낮추기':'4모드는 어느 티어도 불가')+'</span></li>';
+  let n=4;while(n>=0&&!ok(15,n))n--;h+='<li>T15 유지 → <span class="n">'+(n>=0?n+'모드 + 서판 '+slots(n)+'개로 줄이기':'무모드도 불가')+'</span></li></ul>';}
+ h+='<h3>T15 4모드 + 서판 2개 요구치</h3><ul>';
  const need=(cur,req,unit,fmt)=>'<li>'+unit+': 지금 '+fmt(cur)+' / 필요 '+fmt(req)+(cur>=req?' ✓':' <span class="n" style="color:var(--bad)">('+fmt(req-cur)+' 부족)</span>')+'</li>';
  const F=x=>Math.round(x).toLocaleString();
  h+=need(c.ign,e.ignReq,"점화 DPS",F)+need(c.life+c.es,e.ehpReq,"생명력+에쉴",F)+need(c.res,e.cap,"가장 낮은 원소 저항(%)",F)+need(c.chaos,0,"카오스 저항(%)",F)+'</ul>';
- h+='<div class="note">기준 4모드: '+modsN(4).map(k=>NM[k]+(avoid.includes(k)?'(피할 모드)':'')).join(", ")+'. 처치 시간 일반 '+e.tN.toFixed(2)+'초 · 희귀 '+e.tR.toFixed(1)+'초 · 보스 '+e.tB.toFixed(0)+'초'+(c.ewLv&&!e.red?' · 원소 약화가 레벨 상한에 걸림':'')+'</div>';
+ const tb4=tabFor(4);h+='<div class="note">서판 2개 중 방사능 '+tb4.irr+'개(몬스터 레벨 '+e.L+'), 도전자 접두 '+tb4.ch+'개. 기준 4모드: '+modsN(4).map(k=>NM[k]+(avoid.includes(k)?'(피할 모드)':'')).join(", ")+'. 처치 시간 일반 '+e.tN.toFixed(2)+'초 · 희귀 '+e.tR.toFixed(1)+'초 · 보스 '+e.tB.toFixed(0)+'초'+(c.ewLv&&!e.red?' · 원소 약화가 레벨 상한에 걸림':'')+'</div>';
  if(!c.ewMap&&c.ewLv){const c2=Object.assign({},c,{ewMap:1});const e2=evalMap(c2,15,modsN(4));if(e2.ignReq<e.ignReq*0.95)h+='<div class="note">맵핑에도 원소 약화를 걸면 필요 점화 DPS '+F(e2.ignReq)+'</div>'}
  document.getElementById("main").innerHTML=h;
- document.getElementById("avoid").innerHTML='<ul>'+avoid.map(k=>'<li>'+NM[k]+' — '+(ALWAYS_AVOID.includes(k)?'회복 속도는 포기 불가':(()=>{const r=evalMap(c,refT,[k]).f;return r.map(x=>({dmg:"딜 부족",ehp:"생명력+에쉴 부족",res:"저항 상한 미달"}[x]||x)).join(", ")})())+'</li>').join("")+'</ul>'+
+ document.getElementById("avoid").innerHTML='<ul>'+avoid.map(k=>'<li>'+NM[k]+' — '+(ALWAYS_AVOID.includes(k)?'회복 속도는 포기 불가':(()=>{const r=evalMap(c,refT,[k],TB2).f;return r.map(x=>({dmg:"딜 부족",ehp:"생명력+에쉴 부족",res:"저항 상한 미달"}[x]||x)).join(", ")})())+'</li>').join("")+'</ul>'+
   '<div class="note">'+(refT<15?tName(refT)+' 기준으로 판단(T15 무모드 미통과). ':'')+'계산 미반영 모드('+UNMODELED.map(k=>NM[k]).join(", ")+')는 체감으로 판단하세요.</div>';
 }
-form("char",CHAR,S.c);form("crit",CRIT,S.k);run();
+form("char",CHAR,S.c);form("tab",TAB,S.t);form("crit",CRIT,S.k);run();
 </script></body></html>
