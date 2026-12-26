@@ -34,3 +34,12 @@
 - 고조된 저주: 화염 덫 점화 +6.1%(저주 효과)
 - 지속시간 연장 II: 12.18초 / 빠른 시전 II: 시전 속도 1.43 → 1.71 / 범위 확대 II: 3.7m
 - 제외: 의식의 저주(범위↑ 대신 저주 지연↑), 지속시간 압축 I·II(지속 감소), Imminent Doom(PoB 지속 3.63초)
+
+## 룬·영혼핵 (rune.lua, 트리 v9, 원소 약화·재의 전령 포함, 옵션을 주얼로 넣어 효과만 측정)
+- 점화 강도 40% (Soul Core of Puhuarte, 무기): +26.7%
+- 피해 상태 이상 강도 20% (Courtesan Mannan's Rune of Cruelty, 장갑): +13.3%
+- 점화된 적에게 화염 23~34 추가 (Thane Myrk's Rune of Summer, 무기): +9.1%
+- 화염 피해 40% + 인화성 두 배 (Legacy of Candlemaker, 장갑, Aldur 유산 1개 제한): +7.3%
+- 치명타 피해 +5% (Soul Core of Ticaba, 무기): +2.9%
+- 노출 효과 25% (Saqawal's Rune of Erosion, 투구): PoB에 기름 노출이 없어 수작업 계산 약 +4%
+- 데이터상 덫 도구용 룬 분류('trap')가 따로 있음(Ancient Rune of Mechanism: 덫 15% 재설치). '무기' 분류 룬·영혼핵을 덫 도구 소켓에 넣을 수 있는지는 미확인
