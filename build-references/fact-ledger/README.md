@@ -96,6 +96,7 @@
 | S69 | 신성한 중재자 자료: poe2wiki The_Arbiter_of_Divinity, pathofexile2.th.gl·wikily·metabot 몬스터 데이터, cfnboost(1.0)·ninthskygames(1.0) 공략, switchbladegaming(77일 전) | 2026-12-27 검색 요약 | 2차 자료 | 위키·전언·평가 |
 | S70 | 춘삼_CHOONSAM 「어쌔신 무한 암브로시아 & 함성 빌드 1.0 가이드」 https://www.youtube.com/watch?v=1yhIuNWGKdo (2026-12-28, 13:31, 자동 더빙 표기) — 스크립트 패널 자막만 읽음(1:45~13:20), 화면·툴팁 미확인 | 2026-12-29 열람 | 영상 | 전언·평가 |
 | S71 | 춘삼_CHOONSAM 「5딥 무기가 종결?! OP급 그림자 우레걸음 1.0 빌드 가이드」 https://www.youtube.com/watch?v=Pewa1JS5Kac (2026-12-20, 자동 더빙 표기) — 스크립트 자막(2:33~8:42)만 읽음. S59의 '춘삼 우레걸음 영상 자막'과 같은 영상일 가능성(URL 기록 없음, 확인 불가) | 2026-12-29 열람 | 영상 | 전언·평가 |
+| S72 | 춘삼 채널 자막 묶음(2026-12-29): khMxWB8RjWo 격노 덫 페이크 히트, rCeZZ7skcIw 속삭임 함성, yskvjz9q674 페로페로 멜쉬드, Z0DEeBG8jTQ 오일 플리커, 96TmkSQ5IX8 무한점화 WF, f75TKY_ZbdU 검 스킬 분석, rLD9InWh1X8 개발자 의도와 반대 사례 — 방식 분석용, 분석은 methods/chunsam-build-method.md | 2026-12-29 열람 | 영상 | 전언·평가 |
 
 ## 항목
 | ID | 주장 | 출처 | 등급 | 대조 / 상태 | 관련 빌드 전제 |
