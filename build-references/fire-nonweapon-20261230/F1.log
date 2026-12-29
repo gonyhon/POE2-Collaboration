@@ -1,0 +1,14 @@
+marg nodes	4879	base	52999.045258235
+greedy 113 life 2451 pred 758.1
+eval g: {"AVG":248206.52452843,"BURN":0,"CDPS":666167.76106004,"CRIT":12.8,"DOT":0,"Dex":151,"EHP":4429.2650958661,"ES":371,"FULL":0,"HIT":639380.00718525,"IGN":26787.753874793,"Int":169,"Life":2080,"MIN":0,"MINC":0,"RD":52,"RI":157,"RS":5,"S":666167.76106004,"Str":201}
+Optimal 113 pred 12.5
+eval t1: {"AVG":243245.24867523,"BURN":0,"CDPS":650004.1736102,"CRIT":12.8,"DOT":0,"Dex":151,"EHP":4429.2650958661,"ES":371,"FULL":0,"HIT":611579.36648169,"IGN":38424.807128518,"Int":169,"Life":2080,"MIN":0,"MINC":0,"RD":52,"RI":157,"RS":5,"S":650004.1736102,"Str":201}
+marg nodes	4879	base	650004.1736102
+Optimal 113 pred 58.0
+Traceback (most recent call last):
+  File "/home/claude/poe2-collaboration/build-references/neutral-eval-20261229/ilp_n.py", line 46, in <module>
+    print('notables',[mv[v]['name'] for v in sel if v in mv and mv[v]['s']>3][:25])
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+eval t2: {"AVG":210171.53202726,"BURN":0,"CDPS":797427.31104361,"CRIT":12,"DOT":0,"Dex":151,"EHP":4454.4686501932,"ES":371,"FULL":0,"HIT":763237.91855698,"IGN":34189.392486631,"Int":169,"Life":2040,"MIN":0,"MINC":0,"RD":52,"RI":157,"RS":5,"S":797427.31104361,"Str":181}
+DONE

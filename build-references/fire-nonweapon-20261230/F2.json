@@ -1,0 +1,27 @@
+{
+ "cls": "Monk",
+ "asc": "Acolyte of Chayula",
+ "ascNodes": [
+  "Choice of Power",
+  "Weaving Fire",
+  "Herald of the Dreamer"
+ ],
+ "groups": [
+  "Firestorm 20/20  1\nElemental Penetration 20/0  1\nConsidered Casting 20/0  1\nConcentrated Area 20/0  1\nHourglass 20/0  1\nFire Attunement 20/0  1"
+ ],
+ "main": 1,
+ "mainName": "Firestorm",
+ "weapon": "Rarity: RARE\nNeutral Wand\nWithered Wand\n+30 to maximum Mana",
+ "dmg": "+3 to Level of all Spell Skills\n60% increased Critical Hit Chance\n+35% to Critical Damage Bonus\n40% increased Fire Damage\n20% increased Cast Speed",
+ "cfg": {
+  "enemyFireResist": 30,
+  "enemyColdResist": 30,
+  "enemyLightningResist": 30,
+  "enemyChaosResist": 25,
+  "conditionEnemyIgnited": true,
+  "conditionCritRecently": true
+ },
+ "score": "cdps",
+ "mode": "eval",
+ "out": "/tmp/F2.json"
+}

@@ -1,0 +1,27 @@
+{
+ "cls": "Witch",
+ "asc": "Infernalist",
+ "ascNodes": [
+  "Mastered Darkness",
+  "Pyromantic Pact",
+  "Surrender to Beidat"
+ ],
+ "groups": [
+  "Detonate Dead 20/20  1\nConcentrated Area 20/0  1\nFire Attunement 20/0  1\nExtraction 20/0  1\nDeliberation 20/0  1\nUnleash 20/0  1"
+ ],
+ "main": 1,
+ "mainName": "Detonate Dead",
+ "weapon": "Rarity: RARE\nNeutral Wand\nWithered Wand\n+30 to maximum Mana",
+ "dmg": "+3 to Level of all Spell Skills\n60% increased Critical Hit Chance\n+35% to Critical Damage Bonus\n40% increased Fire Damage\n20% increased Cast Speed",
+ "cfg": {
+  "enemyFireResist": 30,
+  "enemyColdResist": 30,
+  "enemyLightningResist": 30,
+  "enemyChaosResist": 25,
+  "conditionEnemyIgnited": true,
+  "conditionCritRecently": true
+ },
+ "score": "cdps",
+ "mode": "eval",
+ "out": "/tmp/F1.json"
+}
