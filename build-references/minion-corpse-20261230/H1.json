@@ -1,0 +1,56 @@
+{
+ "cls": "Mercenary",
+ "asc": "Gemling Legionnaire",
+ "ascNodes": [
+  "Advanced Thaumaturgy",
+  "Neurological Implants"
+ ],
+ "groups": [
+  "Detonate Dead 20/20  1\nConcentrated Area 20/0  1\nCorpse Conservation 20/0  1\nConsidered Casting 20/0  1\nElemental Penetration 20/0  1\nFire Attunement 20/0  1",
+  "Sacrifice 20/20  1",
+  "Skeletal Brute 20/20  1",
+  "Skeletal Reaver 20/20  1",
+  "Skeletal Cleric 20/20  1",
+  "Skeletal Sniper 20/20  1"
+ ],
+ "main": 1,
+ "mainName": "Detonate Dead",
+ "minionName": "Skeletal Brute",
+ "weapon": "Rarity: UNIQUE\nEnezun's Charge\nVolatile Wand\nGrants Skill: Level 20 Volatile Dead\n40% more Spell Damage\n90% increased Spell Damage\n40% increased Critical Hit Chance for Spells\nGain 12 Mana per enemy killed\n25% chance to not destroy Corpses when Consuming them",
+ "dmg": "+3 to Level of all Spell Skills\n60% increased Critical Hit Chance\n+35% to Critical Damage Bonus\n40% increased Fire Damage\n20% increased Cast Speed",
+ "cfg": {
+  "enemyFireResist": 30,
+  "enemyColdResist": 30,
+  "enemyLightningResist": 30,
+  "enemyChaosResist": 25,
+  "conditionEnemyIgnited": true,
+  "conditionCritRecently": true,
+  "conditionMinionsDiedRecently": true,
+  "conditionConsumedCorpseRecently": true
+ },
+ "conserve": 0.5,
+ "mode": "eval",
+ "out": "/tmp/H1.json",
+ "items": {
+  "Weapon 1": "Rarity: UNIQUE\nEnezun's Charge\nVolatile Wand\nGrants Skill: Level 20 Volatile Dead\n40% more Spell Damage\n90% increased Spell Damage\n40% increased Critical Hit Chance for Spells\nGain 12 Mana per enemy killed\n25% chance to not destroy Corpses when Consuming them",
+  "Weapon 2": "Rarity: UNIQUE\nCarrion Call\nEngraved Focus\n+35 to maximum Energy Shield\nMinions have 25% increased maximum Life\n25% increased Mana Regeneration Rate\nMinions deal 25% increased Damage\nMinions' Resistances are equal to yours"
+ },
+ "minionSet": [
+  {
+   "name": "Skeletal Brute",
+   "life0": 2988
+  },
+  {
+   "name": "Skeletal Reaver",
+   "life0": 1743
+  },
+  {
+   "name": "Skeletal Cleric",
+   "life0": 1121
+  },
+  {
+   "name": "Skeletal Sniper",
+   "life0": 1369
+  }
+ ]
+}
