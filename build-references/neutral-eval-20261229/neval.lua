@@ -55,6 +55,8 @@ for _,ln in ipairs({"","+3 to Level of all Trap Skills","60% increased Critical 
  build.itemsTab:CreateDisplayItemFromRaw("Rarity: RARE\nNeutral Amulet\nLapis Amulet\n+60 to maximum Life\n"..ln) local am=build.itemsTab.displayItem am:BuildModList()
  cfg() build.mainSocketGroup=findMain() local o=calc({repSlotName="Amulet",repItem=am}) io.stderr:write("TEST [",ln,"] avg ",tostring(o.AverageDamage)," ign ",tostring(o.IgniteDPS),"\n") end
 local b=cf({})
+-- DUMPKEYS
+if os.getenv("DUMP") then local o=build.calcsTab.mainOutput build.mainSocketGroup=findMain() if S.mainActive then build.skillsTab.socketGroupList[build.mainSocketGroup].mainActiveSkill=S.mainActive end build.buildFlag=true runCallback("OnFrame") o=build.calcsTab.mainOutput for k,v in pairs(o) do if type(v)~="table" and (tostring(k):find("Trigger") or tostring(k):find("Energy") or k=="Speed" or k=="TotalDPS" or k=="AverageHit") then io.stderr:write("KEY ",k," ",tostring(v),"\n") end end local ms=build.calcsTab.mainEnv.player.mainSkill io.stderr:write("INFO ",tostring(ms.infoMessage)," | ",tostring(ms.infoMessage2)," | ",tostring(ms.infoTrigger),"\n") end
 local ms=build.calcsTab.mainEnv and build.calcsTab.mainEnv.player.mainSkill
 for _,sl in ipairs({"Weapon 1","Weapon 2","Amulet","Helmet"}) do local it=build.itemsTab.items[build.itemsTab.slots[sl].selItemId] io.stderr:write("SLOT ",sl," ",tostring(it and it.name),"\n") end
 local mo=build.calcsTab.mainOutput io.stderr:write("MO avg ",tostring(mo.AverageDamage)," ign ",tostring(mo.IgniteDPS)," ignch ",tostring(mo.IgniteChance)," mainActive ",tostring(build.skillsTab.socketGroupList[MAIN].mainActiveSkill),"\n")
