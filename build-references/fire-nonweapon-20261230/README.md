@@ -1,3 +1,52 @@
+# 화염 태그 스킬 3빌드 — 2차 (2026-12-30, 현행)
+
+1차는 요청을 "무기를 쓰지 않는 스킬"로 잘못 이해했다. 사용자 의도는 "무기부터 고르지 말고, 화염 태그 스킬 전체에서 3개를 골라 시작하라"였다.
+2차에서는 무기 스킬까지 같은 틀에 넣었다. 무기는 스킬에 따라 정해진다. 1차 내용은 아래에 그대로 둔다(스펠 측정값은 2차에서도 재사용).
+
+## A. 공격 스킬 측정 조건
+- 무기: 해당 무기 종류의 최상위 기반에 같은 옵션 3줄(물리 피해 100% 증가, 물리 20~35 추가, 화염 40~70 추가)
+  - 메이스 Ruination Maul, 석궁 Siege Crossbow, 활 Fanatic Bow, 창 Grand Spear, 탈리스만 Maji Talisman, 덫 Heavy Trap
+- 목걸이 예산: 치명 확률 60%, 치명 피해 +35%, 화염 피해 40%, 공격 속도 20% (스펠은 주문 레벨 +3과 시전 속도)
+- 예산을 스펠·공격 사이에 똑같이 맞출 기준은 없다. 이 차이가 순위에 영향을 줄 수 있다(추정).
+- 측정 불가로 빠진 것: Infernal Cry, Siege Ballista, Elemental Sundering, Walking Calamity(값 0, 설정 필요), 하수인 스킬
+
+## B. 보조 적용 1차 선별 (빈 트리, 화염 저항 30)
+- 스펠: Detonate Dead 19,133 · Firestorm 5,717 · Living Bomb 4,144 · Ember Fusillade 3,867 · Flameblast 3,647
+- 공격: Gas Arrow 15,938 · Flame Breath 15,605 · Poison Trap 13,510 · Rapid Shot 13,322 · Explosive Spear 7,847 · Fire Trap 5,179 · Rolling Magma 4,928 · Molten Blast 3,804 · Perfect Strike 3,535 · Volcanic Fissure 3,254
+- 가스 계열(Gas Arrow, Poison Trap)은 폭발 statSet 값이다. 매번 폭발이 일어난다고 본 값이라 과대평가일 수 있다(검증 필요).
+- Fire Trap은 PoB가 재사용 대기시간을 무시한다(F439). 과대평가다.
+
+## C. 전직 배수 (공격)
+- 공격 스킬에서는 인퍼널리스트가 상위에 없다. 차율라의 사도와 젬링이 1·2위다.
+- Gas Arrow: 차율라 1.78, 젬링 1.74 / Flame Breath: 젬링 1.54, 차율라 1.52 / Poison Trap: 차율라 1.70 / Rapid Shot: 차율라 1.97, 젬링 1.71 / Explosive Spear: 젬링 1.80
+
+## D. 배정
+- (보조 적용 DPS × 전직 배수) 합 최대, 직업·스킬 중복 없음
+- 결과: Detonate Dead–인퍼널리스트 55.5k + Rapid Shot–차율라 26.2k + Gas Arrow–젬링 27.7k = 109.4k
+- 차점: Gas Arrow–차율라 + Flame Breath–젬링 = 107.9k (차이 1.4%, 사실상 동률)
+
+## E. 결과 (113점 트리, 보스 CombinedDPS, 화염 저항 −30 / 30 / 50)
+- F1 인퍼널리스트 · Detonate Dead (1차 F1과 동일): 957,340 / 797,427 / 737,425. 시체 8,000이면 226,015
+- G2 차율라의 사도 · Rapid Shot · 석궁: 444,273 / 389,537 / 353,047
+  - 보조: Rapid Clip, Hit and Run, Elemental Penetration, Immolate, Rapid Attacks II
+  - 저항에 덜 민감하다. 무기 물리 피해 비중이 크다.
+  - 주요 노드: Sand in the Eyes, Falcon Technique, Flow Like Water
+- G3 젬링 군단병 · Gas Arrow · 활: 363,276 / 255,654 / 199,765
+  - 보조: Hit and Run, Elemental Penetration, Concentrated Area, Fire Attunement, Elemental Armament II
+  - 점화가 일부 붙는다(저항 30에서 55,508).
+  - 주요 노드: Sand in the Eyes, Barbaric Strength, Avatar of Fire
+- 방어(템플릿): 생명력 2,050~2,150, 에너지 보호막 371~464
+
+## F. 2차의 미확인 전제
+- F1: 1차 6절 그대로(보스 시체 공급, 악마 형태 유지)
+- G3: 가스 구름이 매번 폭발하는지, 폭발을 일으키는 점화·기폭 수단
+- 스펠·공격 예산 기준 차이
+- 보조 젬을 빈 트리에서 골랐다는 점(1차와 같다)
+- 맵핑 속도는 재지 않았다
+- 파일: supA/*.json(공격 보조), asc/{ga,fbr,pt,rsh,xs}.json, G2·G3.json, G2·G3_tree.json, G*.log, sens.json
+
+---
+
 # 무기 무관 화염 스킬 3빌드 (2026-12-30)
 
 사용자 요청: 무기가 아닌 모든 화염 스킬로, 직업과 스킬이 서로 다른 빌드 3개를 만든다.

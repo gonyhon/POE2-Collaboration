@@ -1,0 +1,29 @@
+{
+ "cls": "Mercenary",
+ "asc": "Gemling Legionnaire",
+ "ascNodes": [
+  "Integrated Efficiency",
+  "Advanced Thaumaturgy"
+ ],
+ "groups": [
+  "Gas Arrow 20/20  1\nHit and Run 20/0  1\nElemental Penetration 20/0  1\nConcentrated Area 20/0  1\nFire Attunement 20/0  1\nElemental Armament II 20/0  1"
+ ],
+ "main": 1,
+ "mainName": "Gas Arrow",
+ "weapon": "Rarity: RARE\nNeutral Weapon\nFanatic Bow\n100% increased Physical Damage\nAdds 20 to 35 Physical Damage\nAdds 40 to 70 Fire Damage",
+ "dmg": "60% increased Critical Hit Chance\n+35% to Critical Damage Bonus\n40% increased Fire Damage\n20% increased Attack Speed",
+ "cfg": {
+  "enemyFireResist": 30,
+  "enemyColdResist": 30,
+  "enemyLightningResist": 30,
+  "enemyChaosResist": 25,
+  "conditionEnemyIgnited": true,
+  "conditionCritRecently": true
+ },
+ "score": "cdps",
+ "mode": "eval",
+ "out": "/tmp/G3.json",
+ "statSet": {
+  "GasArrowPlayer": 3
+ }
+}

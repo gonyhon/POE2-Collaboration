@@ -1,0 +1,19 @@
+marg nodes	4879	base	26218.126868897
+greedy 113 life 2415 pred 788.0
+eval g: {"AVG":15418.367799829,"BURN":0,"CDPS":290339.90369776,"CRIT":8,"DOT":0,"Dex":182,"EHP":4430.0794226109,"ES":371,"FULL":0,"HIT":290339.90369776,"IGN":0,"Int":172,"Life":2044,"MIN":0,"MINC":0,"RD":89,"RI":121,"RS":89,"S":290339.90369776,"Str":183}
+Optimal 113 pred 22.1
+Traceback (most recent call last):
+  File "/home/claude/poe2-collaboration/build-references/neutral-eval-20261229/ilp_n.py", line 46, in <module>
+    print('notables',[mv[v]['name'] for v in sel if v in mv and mv[v]['s']>3][:25])
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+eval t1: {"AVG":15710.347316615,"BURN":0,"CDPS":318511.98505,"CRIT":8,"DOT":0,"Dex":182,"EHP":4430.0794226109,"ES":371,"FULL":0,"HIT":318511.98505,"IGN":0,"Int":172,"Life":2044,"MIN":0,"MINC":0,"RD":89,"RI":121,"RS":89,"S":318511.98505,"Str":183}
+marg nodes	4879	base	318511.98505
+Optimal 113 pred 79.9
+Traceback (most recent call last):
+  File "/home/claude/poe2-collaboration/build-references/neutral-eval-20261229/ilp_n.py", line 46, in <module>
+    print('notables',[mv[v]['name'] for v in sel if v in mv and mv[v]['s']>3][:25])
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+eval t2: {"AVG":13555.004498718,"BURN":0,"CDPS":389537.38061835,"CRIT":8,"DOT":0,"Dex":195,"EHP":4370.6122806482,"ES":371,"FULL":0,"HIT":389537.38061835,"IGN":0,"Int":160,"Life":2050,"MIN":0,"MINC":0,"RD":89,"RI":121,"RS":89,"S":389537.38061835,"Str":186}
+DONE
