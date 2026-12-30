@@ -43,8 +43,8 @@ PoB 구현(CalcOffence.lua calcConvertedDamage/calcGainedDamage): 전환은 기�
 → 전환은 보정 풀을 "바꾸는" 것이고, 풀을 "더하는" 것은 '추가 피해로 얻음(as Extra)'과 '~에도 기여(Contributes to)' 문구다.
 
 후보 전수: 고유·트리·전직에서 converted/as extra/contribute 문구 추출 후, 화염 덫에 관련된 것만 계획 장비 보석 대리에 문구를 더해 측정(슬롯 기회비용 제외한 상한).
-- Sacred Flame(셉터) 50% 추가 화염: +44.2% (무기 칸 병행 가능 여부 검증 필요)
-- Guiding Palm of the Heart(셉터) 25%: +22.1%
+- Sacred Flame(셉터) 50% 추가 화염: +44.2% → 셉터와 덫 동시 사용 불가(F452, 사용자 지적)로 제외
+- Guiding Palm of the Heart(셉터) 25%: +22.1% → 같은 이유로 제외
 - Flamewalker(노드, 점화 지대 위) 15%: +13.2%, Volcanic Skin 10%: +8.8%, Avatar of Fire: +7.8%, Cremation: +5.3% (경로 비용 미포함)
 - Blistering Bond(반지: 화염이 출혈 크기에 기여, 출혈이 화염 피해) + Bleed III(Searing Flame III 대체): +12.9%, 점화 208,822 + 출혈 115,899
   - 출혈 기준으로 트리 재최적화(ILP): 예측 +2.5%, 치명 피해 노드로 이동. 새로 열리는 노드는 거의 없음. 재최적화 후 점화+출혈 328,803(처치 약 57초, v10 60초)
