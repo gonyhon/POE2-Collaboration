@@ -112,3 +112,13 @@ PoB 구현(CalcOffence.lua calcConvertedDamage/calcGainedDamage): 전환은 기�
 - PoB는 감전 지대 크기를 20%로 고정해서 아래 보조 효과를 반영하지 않음(모두 +30.9%로 동일)
 - 데이터 후보: Eternal Mark(첫 발동에 표식이 소모되지 않음 → 한 번 걸고 두 번 발동 = 감전 지대·치명타 2회, 재시전 절반), Cooldown Recovery II(표식 재사용 +40%), Amplification(감전 효과 +30%), Lasting Shock(감전 지속 +100%), Magnified Area II
 - Amplification·Lasting Shock이 감전 지대에 적용되는지는 검증 필요
+
+## "감전된 적" 조건 요소 (shockx.lua, 지금 장비, v10)
+전수 탐색: 트리·전직·고유·보조·액티브 설명에서 shocked/on shock 문구.
+- 표식+감전 지대: +30.9%
+- + Sigil of Lightning(감전된 적 명중 +30%): +38.2% (추가 약 +5.6%)
+- + Echoing Thunder(최근 감전시켰으면 원소 +30%, 설정 켬): +38.2% — 감전 지대 감전이 '내가 감전시킴'으로 치는지 검증 필요
+- + Stormwalker(내가 감전 지대 위, 추가 번개 15%): +31.5%
+- + Blessed Bonds(감전 시 화염 노출): PoB 미반영(0)
+- 해당 없음: Stormfire(지원 스킬이 직접 감전시켜야 함 — 화염 덫은 감전 불가), Spreading Shocks·Herald of Thunder·Stormchain(직접 감전 필요), 번개 스킬 전용 효과
+- 경로 비용 제외. 위 노드들은 v10에 없음(점당 효율에서 밀림)
