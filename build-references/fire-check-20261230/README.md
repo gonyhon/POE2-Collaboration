@@ -49,3 +49,12 @@ PoB 구현(CalcOffence.lua calcConvertedDamage/calcGainedDamage): 전환은 기�
 - Blistering Bond(반지: 화염이 출혈 크기에 기여, 출혈이 화염 피해) + Bleed III(Searing Flame III 대체): +12.9%, 점화 208,822 + 출혈 115,899
   - 출혈 기준으로 트리 재최적화(ILP): 예측 +2.5%, 치명 피해 노드로 이동. 새로 열리는 노드는 거의 없음. 재최적화 후 점화+출혈 328,803(처치 약 57초, v10 60초)
 - Ming's Heart +2.1%, Molten Tenet 0%, Blackflame −10.2%, Painter's Servant −42.7%, Three Dragons −80.4%, Plaguefinger는 원소 상태 이상 불가(점화 상실)라 제외
+
+## 무기 세트2 석궁 보스 스킬 (xb.lua, xbA.json, xbB.json)
+조건: v10 트리 그대로, 계획 장비, 석궁 Siege Crossbow 중립 옵션(물리 100% 증가, 물리 20~35, 화염 40~70), 보스 화염 −45 / 냉기·번개 30 / 카오스 25. 스킬마다 보조 485종 단독 측정 → 상위 12에서 5칸 탐욕.
+- Plasma Blast 121,053 (타격 53,173 + 점화 67,880)
+- Rapid Shot 111,838 (타격 97,658 + 점화 14,180)
+- Gas Grenade 88,866 / Explosive Grenade 65,948 / Galvanic Rounds 49,191 / Armour Piercing Rounds 46,489 / High Velocity Rounds 35,587
+- 나머지 2만 이하. Toxic Domain·Siege Ballista·Artillery Ballista는 0(PoB 설정 필요, 미측정)
+비교: 화염 덫 점화 313,061.
+해석: 덫 트리에서 석궁 단독은 덫의 약 1/3. 점화는 가장 강한 하나만 적용되므로 석궁 점화는 덫 점화와 겹치면 의미 없음. 의미 있는 건 덫 점화를 유지하면서 빈 시간에 넣는 석궁 타격(Rapid Shot 약 9.8만 × 사격 시간 비율, 추정). 트리 재최적화는 맵핑(덫) 손해가 커서 보류.
