@@ -88,3 +88,27 @@ PoB 구현(CalcOffence.lua calcConvertedDamage/calcGainedDamage): 전환은 기�
 3. Charged Mark 감전 지대가 보스 위에 유지되는 비율(표식 재시전 주기)
 4. Sniper's Mark가 치명타 1회에 소모되는지, 그 치명타 점화가 유지되는지
 5. 가능하면 화염 캐릭터 PoB 빌드 코드 → 실제 장비로 재계산
+
+## 보조 젬 재점검 (2026-12-31)
+호환 보조 전수: compat_oil.txt, compat_ew.txt, compat_mark.txt (supcompat.lua, PoB 호환 판정은 느슨해서 전부가 실제로 의미 있지는 않음)
+
+### 1) 화염 덫 Concentrated Area (ca.lua, v10·계획 장비)
+- 기준(Concentrated Area): 점화 313,061, 범위 반경 18
+- Ignite III로 교체: 점화 313,063(동일), 보스 점수 −3.4%(타격 감소분), 반경 25(면적 약 1.9배)
+- Magnified Area II/I, Eternal Flame II, Fire Exposure로 교체: 보스 −23.1%
+- 주의: Ignite III는 점화가 30% 빨리 들어감(같은 총량을 짧게) → 게임 점화 4.5초가 약 3.5초로, 보스에서 점화 공백 위험(검증 필요)
+
+### 2) 기름 유탄 (PoB 점수 불가, 데이터 비교)
+- 기름 유탄 데이터: 기름 지대 6초, 신관 1.6초, 재사용 4초·3회, 감속 40%, 기름 지대 점화는 유탄 화염의 150% 보정 불가
+- 후보: Persistent Ground I(지면 효과 지속 +50% → 9초), Magnified Area II(범위 +45%), Slow Potency(감속 크기 +15%), Cooldown Recovery II(재사용 +40%), Short Fuse I(신관 −40%)
+- 제외: Potent Exposure(사용자 실험 F410·F413: 기름 노출 강화 툴팁 변화 없음), Persistent Ground II("지면 효과가 발동할 수 없음" 문구 — 기름 점화를 막을 위험), Concentrated Area(범위 −50%)
+
+### 3) 원소 약화 (PoB 측정, 지금 장비)
+- 원소 약화 단독 +18.9% → + Heightened Curse(저주 효과 +25%) +23.3%
+- 데이터 후보: Focused Curse(저주 지연 −50%), Prolonged Duration II(지속 +35%, PoB 변화 없음), Rapid Casting II(시전 속도 +20%)
+- 비추천: Cursed Ground(저주가 지대로 바뀜 — 보스가 벗어나면 풀림), Ritualistic Curse(지연 +30%)
+
+### 4) Sniper's Mark (+Charged Mark)
+- PoB는 감전 지대 크기를 20%로 고정해서 아래 보조 효과를 반영하지 않음(모두 +30.9%로 동일)
+- 데이터 후보: Eternal Mark(첫 발동에 표식이 소모되지 않음 → 한 번 걸고 두 번 발동 = 감전 지대·치명타 2회, 재시전 절반), Cooldown Recovery II(표식 재사용 +40%), Amplification(감전 효과 +30%), Lasting Shock(감전 지속 +100%), Magnified Area II
+- Amplification·Lasting Shock이 감전 지대에 적용되는지는 검증 필요

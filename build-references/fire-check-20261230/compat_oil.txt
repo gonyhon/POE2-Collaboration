@@ -1,0 +1,213 @@
+SUP Accelerated Growth | 정신력 0 | support_explosive_growth_trigger_explosion_on_plant_growth=nil
+SUP Acute Affliction | 정신력 0 | support_swift_affliction_skill_effect_and_damaging_ailment_duration_+%_final=-30 support_swift_affliction_non_ailment_damage_over_time_+%_final_if_duration_below_1_second=50
+SUP Adhesive Grenades I | 정신력 0 | grenade_skill_does_not_bounce_off_ground=nil
+SUP Adhesive Grenades II | 정신력 0 | grenade_skill_does_not_bounce_off_ground=nil grenade_hit_damage_+%_final_per_500_ms_stopped_cap=40 grenade_hit_damage_+%_final_per_500_ms_stopped_up_to_cap=10
+SUP Ambrosia I | 정신력 0 | consume_%_of_maximum_mana_flask_charges_on_skill_use=14 gain_%_damage_as_lighting_per_mana_flask_charge_consumed=2
+SUP Ambrosia II | 정신력 0 | consume_%_of_maximum_mana_flask_charges_on_skill_use=35 gain_%_damage_as_lighting_per_mana_flask_charge_consumed=1
+SUP Amplification | 정신력 0 | shock_effect_+%=30
+SUP Armour Demolisher I | 정신력 0 | support_increased_armour_break_armour_break_amount_+%_final=50
+SUP Armour Demolisher II | 정신력 0 | support_increased_armour_break_armour_break_amount_+%_final=70
+SUP Armour Explosion | 정신력 0 | support_armour_explosion=nil
+SUP Armour Implosion | 정신력 0 | consume_enemy_fully_broken_armour_to_trigger_armour_implosion=nil cannot_break_armour=nil
+SUP Barbs I | 정신력 0 | deal_thorns_damage_on_hit_for_X_hits_after_thorns_trigger=4
+SUP Barbs II | 정신력 0 | deal_thorns_damage_on_hit_for_X_hits_after_thorns_trigger=6
+SUP Battershout | 정신력 0 | cannot_break_armour=nil consume_armour_break_to_trigger_battershout_explosion=nil
+SUP Biting Frost I | 정신력 0 | never_freeze=nil support_active_skill_consume_enemy_freeze_to_gain_damage_+%_final=40
+SUP Biting Frost II | 정신력 0 | never_freeze=nil support_active_skill_consume_enemy_freeze_to_apply_chill=nil support_active_skill_consume_enemy_freeze_to_gain_damage_+%_final=40
+SUP Blazing Critical | 정신력 0 | support_blazing_crits_gain_%_fire_damage_with_attacks_on_critical_hit=15 support_blazing_crits_base_duration_ms=5000
+SUP Blinding Potency | 정신력 0 | blind_effect_+%=40
+SUP Bone Shrapnel | 정신력 0 | trigger_bone_shrapnel_explosion_on_killing_pinned_enemy=nil cannot_pin=nil
+SUP Bounty | 정신력 0 | gain_X_flask_and_charm_charges_on_kill=5 gain_X_flask_and_charm_charges_after_4_seconds_after_on_kill=10
+SUP Break Posture | 정신력 0 | support_apply_daze_on_armour_break=nil support_daze_break_duration_ms=8000
+SUP Breaking Pin | 정신력 0 | pinned_enemies_take_X_armour_break_when_hit=nil
+SUP Brittle Armour | 정신력 0 | fully_broken_armour_and_sundered_armour_you_inflict_also_applies_to_cold_damage=nil freeze_applies_%_physical_damage_taken_as_armour_break=100
+SUP Brutality I | 정신력 0 | non_skill_base_all_damage_%_to_gain_as_physical=25 support_steel_infusion_elemental_damage_+%_final=-50
+SUP Brutality II | 정신력 0 | non_skill_base_all_damage_%_to_gain_as_physical=30 support_steel_infusion_elemental_damage_+%_final=-50
+SUP Burning Inscription | 정신력 0 | triggers_burning_runes_on_placing_ground_rune=nil
+SUP Bursting Plague | 정신력 0 | support_bursting_plague_store_%_poison_applied_magnitude_towards_burst=100 support_bursting_plague_max_value_%_of_max_life=20
+SUP Cadence | 정신력 0 | support_measured_speed_attack_speed_+%_final_per_stack=8 support_measured_speed_maximum_stacks=6 support_measured_speed_disabled_ms=10000
+SUP Caltrops | 정신력 0 | trigger_caltrops_at_end_of_projectile_flight=nil
+SUP Chain I | 정신력 0 | number_of_chains=1 support_chain_hit_damage_+%_final_after_chaining=-30
+SUP Chain II | 정신력 0 | number_of_chains=2 support_chain_hit_damage_+%_final_after_chaining=-50
+SUP Chain III | 정신력 0 | number_of_chains=2 support_chain_hit_damage_+%_final_after_chaining=-40
+SUP Chaos Attunement | 정신력 0 | non_skill_base_all_damage_%_to_gain_as_chaos=20
+SUP Charge Inhibitor | 정신력 0 | cannot_consume_power_frenzy_endurance_charges=nil support_charge_inhibitor_damage_+%_final_if_you_have_charge=15
+SUP Close Combat I | 정신력 0 | support_close_combat_attack_damage_+%_final_from_distance=20
+SUP Close Combat II | 정신력 0 | support_close_combat_attack_damage_+%_final_from_distance=30
+SUP Cold Attunement | 정신력 0 | non_skill_base_all_damage_%_to_gain_as_cold=25 support_fire_and_lightning_damage_+%_final=-50
+SUP Cold Exposure | 정신력 0 | support_apply_exposure_for_X_ms_on_freeze=8000
+SUP Combustion | 정신력 0 | support_fiery_demise_buff_grant_minimum_added_fire_damage=nil support_fiery_demise_buff_grant_maximum_added_fire_damage=nil support_fiery_demise_base_buff_duration=8000
+SUP Compound Fracture | 정신력 0 | support_rupture_aggravate_bleeding_on_hitting_heavy_stunned_enemy=nil
+SUP Compressed Duration I | 정신력 0 | support_reduced_duration_skill_effect_duration_+%_final=-30 support_reduced_duration_damage_+%_final=0
+SUP Compressed Duration II | 정신력 0 | support_reduced_duration_skill_effect_duration_+%_final=-35 support_reduced_duration_damage_+%_final=0
+SUP Concentrated Area | 정신력 0 | support_concentrated_effect_skill_area_of_effect_+%_final=-50 support_area_concentrate_area_damage_+%_final=30
+SUP Concoct I | 정신력 0 | consume_%_of_maximum_life_flask_charges_on_skill_use=20 support_concoct_bleed_effect_+%_final_per_life_flask_charge_consumed=3
+SUP Concoct II | 정신력 0 | consume_%_of_maximum_life_flask_charges_on_skill_use=30 support_concoct_bleed_effect_+%_final_per_life_flask_charge_consumed=3
+SUP Cooldown Recovery I | 정신력 0 | support_cooldown_reduction_cooldown_recovery_+%=30
+SUP Cooldown Recovery II | 정신력 0 | support_cooldown_reduction_cooldown_recovery_+%=40
+SUP Corrosion | 정신력 0 | armour_break_for_%_of_poison_damage_over_poison_duration=30
+SUP Coursing Current | 정신력 0 | support_%_chance_to_trigger_deadly_current_on_shock_or_electrocute=100
+SUP Crater | 정신력 0 | support_crater_trigger_fissure_on_landing=nil
+SUP Creeping Chill | 정신력 0 | support_creeping_chill_consume_X_power_charges_to_trigger_on_ice_crystals=1
+SUP Culling Strike I | 정신력 0 | culling_strike_vs_rare_or_unique_enemy=nil
+SUP Culling Strike II | 정신력 0 | culling_strike_vs_rare_or_unique_enemy=nil support_culling_strike_threshold_+%_on_cull_for_seconds_from_code=20
+SUP Deadly Poison I | 정신력 0 | support_deadly_poison_hit_damage_+%_final=-25 support_deadly_poison_poison_effect_+%_final=75
+SUP Deadly Poison II | 정신력 0 | support_deadly_poison_hit_damage_+%_final=-30 support_deadly_poison_poison_effect_+%_final=100
+SUP Deadly Resolve | 정신력 0 | maximum_dangerous_resolve_stacks=3 dangerous_resolve_stack_duration_ms=10000 gain_dangerous_resolve_stack_per_X_ms_channeling=1000 dangerous_resolve_explosion_cooldown_ms=300
+SUP Deep Cuts I | 정신력 0 | support_deep_cuts_hit_damage_+%_final=-25 support_deep_cuts_bleeding_effect_+%_final=75
+SUP Deep Cuts II | 정신력 0 | support_deep_cuts_hit_damage_+%_final=-30 support_deep_cuts_bleeding_effect_+%_final=100
+SUP Deep Freeze | 정신력 0 | freeze_duration_+%=50
+SUP Defy I | 정신력 0 | attack_damage_is_lucky_if_surrounded=nil
+SUP Defy II | 정신력 0 | attack_damage_is_lucky_if_surrounded=nil skills_are_usable_without_mana_cost_while_surrounded=nil
+SUP Deliberation | 정신력 0 | support_deliberation_movement_speed_penalty_+%_final_while_performing_action=30 support_deliberation_damage_+%_final=20
+SUP Derange | 정신력 0 | base_skill_gain_es_cost_%_of_mana_cost=100 support_derange_damage_over_time_+%_final=30
+SUP Dismember I | 정신력 0 | support_%_chance_trigger_flesh_chunks_on_slice=100
+SUP Dismember II | 정신력 0 | support_%_chance_trigger_flesh_chunks_on_slice=100 support_%_chance_trigger_flesh_chunks_on_windblade_stack_hit=10
+SUP Efficiency I | 정신력 0 | support_inspiration_cost_+%_final=-30
+SUP Efficiency II | 정신력 0 | support_inspiration_cost_+%_final=-40
+SUP Electrocute | 정신력 0 | base_lightning_damage_can_electrocute=nil
+SUP Electromagnetism | 정신력 0 | try_consuming_shock_or_electrocute_to_trigger_shocking_rift_in_radius_on_hit=40 consume_shock_or_electrocute_of_X_enemies_to_trigger_shocking_rift=3
+SUP Elemental Armament I | 정신력 0 | support_attack_skills_elemental_damage_+%_final=20
+SUP Elemental Armament II | 정신력 0 | support_attack_skills_elemental_damage_+%_final=25
+SUP Elemental Confluence | 정신력 0 | cannot_inflict_elemental_ailments=nil support_attack_skills_elemental_damage_+%_final=20 support_elemental_armament_attack_damage_+%_final_per_elemental_ailment_on_target=5
+SUP Elemental Discharge | 정신력 0 | consume_ignite_freeze_shock_on_hit_to_trigger_elemental_discharge=nil active_skill_never_freeze_shock_ignite=nil
+SUP Elemental Focus | 정신력 0 | cannot_inflict_elemental_ailments=nil support_gem_elemental_damage_+%_final=25
+SUP Elemental Penetration | 정신력 0 | base_penetrate_elemental_resistances_%=30
+SUP Embitter | 정신력 0 | all_damage_gained_as_cold_instead=nil
+SUP Encroaching Ground | 정신력 0 | support_ground_effect_radius_+%_final_per_second=10 support_ground_effect_radius_+%_final_per_second_max=50
+SUP Enduring Impact I | 정신력 0 | surpassing_chance_x%_to_gain_endurance_charge_per_monster_power_on_heavy_stun=10
+SUP Enduring Impact II | 정신력 0 | surpassing_chance_x%_to_gain_endurance_charge_per_monster_power_on_heavy_stun=15
+SUP Escalating Poison | 정신력 0 | number_of_additional_poison_stacks=1 support_multi_poison_poison_duration_+%_final=-20
+SUP Eternal Flame I | 정신력 0 | ignite_duration_+%=75
+SUP Eternal Flame II | 정신력 0 | ignite_duration_+%=100
+SUP Excision | 정신력 0 | extract_up_to_X_additional_impale_stacks_on_hit=1
+SUP Execute I | 정신력 0 | support_executioner_damage_vs_enemies_on_low_life_+%_final=40
+SUP Execute II | 정신력 0 | support_executioner_damage_vs_enemies_on_low_life_+%_final=50
+SUP Execute III | 정신력 0 | support_executioner_damage_vs_enemies_on_low_life_+%_final=30 support_executioner_damage_+%_final_while_on_low_life=30
+SUP Exploit Weakness | 정신력 0 | cannot_break_armour=nil support_gem_consume_enemy_fully_broken_armour_to_gain_damage_+%_final=40
+SUP Fiery Death | 정신력 0 | chance_to_trigger_fiery_death_on_ignited_enemy_death_%=60
+SUP Find Weakness | 정신력 0 | apply_X_stacks_of_critical_weakness_on_hit_vs_enemies_on_full_life=5
+SUP Fire Attunement | 정신력 0 | non_skill_base_all_damage_%_to_gain_as_fire=25 support_cold_and_lightning_damage_+%_final=-50
+SUP Fire Exposure | 정신력 0 | inflict_exposure_for_x_ms_on_ignite=8000
+SUP Fire Mastery | 정신력 0 | supported_fire_skill_gem_level_+=1
+SUP Fork | 정신력 0 | projectiles_fork=nil terrain_arrow_attachment_chance_reduction_+%=100 support_fork_forked_projectile_damage_+%_final=-30
+SUP Freeze | 정신력 0 | support_hypothermia_hit_damage_freeze_multiplier_+%_final=50
+SUP Frenzied Riposte | 정신력 0 | base_cannot_apply_parried=nil consume_parry_debuff_on_hit_to_gain_X_frenzy_charges=1
+SUP Frost Nexus | 정신력 0 | chilling_ice_freezing_area_base_radius=30 chilling_ice_create_chilled_ground_on_freeze_base_duration_ms=8000
+SUP Frostfire | 정신력 0 | never_freeze=nil consume_all_freeze_on_ignite=nil ignite_effect_+%_final_against_frozen_enemies=25 support_frostfire_ignite_effect_+%_final_per_freeze_consumption=25
+SUP Frozen Spite | 정신력 0 | trigger_ballistic_ice_chunks_on_killing_frozen_enemy=nil
+SUP Gambleshot | 정신력 0 | projectile_randomly_fork_chain_or_pierce=nil
+SUP Gouge | 정신력 0 | support_%_chance_trigger_flesh_chunks_on_applying_bleed=100
+SUP Grounding Rod | 정신력 0 | grounding_rod_create_rod_on_electrocuting_enemy=nil
+SUP Haemocrystals | 정신력 0 | cannot_cause_bleeding=nil trigger_haemocrystals_on_hit_vs_bleeding_enemy=nil haemocrystals_X_additional_crystals_on_consuming_aggravated_bleed=2
+SUP Heavy Projectiles I | 정신력 0 | support_slower_projectiles_projectile_speed_+%_final=-25 support_deceleration_projectile_damage_+%_final=10
+SUP Heavy Projectiles II | 정신력 0 | support_slower_projectiles_projectile_speed_+%_final=-30 support_deceleration_projectile_damage_+%_final=15
+SUP Heft | 정신력 0 | support_heft_maximum_physical_damage_+%_final=30
+SUP Heightened Accuracy I | 정신력 0 | support_additional_accurary_rating_+%_final=50
+SUP Heightened Accuracy II | 정신력 0 | cannot_miss_against_full_life_enemies=nil support_additional_accurary_rating_+%_final=50
+SUP Ice Bite I | 정신력 0 | support_ice_bite_buff_grant_%_added_cold_attack_damage=25 support_ice_bite_base_buff_duration=6000 support_ice_bite_vs_unique_buff_duration_+%_final=50
+SUP Ice Bite II | 정신력 0 | support_ice_bite_buff_grant_%_added_cold_attack_damage=30 support_ice_bite_base_buff_duration=6000 support_ice_bite_vs_unique_buff_duration_+%_final=50
+SUP Ignite I | 정신력 0 | support_ignition_chance_to_ignite_+%_final=30 faster_burn_%=20
+SUP Ignite II | 정신력 0 | support_ignition_chance_to_ignite_+%_final=40 faster_burn_%=25
+SUP Ignite III | 정신력 0 | support_ignition_chance_to_ignite_+%_final=50 faster_burn_%=30
+SUP Immolate | 정신력 0 | never_ignite=nil non_skill_base_all_damage_%_to_gain_as_fire_with_attacks_vs_burning_enemies=30
+SUP Impale | 정신력 0 | inflict_impale_X_times_on_hit=1
+SUP Inferno | 정신력 0 | refresh_ignite_duration_on_critical_strike_chance_%=20
+SUP Inner Rage | 정신력 0 | support_deaths_fury_gain_x%_of_darkness_consumed_as_rage=100
+SUP Innervate | 정신력 0 | support_innervate_buff_grant_%_added_lightning_attack_damage=25 support_innervate_buff_base_duration_ms=5000 support_innervate_chance_to_shock_+%_final=-50
+SUP Knockback | 정신력 0 | global_knockback=nil generic_knockback_distance_limit=30 support_arms_length_knockback_distance_+%_final=40
+SUP Lasting Shock | 정신력 0 | shock_duration_+%=100 support_lasting_shock_chance_to_shock_+%_final=-30
+SUP Life Drain | 정신력 0 | recover_%_maximum_life_on_cull=12
+SUP Life Leech I | 정신력 0 | base_life_leech_from_physical_attack_damage_permyriad=1200
+SUP Life Leech II | 정신력 0 | base_life_leech_from_physical_attack_damage_permyriad=1600
+SUP Life Leech III | 정신력 0 | life_leech_from_source_not_removed_at_full_life=nil base_life_leech_from_physical_attack_damage_permyriad=1600
+SUP Lifetap | 정신력 0 | blood_magic_skill_life_cost_+%_final=0 base_skill_cost_life_instead_of_mana_%=100
+SUP Lightning Attunement | 정신력 0 | non_skill_base_all_damage_%_to_gain_as_lightning=25 support_cold_and_fire_damage_+%_final=-50
+SUP Lightning Exposure | 정신력 0 | inflict_exposure_for_x_ms_on_shock=8000
+SUP Living Lightning I | 정신력 0 | supported_skill_triggers_living_lightning_on_dealing_lightning_damage=nil
+SUP Living Lightning II | 정신력 0 | supported_skill_triggers_living_lightning_on_dealing_lightning_damage=nil
+SUP Long Fuse I | 정신력 0 | support_long_fuse_detonation_damage_+%_final=30 skill_detonation_time_+%=50
+SUP Long Fuse II | 정신력 0 | support_long_fuse_detonation_damage_+%_final=35 skill_detonation_time_+%=70
+SUP Longshot I | 정신력 0 | support_far_combat_attack_damage_+%_final_from_distance=25
+SUP Longshot II | 정신력 0 | support_far_combat_attack_damage_+%_final_from_distance=35
+SUP Magnified Area I | 정신력 0 | base_skill_area_of_effect_+%=35
+SUP Magnified Area II | 정신력 0 | base_skill_area_of_effect_+%=45
+SUP Maim | 정신력 0 | maim_on_hit_%=100
+SUP Mana Flare | 정신력 0 | support_trigger_mana_flare_on_crit=nil
+SUP Mana Leech | 정신력 0 | base_mana_leech_from_physical_attack_damage_permyriad=800
+SUP Minion Pact I | 정신력 0 | support_minion_pact_user_life_%_removed_from_nearby_minion=100 support_minion_pact_damage_+%_final=30
+SUP Minion Pact II | 정신력 0 | support_minion_pact_user_life_%_removed_from_nearby_minion=150 support_minion_pact_damage_+%_final=35
+SUP Mobility | 정신력 0 | support_mobility_damage_+%_final=0 support_mobility_movement_speed_penalty_+%_final_while_performing_action=-25
+SUP Momentum | 정신력 0 | support_momentum_distance_travelled_to_gain_momentum=20 support_momnetum_damage_+%_final_with_momentum=40
+SUP Multishot I | 정신력 0 | number_of_additional_projectiles=2 support_multiple_damage_+%_final=-35 terrain_arrow_attachment_chance_reduction_+%=200 support_scattershot_skill_speed_+%_final=-20
+SUP Multishot II | 정신력 0 | number_of_additional_projectiles=2 support_multiple_damage_+%_final=-25 terrain_arrow_attachment_chance_reduction_+%=200 support_scattershot_skill_speed_+%_final=-20
+SUP Neural Overload | 정신력 0 | active_skill_show_overload_range=nil active_skill_can_overload=nil
+SUP Nova Projectiles | 정신력 0 | projectiles_nova=nil
+SUP Open Wound | 정신력 0 | support_physical_damage_taken_while_bleeding_+%=15
+SUP Open Wound II | 정신력 0 | support_physical_damage_taken_while_bleeding_+%=15 base_bleed_duration_+%=15
+SUP Overamplification | 정신력 0 | shocks_reflected_to_self=nil shock_effect_+%=50
+SUP Overchannel | 정신력 0 | support_overflowing_channel_become_prepared_after_X_ms_of_channel_time=1500 support_overflowing_channel_damage_+%_final=15 overflowing_channel_support_area_of_effect_+%=0
+SUP Overpowering Fury | 정신력 0 | support_fury_buff_grant_%_added_physical_damage=25 support_fury_base_buff_duration=5000 support_fury_hit_damage_stun_multiplier_+%_final=-50
+SUP Payload | 정신력 0 | grenade_skill_%_chance_to_explode_twice=50 base_cooldown_speed_+%=-70
+SUP Persistent Ground I | 정신력 0 | ground_effect_duration_+%=50
+SUP Persistent Ground II | 정신력 0 | ground_effects_cannot_trigger=nil ground_effect_duration_+%=50
+SUP Pervasive Profanity | 정신력 0 | skill_consume_corpse_within_X_units_on_use=50 skill_consume_up_to_X_corpses_on_use=10 support_chaos_damage_+%_final_per_corpse_consumed_on_use=5
+SUP Phasing | 정신력 0 | base_projectile_speed_+%=40 enemies_within_x_units_avoid_your_projectiles=60
+SUP Pierce I | 정신력 0 | base_chance_to_pierce_%=100 support_pierce_projectile_damage_+%_final_if_pierced_enemy=-20
+SUP Pierce II | 정신력 0 | base_chance_to_pierce_%=100
+SUP Pierce III | 정신력 0 | always_pierce=nil support_pierce_damage_+%_final_per_pierced_target=-20
+SUP Pin | 정신력 0 | support_pin_physical_damage_can_pin=nil support_pin_buildup_pin_instead_of_stun=nil support_pin_spell_pinned_art_variation=1
+SUP Pinned | 정신력 0 | support_pinned_pin_duration_+%_final=50
+SUP Planned Fuse | 정신력 0 | grenade_only_detonate_from_detonators=nil base_grenade_limit=4 support_long_fuse_detonation_damage_+%_final=40
+SUP Poison Spores | 정신력 0 | trigger_poison_spore_pustule=nil
+SUP Potent Exposure | 정신력 0 | exposure_effect_+%=30
+SUP Practical Magic | 정신력 0 | support_stunning_magic_grant_spell_damage_+%_final_buff_on_heavy_stunning=15 support_stunning_magic_buff_duration_ms=8000
+SUP Profanity | 정신력 0 | support_chaos_damage_+%_final_if_corpse_consumed_on_use=30 skill_consume_corpse_within_X_units_on_use=50 skill_consume_up_to_X_corpses_on_use=1
+SUP Projectile Acceleration | 정신력 0 | base_projectile_speed_+%=40
+SUP Prolonged Duration I | 정신력 0 | support_more_duration_skill_effect_duration_+%_final=30
+SUP Prolonged Duration II | 정신력 0 | support_more_duration_skill_effect_duration_+%_final=35
+SUP Prolonged Electrocution | 정신력 0 | targets_electrocuted_by_you_gain_1_jolt_per_second=nil active_skill_electrocute_duration_+%_final=25 jolt_lightning_damage_taken_+%_per_stack=5
+SUP Pure Brutality | 정신력 0 | deal_no_elemental_damage=nil base_deal_no_chaos_damage=nil support_brutality_physical_damage_+%_final=30
+SUP Quill Burst | 정신력 0 | trigger_spiked_gauntlets_for_X_hits_after_thorns_trigger=3
+SUP Rageforged I | 정신력 0 | support_rageforged_consumes_X_rage_to_enrage_skill_use=10 support_rageforged_enraged_damage_+%_final=35
+SUP Rageforged II | 정신력 0 | support_rageforged_consumes_X_rage_to_enrage_skill_use=10 support_rageforged_enraged_damage_+%_final=35 rage_skip_consume_chance_%=30
+SUP Rapid Attacks I | 정신력 0 | attack_speed_+%=15
+SUP Rapid Attacks II | 정신력 0 | attack_speed_+%=20
+SUP Relentless Stun | 정신력 0 | support_overpower_hit_damage_stun_multiplier_+%_final=300 support_overpower_damage_+%_final=-50
+SUP Reprieve | 정신력 0 | skill_triggers_reprieve_on_skill_use=nil
+SUP Retreat I | 정신력 0 | support_retreating_assault_projectile_damage_+%_final_if_melee_hit_in_past_8_seconds=20 support_retreating_assault_melee_damage_+%_final=-100
+SUP Retreat II | 정신력 0 | support_retreating_assault_projectile_damage_+%_final_if_melee_hit_in_past_8_seconds=25 support_retreating_assault_melee_damage_+%_final=-100
+SUP Retreat III | 정신력 0 | support_retreating_assault_projectile_damage_+%_final_if_melee_hit_in_past_4_seconds=35 support_retreating_assault_melee_damage_+%_final=-100
+SUP Ricochet I | 정신력 0 | projectile_chance_to_chain_1_extra_time_from_terrain_%=75
+SUP Ricochet II | 정신력 0 | projectile_chance_to_chain_1_extra_time_from_terrain_%=100
+SUP Rising Tempest | 정신력 0 | support_elemental_damage_+%_final_per_different_elemental_skill_used_in_the_past_8_seconds=12
+SUP Searing Flame I | 정신력 0 | support_stronger_ignites_hit_damage_+%_final=-10 support_stronger_ignites_ignite_effect_+%_final=50
+SUP Searing Flame II | 정신력 0 | support_stronger_ignites_hit_damage_+%_final=-20 support_stronger_ignites_ignite_effect_+%_final=75
+SUP Searing Flame III | 정신력 0 | support_stronger_ignites_hit_damage_+%_final=-40 support_stronger_ignites_ignite_effect_+%_final=150
+SUP Second Wind I | 정신력 0 | support_double_number_of_cooldown_uses=nil base_cooldown_speed_+%_final=-50
+SUP Second Wind II | 정신력 0 | support_double_number_of_cooldown_uses=nil base_cooldown_speed_+%_final=-40
+SUP Second Wind III | 정신력 0 | support_double_number_of_cooldown_uses=nil base_cooldown_speed_+%_final=-40 restore_%_life_on_skill_use_per_1000_ms_cooldown=1
+SUP Shock | 정신력 0 | support_conduction_chance_to_shock_+%_final=100
+SUP Shock Conduction I | 정신력 0 | support_%_chance_to_shock_nearby_enemy_on_shock=50 shock_nearby_enemy_base_area_of_effect_radius=25
+SUP Short Fuse I | 정신력 0 | support_fast_forward_detonation_time_+%_final=-40
+SUP Short Fuse II | 정신력 0 | support_fast_forward_detonation_time_+%_final=-80 support_short_fuse_damage_+%_final=-30
+SUP Sitting Duck | 정신력 0 | pinned_enemies_have_physical_damage_taken_+%=20
+SUP Slow Potency | 정신력 0 | base_debuff_slow_magnitude_+%=15
+SUP Soul Drain | 정신력 0 | recover_%_maximum_mana_on_cull=12
+SUP Static Shocks | 정신력 0 | grounding_shocks_chance_%_to_create_orb_on_shocking_enemy=100
+SUP Stoicism I | 정신력 0 | skill_using_no_fear=nil support_no_fear_damage_+%_final_per_second_up_to_30%=4
+SUP Stoicism II | 정신력 0 | skill_using_no_fear=nil support_no_fear_damage_+%_final_per_second_up_to_30%=5
+SUP Stormfire | 정신력 0 | support_stormfire_targets_shocked_by_this_take_%_of_damage_from_ignite_as_lightning_damage=25
+SUP Stun I | 정신력 0 | support_overpower_hit_damage_stun_multiplier_+%_final=50
+SUP Stun II | 정신력 0 | support_overpower_hit_damage_stun_multiplier_+%_final=70
+SUP Supercritical | 정신력 0 | base_critical_strike_multiplier_+=75 support_critical_damage_critical_strike_chance_+%_final=-20
+SUP Surprise Attack | 정신력 0 | blind_on_hit_vs_enemies_on_full_life=nil
+SUP Swift Affliction I | 정신력 0 | support_rapid_decay_damage_over_time_+%_final=30 support_swift_affliction_damaging_ailment_effect_+%_final=30 support_swift_affliction_skill_effect_and_damaging_ailment_duration_+%_final=-20
+SUP Swift Affliction II | 정신력 0 | support_rapid_decay_damage_over_time_+%_final=30 support_swift_affliction_damaging_ailment_effect_+%_final=30 support_swift_affliction_skill_effect_and_damaging_ailment_duration_+%_final=-10
+SUP Thrill of the Kill I | 정신력 0 | support_thrill_of_the_kill_buff_grant_%_added_lightning_damage=25 support_thrill_of_the_kill_buff_base_duration_ms=8000
+SUP Thrill of the Kill II | 정신력 0 | support_thrill_of_the_kill_buff_grant_%_added_lightning_damage=25 support_thrill_of_the_kill_buff_base_duration_ms=8000 support_thrill_of_the_kill_buff_shock_chance_+%=40
+SUP Verglas | 정신력 0 | support_crystalshatter_buff_damage_%_gained_as_extra_cold_per_2000_crystal_life=1 support_crystalshatter_buff_duration=6000
+SUP Volcanic Eruption | 정신력 0 | support_volcanic_eruption_%_chance_to_trigger_vs_ignited_enemies=100
+SUP Volt | 정신력 0 | support_static_charge_charge_gain_per_metre=4 support_static_charge_%_damage_gained_as_lightning_per_10_charge=10 support_static_charge_maximum_charge=40 support_static_charge_X_chains_per_40_charge=1
+SUP Wildfire | 정신력 0 | support_ignite_proliferation_radius=15
+SUP Withering Touch | 정신력 0 | wither_on_hit_chance_rollovercapped=nil support_withered_base_duration_ms=4000 withered_on_hit_chance_%_for_every_100%_target_ailment_threshold_dealt_as_chaos_damage=175
