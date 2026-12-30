@@ -65,7 +65,7 @@ PoB 구현(CalcOffence.lua calcConvertedDamage/calcGainedDamage): 전환은 기�
 - Fulmination +7.5%, Intense Flames +6.5%, Sigil of Fire +5.6%, Incendiary +5.6%, Echoing Flames +5.6%(최근 점화 설정), Total Incineration +4.7%
   - 모두 v10 최적화의 후보였고 점당 가치에서 밀려 빠진 노드. 그대로 더하면 다른 노드를 빼야 함.
 - Melting Flames(점화된 적이 화염 피해 최대 10% 더 받음): PoB 미반영(0%). 실제 효과는 최대 약 +10%로 추정, 검증 필요.
-- 뇌진탕 덫을 보스에도 사용 + Immolate(점화된 적에게 추가 화염, 대신 자기는 점화 불가):
+- [제외: 뇌진탕 덫은 맵핑 주력 딜이라 보조 변경 불가(사용자 결정 2026-12-30)] 뇌진탕 덫을 보스에도 사용 + Immolate(점화된 적에게 추가 화염, 대신 자기는 점화 불가):
   - 던질 때마다 뇌진탕 31,750 + Fan the Flames 폭발 26,640 = 58,390
   - 재사용 대기 3.09초·3회 저장(PoB 값) → 지속 약 1.9만 DPS(덫 점화 대비 +6%), 시작 시 3회 연속 약 17.5만
   - Immolate 없이(현재 맵핑 보조): 16,871 + 16,231
