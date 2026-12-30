@@ -58,3 +58,17 @@ PoB 구현(CalcOffence.lua calcConvertedDamage/calcGainedDamage): 전환은 기�
 - 나머지 2만 이하. Toxic Domain·Siege Ballista·Artillery Ballista는 0(PoB 설정 필요, 미측정)
 비교: 화염 덫 점화 313,061.
 해석: 덫 트리에서 석궁 단독은 덫의 약 1/3. 점화는 가장 강한 하나만 적용되므로 석궁 점화는 덫 점화와 겹치면 의미 없음. 의미 있는 건 덫 점화를 유지하면서 빈 시간에 넣는 석궁 타격(Rapid Shot 약 9.8만 × 사격 시간 비율, 추정). 트리 재최적화는 맵핑(덫) 손해가 커서 보류.
+
+## "점화된 적"을 조건으로 쓰는 요소 (igx.lua, igx2.lua)
+전수 탐색: 스킬·보조 설명, 고유, 트리 특출·핵심·전직에서 ignited/burning/consume ignite 문구.
+측정(v10, 계획 장비, 보석 대리에 문구 추가, 경로 비용 제외):
+- Fulmination +7.5%, Intense Flames +6.5%, Sigil of Fire +5.6%, Incendiary +5.6%, Echoing Flames +5.6%(최근 점화 설정), Total Incineration +4.7%
+  - 모두 v10 최적화의 후보였고 점당 가치에서 밀려 빠진 노드. 그대로 더하면 다른 노드를 빼야 함.
+- Melting Flames(점화된 적이 화염 피해 최대 10% 더 받음): PoB 미반영(0%). 실제 효과는 최대 약 +10%로 추정, 검증 필요.
+- 뇌진탕 덫을 보스에도 사용 + Immolate(점화된 적에게 추가 화염, 대신 자기는 점화 불가):
+  - 던질 때마다 뇌진탕 31,750 + Fan the Flames 폭발 26,640 = 58,390
+  - 재사용 대기 3.09초·3회 저장(PoB 값) → 지속 약 1.9만 DPS(덫 점화 대비 +6%), 시작 시 3회 연속 약 17.5만
+  - Immolate 없이(현재 맵핑 보조): 16,871 + 16,231
+  - "점화된 적이 투사체를 방출해 점화 지대로 확산" 부분은 PoB 값 0(미반영)
+- Snap(점화를 소모해 폭발): 평균 1,458. 점화를 없애므로 부적합.
+- 점화 확산 고유(Cracklecreep, From the Ashes 등): 맵핑용. Radiant Grief(존재 범위 적 점화, 기본 200): 가장 강한 점화만 적용되어 의미 없음.
