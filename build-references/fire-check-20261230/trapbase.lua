@@ -5,6 +5,7 @@ local json=require("dkjson")
 local base0=io.open("/home/claude/screen/B_fire_tree.xml"):read("*a")
 local BN=os.getenv("TB") or "Heavy Trap"
 local LC=os.getenv("LC") or ""
+if (os.getenv("GOOD") or "")~="" then base0=base0:gsub("36%% increased Physical Damage\n153%% increased Physical Damage\nAdds 8 to 13 Physical Damage\n","70%% increased Physical Damage\n172%% increased Physical Damage\nAdds 40 to 72 Physical Damage\n") end
 local base=base0:gsub("Chaotic Fitting\nHeavy Trap\nQuality: 20\nImplicits: 2\nTrap Rearm time is 4 seconds\nTraps have 100%% Surpassing Chance to Rearm\n", function()
   local imp={["Heavy Trap"]="Implicits: 2\nTrap Rearm time is 4 seconds\nTraps have 100% Surpassing Chance to Rearm\n",["Lethal Trap"]="Implicits: 1\nGrants Skill: Shrapnel Trap\n",["Medallion Trap"]="Implicits: 1\nGrants Skill: Shrapnel Trap\n"}
   return "Chaotic Fitting\n"..BN.."\nQuality: 20\n"..imp[BN]..(LC~="" and (LC.."% increased Critical Hit Chance\n") or "") end)
@@ -31,7 +32,7 @@ local function score()
   if not jslot then for name,s in pairs(build.itemsTab.slots) do if name:find("Jewel") and s.nodeId and build.spec.allocNodes[s.nodeId] and (not s.selItemId or s.selItemId==0) then jslot=name end end end
   local cf=build.calcsTab:GetMiscCalculator()
   build.itemsTab:CreateDisplayItemFromRaw("Rarity: RARE\nTest\nRuby\n"..PLAN..EXTRA) local it=build.itemsTab.displayItem it:BuildModList()
-  local o=cf({repSlotName=jslot,repItem=it}) if not WP then WP=1 local w=build.itemsTab.items[1] io.stderr:write("WPN "..tostring(w and w.baseName).." crit "..tostring(w and w.weaponData and w.weaponData[1] and w.weaponData[1].CritChance).."\n") end
+  local o=cf({repSlotName=jslot,repItem=it}) if not WP then WP=1 local w=build.itemsTab.items[1] local wd=w.weaponData[1] io.stderr:write("WPN "..w.baseName.." crit "..wd.CritChance.." phys "..tostring(wd.PhysicalMin).."-"..tostring(wd.PhysicalMax).." fire "..tostring(wd.FireMin).." hit "..tostring(o.TotalDPS).." ign "..tostring(o.IgniteDPS).." avgFire "..tostring(o.FireHitAverage or o.AverageHit).."\n") end
   return (o.IgniteDPS or 0)+(o.PoisonDPS or 0)+(o.BleedDPS or 0)+0.7*(o.TotalDPS or 0), o
 end
 local function setSup(s) table.remove(L,FG) build.skillsTab:PasteSocketGroup(ft(s)) local g=table.remove(L) table.insert(L,FG,g) end
