@@ -127,3 +127,12 @@ PoB 구현(CalcOffence.lua calcConvertedDamage/calcGainedDamage): 전환은 기�
 - 민첩 쪽(Sniper's Mark + Charged Mark 감전 지대)은 당분간 논외. 다른 표식은 발동 조건(빙결·감전·대형 기절) 또는 민첩 100 때문에 대체 불가.
 - 보스 추가 층은 원소 약화(+Heightened Curse, Focused Curse, Prolonged Duration II) + 원소 융합(정신력 60). 젬 16레벨이면 지능 121로 충족.
 - 실측 대기 항목 3·4(감전 지대 유지율, Sniper's Mark 소모)는 보류.
+
+## 덫 무기 기본 치명 확률 (2027-01-01)
+- PoB 데이터(traptool.lua): 덫 도구 기본 치명 확률은 Bladed/Lethal Trap 14%, Medallion Trap 12%, 나머지 10%.
+- 덫 스킬은 공격이며 스킬 자체 치명 확률이 없다. PoB는 무기 기본 치명 확률을 쓴다.
+- trapbase.lua(계획 장비, v10, 보스 점화, 같은 옵션으로 무기 기반만 교체)
+  - Heavy Trap(10%, 물리 59-88): 313,061 기준 / 로컬 치확 60%: 396,271(+26.6%, 치확 29.2%)
+  - Lethal Trap(14%, 물리 36-67): 298,622(−4.6%) / 로컬 60%: 370,682(+18.4%, 치확 40.9%)
+  - Medallion Trap(12%, 물리 34-56): 249,093(−20.4%) / 로컬 60%: 312,854(−0.1%)
+- 무기 치명 확률 접미사는 로컬로 기본값을 올린다. critw의 전역 주입(+14.9%)보다 실제 효과가 크다(+26.6%).
