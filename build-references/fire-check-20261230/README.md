@@ -122,3 +122,8 @@ PoB 구현(CalcOffence.lua calcConvertedDamage/calcGainedDamage): 전환은 기�
 - + Blessed Bonds(감전 시 화염 노출): PoB 미반영(0)
 - 해당 없음: Stormfire(지원 스킬이 직접 감전시켜야 함 — 화염 덫은 감전 불가), Spreading Shocks·Herald of Thunder·Stormchain(직접 감전 필요), 번개 스킬 전용 효과
 - 경로 비용 제외. 위 노드들은 v10에 없음(점당 효율에서 밀림)
+
+## 결정 (2026-12-31, 사용자)
+- 민첩 쪽(Sniper's Mark + Charged Mark 감전 지대)은 당분간 논외. 다른 표식은 발동 조건(빙결·감전·대형 기절) 또는 민첩 100 때문에 대체 불가.
+- 보스 추가 층은 원소 약화(+Heightened Curse, Focused Curse, Prolonged Duration II) + 원소 융합(정신력 60). 젬 16레벨이면 지능 121로 충족.
+- 실측 대기 항목 3·4(감전 지대 유지율, Sniper's Mark 소모)는 보류.
