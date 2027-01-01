@@ -6,6 +6,7 @@ local base0=io.open("/home/claude/screen/B_fire_tree.xml"):read("*a")
 local BN=os.getenv("TB") or "Heavy Trap"
 local LC=os.getenv("LC") or ""
 if (os.getenv("GOOD") or "")~="" then base0=base0:gsub("36%% increased Physical Damage\n153%% increased Physical Damage\nAdds 8 to 13 Physical Damage\n","70%% increased Physical Damage\n172%% increased Physical Damage\nAdds 40 to 72 Physical Damage\n") end
+for a,b in (os.getenv("WSUB") or ""):gmatch("([^|;]+)|([^;]*)") do local n0=base0 base0=base0:gsub((a:gsub("\\n","\n"):gsub("%%","%%%%")),(b:gsub("\\n","\n"):gsub("%%","%%%%")),1) assert(n0~=base0,"WSUB fail "..a) end
 local base=base0:gsub("Chaotic Fitting\nHeavy Trap\nQuality: 20\nImplicits: 2\nTrap Rearm time is 4 seconds\nTraps have 100%% Surpassing Chance to Rearm\n", function()
   local imp={["Heavy Trap"]="Implicits: 2\nTrap Rearm time is 4 seconds\nTraps have 100% Surpassing Chance to Rearm\n",["Lethal Trap"]="Implicits: 1\nGrants Skill: Shrapnel Trap\n",["Medallion Trap"]="Implicits: 1\nGrants Skill: Shrapnel Trap\n"}
   return "Chaotic Fitting\n"..BN.."\nQuality: 20\n"..imp[BN]..(LC~="" and (LC.."% increased Critical Hit Chance\n") or "") end)
